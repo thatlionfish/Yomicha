@@ -103,6 +103,24 @@
 "r": "この{町|まち}には[{年間|ねんかん}]{百万人|ひゃくまんにん}の{客|きゃく}が{来|く}る。",
 "bedeutung": "Jahr, jährlich"
 },
+"幸い|さいわい": {
+"s": "[幸い]、事故でけがをした人はいなかった。",
+"de": "Glücklicherweise wurde bei dem Unfall niemand verletzt.",
+"r": "[{幸|さいわ}い]、{事故|じこ}でけがをした{人|ひと}はいなかった。",
+"bedeutung": "zum Glück, glücklicherweise"
+},
+"幸せ|しあわせ": {
+"s": "家族と食事をする時間が一番[幸せ]だ。",
+"de": "Am glücklichsten bin ich beim Essen mit der Familie.",
+"r": "{家族|かぞく}と{食事|しょくじ}をする{時間|じかん}が{一番|いちばん}[{幸|しあわ}せ]だ。",
+"bedeutung": "Glück; glücklich"
+},
+"幸運|こううん": {
+"s": "[幸運]にも、最後の一枚が買えた。",
+"de": "Zum Glück konnte ich die letzte Karte kaufen.",
+"r": "[{幸運|こううん}]にも、{最後|さいご}の{一枚|いちまい}が{買|か}えた。",
+"bedeutung": "Glück, Glücksfall"
+},
 "広々|ひろびろ": {
 "s": "[広々]とした公園で昼寝をした。",
 "de": "Ich habe im weitläufigen Park ein Nickerchen gemacht.",

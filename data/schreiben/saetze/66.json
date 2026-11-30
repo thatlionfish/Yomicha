@@ -188,6 +188,12 @@
 "de": "Die Uhr geht fünf Minuten nach.",
 "r": "[{時計|とけい}]が{五分|ごふん}おくれている。"
 },
+"時速|じそく": {
+"s": "この電車は[時速]百キロで走る。",
+"de": "Dieser Zug fährt mit hundert Kilometern pro Stunde.",
+"r": "この{電車|でんしゃ}は[{時速|じそく}]{百|ひゃく}キロで{走|はし}る。",
+"bedeutung": "Geschwindigkeit pro Stunde"
+},
 "時間|じかん": {
 "s": "勉強する[時間]がもっとほしい。",
 "de": "Ich hätte gern mehr Zeit zum Lernen.",
@@ -227,6 +233,18 @@
 "de": "Legen wir den Wochentag der Besprechung fest.",
 "r": "{会議|かいぎ}の[{曜日|ようび}]を{決|き}めましょう。",
 "bedeutung": "Wochentag"
+},
+"更ける|ふける": {
+"s": "夜が[更ける]につれて、町は静かになる。",
+"de": "Je später die Nacht wird, desto stiller wird die Stadt.",
+"r": "{夜|よる}が[{更|ふ}ける]につれて、{町|まち}は{静|しず}かになる。",
+"bedeutung": "spät werden (Nacht)"
+},
+"更に|さらに": {
+"s": "夜になると、雨は[更に]強くなった。",
+"de": "Als es Nacht wurde, regnete es noch stärker.",
+"r": "{夜|よる}になると、{雨|あめ}は[{更|さら}に]{強|つよ}くなった。",
+"bedeutung": "noch mehr, außerdem"
 },
 "書く|かく": {
 "s": "ここに住所と名前を[書いて]ください。",

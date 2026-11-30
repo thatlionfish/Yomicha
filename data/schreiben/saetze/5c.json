@@ -27,6 +27,12 @@
 "de": "Ich bin in einem kleinen Dorf aufgewachsen.",
 "r": "[{小|ちい}さな]{村|むら}で{生|う}まれ{育|そだ}った。"
 },
+"小便|しょうべん": {
+"s": "犬が庭の木に[小便]をした。",
+"de": "Der Hund hat an den Baum im Garten gepinkelt.",
+"r": "{犬|いぬ}が{庭|にわ}の{木|き}に[{小便|しょうべん}]をした。",
+"bedeutung": "Urin (umgangssprachlich)"
+},
 "小切手|こぎって": {
 "s": "社長は代金を[小切手]ではらった。",
 "de": "Der Chef bezahlte den Betrag per Scheck.",

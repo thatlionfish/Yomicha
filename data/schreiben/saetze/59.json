@@ -10,6 +10,12 @@
 "de": "Sie sehen Ihrer älteren Schwester sehr ähnlich.",
 "r": "[お{姉|ねえ}さん]によく{似|に}ていますね。"
 },
+"変更|へんこう": {
+"s": "会議の時間が[変更]になりました。",
+"de": "Die Uhrzeit der Besprechung wurde geändert.",
+"r": "{会議|かいぎ}の{時間|じかん}が[{変更|へんこう}]になりました。",
+"bedeutung": "Änderung"
+},
 "夏|なつ": {
 "s": "この[夏]は国に帰らないつもりだ。",
 "de": "Diesen Sommer fahre ich nicht in mein Land.",

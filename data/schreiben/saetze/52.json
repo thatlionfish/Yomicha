@@ -307,10 +307,22 @@
 "r": "{先生|せんせい}の[{力強|ちからづよ}い]{言葉|ことば}に{元気|げんき}が{出|で}た。",
 "bedeutung": "kraftvoll"
 },
+"加熱|かねつ": {
+"s": "この肉はよく[加熱]して食べてください。",
+"de": "Bitte essen Sie dieses Fleisch gut durchgegart.",
+"r": "この{肉|にく}はよく[{加熱|かねつ}]して{食|た}べてください。",
+"bedeutung": "Erhitzen"
+},
 "加速|かそく": {
 "s": "電車は駅を出ると、少しずつ[加速]した。",
 "de": "Nachdem der Zug den Bahnhof verlassen hatte, beschleunigte er allmählich.",
 "r": "{電車|でんしゃ}は{駅|えき}を{出|で}ると、{少|すこ}しずつ[{加速|かそく}]した。",
+"bedeutung": "Beschleunigung"
+},
+"加速度|かそくど": {
+"s": "ボールは[加速度]をつけて坂を落ちていった。",
+"de": "Der Ball rollte immer schneller den Hang hinunter.",
+"r": "ボールは[{加速度|かそくど}]をつけて{坂|さか}を{落|お}ちていった。",
 "bedeutung": "Beschleunigung"
 },
 "労働|ろうどう": {

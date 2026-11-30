@@ -421,5 +421,11 @@
 "de": "Ich bitte um baldige Antwort.",
 "r": "[{早急|そうきゅう}]に{返事|へんじ}をいただきたい。",
 "bedeutung": "umgehend"
+},
+"早速|さっそく": {
+"s": "届いた本を[早速]読んでみた。",
+"de": "Ich habe das angekommene Buch gleich zu lesen begonnen.",
+"r": "{届|とど}いた{本|ほん}を[{早速|さっそく}]{読|よ}んでみた。",
+"bedeutung": "sofort, gleich"
 }
 }

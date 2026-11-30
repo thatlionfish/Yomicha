@@ -414,6 +414,34 @@
 "de": "Im Winter schneit es hier viel.",
 "r": "[{冬|ふゆ}]になると、このあたりは{雪|ゆき}が{多|おお}い。"
 },
+"冷える|ひえる": {
+"s": "今夜は[冷える]ので、暖かくしてください。",
+"de": "Heute Abend wird es kalt, halten Sie sich bitte warm.",
+"r": "{今夜|こんや}は[{冷|ひ}える]ので、{暖|あたた}かくしてください。"
+},
+"冷たい|つめたい": {
+"s": "朝の川の水はとても[冷たい]。",
+"de": "Das Wasser des Flusses ist morgens sehr kalt.",
+"r": "{朝|あさ}の{川|かわ}の{水|みず}はとても[{冷|つめ}たい]。"
+},
+"冷ます|さます": {
+"s": "スープを少し[冷まして]から飲んだ。",
+"de": "Ich habe die Suppe etwas abkühlen lassen und dann getrunken.",
+"r": "スープを{少|すこ}し[{冷|さ}まして]から{飲|の}んだ。",
+"bedeutung": "abkühlen lassen"
+},
+"冷める|さめる": {
+"s": "料理が[冷めない]うちに食べましょう。",
+"de": "Lasst uns essen, bevor das Essen kalt wird.",
+"r": "{料理|りょうり}が[{冷|さ}めない]うちに{食|た}べましょう。",
+"bedeutung": "kalt werden, abkühlen"
+},
+"冷やす|ひやす": {
+"s": "果物は冷蔵庫で[冷やして]おきます。",
+"de": "Ich stelle das Obst im Kühlschrank kalt.",
+"r": "{果物|くだもの}は{冷蔵庫|れいぞうこ}で[{冷|ひ}やして]おきます。",
+"bedeutung": "kühlen"
+},
 "出|で": {
 "s": "急に雨がふって、人の[出]が少なかった。",
 "de": "Wegen des plötzlichen Regens waren wenig Leute unterwegs.",

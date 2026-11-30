@@ -63,6 +63,18 @@
 "r": "{近所|きんじょ}で{小|ちい}さな{事件|じけん}が[{起|お}こった]。",
 "bedeutung": "sich ereignen"
 },
+"越える|こえる": {
+"s": "鳥の群れが高い山を[越えて]いく。",
+"de": "Ein Vogelschwarm fliegt über die hohen Berge.",
+"r": "{鳥|とり}の{群|む}れが{高|たか}い{山|やま}を[{越|こ}えて]いく。",
+"bedeutung": "überqueren, überschreiten"
+},
+"越す|こす": {
+"s": "この峠を[越す]と、海が見える。",
+"de": "Hat man diesen Pass überquert, sieht man das Meer.",
+"r": "この{峠|とうげ}を[{越|こ}す]と、{海|うみ}が{見|み}える。",
+"bedeutung": "hinübergehen, überqueren"
+},
 "足|あし": {
 "s": "たくさん歩いて[足]がつかれた。",
 "de": "Vom vielen Gehen sind meine Beine müde.",

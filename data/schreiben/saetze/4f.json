@@ -346,6 +346,29 @@
 "de": "Ich bin als Begleitung des Abteilungsleiters nach Osaka gereist.",
 "r": "{部長|ぶちょう}の[お{供|とも}]で{大阪|おおさか}へ{出張|しゅっちょう}した。"
 },
+"便|びん": {
+"s": "次の[便]は午後三時に出発します。",
+"de": "Der nächste Flug startet um drei Uhr nachmittags.",
+"r": "{次|つぎ}の[{便|びん}]は{午後|ごご}{三時|さんじ}に{出発|しゅっぱつ}します。",
+"bedeutung": "Flug, Verbindung; Postsendung"
+},
+"便り|たより": {
+"s": "遠くの友達から[便り]が届いた。",
+"de": "Von einem Freund in der Ferne kam eine Nachricht.",
+"r": "{遠|とお}くの{友達|ともだち}から[{便|たよ}り]が{届|とど}いた。",
+"bedeutung": "Nachricht, Brief"
+},
+"便利|べんり": {
+"s": "駅の近くに住むと、とても[便利]だ。",
+"de": "In der Nähe des Bahnhofs zu wohnen ist sehr praktisch.",
+"r": "{駅|えき}の{近|ちか}くに{住|す}むと、とても[{便利|べんり}]だ。"
+},
+"便所|べんじょ": {
+"s": "古い家の[便所]は外にあった。",
+"de": "In dem alten Haus lag das Klo draußen.",
+"r": "{古|ふる}い{家|いえ}の[{便所|べんじょ}]は{外|そと}にあった。",
+"bedeutung": "Toilette, Klo"
+},
 "信任|しんにん": {
 "s": "社長は社員の[信任]を得ている。",
 "de": "Der Firmenchef genießt das Vertrauen der Angestellten.",

@@ -141,6 +141,12 @@
 "de": "Mein älterer Bruder läuft sehr schnell.",
 "r": "{兄|あに}は{走|はし}るのがとても[{速|はや}い]です。"
 },
+"速力|そくりょく": {
+"s": "船は少しずつ[速力]を上げた。",
+"de": "Das Schiff erhöhte nach und nach seine Geschwindigkeit.",
+"r": "{船|ふね}は{少|すこ}しずつ[{速力|そくりょく}]を{上|あ}げた。",
+"bedeutung": "Geschwindigkeit, Tempo"
+},
 "速度|そくど": {
 "s": "雨の日は、車の[速度]を落としてください。",
 "de": "Bitte fahren Sie bei Regen langsamer.",

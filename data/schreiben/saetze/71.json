@@ -4,5 +4,32 @@
 "de": "Kinder haben unendlich viele Möglichkeiten.",
 "r": "{子供|こども}には[{無限|むげん}]の{可能性|かのうせい}がある。",
 "bedeutung": "unendlich, grenzenlos"
+},
+"熱|ねつ": {
+"s": "昨日から[熱]があるので、今日は休みます。",
+"de": "Ich habe seit gestern Fieber, deshalb nehme ich heute frei.",
+"r": "{昨日|きのう}から[{熱|ねつ}]があるので、{今日|きょう}は{休|やす}みます。"
+},
+"熱い|あつい": {
+"s": "[熱い]お茶をゆっくり飲んだ。",
+"de": "Ich habe langsam den heißen Tee getrunken.",
+"r": "[{熱|あつ}い]お{茶|ちゃ}をゆっくり{飲|の}んだ。"
+},
+"熱する|ねっする": {
+"s": "鉄は[熱する]と、赤い色になる。",
+"de": "Wenn man Eisen erhitzt, wird es rot.",
+"r": "{鉄|てつ}は[{熱|ねっ}する]と、{赤|あか}い{色|いろ}になる。",
+"bedeutung": "erhitzen"
+},
+"熱中|ねっちゅう": {
+"s": "弟は新しいゲームに[熱中]している。",
+"de": "Mein jüngerer Bruder ist ganz versessen auf das neue Spiel.",
+"r": "{弟|おとうと}は{新|あたら}しいゲームに[{熱中|ねっちゅう}]している。",
+"bedeutung": "Begeisterung, Vertieftsein"
+},
+"熱心|ねっしん": {
+"s": "学生たちは[熱心]に話を聞いていた。",
+"de": "Die Studierenden hörten eifrig zu.",
+"r": "{学生|がくせい}たちは[{熱心|ねっしん}]に{話|はなし}を{聞|き}いていた。"
 }
 }

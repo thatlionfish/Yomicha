@@ -201,6 +201,22 @@
 "r": "[{田|た}んぼ]でかえるが{鳴|な}いている。",
 "bedeutung": "Reisfeld"
 },
+"申し上げる|もうしあげる": {
+"s": "皆様に心からお礼を[申し上げます]。",
+"de": "Ich danke Ihnen allen von Herzen.",
+"r": "{皆|みな}{様|さま}に{心|こころ}からお{礼|れい}を[{申|もう}し{上|あ}げます]。"
+},
+"申し込む|もうしこむ": {
+"s": "料理教室にインターネットで[申し込んだ]。",
+"de": "Ich habe mich online für den Kochkurs angemeldet.",
+"r": "{料理|りょうり}{教室|きょうしつ}にインターネットで[{申|もう}し{込|こ}んだ]。",
+"bedeutung": "sich anmelden, beantragen"
+},
+"申す|もうす": {
+"s": "はじめまして、田中と[申します]。",
+"de": "Freut mich, mein Name ist Tanaka.",
+"r": "はじめまして、{田中|たなか}と[{申|もう}します]。"
+},
 "男|おとこ": {
 "s": "あの[男]の人を知っていますか。",
 "de": "Kennen Sie den Mann dort?",

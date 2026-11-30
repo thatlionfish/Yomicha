@@ -1,0 +1,393 @@
+{
+  "id": "2026-12-01-shodou-2",
+  "date": "2026-12-01",
+  "topic": "welt",
+  "type": "nachricht",
+  "stufe": 2,
+  "feinstufe": 2.3,
+  "titleDe": "Nachricht: Wird Japans Kalligrafie Kulturerbe?",
+  "title": [
+    {"t": "「"},
+    {"t": "書道", "r": "しょどう", "g": "Shodō (japanische Kalligrafie)", "j": 2},
+    {"t": "」"},
+    {"t": "を"},
+    {"t": "世界", "r": "せかい", "g": "Welt", "j": 4},
+    {"t": "の"},
+    {"t": "文化", "r": "ぶんか", "g": "Kultur", "j": 4},
+    {"t": "に"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十一月", "r": "じゅういちがつ", "g": "November"},
+        {"t": "三十日", "r": "さんじゅうにち", "g": "der Dreißigste (Tag im Monat)"},
+        {"t": "、"},
+        {"t": "中国", "r": "ちゅうごく", "g": "China"},
+        {"t": "の"},
+        {"t": "アモイ", "g": "Xiamen (Hafenstadt in Südchina)"},
+        {"t": "で"},
+        {"t": "ユネスコ", "g": "UNESCO (UN-Organisation für Bildung, Wissenschaft und Kultur)"},
+        {"t": "の"},
+        {"t": "会議", "r": "かいぎ", "g": "Konferenz, Sitzung", "j": 4},
+        {"t": "が"},
+        {"t": "始まりました", "r": "はじまりました", "ruby": [["始", "はじ"], ["まりました", ""]], "b": "始まる", "g": "anfangen, beginnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am 30. November hat im chinesischen Xiamen eine Konferenz der UNESCO begonnen."
+    },
+    {
+      "tokens": [
+        {"t": "世界", "r": "せかい", "g": "Welt", "j": 4},
+        {"t": "の"},
+        {"t": "「"},
+        {"t": "無形", "r": "むけい", "g": "ohne feste Form, immateriell"},
+        {"t": "文化", "r": "ぶんか", "g": "Kultur", "j": 4},
+        {"t": "遺産", "r": "いさん", "g": "Erbe"},
+        {"t": "」"},
+        {"t": "を"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "auswählen", "j": 4},
+        {"t": "会議", "r": "かいぎ", "g": "Konferenz, Sitzung", "j": 4},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "五日", "r": "いつか", "g": "der Fünfte (Tag im Monat)", "j": 5},
+        {"t": "まで"},
+        {"t": "続きます", "r": "つづきます", "ruby": [["続", "つづ"], ["きます", ""]], "b": "続く", "g": "andauern, weitergehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auf der Konferenz wird das „immaterielle Kulturerbe“ der Welt ausgewählt; sie dauert bis zum 5. Dezember."
+    },
+    {
+      "tokens": [
+        {"t": "無形", "r": "むけい", "g": "ohne feste Form, immateriell"},
+        {"t": "文化", "r": "ぶんか", "g": "Kultur", "j": 4},
+        {"t": "遺産", "r": "いさん", "g": "Erbe"},
+        {"t": "とは", "g": "unter … versteht man"},
+        {"t": "、"},
+        {"t": "建物", "r": "たてもの", "g": "Gebäude", "j": 5, "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "ような", "b": "よう", "g": "〜のような = so etwas wie …", "j": 4, "gr": "g1"},
+        {"t": "物", "r": "もの", "g": "Ding, Sache", "j": 5, "gr": "g2"},
+        {"t": "で", "b": "だ", "gr": "g2"},
+        {"t": "は", "gr": "g2"},
+        {"t": "なく", "b": "ない", "g": "nicht; ではなく = nicht …, sondern", "bg": "nicht", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "から"},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "へ"},
+        {"t": "伝えられて", "r": "つたえられて", "ruby": [["伝", "つた"], ["えられて", ""]], "b": "伝える", "g": "weitergeben, überliefern", "j": 4},
+        {"t": "きた", "b": "くる", "g": "〜てくる = von früher bis jetzt", "j": 5},
+        {"t": "文化", "r": "ぶんか", "g": "Kultur", "j": 4},
+        {"t": "の"},
+        {"t": "こと", "g": "Sache; 〜のことです = damit ist … gemeint", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mit immateriellem Kulturerbe sind nicht Dinge wie Gebäude gemeint, sondern Kultur, die von Mensch zu Mensch weitergegeben wurde."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今回", "r": "こんかい", "g": "diesmal", "j": 3},
+        {"t": "、"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "書道", "r": "しょどう", "g": "Shodō (japanische Kalligrafie)", "j": 2},
+        {"t": "」"},
+        {"t": "を"},
+        {"t": "選んで", "r": "えらんで", "ruby": [["選", "えら"], ["んで", ""]], "b": "選ぶ", "g": "auswählen", "j": 4},
+        {"t": "ほしい", "g": "〜てほしい = möchten, dass jemand etwas tut", "j": 5},
+        {"t": "と"},
+        {"t": "言っています", "r": "いっています", "ruby": [["言", "い"], ["っています", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Japan bittet diesmal darum, „Shodō“, die japanische Kalligrafie, auszuwählen."
+    },
+    {
+      "tokens": [
+        {"t": "書道", "r": "しょどう", "g": "Shodō (japanische Kalligrafie)", "j": 2},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "筆", "r": "ふで", "g": "Pinsel", "j": 3},
+        {"t": "と", "g": "und (筆と墨 = Pinsel und Tusche)"},
+        {"t": "墨", "r": "すみ", "g": "Tusche", "j": 3},
+        {"t": "で"},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji (chinesische Schriftzeichen)", "j": 5},
+        {"t": "や"},
+        {"t": "ひらがな", "g": "Hiragana (japanische Silbenschrift)", "j": 5},
+        {"t": "を"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "文化", "r": "ぶんか", "g": "Kultur", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Shodō ist die Kultur, mit Pinsel und Tusche Kanji und Hiragana zu schreiben."
+    },
+    {
+      "tokens": [
+        {"t": "十一月", "r": "じゅういちがつ", "g": "November"},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "書道", "r": "しょどう", "g": "Shodō (japanische Kalligrafie)", "j": 2},
+        {"t": "を"},
+        {"t": "調べた", "r": "しらべた", "ruby": [["調", "しら"], ["べた", ""]], "b": "調べる", "g": "untersuchen, prüfen", "j": 4},
+        {"t": "グループ", "g": "Gruppe", "j": 3},
+        {"t": "が"},
+        {"t": "「"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "auswählen", "j": 4},
+        {"t": "の"},
+        {"t": "が"},
+        {"t": "よい", "g": "gut", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "発表", "r": "はっぴょう", "g": "Bekanntgabe", "j": 3},
+        {"t": "しました", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Im November hat eine Gruppe, die Shodō geprüft hatte, bekannt gegeben: „Man sollte es auswählen.“"
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese(r), jene(r)", "j": 5, "gr": "g3"},
+        {"t": "ため", "g": "Grund; そのため = deshalb", "j": 4, "gr": "g3"},
+        {"t": "、"},
+        {"t": "この", "g": "diese(r, s)", "j": 5},
+        {"t": "会議", "r": "かいぎ", "g": "Konferenz, Sitzung", "j": 4},
+        {"t": "で"},
+        {"t": "選ばれる", "r": "えらばれる", "ruby": [["選", "えら"], ["ばれる", ""]], "b": "選ぶ", "g": "auswählen", "j": 4, "gr": "g4"},
+        {"t": "と", "gr": "g4"},
+        {"t": "考えられています", "r": "かんがえられています", "ruby": [["考", "かんが"], ["えられています", ""]], "b": "考える", "g": "denken, meinen", "j": 4, "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Deshalb geht man davon aus, dass es auf dieser Konferenz ausgewählt wird."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr (die ersten Tage des Jahres)", "j": 4},
+        {"t": "に"},
+        {"t": "「"},
+        {"t": "書き初め", "r": "かきぞめ", "ruby": [["書", "か"], ["き", ""], ["初", "ぞ"], ["め", ""]], "g": "Kakizome (das erste Schreiben mit Pinsel im neuen Jahr)"},
+        {"t": "」"},
+        {"t": "を"},
+        {"t": "する", "g": "machen, tun", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Brauch, Gewohnheit", "j": 4},
+        {"t": "が"},
+        {"t": "あります", "b": "ある", "g": "es gibt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "In Japan gibt es den Brauch, zu Neujahr „Kakizome“, das erste Schreiben des Jahres, zu machen."
+    },
+    {
+      "tokens": [
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に"},
+        {"t": "のびのび", "g": "frei und schwungvoll, unbeschwert"},
+        {"t": "と"},
+        {"t": "字", "r": "じ", "g": "Schriftzeichen", "j": 4},
+        {"t": "を"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "も"},
+        {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viele, zahlreich", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Viele Kinder schreiben auch frei und schwungvoll Schriftzeichen auf Papier."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のような",
+      "j": 4,
+      "de": "Nomen + のような + Nomen: „etwas wie …“. 建物のような物 = Dinge wie Gebäude. Das erste Nomen ist ein Beispiel.",
+      "ex": "{京都|きょうと}のような{古|ふる}い{町|まち}が{好|す}きです。",
+      "exDe": "Ich mag alte Städte wie Kyoto."
+    },
+    {
+      "id": "g2",
+      "pattern": "AではなくB",
+      "j": 3,
+      "de": "„nicht A, sondern B“. Zuerst wird A verneint, dann kommt das Richtige.",
+      "ex": "{休|やす}みは{日曜日|にちようび}ではなく、{月曜日|げつようび}です。",
+      "exDe": "Der freie Tag ist nicht Sonntag, sondern Montag."
+    },
+    {
+      "id": "g3",
+      "pattern": "そのため",
+      "j": 3,
+      "de": "„deshalb“, „aus diesem Grund“. Es verbindet zwei Sätze: Grund zuerst, dann die Folge. Typisch für Nachrichten.",
+      "ex": "{昨日|きのう}は{雪|ゆき}でした。そのため、{電車|でんしゃ}が{遅|おく}れました。",
+      "exDe": "Gestern hat es geschneit. Deshalb hatte der Zug Verspätung."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜と考えられている",
+      "j": 3,
+      "de": "Satz + と考えられています: „man geht davon aus, dass …“. Eine verbreitete Einschätzung, ohne zu sagen, wer sie hat.",
+      "ex": "この{寺|てら}は{千年前|せんねんまえ}に{建|た}てられたと{考|かんが}えられています。",
+      "exDe": "Man geht davon aus, dass dieser Tempel vor tausend Jahren gebaut wurde."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「{無形|むけい}{文化|ぶんか}{遺産|いさん}」とは、どんなものですか。",
+      "qDe": "Was ist mit „immateriellem Kulturerbe“ gemeint?",
+      "options": ["{昔|むかし}の人が建てて、今も大切に{守|まも}られている古い建物", "長い間、たくさんの人が{次|つぎ}の人に教えて、大切に{残|のこ}してきたもの", "世界の{会議|かいぎ}で、{初|はじ}めて新しく作ることになった{文化|ぶんか}", "{中国|ちゅうごく}の{人|ひと}から{日本|にほん}の{人|ひと}へ{送|おく}られた、{大切|たいせつ}な{物|もの}"],
+      "answer": 1,
+      "explain": "Satz 3: Es sind keine Dinge wie Gebäude, sondern Kultur, die von Mensch zu Mensch weitergegeben wurde. 次の人に教えて、残してきた umschreibt 人から人へ伝えられてきた.",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "Genau das ist es nicht: Der Text sagt „keine Dinge wie Gebäude“.",
+          "ja": "建物のような物ではありません。",
+          "stellen": [[2, "建物のような物ではなく"]]
+        },
+        {
+          "de": "Richtig: 次の人に教えて、残してきた sagt mit anderen Worten dasselbe wie 人から人へ伝えられてきた.",
+          "ja": "人から人へ長く{伝|つた}えられた{文化|ぶんか}です。",
+          "stellen": [[2, "人から人へ伝えられてきた文化"]]
+        },
+        {
+          "de": "Die Konferenz erfindet nichts Neues, sie wählt aus dem aus, was es schon lange gibt.",
+          "ja": "{会議|かいぎ}は{文化|ぶんか}を作るのではなく、{選|えら}びます。",
+          "stellen": [[1, "選ぶ会議"]]
+        },
+        {
+          "de": "Von Geschenken zwischen China und Japan steht nichts im Text. China ist nur der Ort der Konferenz.",
+          "ja": "中国は{会議|かいぎ}の{場所|ばしょ}です。送られた物ではありません。",
+          "stellen": [[0, "中国のアモイで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "書道が{選|えら}ばれると考えられているのは、なぜですか。",
+      "qDe": "Warum geht man davon aus, dass Shodō ausgewählt wird?",
+      "options": ["日本で、正月に字を書く子どもがだんだん多くなっているから", "十一月三十日に、中国のアモイで世界の{会議|かいぎ}が始まったから", "日本が、ほかの国よりも早く、書道を{会議|かいぎ}に出したから", "よく{知|し}っている{人|ひと}たちが、{選|えら}んだほうがいいと{言|い}ったから"],
+      "answer": 3,
+      "explain": "Satz 6 und 7 zusammen: Eine Gruppe, die Shodō geprüft hat, hat bekannt gegeben, dass man es wählen sollte – deshalb (そのため). よく知っている人たち umschreibt 書道を調べたグループ.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Dass es immer mehr Kinder werden, steht nicht da, und als Grund wird es auch nicht genannt.",
+          "ja": "子どもの{数|かず}は{理由|りゆう}ではありません。",
+          "stellen": [[8, "子どもも多いです"]]
+        },
+        {
+          "de": "Der Beginn der Konferenz stimmt, ist aber nicht der Grund für die Erwartung.",
+          "ja": "{会議|かいぎ}が始まったことは、{理由|りゆう}ではありません。",
+          "stellen": [[0, "会議が始まりました"]]
+        },
+        {
+          "de": "Von einem Wettlauf mit anderen Ländern steht nichts im Text. Es heißt nur, dass Japan diesmal um die Wahl von Shodō bittet.",
+          "ja": "早く出したことは書いてありません。",
+          "stellen": [[3, "日本は「書道」を選んでほしい"]]
+        },
+        {
+          "de": "Richtig: そのため verweist auf die Ansicht der Prüfgruppe. 選んだほうがいい umschreibt 選ぶのがよい.",
+          "ja": "{調|しら}べた人たちが「{選|えら}ぶのがよい」と{発表|はっぴょう}したからです。",
+          "stellen": [[5, "書道を調べたグループが「選ぶのがよい」"], [6, "そのため"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["正月に、{自由|じゆう}に気持ちよく字を書いている子どもがたくさんいます", "ユネスコの{会議|かいぎ}は、十一月三十日の一日だけで終わりました", "書道は、{筆|ふで}を使わないで、漢字だけを書く{文化|ぶんか}のことです", "{書道|しょどう}は、{十一月|じゅういちがつ}の{発表|はっぴょう}で、もう{無形文化遺産|むけいぶんかいさん}になりました"],
+      "answer": 0,
+      "explain": "Satz 8 und 9: Zu Neujahr gibt es den Brauch des Kakizome, und viele Kinder schreiben frei und schwungvoll auf Papier.自由に umschreibt のびのびと, たくさんいます umschreibt 多いです.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Richtig: 自由に steht für のびのびと, たくさんいます für 多いです – und das Schreiben gehört zum Neujahrsbrauch.",
+          "ja": "正月に、のびのびと字を書く子どもが多いです。",
+          "stellen": [[7, "正月に"], [8, "のびのびと字を書く子どもも多いです"]]
+        },
+        {
+          "de": "Die Konferenz beginnt am 30. November und dauert bis zum 5. Dezember.",
+          "ja": "{会議|かいぎ}は十二月五日まで{続|つづ}きます。",
+          "stellen": [[1, "十二月五日まで続きます"]]
+        },
+        {
+          "de": "Doppelt falsch: Man benutzt Pinsel und Tusche, und man schreibt nicht nur Kanji, sondern auch Hiragana.",
+          "ja": "{筆|ふで}と{墨|すみ}を使って、漢字やひらがなを書きます。",
+          "stellen": [[4, "筆と墨で漢字やひらがなを書く"]]
+        },
+        {
+          "de": "Im November kam nur die Empfehlung der Prüfgruppe. Gewählt werden soll Shodō erst auf der Konferenz.",
+          "ja": "十一月に出たのはグループの考えです。{選|えら}ぶのは{会議|かいぎ}です。",
+          "stellen": [[6, "この会議で選ばれると考えられています"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「建物」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 建物?",
+      "options": ["たべもの", "のりもの", "たてもの", "かいもの"],
+      "answer": 2,
+      "explain": "建物 liest man たてもの (Gebäude). たべもの ist 食べ物 (Essen), のりもの ist 乗り物 (Fahrzeug), かいもの ist 買い物 (Einkauf).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "たべもの schreibt man 食べ物 und heißt Essen.",
+          "ja": "「たべもの」は「食べ物」と書きます。",
+          "stellen": [[2, "建物"]]
+        },
+        {
+          "de": "のりもの schreibt man 乗り物 und heißt Fahrzeug.",
+          "ja": "「のりもの」は「乗り物」と書きます。",
+          "stellen": [[2, "建物"]]
+        },
+        {
+          "de": "Richtig: 建物 = たてもの, Gebäude – von 建てる (bauen) und 物 (Ding).",
+          "ja": "「建物」は「たてもの」と読みます。",
+          "stellen": [[2, "建物"]]
+        },
+        {
+          "de": "かいもの schreibt man 買い物 und heißt Einkauf.",
+          "ja": "「かいもの」は「買い物」と書きます。",
+          "stellen": [[2, "建物"]]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "UNESCO – 21. Sitzung des Komitees für das immaterielle Kulturerbe",
+      "url": "https://ich.unesco.org/en/21com"
+    },
+    {
+      "name": "Xinhua – Eröffnung in Xiamen (30.11.2026)",
+      "url": "https://english.news.cn/20261130/c3a8c6c1674f4e258f5aabc5cb680916/c.html"
+    },
+    {
+      "name": "日本経済新聞 – 書道の登録勧告",
+      "url": "https://www.nikkei.com/article/DGXZQOUD23AW80T21C26A0000000/"
+    },
+    {
+      "name": "ユネスコ未来共創プラットフォーム（文部科学省） – 「書道」の登録勧告について",
+      "url": "https://unesco-sdgs.mext.go.jp/10775"
+    }
+  ]
+}

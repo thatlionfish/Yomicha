@@ -494,11 +494,22 @@
 "r": "{彼|かれ}は[{不|ぶ}]{器用|きよう}だが、{仕事|しごと}は{丁寧|ていねい}だ。",
 "bedeutung": "un- (Vorsilbe, gelesen ぶ)"
 },
+"不便|ふべん": {
+"s": "この町はバスが少なくて[不便]だ。",
+"de": "In diesem Ort gibt es wenige Busse, das ist unpraktisch.",
+"r": "この{町|まち}はバスが{少|すく}なくて[{不便|ふべん}]だ。"
+},
 "不安|ふあん": {
 "s": "一人の生活には[不安]もある。",
 "de": "Das Leben allein bringt auch Sorgen.",
 "r": "{一人|ひとり}の{生活|せいかつ}には[{不安|ふあん}]もある。",
 "bedeutung": "Unruhe, Angst"
+},
+"不幸|ふこう": {
+"s": "その国では[不幸]な出来事が続いた。",
+"de": "In dem Land folgte ein trauriges Ereignis auf das andere.",
+"r": "その{国|くに}では[{不幸|ふこう}]な{出来事|できごと}が{続|つづ}いた。",
+"bedeutung": "Unglück; unglücklich"
 },
 "不意|ふい": {
 "s": "[不意]の雨に降られた。",
@@ -523,6 +534,12 @@
 "de": "Unregelmäßigkeiten der Firma kamen ans Licht.",
 "r": "{会社|かいしゃ}の[{不正|ふせい}]が{明|あき}らかになった。",
 "bedeutung": "Unrecht, Betrug"
+},
+"不満|ふまん": {
+"s": "彼は給料に[不満]があるようだ。",
+"de": "Er scheint mit dem Gehalt unzufrieden zu sein.",
+"r": "{彼|かれ}は{給料|きゅうりょう}に[{不満|ふまん}]があるようだ。",
+"bedeutung": "Unzufriedenheit"
 },
 "不規則|ふきそく": {
 "s": "[不規則]な生活は体によくない。",

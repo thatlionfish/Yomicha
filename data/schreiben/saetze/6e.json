@@ -29,5 +29,29 @@
 "s": "信号が青になってから、道を[渡り]ましょう。",
 "de": "Überqueren wir die Straße erst, wenn die Ampel grün ist.",
 "r": "{信号|しんごう}が{青|あお}になってから、{道|みち}を[{渡|わた}り]ましょう。"
+},
+"満ちる|みちる": {
+"s": "公園は春の花の香りに[満ちて]いた。",
+"de": "Der Park war erfüllt vom Duft der Frühlingsblumen.",
+"r": "{公園|こうえん}は{春|はる}の{花|はな}の{香|かお}りに[{満|み}ちて]いた。",
+"bedeutung": "voll sein, erfüllt sein"
+},
+"満員|まんいん": {
+"s": "朝の電車はいつも[満員]だ。",
+"de": "Der Zug am Morgen ist immer voll besetzt.",
+"r": "{朝|あさ}の{電車|でんしゃ}はいつも[{満員|まんいん}]だ。",
+"bedeutung": "voll besetzt"
+},
+"満点|まんてん": {
+"s": "妹は漢字のテストで[満点]を取った。",
+"de": "Meine jüngere Schwester hat im Kanji-Test die volle Punktzahl erreicht.",
+"r": "{妹|いもうと}は{漢字|かんじ}のテストで[{満点|まんてん}]を{取|と}った。",
+"bedeutung": "volle Punktzahl"
+},
+"満足|まんぞく": {
+"s": "旅行の結果にとても[満足]している。",
+"de": "Ich bin mit dem Verlauf der Reise sehr zufrieden.",
+"r": "{旅行|りょこう}の{結果|けっか}にとても[{満足|まんぞく}]している。",
+"bedeutung": "Zufriedenheit"
 }
 }

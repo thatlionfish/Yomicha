@@ -165,6 +165,12 @@
 "r": "{私|わたし}はいつでもあなたの[{味方|みかた}]だ。",
 "bedeutung": "Verbündete(r)"
 },
+"命令|めいれい": {
+"s": "犬は主人の[命令]をよく聞く。",
+"de": "Der Hund gehorcht den Befehlen seines Herrchens gut.",
+"r": "{犬|いぬ}は{主人|しゅじん}の[{命令|めいれい}]をよく{聞|き}く。",
+"bedeutung": "Befehl, Anordnung"
+},
 "品|しな": {
 "s": "この店はいい[品]がそろっている。",
 "de": "Dieser Laden führt gute Ware.",
