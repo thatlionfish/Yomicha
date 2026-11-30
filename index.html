@@ -32,6 +32,14 @@
 <body>
   <div id="splash"><img src="icons/Icon-512.png" alt="Yomicha"></div>
   <script>
+    // Apple Pencil: Ohne das greift auf dem iPad „Kritzeln“ nach dem Stift –
+    // Striche kommen dann verspätet an oder gar nicht.
+    document.addEventListener('touchmove', function (e) {
+      var t = e.changedTouches[0];
+      if (t && t.touchType === 'stylus') e.preventDefault();
+    }, { passive: false, capture: true });
+  </script>
+  <script>
     window.addEventListener('flutter-first-frame', function () {
       var s = document.getElementById('splash');
       if (s) s.remove();

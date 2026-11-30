@@ -1,0 +1,99 @@
+{
+  "gruppen": [
+    {
+      "name": {"ja": "体", "de": "Wie sich der Körper anfühlt", "en": "How the body feels", "id": "Rasa di badan"},
+      "woerter": [
+        {"w": "ぺこぺこ", "de": "ausgehungert", "en": "starving", "id": "lapar sekali", "satz": "おなかがぺこぺこです。", "s": {"de": "Ich habe einen Bärenhunger.", "en": "I am starving.", "id": "Aku lapar sekali."}},
+        {"w": "からから", "de": "ausgetrocknet (Kehle)", "en": "parched", "id": "kering kerontang", "satz": "のどがからからです。", "s": {"de": "Meine Kehle ist ganz trocken.", "en": "My throat is parched.", "id": "Tenggorokanku kering sekali."}},
+        {"w": "くたくた", "de": "völlig erschöpft", "en": "worn out", "id": "capek sekali", "satz": "たくさんあるいて、くたくたです。", "s": {"de": "Ich bin viel gelaufen und völlig erledigt.", "en": "I walked a lot and I am worn out.", "id": "Aku banyak berjalan dan capek sekali."}},
+        {"w": "ふらふら", "de": "wacklig, schwindlig", "en": "dizzy, unsteady", "id": "pusing, sempoyongan", "satz": "ねつがあって、ふらふらします。", "s": {"de": "Ich habe Fieber und mir ist schwindlig.", "en": "I have a fever and feel dizzy.", "id": "Aku demam dan merasa pusing."}},
+        {"w": "ずきずき", "de": "pochend (Schmerz)", "en": "throbbing (pain)", "id": "berdenyut-denyut (sakit)", "satz": "あたまがずきずきいたいです。", "s": {"de": "Mein Kopf pocht vor Schmerz.", "en": "My head is throbbing.", "id": "Kepalaku sakit berdenyut-denyut."}},
+        {"w": "ぞくぞく", "de": "fröstelnd, mit Schauern", "en": "shivery", "id": "menggigil, meriang", "satz": "かぜで、せなかがぞくぞくします。", "s": {"de": "Wegen der Erkältung läuft es mir kalt den Rücken hinunter.", "en": "With this cold I have shivers down my back.", "id": "Karena pilek, punggungku terasa meriang."}}
+      ]
+    },
+    {
+      "name": {"ja": "気持ち", "de": "Gefühle", "en": "Feelings", "id": "Perasaan"},
+      "woerter": [
+        {"w": "どきどき", "de": "mit Herzklopfen", "en": "heart pounding", "id": "deg-degan", "satz": "はっぴょうのまえは、どきどきします。", "s": {"de": "Vor einem Vortrag habe ich Herzklopfen.", "en": "Before a presentation my heart pounds.", "id": "Sebelum presentasi aku deg-degan."}},
+        {"w": "わくわく", "de": "voller Vorfreude", "en": "excited, looking forward", "id": "bersemangat menanti", "satz": "あしたはりょこうなので、わくわくします。", "s": {"de": "Morgen verreise ich, ich bin voller Vorfreude.", "en": "I am travelling tomorrow, so I am excited.", "id": "Besok aku bepergian, jadi aku tidak sabar."}},
+        {"w": "いらいら", "de": "gereizt", "en": "irritated", "id": "kesal, jengkel", "satz": "バスがこなくて、いらいらします。", "s": {"de": "Der Bus kommt nicht, das macht mich gereizt.", "en": "The bus is not coming and I am getting irritated.", "id": "Bus tidak datang dan aku jadi kesal."}},
+        {"w": "はらはら", "de": "bangend (beim Zusehen)", "en": "anxious while watching", "id": "waswas saat melihat", "satz": "こどもがはしるのをみて、はらはらしました。", "s": {"de": "Als ich das Kind rennen sah, habe ich gebangt.", "en": "I was on edge watching the child run.", "id": "Aku waswas melihat anak itu berlari."}},
+        {"w": "そわそわ", "de": "unruhig, zappelig", "en": "restless", "id": "gelisah", "satz": "しけんのけっかをまって、そわそわしています。", "s": {"de": "Ich warte unruhig auf das Prüfungsergebnis.", "en": "I am restless waiting for the exam result.", "id": "Aku gelisah menunggu hasil ujian."}},
+        {"w": "にこにこ", "de": "freundlich lächelnd", "en": "smiling", "id": "tersenyum ramah", "satz": "せんせいはいつもにこにこしています。", "s": {"de": "Die Lehrkraft lächelt immer.", "en": "The teacher is always smiling.", "id": "Guru itu selalu tersenyum."}},
+        {"w": "びくびく", "de": "ängstlich, schreckhaft", "en": "timid, jumpy", "id": "ketakutan", "satz": "ねこはおおきいおとにびくびくしています。", "s": {"de": "Die Katze erschrickt bei lauten Geräuschen.", "en": "The cat is jumpy at loud noises.", "id": "Kucing itu ketakutan mendengar suara keras."}},
+        {"w": "うきうき", "de": "beschwingt, fröhlich", "en": "cheerful, light-hearted", "id": "riang gembira", "satz": "はるになると、うきうきします。", "s": {"de": "Wenn es Frühling wird, bin ich beschwingt.", "en": "When spring comes I feel cheerful.", "id": "Kalau musim semi tiba, hatiku riang."}},
+        {"w": "くよくよ", "de": "grübelnd", "en": "brooding, fretting", "id": "terus memikirkan", "satz": "ちいさいことでくよくよしないでください。", "s": {"de": "Grüble bitte nicht über Kleinigkeiten.", "en": "Please do not fret over little things.", "id": "Jangan terus memikirkan hal kecil."}}
+      ]
+    },
+    {
+      "name": {"ja": "見た目", "de": "Aussehen und Anfühlen", "en": "Look and touch", "id": "Tampilan dan sentuhan"},
+      "woerter": [
+        {"w": "きらきら", "de": "glitzernd, funkelnd", "en": "sparkling", "id": "berkilauan", "satz": "よるのうみがきらきらひかっています。", "s": {"de": "Das Meer glitzert in der Nacht.", "en": "The sea is sparkling at night.", "id": "Laut malam berkilauan."}},
+        {"w": "ぴかぴか", "de": "blitzblank, glänzend", "en": "shiny, spotless", "id": "mengkilap", "satz": "くつをみがいて、ぴかぴかになりました。", "s": {"de": "Ich habe die Schuhe geputzt, jetzt glänzen sie.", "en": "I polished my shoes and now they shine.", "id": "Sepatu kusemir sampai mengkilap."}},
+        {"w": "つるつる", "de": "glatt, rutschig", "en": "smooth, slippery", "id": "licin", "satz": "ゆきのひは、みちがつるつるです。", "s": {"de": "An Schneetagen ist der Weg spiegelglatt.", "en": "On snowy days the road is slippery.", "id": "Saat bersalju, jalanan licin."}},
+        {"w": "ざらざら", "de": "rau, körnig", "en": "rough, grainy", "id": "kasar", "satz": "このかみはざらざらしています。", "s": {"de": "Dieses Papier fühlt sich rau an.", "en": "This paper feels rough.", "id": "Kertas ini terasa kasar."}},
+        {"w": "ふわふわ", "de": "flauschig, locker", "en": "fluffy", "id": "empuk, lembut", "satz": "このタオルはふわふわです。", "s": {"de": "Dieses Handtuch ist flauschig.", "en": "This towel is fluffy.", "id": "Handuk ini lembut sekali."}},
+        {"w": "べたべた", "de": "klebrig", "en": "sticky", "id": "lengket", "satz": "アイスで、てがべたべたになりました。", "s": {"de": "Vom Eis sind meine Hände klebrig geworden.", "en": "My hands got sticky from the ice cream.", "id": "Tanganku lengket kena es krim."}},
+        {"w": "ぼろぼろ", "de": "zerschlissen", "en": "worn-out, tattered", "id": "usang, compang-camping", "satz": "このかばんはもうぼろぼろです。", "s": {"de": "Diese Tasche ist schon ganz zerschlissen.", "en": "This bag is already falling apart.", "id": "Tas ini sudah usang sekali."}},
+        {"w": "ぐちゃぐちゃ", "de": "völlig durcheinander", "en": "in a mess", "id": "berantakan", "satz": "へやがぐちゃぐちゃです。", "s": {"de": "Das Zimmer ist ein einziges Durcheinander.", "en": "The room is a mess.", "id": "Kamarnya berantakan."}},
+        {"w": "ぎゅうぎゅう", "de": "vollgestopft, gedrängt", "en": "crammed", "id": "penuh sesak", "satz": "あさのでんしゃはぎゅうぎゅうです。", "s": {"de": "Der Zug am Morgen ist gedrängt voll.", "en": "The morning train is crammed.", "id": "Kereta pagi penuh sesak."}}
+      ]
+    },
+    {
+      "name": {"ja": "食べ物", "de": "Essen", "en": "Food", "id": "Makanan"},
+      "woerter": [
+        {"w": "もちもち", "de": "weich und zäh-elastisch", "en": "chewy", "id": "kenyal", "satz": "このパンはもちもちしています。", "s": {"de": "Dieses Brot ist weich und elastisch.", "en": "This bread is soft and chewy.", "id": "Roti ini kenyal."}},
+        {"w": "さくさく", "de": "luftig-knusprig", "en": "light and crispy", "id": "renyah", "satz": "できたてのコロッケはさくさくです。", "s": {"de": "Frisch gemachte Kroketten sind knusprig.", "en": "Freshly made croquettes are crispy.", "id": "Kroket yang baru matang renyah."}},
+        {"w": "ぱりぱり", "de": "knackig, knisternd", "en": "crisp, crackly", "id": "garing", "satz": "このせんべいはぱりぱりです。", "s": {"de": "Dieser Reiscracker ist schön knackig.", "en": "This rice cracker is nice and crisp.", "id": "Kerupuk beras ini garing."}},
+        {"w": "とろとろ", "de": "cremig, zerfließend", "en": "creamy, melting", "id": "lumer, lembut", "satz": "このたまごはとろとろです。", "s": {"de": "Dieses Ei ist herrlich cremig.", "en": "This egg is soft and creamy.", "id": "Telur ini lumer."}},
+        {"w": "ほかほか", "de": "dampfend warm", "en": "steaming warm", "id": "hangat mengepul", "satz": "ほかほかのごはんをたべました。", "s": {"de": "Ich habe dampfend warmen Reis gegessen.", "en": "I ate steaming warm rice.", "id": "Aku makan nasi hangat."}},
+        {"w": "あつあつ", "de": "brühend heiß", "en": "piping hot", "id": "panas-panas", "satz": "あつあつのラーメンがきました。", "s": {"de": "Der kochend heiße Ramen ist da.", "en": "The piping hot ramen has arrived.", "id": "Ramen yang masih panas sudah datang."}},
+        {"w": "ごくごく", "de": "in großen Schlucken", "en": "gulping down", "id": "meneguk-neguk", "satz": "みずをごくごくのみました。", "s": {"de": "Ich habe das Wasser in großen Schlucken getrunken.", "en": "I gulped down the water.", "id": "Aku meneguk air itu."}},
+        {"w": "ぱくぱく", "de": "mit großem Appetit (essend)", "en": "munching heartily", "id": "makan dengan lahap", "satz": "こどもがおにぎりをぱくぱくたべています。", "s": {"de": "Das Kind isst das Reisbällchen mit großem Appetit.", "en": "The child is munching the rice ball.", "id": "Anak itu makan nasi kepal dengan lahap."}}
+      ]
+    },
+    {
+      "name": {"ja": "動き", "de": "Bewegung und Art", "en": "Movement and manner", "id": "Gerak dan cara"},
+      "woerter": [
+        {"w": "ぶらぶら", "de": "schlendernd", "en": "strolling around", "id": "jalan-jalan santai", "satz": "にちようびはまちをぶらぶらしました。", "s": {"de": "Am Sonntag bin ich durch die Stadt geschlendert.", "en": "On Sunday I strolled around town.", "id": "Hari Minggu aku jalan santai di kota."}},
+        {"w": "うろうろ", "de": "ziellos umherlaufend", "en": "wandering about", "id": "mondar-mandir", "satz": "みちがわからなくて、うろうろしました。", "s": {"de": "Ich kannte den Weg nicht und bin umhergeirrt.", "en": "I did not know the way and wandered about.", "id": "Aku tidak tahu jalan dan mondar-mandir."}},
+        {"w": "ぐるぐる", "de": "immer im Kreis", "en": "round and round", "id": "berputar-putar", "satz": "いぬがにわをぐるぐるはしっています。", "s": {"de": "Der Hund rennt im Garten im Kreis.", "en": "The dog is running round and round the garden.", "id": "Anjing itu berlari berputar-putar di kebun."}},
+        {"w": "ころころ", "de": "kullernd", "en": "rolling along", "id": "menggelinding", "satz": "ボールがころころころがりました。", "s": {"de": "Der Ball ist davongekullert.", "en": "The ball rolled away.", "id": "Bola itu menggelinding."}},
+        {"w": "のろのろ", "de": "im Schneckentempo", "en": "at a crawl", "id": "lambat sekali", "satz": "くるまがのろのろすすんでいます。", "s": {"de": "Die Autos kriechen im Schneckentempo voran.", "en": "The cars are crawling along.", "id": "Mobil-mobil melaju sangat pelan."}},
+        {"w": "すやすや", "de": "friedlich schlafend", "en": "sleeping peacefully", "id": "tidur pulas", "satz": "あかちゃんがすやすやねています。", "s": {"de": "Das Baby schläft friedlich.", "en": "The baby is sleeping peacefully.", "id": "Bayi itu tidur pulas."}},
+        {"w": "ぺらぺら", "de": "fließend (sprechen)", "en": "fluent", "id": "fasih", "satz": "リーさんはにほんごがぺらぺらです。", "s": {"de": "Lee spricht fließend Japanisch.", "en": "Lee speaks fluent Japanese.", "id": "Lee fasih berbahasa Jepang."}},
+        {"w": "こつこつ", "de": "stetig, beharrlich", "en": "steadily, bit by bit", "id": "tekun sedikit demi sedikit", "satz": "まいにちこつこつべんきょうしています。", "s": {"de": "Ich lerne jeden Tag beharrlich.", "en": "I study steadily every day.", "id": "Aku belajar dengan tekun setiap hari."}},
+        {"w": "はきはき", "de": "klar und lebhaft (reden)", "en": "brisk and clear", "id": "lugas dan jelas", "satz": "そのこははきはきこたえました。", "s": {"de": "Das Kind hat klar und lebhaft geantwortet.", "en": "The child answered briskly and clearly.", "id": "Anak itu menjawab dengan lugas."}}
+      ]
+    },
+    {
+      "name": {"ja": "天気と音", "de": "Wetter und Geräusche", "en": "Weather and sounds", "id": "Cuaca dan bunyi"},
+      "woerter": [
+        {"w": "ざあざあ", "de": "in Strömen (Regen)", "en": "pouring (rain)", "id": "deras (hujan)", "satz": "あめがざあざあふっています。", "s": {"de": "Es regnet in Strömen.", "en": "It is pouring.", "id": "Hujan turun deras."}},
+        {"w": "しとしと", "de": "sanft nieselnd", "en": "drizzling gently", "id": "rintik halus", "satz": "あさからあめがしとしとふっています。", "s": {"de": "Seit dem Morgen nieselt es sanft.", "en": "A gentle drizzle has been falling since morning.", "id": "Sejak pagi gerimis halus turun."}},
+        {"w": "ぽつぽつ", "de": "in ersten einzelnen Tropfen", "en": "starting to spot (rain)", "id": "rintik-rintik awal", "satz": "あめがぽつぽつふってきました。", "s": {"de": "Die ersten Regentropfen fallen.", "en": "It is starting to spit with rain.", "id": "Hujan mulai turun rintik-rintik."}},
+        {"w": "ごろごろ", "de": "grollend (Donner); faulenzend", "en": "rumbling; lazing around", "id": "bergemuruh; bermalas-malasan", "satz": "かみなりがごろごろなっています。", "s": {"de": "Der Donner grollt.", "en": "The thunder is rumbling.", "id": "Guntur bergemuruh."}},
+        {"w": "びゅうびゅう", "de": "pfeifend (Wind)", "en": "howling (wind)", "id": "menderu (angin)", "satz": "かぜがびゅうびゅうふいています。", "s": {"de": "Der Wind pfeift.", "en": "The wind is howling.", "id": "Angin menderu."}},
+        {"w": "ぱちぱち", "de": "klatschend, knisternd", "en": "clapping, crackling", "id": "tepuk tangan, bunyi percik", "satz": "みんながぱちぱちてをたたきました。", "s": {"de": "Alle haben geklatscht.", "en": "Everyone clapped.", "id": "Semua orang bertepuk tangan."}},
+        {"w": "とんとん", "de": "klopfend (tock, tock)", "en": "tapping, knocking", "id": "mengetuk-ngetuk", "satz": "だれかがドアをとんとんたたいています。", "s": {"de": "Jemand klopft an die Tür.", "en": "Someone is knocking on the door.", "id": "Seseorang mengetuk pintu."}}
+      ]
+    },
+    {
+      "name": {"ja": "よく出る言葉", "de": "Häufig in Texten", "en": "Common in texts", "id": "Sering muncul di bacaan"},
+      "woerter": [
+        {"w": "いろいろ", "de": "verschieden, allerlei", "en": "various", "id": "macam-macam", "satz": "みせにはいろいろなおかしがあります。", "s": {"de": "Im Laden gibt es allerlei Süßigkeiten.", "en": "The shop has various sweets.", "id": "Di toko ada macam-macam kue."}},
+        {"w": "だんだん", "de": "allmählich", "en": "gradually", "id": "lama-kelamaan", "satz": "だんだんさむくなってきました。", "s": {"de": "Es wird allmählich kälter.", "en": "It is gradually getting colder.", "id": "Lama-kelamaan udara jadi dingin."}},
+        {"w": "どんどん", "de": "immer weiter, zügig", "en": "more and more, rapidly", "id": "terus, makin cepat", "satz": "にほんごがどんどんじょうずになります。", "s": {"de": "Dein Japanisch wird immer besser.", "en": "Your Japanese keeps getting better.", "id": "Bahasa Jepangmu makin lama makin bagus."}},
+        {"w": "そろそろ", "de": "langsam (wird es Zeit)", "en": "it is about time", "id": "sudah waktunya", "satz": "そろそろかえります。", "s": {"de": "Ich gehe dann langsam nach Hause.", "en": "I should be heading home soon.", "id": "Sudah waktunya aku pulang."}},
+        {"w": "ときどき", "de": "manchmal", "en": "sometimes", "id": "kadang-kadang", "satz": "ときどきじぶんでりょうりをします。", "s": {"de": "Manchmal koche ich selbst.", "en": "Sometimes I cook for myself.", "id": "Kadang-kadang aku masak sendiri."}},
+        {"w": "わざわざ", "de": "eigens, extra", "en": "going to the trouble", "id": "repot-repot sengaja", "satz": "わざわざきてくれて、ありがとう。", "s": {"de": "Danke, dass du extra gekommen bist.", "en": "Thank you for coming all this way.", "id": "Terima kasih sudah repot-repot datang."}},
+        {"w": "なかなか", "de": "einfach nicht; ziemlich", "en": "not easily; quite", "id": "tak kunjung; cukup", "satz": "バスがなかなかきません。", "s": {"de": "Der Bus kommt einfach nicht.", "en": "The bus just will not come.", "id": "Bus tak kunjung datang."}},
+        {"w": "ますます", "de": "immer mehr", "en": "increasingly", "id": "semakin", "satz": "にほんがますますすきになりました。", "s": {"de": "Ich mag Japan immer mehr.", "en": "I have come to like Japan more and more.", "id": "Aku semakin suka Jepang."}},
+        {"w": "まだまだ", "de": "noch lange nicht", "en": "still a long way to go", "id": "masih jauh", "satz": "わたしのにほんごはまだまだです。", "s": {"de": "Mein Japanisch ist noch lange nicht gut.", "en": "My Japanese still has a long way to go.", "id": "Bahasa Jepangku masih jauh dari bagus."}},
+        {"w": "ぎりぎり", "de": "gerade noch, auf den letzten Drücker", "en": "just barely", "id": "mepet sekali", "satz": "でんしゃにぎりぎりまにあいました。", "s": {"de": "Ich habe den Zug gerade noch erwischt.", "en": "I only just caught the train.", "id": "Aku nyaris ketinggalan kereta."}},
+        {"w": "たまたま", "de": "zufällig", "en": "by chance", "id": "kebetulan", "satz": "えきでたまたまともだちにあいました。", "s": {"de": "Am Bahnhof habe ich zufällig jemanden aus meinem Freundeskreis getroffen.", "en": "I happened to meet a friend at the station.", "id": "Di stasiun aku kebetulan bertemu teman."}},
+        {"w": "もともと", "de": "ursprünglich, von Anfang an", "en": "originally", "id": "pada dasarnya, aslinya", "satz": "このみせはもともとほんやでした。", "s": {"de": "Dieser Laden war ursprünglich eine Buchhandlung.", "en": "This shop was originally a bookshop.", "id": "Toko ini aslinya toko buku."}}
+      ]
+    }
+  ]
+}
