@@ -50,7 +50,8 @@
         {"t": "です", "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Steingeräte sind Werkzeuge, die aus Stein gemacht sind."
     },
     {
       "tokens": [
@@ -93,7 +94,8 @@
         {"t": "です", "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Sie sollen etwa 5000 Jahre älter sein als die Steingeräte, die bisher als die ältesten in Japan galten."
     },
     {
       "p": true,
@@ -138,7 +140,8 @@
         {"t": "考えています", "r": "かんがえています", "ruby": [["考", "かんが"], ["えています", ""]], "b": "考える", "g": "denken, meinen; 考えられていた = man nahm an", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Die Forschenden möchten wissen, wann und wie die Menschen nach Japan gekommen sind."
     },
     {
       "tokens": [
@@ -170,7 +173,8 @@
         {"t": "です", "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Die Stadt möchte aus diesem Ort einen Platz machen, an dem Kinder lernen und den Reisende besichtigen kommen."
     }
   ],
   "grammar": [

@@ -51,6 +51,47 @@
 "de": "Dieser Laden ist bei jungen Leuten beliebt.",
 "r": "この{店|みせ}は[{若|わか}い]{人|ひと}たちに{人気|にんき}がある。"
 },
+"苦|く": {
+"s": "好きな仕事なら、早起きも[苦]にならない。",
+"de": "Bei einer Arbeit, die man mag, macht einem auch frühes Aufstehen nichts aus.",
+"r": "{好|す}きな{仕事|しごと}なら、{早起|はやお}きも[{苦|く}]にならない。",
+"bedeutung": "Mühe, Leid, Last"
+},
+"苦い|にがい": {
+"s": "この薬は少し[苦い]ので、水と一緒に飲んでください。",
+"de": "Diese Medizin ist etwas bitter, nehmen Sie sie bitte mit Wasser.",
+"r": "この{薬|くすり}は{少|すこ}し[{苦|にが}い]ので、{水|みず}と{一緒|いっしょ}に{飲|の}んでください。"
+},
+"苦しい|くるしい": {
+"s": "食べすぎて、お腹が[苦しい]。",
+"de": "Ich habe zu viel gegessen, mein Bauch spannt unangenehm.",
+"r": "{食|た}べすぎて、お{腹|なか}が[{苦|くる}しい]。",
+"bedeutung": "qualvoll, beschwerlich; schwer"
+},
+"苦しむ|くるしむ": {
+"s": "多くの人が花粉症に[苦しんで]いる。",
+"de": "Viele Menschen leiden an Heuschnupfen.",
+"r": "{多|おお}くの{人|ひと}が{花粉症|かふんしょう}に[{苦|くる}しんで]いる。",
+"bedeutung": "leiden, sich quälen"
+},
+"苦心|くしん": {
+"s": "[苦心]して書いた作文が、先生にほめられた。",
+"de": "Der Aufsatz, an dem ich mühsam gearbeitet hatte, wurde von der Lehrkraft gelobt.",
+"r": "[{苦心|くしん}]して{書|か}いた{作文|さくぶん}が、{先生|せんせい}にほめられた。",
+"bedeutung": "Mühe, große Anstrengung"
+},
+"苦情|くじょう": {
+"s": "音がうるさいという[苦情]が市に届いた。",
+"de": "Bei der Stadt ging eine Beschwerde über Lärm ein.",
+"r": "{音|おと}がうるさいという[{苦情|くじょう}]が{市|し}に{届|とど}いた。",
+"bedeutung": "Beschwerde, Reklamation"
+},
+"苦手|にがて": {
+"s": "私は人の前で話すのが[苦手]だ。",
+"de": "Vor Leuten zu sprechen liegt mir nicht.",
+"r": "{私|わたし}は{人|ひと}の{前|まえ}で{話|はな}すのが[{苦手|にがて}]だ。",
+"bedeutung": "Schwäche; nicht gut in etwas, Abneigung"
+},
 "英字|えいじ": {
 "s": "父は毎朝、[英字]新聞を読む。",
 "de": "Mein Vater liest jeden Morgen eine englische Zeitung.",

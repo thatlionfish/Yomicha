@@ -46,5 +46,11 @@
 "s": "バスは[高校生]でいっぱいだった。",
 "de": "Der Bus war voller Oberschüler.",
 "r": "バスは[{高校生|こうこうせい}]でいっぱいだった。"
+},
+"高速|こうそく": {
+"s": "新幹線は線路の上を[高速]で走る。",
+"de": "Der Shinkansen fährt mit hoher Geschwindigkeit über die Schienen.",
+"r": "{新幹線|しんかんせん}は{線路|せんろ}の{上|うえ}を[{高速|こうそく}]で{走|はし}る。",
+"bedeutung": "hohe Geschwindigkeit"
 }
 }

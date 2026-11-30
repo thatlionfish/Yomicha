@@ -44,5 +44,11 @@
 "s": "会議ではだれでも[意見]が言える。",
 "de": "In der Besprechung kann jeder seine Meinung sagen.",
 "r": "{会議|かいぎ}ではだれでも[{意見|いけん}]が{言|い}える。"
+},
+"感覚|かんかく": {
+"s": "寒さで、指の[感覚]がなくなった。",
+"de": "Vor Kälte hatte ich kein Gefühl mehr in den Fingern.",
+"r": "{寒|さむ}さで、{指|ゆび}の[{感覚|かんかく}]がなくなった。",
+"bedeutung": "Empfindung, Gefühl, Sinn"
 }
 }

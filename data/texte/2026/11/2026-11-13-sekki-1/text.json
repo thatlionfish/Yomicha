@@ -34,7 +34,8 @@
         {"t": "出ました", "r": "でました", "ruby": [["出", "で"], ["ました", ""]], "b": "出る", "g": "herauskommen, zum Vorschein kommen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Letztes Jahr kam in den Bergen der Präfektur Hiroshima ein sehr altes Steinwerkzeug zum Vorschein."
     },
     {
       "tokens": [
@@ -50,7 +51,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Es ist ein Werkzeug, das Menschen vor etwa 42 000 Jahren benutzt haben."
     },
     {
       "tokens": [
@@ -84,7 +86,8 @@
         {"t": "た"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Vorher stammten die ältesten Werkzeuge aus der Zeit vor etwa 37 000 Jahren."
     },
     {
       "p": true,
@@ -145,7 +148,8 @@
         {"t": "言っています", "r": "いっています", "ruby": [["言", "い"], ["っています", ""]], "b": "言う", "g": "sagen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Die Leute in der Stadt sagen, sie möchten, dass viele Menschen hierherkommen."
     },
     {
       "tokens": [

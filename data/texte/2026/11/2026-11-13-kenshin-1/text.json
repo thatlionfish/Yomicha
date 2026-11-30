@@ -27,7 +27,8 @@
         {"t": "来ます", "r": "きます", "ruby": [["来", "き"], ["ます", ""]], "b": "来る", "g": "kommen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Nächsten Mittwoch kommt ein Arzt in die Firma."
     },
     {
       "tokens": [
@@ -51,7 +52,8 @@
         {"t": "見ます", "r": "みます", "ruby": [["見", "み"], ["ます", ""]], "b": "見る", "g": "ansehen; 体を見る = untersuchen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Von 8 bis 12 Uhr untersucht der Arzt Sie alle in einem Raum im dritten Stock."
     },
     {
       "p": true,
@@ -67,7 +69,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …; 〜ないでください = bitte nicht …", "j": 4, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Bitte frühstücken Sie am Mittwochmorgen nicht."
     },
     {
       "tokens": [
@@ -80,7 +83,8 @@
         {"t": "です", "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Ein wenig Wasser dürfen Sie trinken."
     },
     {
       "tokens": [
@@ -97,7 +101,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …; 〜ないでください = bitte nicht …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Bitte geben Sie den Zettel mit Ihrem Namen bis Montag ab."
     },
     {
       "tokens": [
@@ -112,7 +117,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …; 〜ないでください = bitte nicht …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Wenn Sie etwas nicht verstehen, rufen Sie bitte Yamada an."
     }
   ],
   "grammar": [

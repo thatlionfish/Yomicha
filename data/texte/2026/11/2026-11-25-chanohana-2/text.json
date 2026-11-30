@@ -37,7 +37,8 @@
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen, fahren; 行ってくる = hinfahren (und wiederkommen)", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Am Wochenende bin ich zu meiner Oma nach Shizuoka gefahren."
     },
     {
       "tokens": [
@@ -54,7 +55,8 @@
         {"t": "持っています", "r": "もっています", "ruby": [["持", "も"], ["っています", ""]], "b": "持つ", "g": "haben, besitzen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Meine Oma hat hinter dem Haus ein Teefeld."
     },
     {
       "p": true,
@@ -69,7 +71,8 @@
         {"t": "咲いていました", "r": "さいていました", "ruby": [["咲", "さ"], ["いていました", ""]], "b": "咲く", "g": "blühen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Auf dem Feld blühten viele weiße, runde Blüten."
     },
     {
       "tokens": [
@@ -92,7 +95,8 @@
         {"t": "た", "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Teeblätter kannte ich, aber Teeblüten hatte ich noch nie gesehen."
     },
     {
       "tokens": [
@@ -111,7 +115,8 @@
         {"t": "咲きません", "r": "さきません", "ruby": [["咲", "さ"], ["きません", ""]], "b": "咲く", "g": "blühen", "j": 5, "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Diese Blume blüht nur vom Ende des Herbstes bis zum Anfang des Winters."
     },
     {
       "tokens": [
@@ -129,7 +134,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Wenn viele Blüten blühen, soll der Strauch davon erschöpft werden."
     },
     {
       "tokens": [
@@ -149,7 +155,8 @@
         {"t": "くれました", "b": "くれる", "g": "(für mich) tun; 教えてくれました = hat mir erzählt", "j": 4, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Deshalb freuen sich die Bauern nicht so sehr darüber, hat mir meine Oma erklärt."
     },
     {
       "p": true,
@@ -165,7 +172,8 @@
         {"t": "くれました", "b": "くれる", "g": "(für mich) tun; 教えてくれました = hat mir erzählt", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Als ich nach Hause fuhr, gab sie mir Tee, den sie im Frühling gemacht hatte."
     },
     {
       "tokens": [

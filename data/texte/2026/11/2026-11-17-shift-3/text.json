@@ -59,7 +59,8 @@
         {"t": "です", "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Im Dezember nehmen die Bestellungen für Weihnachtskuchen zu, es dürfte also mehr zu tun sein als sonst."
     },
     {
       "tokens": [
@@ -74,7 +75,8 @@
         {"t": "増やしました", "r": "ふやしました", "ruby": [["増", "ふ"], ["やしました", ""]], "b": "増やす", "g": "erhöhen, vermehren; アルバイトを増やす = mehr Aushilfen einstellen", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Deshalb haben wir dieses Jahr zwei Aushilfen mehr eingestellt."
     },
     {
       "tokens": [
@@ -108,7 +110,8 @@
         {"t": "か", "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Da es aber dauert, bis sie sich eingearbeitet haben: Könnten diejenigen mit Erfahrung bitte möglichst viele Schichten übernehmen?"
     },
     {
       "p": true,
@@ -172,7 +175,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Wenn Sie übrigens kurzfristig ausfallen, melden Sie sich bitte unbedingt telefonisch statt per E-Mail."
     },
     {
       "tokens": [
@@ -193,7 +197,7 @@
     {
       "tokens": [
         {"t": "よろしく", "g": "よろしくお願いします = vielen Dank im Voraus (Grußformel)", "j": 3},
-        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "b": "お願う", "g": "Bitte"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte", "j": 3},
         {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
         {"t": "。"}
       ],

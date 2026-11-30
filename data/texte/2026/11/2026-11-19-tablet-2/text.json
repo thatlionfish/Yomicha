@@ -67,7 +67,8 @@
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Man kann damit Hausaufgaben abschicken und Videos ansehen."
     },
     {
       "tokens": [
@@ -84,7 +85,8 @@
         {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Aber die Zeit, in der wir von Hand ins Heft schreiben, ist weniger geworden."
     },
     {
       "tokens": [
@@ -101,7 +103,8 @@
         {"t": "させます", "b": "する", "g": "üben lassen (Kausativ von する)", "j": 5, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Die Lehrkraft lässt uns auch die Kanji auf dem Tablet üben."
     },
     {
       "tokens": [
@@ -129,7 +132,7 @@
         {"t": "に"},
         {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
         {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5, "gr": "g3"},
-        {"t": "した", "b": "する", "g": "tun, machen; 〜することができる = … können", "j": 5, "gr": "g3"},
+        {"t": "した", "b": "する", "g": "tun, machen; 〜することができる = … können", "j": 5, "gr": "g3", "bg": "tun, machen"},
         {"t": "ほう", "g": "〜たほうがいい = es wäre besser, …", "j": 3, "gr": "g3"},
         {"t": "が", "gr": "g3"},
         {"t": "いい", "g": "gut", "j": 5, "gr": "g3"},
@@ -137,7 +140,8 @@
         {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, meinen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Ich finde, Kanji übt man besser, indem man sie auf Papier schreibt."
     },
     {
       "tokens": [
@@ -152,7 +156,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Denn wenn man von Hand schreibt, kann man sie sich gut merken."
     },
     {
       "tokens": [

@@ -46,7 +46,8 @@
         {"t": "続いている", "r": "つづいている", "ruby": [["続", "つづ"], ["いている", ""]], "b": "続く", "g": "andauern, weitergehen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In den Bergen von Yoshiwa in der Stadt Hatsukaichi, Präfektur Hiroshima, laufen Grabungen, die vor allem Fachleute eines staatlichen Forschungsinstituts in Nara leiten."
     },
     {
       "tokens": [
@@ -75,7 +76,8 @@
         {"t": "なった", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Letztes Jahr wurden hier etwa 42 000 Jahre alte Steingeräte entdeckt, die als die ältesten Japans gelten, was großes Aufsehen erregte."
     },
     {
       "tokens": [
@@ -98,7 +100,8 @@
         {"t": "ある", "g": "sich befinden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Verglichen mit den bisher für die ältesten gehaltenen Steingeräten sind sie rund 5000 Jahre älter."
     },
     {
       "p": true,
@@ -117,7 +120,8 @@
         {"t": "見つかっている", "r": "みつかっている", "ruby": [["見", "み"], ["つかっている", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Die Grabungen wurden fortgesetzt, und inzwischen sind mehr als 400 weitere Steingeräte gefunden worden."
     },
     {
       "tokens": [
@@ -147,7 +151,8 @@
         {"t": "多い", "r": "おおい", "ruby": [["多", "おお"], ["い", ""]], "g": "viel(e)", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Wann und auf welchem Weg die Menschen auf die japanischen Inseln kamen, ist noch weitgehend ungeklärt."
     },
     {
       "tokens": [
@@ -199,7 +204,8 @@
         {"t": "示している", "r": "しめしている", "ruby": [["示", "しめ"], ["している", ""]], "b": "示す", "g": "zeigen; 考えを示す = seine Absicht äußern", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Die Stadt Hatsukaichi hat unterdessen ihre Absicht erklärt, den Ort für Bildung und Tourismus zu nutzen."
     }
   ],
   "grammar": [

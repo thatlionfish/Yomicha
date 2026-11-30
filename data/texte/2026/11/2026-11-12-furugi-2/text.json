@@ -46,7 +46,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Secondhandkleidung ist Kleidung, die vorher jemand getragen hat."
     },
     {
       "tokens": [
@@ -59,7 +60,8 @@
         {"t": "あります", "b": "ある", "g": "es gibt; (〜てある) ist …", "j": 5, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Auch alte Kleidung ist sauber gewaschen."
     },
     {
       "tokens": [
@@ -79,7 +81,8 @@
         {"t": "見つかります", "r": "みつかります", "ruby": [["見", "み"], ["つかります", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Sie ist billiger als neue Kleidung, und man findet Stücke, die anders sind als die der anderen."
     },
     {
       "p": true,
@@ -118,7 +121,8 @@
         {"t": "来ます", "r": "きます", "ruby": [["来", "き"], ["ます", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Am Wochenende kommen viele Leute, um sich die Kleidung anzusehen."
     },
     {
       "tokens": [
@@ -141,7 +145,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Wenn man Secondhandkleidung kauft, muss keine Kleidung weggeworfen werden – das ist auch gut für die Erde."
     },
     {
       "tokens": [

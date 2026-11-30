@@ -62,7 +62,8 @@
         {"t": "ある", "g": "es gibt", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Einerseits ist es einfach geworden, Hausaufgaben abzugeben und im Internet zu recherchieren, andererseits gibt es auch Bedenken."
     },
     {
       "p": true,
@@ -83,7 +84,8 @@
         {"t": "だ"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Eines davon ist, dass man seltener von Hand schreibt."
     },
     {
       "tokens": [
@@ -105,7 +107,8 @@
         {"t": "くる", "g": "〜てくる = (kommt) zum Vorschein", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Auf dem Tablet erscheint sofort das richtige Kanji, wenn man die Lesung eingibt."
     },
     {
       "tokens": [
@@ -124,7 +127,8 @@
         {"t": "いう", "g": "〜という = es heißt, angeblich (Hörensagen)", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Deshalb gebe es immer mehr Schülerinnen und Schüler, die Kanji zwar lesen, aber nicht schreiben können."
     },
     {
       "tokens": [
@@ -140,7 +144,7 @@
         {"t": "の", "g": "(macht aus einem Satz ein Nomen) das …"},
         {"t": "形", "r": "かたち", "g": "Form, Gestalt", "j": 4},
         {"t": "を"},
-        {"t": "覚えやすく", "r": "おぼえやすく", "ruby": [["覚", "おぼ"], ["えやすく", ""]], "b": "覚えやすい", "g": "sich merken, lernen"},
+        {"t": "覚えやすく", "r": "おぼえやすく", "ruby": [["覚", "おぼ"], ["えやすく", ""]], "b": "覚える", "g": "sich merken, lernen", "j": 5},
         {"t": "なる", "g": "werden", "j": 5},
         {"t": "と", "g": "(Zitat) dass …"},
         {"t": "言われている", "r": "いわれている", "ruby": [["言", "い"], ["われている", ""]], "b": "言う", "g": "sagen; 〜という = es heißt; 〜と言われている = man sagt, dass …", "j": 5},
@@ -162,7 +166,8 @@
         {"t": "ない", "g": "nicht; 〜わけではない = es ist nicht so, dass …", "j": 5, "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Natürlich ist nicht das Tablet daran schuld."
     },
     {
       "tokens": [
@@ -177,10 +182,11 @@
         {"t": "に"},
         {"t": "役立つ", "r": "やくだつ", "ruby": [["役立", "やくだ"], ["つ", ""]], "g": "nützen, hilfreich sein"},
         {"t": "とは", "g": "(Zitat) dass …", "gr": "g3"},
-        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "〜とは限らない = nicht unbedingt, nicht immer", "j": 3, "gr": "g3"},
+        {"t": "限らない", "r": "かぎらない", "ruby": [["限", "かぎ"], ["らない", ""]], "b": "限る", "g": "〜とは限らない = nicht unbedingt, nicht immer", "j": 3, "gr": "g3", "bg": "begrenzen"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Doch ein praktisches Hilfsmittel nützt beim Lernen nicht unbedingt immer."
     },
     {
       "tokens": [
@@ -200,7 +206,8 @@
         {"t": "考える", "r": "かんがえる", "ruby": [["考", "かんが"], ["える", ""]], "g": "denken, der Meinung sein", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Ich meine, die Schule sollte auch der Zeit für das Schreiben auf Papier Gewicht geben."
     },
     {
       "tokens": [
@@ -222,7 +229,8 @@
         {"t": "だろう", "b": "だ", "g": "wohl, vermutlich"},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Für die Bildung der Zukunft wird es wohl nötig sein, je nach Zweck beides zu nutzen."
     }
   ],
   "grammar": [

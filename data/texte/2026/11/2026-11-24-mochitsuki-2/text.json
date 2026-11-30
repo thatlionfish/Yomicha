@@ -32,7 +32,8 @@
         {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen, veranstalten", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In Sakura-machi findet am Sonntag, dem 13. Dezember, das „Mochi-Stampfen“ statt."
     },
     {
       "tokens": [
@@ -52,7 +53,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Ort ist der Sakura-Park, die Zeit von 11 bis 12:30 Uhr."
     },
     {
       "p": true,
@@ -76,7 +78,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Das Mochi-Stampfen ist ein alter japanischer Brauch, den man am Jahresende mit der Nachbarschaft pflegt."
     },
     {
       "tokens": [
@@ -134,7 +137,8 @@
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Das Gestampfte kann man gleich dort essen oder mit nach Hause nehmen."
     },
     {
       "p": true,
@@ -159,7 +163,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Es kostet nichts, aber damit es für alle reicht, rufen Sie bitte bis zum 10. beim Nachbarschaftsverein an."
     },
     {
       "tokens": [
@@ -172,7 +177,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Kommen Sie bitte in Kleidung, die schmutzig werden darf."
     },
     {
       "tokens": [
@@ -192,7 +198,8 @@
         {"t": "です", "gr": "g4"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Bei Regen ist die Veranstaltung am Sonntag der folgenden Woche geplant."
     }
   ],
   "grammar": [

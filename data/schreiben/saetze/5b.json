@@ -182,6 +182,12 @@
 "r": "{夫|おっと}と[{家事|かじ}]を{分|わ}けている。",
 "bedeutung": "Hausarbeit"
 },
+"家具|かぐ": {
+"s": "引っ越しの前に、新しい[家具]を注文した。",
+"de": "Vor dem Umzug habe ich neue Möbel bestellt.",
+"r": "{引|ひ}っ{越|こ}しの{前|まえ}に、{新|あたら}しい[{家具|かぐ}]を{注文|ちゅうもん}した。",
+"bedeutung": "Möbel"
+},
 "家出|いえで": {
 "s": "子どものころ[家出]をしたことがある。",
 "de": "Als Kind bin ich einmal von zu Hause weggelaufen.",

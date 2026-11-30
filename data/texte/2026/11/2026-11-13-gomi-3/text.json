@@ -55,11 +55,12 @@
         {"t": "集めます", "r": "あつめます", "ruby": [["集", "あつ"], ["めます", ""]], "b": "集める", "g": "sammeln, abholen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Brennbaren Müll holen wir jeden Montag und Donnerstag ab, Flaschen, Dosen und PET-Flaschen jeden Mittwoch."
     },
     {
       "tokens": [
-        {"t": "燃えない", "r": "もえない", "ruby": [["燃", "も"], ["えない", ""]], "b": "燃える", "g": "nicht brennbar", "j": 3},
+        {"t": "燃えない", "r": "もえない", "ruby": [["燃", "も"], ["えない", ""]], "b": "燃える", "g": "nicht brennbar", "j": 3, "bg": "brennen"},
         {"t": "ごみ", "g": "Müll", "j": 4},
         {"t": "と"},
         {"t": "古紙", "r": "こし", "g": "Altpapier", "j": 3},
@@ -80,7 +81,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Nicht brennbaren Müll und Altpapier holen wir je einmal im Monat ab; bitte sehen Sie das Datum im Kalender nach."
     },
     {
       "p": true,
@@ -103,7 +105,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Flaschen und Dosen spülen Sie bitte innen kurz aus und nehmen den Deckel ab, bevor Sie sie hinausstellen."
     },
     {
       "tokens": [
@@ -143,7 +146,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Spannen Sie unbedingt ein Netz darüber, damit Krähen und andere Tiere den Müll nicht verstreuen."
     },
     {
       "tokens": [
@@ -166,7 +170,8 @@
         {"t": "あります", "b": "ある", "g": "〜ことがある = es kommt vor, dass …", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Müll, der ohne Beachtung der Regeln hinausgestellt wird, bekommt einen gelben Aufkleber und wird möglicherweise nicht abgeholt."
     },
     {
       "tokens": [

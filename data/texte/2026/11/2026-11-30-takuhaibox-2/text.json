@@ -1,0 +1,346 @@
+{
+  "id": "2026-11-30-takuhaibox-2",
+  "date": "2026-11-30",
+  "topic": "jlpt",
+  "type": "infoblatt",
+  "stufe": 2,
+  "feinstufe": 2.3,
+  "titleDe": "Infoblatt: So benutzt man die Paketfächer",
+  "title": [
+    {"t": "宅配", "r": "たくはい", "g": "Lieferung an die Haustür"},
+    {"t": "ボックス", "g": "Kasten, Fach"},
+    {"t": "の"},
+    {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Art der Benutzung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "七日", "r": "なのか", "g": "der Siebte (Tag im Monat)", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "の"},
+        {"t": "横", "r": "よこ", "g": "Seite; 〜の横 = neben …", "j": 5},
+        {"t": "の"},
+        {"t": "宅配", "r": "たくはい", "g": "Lieferung an die Haustür"},
+        {"t": "ボックス", "g": "Kasten, Fach"},
+        {"t": "が"},
+        {"t": "使えるように", "r": "つかえるように", "ruby": [["使", "つか"], ["えるように", ""]], "b": "使える", "g": "benutzen können"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Ab dem 7. Dezember kann man die Paketfächer neben dem Eingang benutzen."
+    },
+    {
+      "tokens": [
+        {"t": "留守", "r": "るす", "g": "Abwesenheit; 留守の間 = während niemand zu Hause ist", "j": 4, "gr": "g2"},
+        {"t": "の", "gr": "g2"},
+        {"t": "間", "r": "あいだ", "g": "Zeitraum; 〜の間に = während …", "j": 4, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "荷物", "r": "にもつ", "g": "Paket, Gepäck", "j": 5},
+        {"t": "が"},
+        {"t": "届いて", "r": "とどいて", "ruby": [["届", "とど"], ["いて", ""]], "b": "届く", "g": "ankommen, geliefert werden", "j": 3, "gr": "g1"},
+        {"t": "も", "gr": "g1"},
+        {"t": "、"},
+        {"t": "あと", "g": "später, nach", "j": 5},
+        {"t": "で"},
+        {"t": "受け取る", "r": "うけとる", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["る", ""]], "g": "entgegennehmen, abholen", "j": 3},
+        {"t": "こと", "g": "Sache; 〜ことができる = können", "j": 4},
+        {"t": "が"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Auch wenn ein Paket ankommt, während Sie nicht zu Hause sind, können Sie es später abholen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "配達", "r": "はいたつ", "g": "Zustellung; 配達の人 = Zusteller", "j": 3},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "荷物", "r": "にもつ", "g": "Paket, Gepäck", "j": 5},
+        {"t": "を"},
+        {"t": "ボックス", "g": "Kasten, Fach"},
+        {"t": "に"},
+        {"t": "入れた", "r": "いれた", "ruby": [["入", "い"], ["れた", ""]], "b": "入れる", "g": "hineinlegen, hineintun", "j": 5},
+        {"t": "あと", "g": "später, nach", "j": 5},
+        {"t": "、"},
+        {"t": "郵便受け", "r": "ゆうびんうけ", "ruby": [["郵便受", "ゆうびんう"], ["け", ""]], "g": "Briefkasten (am Haus, zum Empfangen)"},
+        {"t": "に"},
+        {"t": "番号", "r": "ばんごう", "g": "Nummer", "j": 5},
+        {"t": "を"},
+        {"t": "書いた", "r": "かいた", "ruby": [["書", "か"], ["いた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "紙", "r": "かみ", "g": "Papier, Zettel", "j": 5},
+        {"t": "を"},
+        {"t": "入れます", "r": "いれます", "ruby": [["入", "い"], ["れます", ""]], "b": "入れる", "g": "hineinlegen, hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Nachdem der Zusteller das Paket in ein Fach gelegt hat, steckt er einen Zettel mit einer Nummer in Ihren Briefkasten."
+    },
+    {
+      "tokens": [
+        {"t": "ボックス", "g": "Kasten, Fach"},
+        {"t": "の"},
+        {"t": "ボタン", "g": "Knopf, Taste", "j": 5},
+        {"t": "で"},
+        {"t": "その", "g": "diese(r), die erwähnte", "j": 5},
+        {"t": "番号", "r": "ばんごう", "g": "Nummer", "j": 5},
+        {"t": "を"},
+        {"t": "押す", "r": "おす", "ruby": [["押", "お"], ["す", ""]], "g": "drücken", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "が"},
+        {"t": "開きます", "r": "あきます", "ruby": [["開", "あ"], ["きます", ""]], "b": "開く", "g": "sich öffnen, aufgehen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn Sie diese Nummer mit den Tasten am Paketfach eingeben, öffnet sich die Tür."
+    },
+    {
+      "tokens": [
+        {"t": "荷物", "r": "にもつ", "g": "Paket, Gepäck", "j": 5},
+        {"t": "を"},
+        {"t": "出したら", "r": "だしたら", "ruby": [["出", "だ"], ["したら", ""]], "b": "出す", "g": "herausnehmen", "j": 5},
+        {"t": "、"},
+        {"t": "ドア", "g": "Tür", "j": 5},
+        {"t": "を"},
+        {"t": "開けた", "r": "あけた", "ruby": [["開", "あ"], ["けた", ""]], "b": "開ける", "g": "öffnen; 開けたままにする = offen lassen", "j": 5, "gr": "g3"},
+        {"t": "まま", "g": "unverändert so; 〜たままにする = so lassen", "j": 4, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "しないで", "b": "する", "g": "machen; 〜たままにする = so lassen", "bg": "machen, tun", "j": 5, "gr": "g3"},
+        {"t": "ください", "b": "くださる", "g": "bitte; 〜てください = bitte …", "bg": "〜てください = bitte …", "j": 4, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wenn Sie das Paket herausgenommen haben, lassen Sie die Tür bitte nicht offen stehen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "食べ物", "r": "たべもの", "ruby": [["食", "た"], ["べ", ""], ["物", "もの"]], "g": "Essen, Lebensmittel", "j": 5},
+        {"t": "など", "g": "und Ähnliches, zum Beispiel"},
+        {"t": "、"},
+        {"t": "冷たく", "r": "つめたく", "ruby": [["冷", "つめ"], ["たく", ""]], "b": "冷たい", "g": "kalt", "j": 5, "gr": "g4"},
+        {"t": "して", "b": "する", "g": "冷たくしておく = kühl halten", "bg": "machen, tun", "j": 5, "gr": "g4"},
+        {"t": "おく", "g": "〜ておく = in einem Zustand halten", "j": 5, "gr": "g4"},
+        {"t": "必要", "r": "ひつよう", "g": "Notwendigkeit; 〜必要がある = müssen", "j": 4, "gr": "g4"},
+        {"t": "が", "gr": "g4"},
+        {"t": "ある", "g": "es gibt; 必要がある = es ist nötig", "j": 5, "gr": "g4"},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ボックス", "g": "Kasten, Fach"},
+        {"t": "に"},
+        {"t": "入れられません", "r": "いれられません", "ruby": [["入", "い"], ["れられません", ""]], "b": "入れる", "g": "hineinlegen, hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Sachen wie Lebensmittel, die gekühlt bleiben müssen, können nicht in die Fächer gelegt werden."
+    },
+    {
+      "tokens": [
+        {"t": "次", "r": "つぎ", "g": "nächste(r, s)", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "使えるように", "r": "つかえるように", "ruby": [["使", "つか"], ["えるように", ""]], "b": "使える", "g": "benutzen können"},
+        {"t": "、"},
+        {"t": "荷物", "r": "にもつ", "g": "Paket, Gepäck", "j": 5},
+        {"t": "は"},
+        {"t": "二日", "r": "ふつか", "g": "zwei Tage", "j": 5},
+        {"t": "以内", "r": "いない", "g": "innerhalb von", "j": 4},
+        {"t": "に"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "herausnehmen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte; 〜てください = bitte …", "bg": "〜てください = bitte …", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Damit auch die nächste Person das Fach benutzen kann, nehmen Sie Ihr Paket bitte innerhalb von zwei Tagen heraus."
+    },
+    {
+      "tokens": [
+        {"t": "わからない", "b": "わかる", "g": "verstehen, wissen", "j": 5},
+        {"t": "こと", "g": "Sache, Frage", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss", "j": 5},
+        {"t": "の"},
+        {"t": "管理人", "r": "かんりにん", "g": "Hausmeister, Verwalter"},
+        {"t": "に"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte; 〜てください = bitte …", "bg": "〜てください = bitte …", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn etwas unklar ist, fragen Sie bitte den Hausmeister im Erdgeschoss."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ても",
+      "j": 4,
+      "de": "て-Form + も: „auch wenn …“. 届いても = auch wenn es ankommt. Die Folge gilt trotz der Bedingung davor.",
+      "ex": "{雨|あめ}が{降|ふ}っても、{祭|まつ}りはあります。",
+      "exDe": "Auch wenn es regnet, findet das Fest statt."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜の間に",
+      "j": 4,
+      "de": "Nomen + の間に: „während …“, irgendwann in diesem Zeitraum passiert etwas.",
+      "ex": "{夏休|なつやす}みの{間|あいだ}に、{本|ほん}を{三冊|さんさつ}{読|よ}みました。",
+      "exDe": "Während der Sommerferien habe ich drei Bücher gelesen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜たままにする",
+      "j": 3,
+      "de": "た-Form + ままにする: etwas in einem Zustand lassen. 開けたままにしないでください = bitte nicht offen stehen lassen.",
+      "ex": "{電気|でんき}をつけたままにして、{出|で}かけてしまいました。",
+      "exDe": "Ich bin weggegangen und habe das Licht angelassen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜必要がある",
+      "j": 3,
+      "de": "Wörterbuchform (auch 〜ておく) + 必要がある: „man muss …“, „es ist nötig, … zu …“.",
+      "ex": "{旅行|りょこう}の{前|まえ}に、ホテルを{予約|よやく}する{必要|ひつよう}があります。",
+      "exDe": "Vor der Reise muss man ein Hotel buchen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}によると、{宅配|たくはい}ボックスができると、何が{便利|べんり}になりますか。",
+      "qDe": "Was wird laut Text praktischer, wenn es die Paketfächer gibt?",
+      "options": ["出かけていて家にいないときも、{荷物|にもつ}がもらえること", "{郵便受|ゆうびんう}けに入らない大きい手紙を、外へ送れること", "{冷|つめ}たい食べ物をボックスに入れて、{冷|つめ}たくできること", "{一階|いっかい}の{管理人|かんりにん}が、{荷物|にもつ}を{部屋|へや}まで{持|も}って{来|き}てくれること"],
+      "answer": 0,
+      "explain": "Satz 2: Auch wenn ein Paket während der Abwesenheit ankommt, kann man es später abholen. 家にいないとき umschreibt 留守の間, もらえる umschreibt 受け取ることができる.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Richtig: 家にいないとき ist dasselbe wie 留守の間, und 荷物がもらえる umschreibt 受け取ることができます.",
+          "ja": "家にいないときに{荷物|にもつ}が来ても、あとで{受|う}け{取|と}れます。",
+          "stellen": [[1, "留守の間に荷物が届いても、あとで受け取ることができます"]]
+        },
+        {
+          "de": "Vom Verschicken steht nichts im Text. In den Briefkasten kommt nur der Zettel mit der Nummer.",
+          "ja": "手紙を送ることは書いてありません。{郵便受|ゆうびんう}けには紙が入ります。",
+          "stellen": [[2, "郵便受けに番号を書いた紙を入れます"]]
+        },
+        {
+          "de": "Das Gegenteil: Sachen, die kühl bleiben müssen, dürfen nicht in die Fächer.",
+          "ja": "{冷|つめ}たくしておく物は、ボックスに入れられません。",
+          "stellen": [[5, "ボックスに入れられません"]]
+        },
+        {
+          "de": "Der Hausmeister bringt nichts in die Wohnung. Ihn kann man nur fragen, wenn etwas unklar ist.",
+          "ja": "{管理人|かんりにん}には、わからないことを聞きます。",
+          "stellen": [[7, "わからないことは、一階の管理人に聞いてください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{荷物|にもつ}を{受|う}け{取|と}る人は、ドアを開けるために、どうしますか。",
+      "qDe": "Was macht man, um beim Abholen eines Pakets die Tür zu öffnen?",
+      "options": ["{配達|はいたつ}の人に電話をして、ボックスの{番号|ばんごう}を教えてもらう", "{郵便受|ゆうびんう}けの紙にある{数|かず}を見て、ボックスのボタンを使う", "紙に{自分|じぶん}の{部屋|へや}の{番号|ばんごう}を書いて、{郵便受|ゆうびんう}けに入れておく", "{一階|いっかい}の{管理人|かんりにん}に{紙|かみ}を{見|み}せて、ドアを{開|あ}けてもらう"],
+      "answer": 1,
+      "explain": "Satz 3 und 4 zusammen: Der Zusteller legt einen Zettel mit einer Nummer in den Briefkasten; diese Nummer gibt man mit den Tasten am Paketfach ein.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Anrufen muss man nicht: Die Nummer steht auf dem Zettel im Briefkasten.",
+          "ja": "電話はしません。{番号|ばんごう}は紙に書いてあります。",
+          "stellen": [[2, "郵便受けに番号を書いた紙を入れます"]]
+        },
+        {
+          "de": "Richtig: Man liest die Nummer auf dem Zettel (紙にある数) und drückt sie mit den Tasten – ボタンを使う umschreibt ボタンで押す.",
+          "ja": "紙の{番号|ばんごう}をボタンで{押|お}すと、ドアが開きます。",
+          "stellen": [[2, "番号を書いた紙"], [3, "ボックスのボタンでその番号を押す"]]
+        },
+        {
+          "de": "Vertauschte Rollen: Den Zettel schreibt und hinterlegt der Zusteller, nicht die Person, die das Paket abholt.",
+          "ja": "紙を{郵便受|ゆうびんう}けに入れるのは、{配達|はいたつ}の人です。",
+          "stellen": [[2, "配達の人は"]]
+        },
+        {
+          "de": "Der Hausmeister öffnet die Tür nicht. Man öffnet sie selbst mit der Nummer.",
+          "ja": "{自分|じぶん}で{番号|ばんごう}を{押|お}して、ドアを開けます。",
+          "stellen": [[3, "番号を押すと、ドアが開きます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["肉や魚の{荷物|にもつ}も、ボックスで{受|う}け{取|と}ることができます", "{次|つぎ}の人のために、ボックスのドアは開けておきます", "{自分|じぶん}の{荷物|にもつ}を、何日もボックスに{置|お}いてはいけません", "{宅配|たくはい}ボックスは、十二月七日より前から使うことができます"],
+      "answer": 2,
+      "explain": "Satz 7: Man soll das Paket innerhalb von zwei Tagen herausnehmen, damit die nächste Person das Fach benutzen kann. 何日も置いてはいけません umschreibt 二日以内に出してください.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Fleisch und Fisch müssen gekühlt werden – solche Sachen kommen nicht in die Fächer.",
+          "ja": "{冷|つめ}たくしておく食べ物は、入れられません。",
+          "stellen": [[5, "冷たくしておく必要がある物は、ボックスに入れられません"]]
+        },
+        {
+          "de": "Das Gegenteil: Man soll die Tür nicht offen lassen.",
+          "ja": "{反対|はんたい}です。ドアを開けたままにしてはいけません。",
+          "stellen": [[4, "ドアを開けたままにしないでください"]]
+        },
+        {
+          "de": "Richtig: Wer das Paket innerhalb von zwei Tagen holen soll, darf es nicht viele Tage liegen lassen (二日以内に出してください).",
+          "ja": "{荷物|にもつ}は二日{以内|いない}に出さなければなりません。",
+          "stellen": [[6, "荷物は二日以内に出してください"]]
+        },
+        {
+          "de": "Die Fächer kann man erst ab dem 7. Dezember benutzen, nicht früher.",
+          "ja": "使えるのは、十二月七日からです。",
+          "stellen": [[0, "十二月七日から"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「届く」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 届く?",
+      "options": ["ひらく", "うごく", "つづく", "とどく"],
+      "answer": 3,
+      "explain": "届く liest man とどく (ankommen, geliefert werden). ひらく ist 開く (sich öffnen), うごく ist 動く (sich bewegen), つづく ist 続く (weitergehen).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "ひらく schreibt man 開く und heißt sich öffnen.",
+          "ja": "「ひらく」は「開く」と書きます。",
+          "stellen": [[1, "届いて"]]
+        },
+        {
+          "de": "うごく schreibt man 動く und heißt sich bewegen.",
+          "ja": "「うごく」は「動く」と書きます。",
+          "stellen": [[1, "届いて"]]
+        },
+        {
+          "de": "つづく schreibt man 続く und heißt weitergehen, andauern.",
+          "ja": "「つづく」は「続く」と書きます。",
+          "stellen": [[1, "届いて"]]
+        },
+        {
+          "de": "Richtig: 届く = とどく, ankommen. Im Text steht die て-Form 届いて (とどいて).",
+          "ja": "「届く」は「とどく」と読みます。",
+          "stellen": [[1, "届いて"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

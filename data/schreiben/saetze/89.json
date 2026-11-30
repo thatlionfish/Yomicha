@@ -98,6 +98,18 @@
 "r": "{授業|じゅぎょう}で{工場|こうじょう}の[{見学|けんがく}]に{行|い}った。",
 "bedeutung": "Besichtigung (zum Lernen)"
 },
+"見掛け|みかけ": {
+"s": "このケーキは[見掛け]はかわいいが、味はかなり大人向けだ。",
+"de": "Dieser Kuchen sieht niedlich aus, schmeckt aber ziemlich erwachsen.",
+"r": "このケーキは[{見掛|みか}け]はかわいいが、{味|あじ}はかなり{大人|おとな}{向|む}けだ。",
+"bedeutung": "äußeres Erscheinungsbild"
+},
+"見掛ける|みかける": {
+"s": "駅前で、中学時代の先生を[見掛けた]。",
+"de": "Vor dem Bahnhof habe ich eine Lehrkraft aus meiner Mittelschulzeit gesehen.",
+"r": "{駅前|えきまえ}で、{中学|ちゅうがく}{時代|じだい}の{先生|せんせい}を[{見掛|みか}けた]。",
+"bedeutung": "zufällig sehen, bemerken"
+},
 "見本|みほん": {
 "s": "[見本]を見てから注文した。",
 "de": "Ich habe erst das Muster angesehen und dann bestellt.",
@@ -147,6 +159,23 @@
 "s": "この寮には厳しい[規則]がある。",
 "de": "In diesem Wohnheim gibt es strenge Regeln.",
 "r": "この{寮|りょう}には{厳|きび}しい[{規則|きそく}]がある。"
+},
+"覚える|おぼえる": {
+"s": "毎日、新しい漢字を五つ[覚えて]います。",
+"de": "Ich lerne jeden Tag fünf neue Kanji.",
+"r": "{毎日|まいにち}、{新|あたら}しい{漢字|かんじ}を{五|いつ}つ[{覚|おぼ}えて]います。"
+},
+"覚ます|さます": {
+"s": "今朝は鳥の声で目を[覚ました]。",
+"de": "Heute Morgen bin ich vom Gesang der Vögel aufgewacht.",
+"r": "{今朝|けさ}は{鳥|とり}の{声|こえ}で{目|め}を[{覚|さ}ました]。",
+"bedeutung": "aufwecken; 目を覚ます = aufwachen"
+},
+"覚める|さめる": {
+"s": "夜中に何度も目が[覚めて]しまった。",
+"de": "Mitten in der Nacht bin ich mehrmals aufgewacht.",
+"r": "{夜中|よなか}に{何度|なんど}も{目|め}が[{覚|さ}めて]しまった。",
+"bedeutung": "aufwachen, erwachen"
 },
 "親|おや": {
 "s": "[親]に心配をかけたくない。",

@@ -47,7 +47,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Montag und Donnerstag sind die Tage für Küchenabfall und Papiermüll."
     },
     {
       "tokens": [
@@ -64,7 +65,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Mittwoch ist der Tag für Flaschen, Dosen und PET-Flaschen."
     },
     {
       "tokens": [
@@ -82,7 +84,8 @@
         {"t": "出します", "r": "だします", "ruby": [["出", "だ"], ["します", ""]], "b": "出す", "g": "(Müll) rausbringen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Flaschen und Dosen spült man innen mit Wasser aus, bevor man sie hinausstellt."
     },
     {
       "tokens": [
@@ -136,7 +139,8 @@
         {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen, fressen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Stellt man den Müll abends hinaus, kommen Vögel und Katzen und fressen davon."
     },
     {
       "tokens": [

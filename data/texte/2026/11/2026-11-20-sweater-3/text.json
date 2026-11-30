@@ -54,7 +54,8 @@
         {"t": "あります", "b": "ある", "g": "es gibt, vorhanden sein", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Wolle ist warm und leicht, kann aber einlaufen, wenn man sie falsch wäscht."
     },
     {
       "p": true,
@@ -81,7 +82,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Sehen Sie vor dem Waschen auf dem Etikett an der Innenseite nach und waschen Sie so, wie es dort steht."
     },
     {
       "tokens": [
@@ -114,7 +116,8 @@
         {"t": "洗います", "r": "あらいます", "ruby": [["洗", "あら"], ["います", ""]], "b": "洗う", "g": "waschen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Darf das Stück zu Hause gewaschen werden, nehmen Sie etwa 30 Grad warmes Wasser und ein Wollwaschmittel und waschen Sie sanft mit drückenden Bewegungen, ohne stark zu reiben."
     },
     {
       "tokens": [
@@ -139,7 +142,8 @@
         {"t": "乾かしましょう", "r": "かわかしましょう", "ruby": [["乾", "かわ"], ["かしましょう", ""]], "b": "乾かす", "g": "trocknen (lassen)", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Auf dem Bügel verzieht sich die Form beim Trocknen, legen Sie das Stück deshalb flach zum Trocknen hin."
     },
     {
       "p": true,
@@ -157,7 +161,8 @@
         {"t": "ありません", "b": "ある", "g": "es gibt, vorhanden sein", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Außerdem muss ein Pullover nicht nach jedem Tragen gewaschen werden."
     },
     {
       "tokens": [
@@ -180,7 +185,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Nach einem Tag genügt es völlig, ihn abzubürsten und an einem luftigen Ort ruhen zu lassen."
     },
     {
       "tokens": [
@@ -200,7 +206,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Wenn Sie sich das Waschen nicht zutrauen, fragen Sie bitte unser Personal."
     }
   ],
   "grammar": [

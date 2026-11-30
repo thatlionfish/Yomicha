@@ -51,7 +51,8 @@
         {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Die jährliche Gesundheitsuntersuchung findet auch dieses Jahr nächsten Mittwoch im Besprechungsraum im dritten Stock der Firma statt."
     },
     {
       "tokens": [
@@ -77,7 +78,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Die Anmeldung ist von 8 bis 11:30 Uhr; bitte legen Sie in jeder Abteilung eine Reihenfolge fest, bevor Sie kommen."
     },
     {
       "p": true,
@@ -102,7 +104,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Damit die Untersuchungsergebnisse nicht beeinflusst werden, essen Sie bitte ab 20 Uhr am Vorabend nichts mehr."
     },
     {
       "tokens": [
@@ -127,7 +130,8 @@
         {"t": "かまいません", "b": "かまう", "g": "〜てもかまいません = man darf ruhig …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Getränke ohne Zucker wie Wasser oder Tee dürfen Sie jedoch in kleinen Mengen trinken."
     },
     {
       "tokens": [
@@ -169,7 +173,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Wer wegen einer Dienstreise oder Ähnlichem auf keinen Fall teilnehmen kann, melde sich bitte bis Freitag dieser Woche bei der Allgemeinen Verwaltung."
     },
     {
       "tokens": [
@@ -194,7 +199,8 @@
         {"t": "なります", "b": "なる", "g": "werden; 〜となっております = ist (höflich)", "j": 5, "gr": "g4"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "In diesem Fall werden Sie an einem anderen Tag in einem von der Firma benannten Krankenhaus untersucht."
     },
     {
       "p": true,
@@ -229,7 +235,7 @@
         {"t": "、"},
         {"t": "ご協力", "r": "ごきょうりょく", "ruby": [["ご", ""], ["協力", "きょうりょく"]], "g": "Mithilfe, Zusammenarbeit", "j": 3},
         {"t": "を"},
-        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "b": "お願う", "g": "Bitte"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte", "j": 3},
         {"t": "いたします", "b": "いたす", "g": "(bescheiden für する); お願いいたします = ich bitte darum", "j": 4},
         {"t": "。"}
       ],

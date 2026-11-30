@@ -59,7 +59,8 @@
         {"t": "だ"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Secondhandkleidung ist Kleidung, die schon einmal jemand getragen hat; das Gute daran ist, dass man sie billiger bekommt als neue."
     },
     {
       "tokens": [
@@ -85,7 +86,8 @@
         {"t": "いう", "g": "sagen; 〜という = man sagt, dass …", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Außerdem trägt man damit nicht so leicht dasselbe wie andere und kann deshalb seinen ganz eigenen Stil genießen, heißt es."
     },
     {
       "p": true,
@@ -129,7 +131,8 @@
         {"t": "増えている", "r": "ふえている", "ruby": [["増", "ふ"], ["えている", ""]], "b": "増える", "g": "zunehmen, mehr werden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "In letzter Zeit bringen auch immer mehr Leute Kleidung, die sie nicht mehr tragen, zum Verkauf in die Läden."
     },
     {
       "tokens": [
@@ -154,7 +157,8 @@
         {"t": "つながる", "g": "verbunden sein; 〜につながる = zu … beitragen", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Kleidung nicht wegzuwerfen, sondern vom Nächsten benutzen zu lassen, trägt auch zum Schutz der Umwelt bei."
     },
     {
       "tokens": [
@@ -175,7 +179,8 @@
         {"t": "続きそうだ", "r": "つづきそうだ", "ruby": [["続", "つづ"], ["きそうだ", ""]], "b": "続く", "g": "andauern, weitergehen", "j": 4, "gr": "g5"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Die Beliebtheit von Secondhandkleidung, die billig ist, Spaß macht und auch die Erde schont, wird wohl anhalten."
     }
   ],
   "grammar": [

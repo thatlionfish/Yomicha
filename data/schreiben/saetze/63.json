@@ -24,5 +24,10 @@
 "s": "当日はお弁当を[持参]してください。",
 "de": "Bitte bringen Sie am Tag selbst ein Lunchpaket mit.",
 "r": "{当日|とうじつ}はお{弁当|べんとう}を[{持参|じさん}]してください。"
+},
+"掛ける|かける": {
+"s": "コートは、入り口の横に[掛けて]ください。",
+"de": "Hängen Sie Ihren Mantel bitte neben dem Eingang auf.",
+"r": "コートは、{入|い}り{口|ぐち}の{横|よこ}に[{掛|か}けて]ください。"
 }
 }

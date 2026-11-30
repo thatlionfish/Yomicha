@@ -35,7 +35,8 @@
         {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten, abhalten; öffnen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In diesem Laden findet nächsten Samstag ein „Kurs zur Teezubereitung“ statt."
     },
     {
       "tokens": [
@@ -49,7 +50,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Er dauert von 15 bis 16 Uhr."
     },
     {
       "p": true,
@@ -67,7 +69,8 @@
         {"t": "変わります", "r": "かわります", "ruby": [["変", "か"], ["わります", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Auch derselbe Tee schmeckt je nach Wassertemperatur anders."
     },
     {
       "tokens": [
@@ -83,7 +86,8 @@
         {"t": "なります", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Ist das Wasser zu heiß, wird der Tee bitter."
     },
     {
       "tokens": [
@@ -167,7 +171,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Wer kommen möchte, sage bitte bis Freitag im Laden Bescheid."
     },
     {
       "tokens": [

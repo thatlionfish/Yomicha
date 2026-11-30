@@ -47,7 +47,8 @@
         {"t": "始めた", "r": "はじめた", "ruby": [["始", "はじ"], ["めた", ""]], "b": "始める", "g": "anfangen; 回り始める = zu kreisen beginnen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Im Rahmen der japanisch-europäischen Merkur-Mission ist die japanische Sonde „Mio“ am 22. in eine Umlaufbahn um den Merkur eingetreten."
     },
     {
       "tokens": [
@@ -68,7 +69,8 @@
         {"t": "きた", "b": "くる", "g": "kommen; 〜てくる = bis hierher …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "„Mio“ wurde 2018 gestartet und ist etwa acht Jahre lang bis zum Merkur geflogen."
     },
     {
       "p": true,
@@ -103,7 +105,8 @@
         {"t": "いう", "g": "sagen; 〜という = es heißt, dass …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Laut der JAXA wurde am Morgen des 22. japanischer Zeit das Triebwerk der mitfliegenden europäischen Sonde etwa 37 Minuten lang gezündet, um die Geschwindigkeit zu verringern."
     },
     {
       "tokens": [
@@ -122,7 +125,7 @@
         {"t": "引かれて", "r": "ひかれて", "ruby": [["引", "ひ"], ["かれて", ""]], "b": "引く", "g": "ziehen; 引かれる = angezogen werden", "j": 5},
         {"t": "速度", "r": "そくど", "g": "Geschwindigkeit", "j": 3},
         {"t": "が"},
-        {"t": "上がりやすく", "r": "あがりやすく", "ruby": [["上", "あ"], ["がりやすく", ""]], "b": "上がりやすい", "g": "steigen"},
+        {"t": "上がりやすく", "r": "あがりやすく", "ruby": [["上", "あ"], ["がりやすく", ""]], "b": "上がる", "g": "steigen", "j": 4},
         {"t": "、"},
         {"t": "うまく", "b": "うまい", "g": "gut, geschickt, erfolgreich", "j": 4},
         {"t": "速度", "r": "そくど", "g": "Geschwindigkeit", "j": 3},
@@ -135,7 +138,8 @@
         {"t": "言われている", "r": "いわれている", "ruby": [["言", "い"], ["われている", ""]], "b": "言う", "g": "sagen; 〜という = es heißt, dass …", "j": 5, "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Weil der Merkur nah an der Sonne liegt, zieht deren starke Schwerkraft Sonden an und beschleunigt sie leicht, weshalb das Abbremsen als schwierig gilt."
     },
     {
       "tokens": [
@@ -158,7 +162,8 @@
         {"t": "だ"},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Zum ersten Mal umkreist damit eine Sonde eines anderen Landes als der USA den Merkur."
     },
     {
       "p": true,
@@ -179,7 +184,8 @@
         {"t": "進める", "r": "すすめる", "ruby": [["進", "すす"], ["める", ""]], "g": "vorantreiben, fortsetzen", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Die beiden Sonden trennen sich im Dezember und bereiten dann jede für sich ihre Beobachtungen vor."
     },
     {
       "tokens": [
@@ -206,7 +212,8 @@
         {"t": "だ"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Als japanische Sonde soll „Mio“ ab April nächsten Jahres unter anderem das Magnetfeld des Merkurs untersuchen."
     }
   ],
   "grammar": [

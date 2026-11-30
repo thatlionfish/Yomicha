@@ -27,7 +27,8 @@
         {"t": "た"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Früher habe ich fast nie gefrühstückt."
     },
     {
       "tokens": [
@@ -39,7 +40,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Denn ich wollte wenigstens ein bisschen länger schlafen."
     },
     {
       "tokens": [
@@ -74,7 +76,8 @@
         {"t": "しまいました", "b": "しまう", "g": "(unabsichtlich, leider) …", "j": 4, "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Weil ich Hunger hatte, dachte ich dann nur noch ans Mittagessen."
     },
     {
       "p": true,
@@ -97,7 +100,8 @@
         {"t": "しました", "b": "する", "g": "machen; 〜ことにする = sich entschließen zu …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Deshalb habe ich seit diesem Frühling beschlossen, vor dem Schlafengehen Reisbällchen zu machen."
     },
     {
       "tokens": [
@@ -115,7 +119,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Morgens esse ich nur eines davon und eine warme Misosuppe."
     },
     {
       "tokens": [
@@ -134,7 +139,8 @@
         {"t": "なりました", "b": "なる", "g": "werden", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Das Essen dauert etwa zehn Minuten, und im Unterricht werde ich nicht mehr müde."
     },
     {
       "p": true,
@@ -152,7 +158,8 @@
         {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, finden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Ich finde, das Frühstück muss kein großartiges Gericht sein."
     },
     {
       "tokens": [
@@ -171,7 +178,8 @@
         {"t": "でしょう", "b": "です"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Ein Brötchen oder eine Banane können wohl auch Vielbeschäftigte bereitlegen."
     },
     {
       "tokens": [
@@ -188,7 +196,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Wichtig ist, jeden Morgen wenigstens eine Kleinigkeit zu essen."
     }
   ],
   "grammar": [

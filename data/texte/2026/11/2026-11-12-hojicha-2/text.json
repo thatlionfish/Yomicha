@@ -72,7 +72,8 @@
         {"t": "が"},
         {"t": "します", "b": "する", "j": 5, "g": "(Duft) haben, riechen nach", "gr": "g3"},
         {"t": "。"}
-      ]
+      ],
+      "de": "Seine Farbe ist braun, und er duftet geröstet."
     },
     {
       "p": true,
@@ -80,7 +81,7 @@
       "tokens": [
         {"t": "緑茶", "r": "りょくちゃ", "g": "Grüntee"},
         {"t": "より", "j": 5, "g": "als (Vergleich)", "gr": "g4"},
-        {"t": "苦くない", "r": "にがくない", "ruby": [["苦", "にが"], ["くない", ""]], "b": "苦い", "j": 4, "g": "nicht bitter"},
+        {"t": "苦くない", "r": "にがくない", "ruby": [["苦", "にが"], ["くない", ""]], "b": "苦い", "j": 4, "g": "nicht bitter", "bg": "bitter"},
         {"t": "ので", "j": 4, "g": "weil, da", "gr": "g5"},
         {"t": "、"},
         {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
@@ -88,7 +89,8 @@
         {"t": "飲みやすい", "r": "のみやすい", "ruby": [["飲", "の"], ["みやすい", ""]], "b": "飲む", "j": 5, "g": "leicht zu trinken", "gr": "g6"},
         {"t": "です"},
         {"t": "。"}
-      ]
+      ],
+      "de": "Weil er weniger bitter ist als grüner Tee, trinken ihn auch Kinder gern."
     },
     {
       "audio": "s06.mp3",
@@ -106,7 +108,8 @@
         {"t": "よく", "j": 5, "g": "gut"},
         {"t": "眠れます", "r": "ねむれます", "ruby": [["眠", "ねむ"], ["れます", ""]], "b": "眠る", "j": 4, "g": "schlafen können"},
         {"t": "。"}
-      ]
+      ],
+      "de": "Außerdem hat er wenig Koffein, sodass man gut schlafen kann, auch wenn man ihn abends trinkt."
     },
     {
       "p": true,
@@ -125,7 +128,8 @@
         {"t": "が"},
         {"t": "あります", "b": "ある", "j": 5, "g": "es gibt; (hier) haben"},
         {"t": "。"}
-      ]
+      ],
+      "de": "In letzter Zeit sind auch Hojicha-Latte und Hojicha-Eis beliebt."
     },
     {
       "audio": "s08.mp3",

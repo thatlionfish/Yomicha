@@ -93,6 +93,12 @@
 "de": "Was der Lehrer erzählt, ist immer interessant.",
 "r": "{先生|せんせい}の[{話|はなし}]はいつも{面白|おもしろ}い。"
 },
+"話し掛ける|はなしかける": {
+"s": "道で外国の人に[話し掛けられた]。",
+"de": "Auf der Straße hat mich jemand aus dem Ausland angesprochen.",
+"r": "{道|みち}で{外国|がいこく}の{人|ひと}に[{話|はな}し{掛|か}けられた]。",
+"bedeutung": "ansprechen"
+},
 "話す|はなす": {
 "s": "電車の中で大声で[話さない]でください。",
 "de": "Bitte sprechen Sie im Zug nicht laut.",

@@ -1,4 +1,10 @@
 {
+"お目に掛かる|おめにかかる": {
+"s": "またいつか[お目に掛かる]日を楽しみにしております。",
+"de": "Ich freue mich auf den Tag, an dem ich Sie wiedersehen darf.",
+"r": "またいつか[お{目|め}に{掛|か}かる]{日|ひ}を{楽|たの}しみにしております。",
+"bedeutung": "(bescheiden) jemanden treffen, sehen"
+},
 "発|はつ": {
 "s": "ピストルの音が二[発]聞こえた。",
 "de": "Man hörte zwei Schüsse.",
@@ -139,6 +145,12 @@
 "de": "Seine rote Mütze fällt sehr auf.",
 "r": "{彼|かれ}の{赤|あか}いぼうしはよく[{目立|めだ}つ]。",
 "bedeutung": "auffallen"
+},
+"目覚まし|めざまし": {
+"s": "[目覚まし]を六時に合わせて寝た。",
+"de": "Ich habe den Wecker auf sechs Uhr gestellt und bin schlafen gegangen.",
+"r": "[{目覚|めざ}まし]を{六時|ろくじ}に{合|あ}わせて{寝|ね}た。",
+"bedeutung": "Wecker"
 },
 "相談|そうだん": {
 "s": "進路について先生に[相談]した。",

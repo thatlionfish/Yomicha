@@ -1,4 +1,9 @@
 {
+"約束|やくそく": {
+"s": "友だちと三時に会う[約束]をしました。",
+"de": "Ich habe mich mit einem Freund für drei Uhr verabredet.",
+"r": "{友|とも}だちと{三時|さんじ}に{会|あ}う[{約束|やくそく}]をしました。"
+},
 "紙|かみ": {
 "s": "この[紙]に名前を書いてください。",
 "de": "Schreiben Sie bitte Ihren Namen auf dieses Papier.",

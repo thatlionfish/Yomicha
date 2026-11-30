@@ -95,6 +95,12 @@
 "de": "An der Straße vor dem Bahnhof reihen sich Läden.",
 "r": "{駅前|えきまえ}の[{通|とお}り]には{店|みせ}が{並|なら}んでいる。"
 },
+"通り掛かる|とおりかかる": {
+"s": "店の前を[通り掛かった]とき、いいにおいがした。",
+"de": "Als ich zufällig am Laden vorbeikam, duftete es gut.",
+"r": "{店|みせ}の{前|まえ}を[{通|とお}り{掛|か}かった]とき、いいにおいがした。",
+"bedeutung": "zufällig vorbeikommen"
+},
 "通る|とおる": {
 "s": "この道は大きいトラックがよく[通る]。",
 "de": "Auf dieser Straße fahren oft große Lastwagen.",
@@ -129,6 +135,17 @@
 "de": "Wegen Bauarbeiten ist die Straße gesperrt.",
 "r": "{工事|こうじ}のため、この{道|みち}は[{通行|つうこう}]できない。",
 "bedeutung": "Durchfahrt, Passage"
+},
+"速い|はやい": {
+"s": "兄は走るのがとても[速い]です。",
+"de": "Mein älterer Bruder läuft sehr schnell.",
+"r": "{兄|あに}は{走|はし}るのがとても[{速|はや}い]です。"
+},
+"速度|そくど": {
+"s": "雨の日は、車の[速度]を落としてください。",
+"de": "Bitte fahren Sie bei Regen langsamer.",
+"r": "{雨|あめ}の{日|ひ}は、{車|くるま}の[{速度|そくど}]を{落|お}としてください。",
+"bedeutung": "Geschwindigkeit, Tempo"
 },
 "週|しゅう": {
 "s": "雨の少ない[週]だった。",
@@ -199,10 +216,50 @@
 "de": "Ich habe mich verlaufen und lange gebraucht.",
 "r": "[{道|みち}]にまよって、{時間|じかん}がかかった。"
 },
+"道具|どうぐ": {
+"s": "料理の[道具]は、この棚に入っています。",
+"de": "Die Küchengeräte sind in diesem Regal.",
+"r": "{料理|りょうり}の[{道具|どうぐ}]は、この{棚|たな}に{入|はい}っています。"
+},
 "道場|どうじょう": {
 "s": "週に二回、[道場]でけいこをする。",
 "de": "Zweimal die Woche übe ich in der Übungshalle.",
 "r": "{週|しゅう}に{二回|にかい}、[{道場|どうじょう}]でけいこをする。",
 "bedeutung": "Übungshalle (Kampfkunst)"
+},
+"適する|てきする": {
+"s": "この土地は、お茶を育てるのに[適する]と言われている。",
+"de": "Dieser Boden gilt als geeignet, um Tee anzubauen.",
+"r": "この{土地|とち}は、お{茶|ちゃ}を{育|そだ}てるのに[{適|てき}する]と{言|い}われている。",
+"bedeutung": "geeignet sein, passen"
+},
+"適切|てきせつ": {
+"s": "けがをした人には、早く[適切]な手当てが必要だ。",
+"de": "Verletzte brauchen rasch eine angemessene Versorgung.",
+"r": "けがをした{人|ひと}には、{早|はや}く[{適切|てきせつ}]な{手当|てあ}てが{必要|ひつよう}だ。",
+"bedeutung": "angemessen, passend, treffend"
+},
+"適度|てきど": {
+"s": "健康のためには、[適度]な運動が大切だ。",
+"de": "Für die Gesundheit ist maßvolle Bewegung wichtig.",
+"r": "{健康|けんこう}のためには、[{適度|てきど}]な{運動|うんどう}が{大切|たいせつ}だ。",
+"bedeutung": "angemessenes Maß, maßvoll"
+},
+"適当|てきとう": {
+"s": "次の中から[適当]なものを一つ選んでください。",
+"de": "Wählen Sie bitte aus dem Folgenden eine passende Antwort aus.",
+"r": "{次|つぎ}の{中|なか}から[{適当|てきとう}]なものを{一|ひと}つ{選|えら}んでください。"
+},
+"適用|てきよう": {
+"s": "この割引は、学生にだけ[適用]されます。",
+"de": "Dieser Rabatt gilt nur für Studierende.",
+"r": "この{割引|わりびき}は、{学生|がくせい}にだけ[{適用|てきよう}]されます。",
+"bedeutung": "Anwendung (einer Regel)"
+},
+"適確|てきかく": {
+"s": "先輩はいつも[適確]な助言をしてくれる。",
+"de": "Die ältere Kollegin gibt immer treffenden Rat.",
+"r": "{先輩|せんぱい}はいつも[{適確|てきかく}]な{助言|じょげん}をしてくれる。",
+"bedeutung": "treffend, präzise, genau"
 }
 }

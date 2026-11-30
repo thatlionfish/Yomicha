@@ -51,7 +51,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Es ist ein Kunstmuseum mit dem Namen „ARTE MUSEUM Nagoya“, das ursprünglich aus Südkorea stammt."
     },
     {
       "tokens": [
@@ -67,7 +68,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Es ist das erste Mal, dass es eines in Japan gibt."
     },
     {
       "p": true,
@@ -89,7 +91,8 @@
         {"t": "見えます", "r": "みえます", "ruby": [["見", "み"], ["えます", ""]], "b": "見える", "g": "zu sehen sein; 動いて見える = sieht aus, als bewege es sich", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "In diesem Museum sieht man an Wänden und Böden große Bilder, die sich bewegen."
     },
     {
       "tokens": [
@@ -106,7 +109,8 @@
         {"t": "します", "b": "する", "g": "machen; においがする = es riecht nach …", "j": 5, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Man hört auch Musik und riecht Blumen und Meer."
     },
     {
       "tokens": [
@@ -119,13 +123,14 @@
         {"t": "を"},
         {"t": "テーマ", "g": "Thema", "j": 2},
         {"t": "に"},
-        {"t": "した", "b": "する", "g": "machen; においがする = es riecht nach …", "j": 5},
+        {"t": "した", "b": "する", "g": "machen; においがする = es riecht nach …", "j": 5, "bg": "tun, machen"},
         {"t": "作品", "r": "さくひん", "g": "Werk, Kunstwerk", "j": 3},
         {"t": "も"},
         {"t": "あります", "b": "ある", "g": "es gibt, vorhanden sein", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Es gibt siebzehn Räume, darunter auch Werke zum Thema Burg Nagoya."
     },
     {
       "p": true,
@@ -170,7 +175,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Es liegt drei Gehminuten vom Bahnhof Shin-Maiko und ist deshalb gut mit dem Zug zu erreichen."
     },
     {
       "tokens": [

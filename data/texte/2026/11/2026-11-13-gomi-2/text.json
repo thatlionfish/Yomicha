@@ -46,7 +46,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Brennbaren Müll stellen Sie bitte montags und donnerstags hinaus."
     },
     {
       "tokens": [
@@ -64,7 +65,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Küchenabfälle, verschmutztes Papier und Ähnliches gehören zum brennbaren Müll."
     },
     {
       "tokens": [
@@ -81,7 +83,8 @@
         {"t": "集めます", "r": "あつめます", "ruby": [["集", "あつ"], ["めます", ""]], "b": "集める", "g": "sammeln, abholen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Flaschen, Dosen und PET-Flaschen werden jeden Mittwoch abgeholt."
     },
     {
       "tokens": [
@@ -99,7 +102,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Bitte spülen Sie sie innen mit Wasser aus und geben Sie sie dann in den blauen Beutel."
     },
     {
       "tokens": [
@@ -163,7 +167,8 @@
         {"t": "です"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Denn wenn man ihn am Abend vorher hinausstellt, fressen die Krähen manchmal davon."
     },
     {
       "tokens": [

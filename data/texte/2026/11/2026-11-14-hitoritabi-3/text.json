@@ -68,10 +68,11 @@
         {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
         {"t": "こと", "g": "Sache, das, was …", "j": 4},
         {"t": "に"},
-        {"t": "した", "b": "する", "g": "machen, tun; 〜ことにする = sich entscheiden, … zu tun", "j": 5},
+        {"t": "した", "b": "する", "g": "machen, tun; 〜ことにする = sich entscheiden, … zu tun", "j": 5, "bg": "tun, machen"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Mit dem Shinkansen geht es schnell, aber da die Reise nicht eilte, beschloss ich, gemächlich mit dem normalen Zug zu fahren."
     },
     {
       "tokens": [
@@ -92,7 +93,8 @@
         {"t": "忘れていた", "r": "わすれていた", "ruby": [["忘", "わす"], ["れていた", ""]], "b": "忘れる", "g": "vergessen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Während ich die Landschaft vor dem Fenster betrachtete, vergaß ich die Hektik des Alltags."
     },
     {
       "p": true,
@@ -114,7 +116,7 @@
         {"t": "を"},
         {"t": "聞い", "r": "きい", "ruby": [["聞", "き"], ["い", ""]], "b": "聞く", "g": "fragen", "j": 5},
         {"t": "たり"},
-        {"t": "した", "b": "する", "g": "machen, tun; 〜ことにする = sich entscheiden, … zu tun", "j": 5},
+        {"t": "した", "b": "する", "g": "machen, tun; 〜ことにする = sich entscheiden, … zu tun", "j": 5, "bg": "tun, machen"},
         {"t": "。"}
       ],
       "audio": "s05.mp3"
@@ -127,7 +129,7 @@
         {"t": "おかげ", "g": "〜おかげで = dank …", "j": 4, "gr": "g2"},
         {"t": "で", "b": "だ", "gr": "g2"},
         {"t": "、"},
-        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen; 知らない人 = Fremde", "j": 5},
+        {"t": "知らない", "r": "しらない", "ruby": [["知", "し"], ["らない", ""]], "b": "知る", "g": "kennen; 知らない人 = Fremde", "j": 5, "bg": "kennen, wissen"},
         {"t": "人とも", "r": "ひととも", "ruby": [["人", "ひと"], ["とも", ""]], "g": "Mensch, Person", "j": 5},
         {"t": "自然に", "r": "しぜんに", "ruby": [["自然", "しぜん"], ["に", ""]], "b": "自然", "g": "natürlich; 自然に = ganz natürlich, ungezwungen", "j": 3},
         {"t": "話す", "r": "はなす", "ruby": [["話", "はな"], ["す", ""]], "g": "sprechen, sich unterhalten", "j": 5},
@@ -140,7 +142,8 @@
         {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken, finden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Weil ich allein war, konnte ich wohl auch mit Unbekannten ganz natürlich reden."
     },
     {
       "tokens": [
@@ -204,7 +207,8 @@
         {"t": "感じた", "r": "かんじた", "ruby": [["感", "かん"], ["じた", ""]], "b": "感ずる", "g": "fühlen, empfinden", "j": 2},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Doch als das Abendessen im Gasthaus so gut schmeckte, hatte ich das starke Bedürfnis, jemandem von diesem Geschmack zu erzählen."
     },
     {
       "tokens": [
@@ -229,7 +233,8 @@
         {"t": "なった", "b": "なる", "g": "werden; 〜ようになる = es dahin kommen, dass …", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Seit der Reise sind mir beide wichtig: die Zeit allein und die Zeit mit anderen."
     }
   ],
   "grammar": [

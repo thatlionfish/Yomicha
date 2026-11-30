@@ -81,6 +81,12 @@
 "r": "{彼|かれ}は{医学|いがく}の[{分野|ぶんや}]で{有名|ゆうめい}だ。",
 "bedeutung": "Fachgebiet"
 },
+"切っ掛け|きっかけ": {
+"s": "この映画を見たことが[切っ掛け]で、日本語を始めた。",
+"de": "Dass ich diesen Film gesehen habe, war der Anlass, mit Japanisch anzufangen.",
+"r": "この{映画|えいが}を{見|み}たことが[{切|き}っ{掛|か}け]で、{日本語|にほんご}を{始|はじ}めた。",
+"bedeutung": "Anlass, Anstoß, Gelegenheit"
+},
 "切ない|せつない": {
 "s": "別れの歌を聞くと[切ない]気持ちになる。",
 "de": "Abschiedslieder machen mich wehmütig.",
@@ -300,6 +306,12 @@
 "de": "Die kraftvollen Worte der Lehrerin machten mir Mut.",
 "r": "{先生|せんせい}の[{力強|ちからづよ}い]{言葉|ことば}に{元気|げんき}が{出|で}た。",
 "bedeutung": "kraftvoll"
+},
+"加速|かそく": {
+"s": "電車は駅を出ると、少しずつ[加速]した。",
+"de": "Nachdem der Zug den Bahnhof verlassen hatte, beschleunigte er allmählich.",
+"r": "{電車|でんしゃ}は{駅|えき}を{出|で}ると、{少|すこ}しずつ[{加速|かそく}]した。",
+"bedeutung": "Beschleunigung"
 },
 "労働|ろうどう": {
 "s": "長時間の[労働]は体によくない。",

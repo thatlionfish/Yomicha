@@ -28,6 +28,12 @@
 "r": "ボールを[{思|おも}い{切|き}り]{投|な}げた。",
 "bedeutung": "mit aller Kraft"
 },
+"思い掛けない|おもいがけない": {
+"s": "旅先で[思い掛けない]人に会った。",
+"de": "Auf der Reise habe ich unerwartet jemanden getroffen, mit dem ich nie gerechnet hätte.",
+"r": "{旅先|たびさき}で[{思|おも}い{掛|が}けない]{人|ひと}に{会|あ}った。",
+"bedeutung": "unerwartet, unverhofft"
+},
 "思う|おもう": {
 "s": "この映画はいい作品だと[思う]。",
 "de": "Ich finde, dieser Film ist ein gutes Werk.",
@@ -76,6 +82,12 @@
 "十": "じゅっ",
 "分": "ぷん"
 }
+},
+"急速|きゅうそく": {
+"s": "町の様子は[急速]に変わっている。",
+"de": "Das Bild der Stadt verändert sich rasch.",
+"r": "{町|まち}の{様子|ようす}は[{急速|きゅうそく}]に{変|か}わっている。",
+"bedeutung": "rasch, rapide"
 },
 "性格|せいかく": {
 "s": "姉は明るい[性格]で、友達が多い。",

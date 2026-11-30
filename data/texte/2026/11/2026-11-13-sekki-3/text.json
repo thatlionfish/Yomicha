@@ -61,7 +61,8 @@
         {"t": "見つかった", "r": "みつかった", "ruby": [["見", "み"], ["つかった", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Hier wurden letztes Jahr etwa 42 000 Jahre alte Steingeräte gefunden, die als die ältesten Japans gelten."
     },
     {
       "tokens": [
@@ -83,7 +84,8 @@
         {"t": "なる", "g": "werden", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Damit sind sie rund 5000 Jahre älter als die bisher für die ältesten gehaltenen Steingeräte."
     },
     {
       "p": true,
@@ -103,7 +105,8 @@
         {"t": "きた", "b": "くる", "g": "kommen; 出てくる = zum Vorschein kommen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Außerdem kamen bei den Grabungen mehr als 400 weitere Steingeräte zum Vorschein."
     },
     {
       "tokens": [
@@ -136,7 +139,8 @@
         {"t": "考えている", "r": "かんがえている", "ruby": [["考", "かんが"], ["えている", ""]], "b": "考える", "g": "denken; 考えられてきた = galt bisher als", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Ein Team, unter anderem von einem staatlichen Forschungsinstitut in Nara, will klären, wann und wie die Menschen nach Japan gekommen sind."
     },
     {
       "tokens": [
@@ -155,7 +159,8 @@
         {"t": "だ"},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Die Stadt Hatsukaichi will diesen Ort für Bildung und Tourismus nutzen."
     },
     {
       "tokens": [

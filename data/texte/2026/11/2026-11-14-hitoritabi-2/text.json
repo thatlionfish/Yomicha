@@ -62,7 +62,8 @@
         {"t": "しました", "b": "する", "g": "machen, tun", "j": 5, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Weil die schnellen Züge teuer sind, beschloss ich, mit dem normalen Zug zu fahren."
     },
     {
       "p": true,
@@ -89,7 +90,8 @@
         {"t": "食べました", "r": "たべました", "ruby": [["食", "た"], ["べました", ""]], "b": "食べる", "g": "essen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Im Zug aß ich mein Bento und sah dabei die Berge und Flüsse vor dem Fenster an."
     },
     {
       "tokens": [
@@ -123,7 +125,8 @@
         {"t": "泊まりました", "r": "とまりました", "ruby": [["泊", "と"], ["まりました", ""]], "b": "泊まる", "g": "übernachten", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Nachts übernachtete ich in einem Gasthaus in der Nähe des Bahnhofs."
     },
     {
       "p": true,
@@ -171,7 +174,8 @@
         {"t": "思いました", "r": "おもいました", "ruby": [["思", "おも"], ["いました", ""]], "b": "思う", "g": "denken, finden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Aber als ich im Gasthaus zu Abend aß, wollte ich mit jemandem reden."
     },
     {
       "tokens": [
@@ -187,7 +191,8 @@
         {"t": "です", "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Das nächste Mal will ich mit Freunden zusammen fahren."
     }
   ],
   "grammar": [

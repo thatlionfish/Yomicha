@@ -16,6 +16,12 @@
 "r": "{今日|きょう}は[お{先|さき}に]{失礼|しつれい}します。",
 "bedeutung": "vor Ihnen, zuerst"
 },
+"お出掛け|おでかけ": {
+"s": "今日は天気がいいので、[お出掛け]にぴったりだ。",
+"de": "Heute ist das Wetter schön, ideal für einen Ausflug.",
+"r": "{今日|きょう}は{天気|てんき}がいいので、[お{出掛|でか}け]にぴったりだ。",
+"bedeutung": "Ausgehen, Ausflug"
+},
 "優|ゆう": {
 "s": "数学の成績は[優]だった。",
 "de": "In Mathematik hatte ich die Note „sehr gut“.",
@@ -338,6 +344,23 @@
 "s": "二人には[共通]の趣味がある。",
 "de": "Die beiden haben ein gemeinsames Hobby.",
 "r": "{二人|ふたり}には[{共通|きょうつう}]の{趣味|しゅみ}がある。"
+},
+"具える|そなえる": {
+"s": "この人は、指導者に必要な力を[具えて]いる。",
+"de": "Diese Person besitzt die Fähigkeiten, die man als Leitung braucht.",
+"r": "この{人|ひと}は、{指導者|しどうしゃ}に{必要|ひつよう}な{力|ちから}を[{具|そな}えて]いる。",
+"bedeutung": "(Eigenschaften) besitzen, ausgestattet sein mit"
+},
+"具体|ぐたい": {
+"s": "もっと[具体]的な例を挙げて説明してください。",
+"de": "Erklären Sie es bitte mit konkreteren Beispielen.",
+"r": "もっと[{具体|ぐたい}]{的|てき}な{例|れい}を{挙|あ}げて{説明|せつめい}してください。",
+"bedeutung": "das Konkrete; 具体的 = konkret"
+},
+"具合|ぐあい": {
+"s": "朝から体の[具合]がよくないので、早く帰ります。",
+"de": "Seit dem Morgen fühle ich mich nicht gut, deshalb gehe ich früh nach Hause.",
+"r": "{朝|あさ}から{体|からだ}の[{具合|ぐあい}]がよくないので、{早|はや}く{帰|かえ}ります。"
 },
 "内容|ないよう": {
 "s": "この本の[内容]を短くまとめてください。",

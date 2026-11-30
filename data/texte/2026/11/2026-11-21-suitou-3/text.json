@@ -35,7 +35,8 @@
         {"t": "している", "b": "する", "g": "tun, machen", "j": 5, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Seit letztem Herbst nehme ich selbst aufgebrühten Tee in einer Trinkflasche mit."
     },
     {
       "tokens": [
@@ -59,7 +60,8 @@
         {"t": "いた", "b": "いる", "g": "〜ている = (Zustand, Gewohnheit)", "j": 5, "gr": "g2"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Vorher habe ich, wenn ich Durst hatte, ständig im Konbini Tee in PET-Flaschen gekauft."
     },
     {
       "p": true,
@@ -77,7 +79,8 @@
         {"t": "なる", "g": "werden; 〜になる = ergeben, ausmachen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Bei zwei Flaschen am Tag sind das im Jahr über 700."
     },
     {
       "tokens": [
@@ -97,7 +100,8 @@
         {"t": "少なくない", "r": "すくなくない", "ruby": [["少", "すく"], ["なくない", ""]], "b": "少ない", "g": "wenig; 少なくない = nicht wenige", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Viele werden zwar wiederverwertet, doch nicht wenige werden auch als Müll verbrannt."
     },
     {
       "tokens": [
@@ -119,7 +123,8 @@
         {"t": "だ", "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Mit einer Trinkflasche fällt dieser Müll weg, und man spart außerdem Geld."
     },
     {
       "p": true,
@@ -145,7 +150,8 @@
         {"t": "ある", "g": "es gibt, vorkommen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Natürlich ist es manchmal lästig, jeden Morgen Tee zu kochen und abends die Flasche auszuspülen."
     },
     {
       "tokens": [
@@ -170,7 +176,8 @@
         {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "entstehen, geboren werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Aber weil ich die Teeblätter selbst aussuchen kann, habe ich jetzt auch Freude daran, den Geschmack nach der Jahreszeit zu wechseln."
     },
     {
       "tokens": [
@@ -186,7 +193,8 @@
         {"t": "なる", "g": "werden; 〜になる = ergeben, ausmachen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Auch eine kleine Gewohnheit hilft der Umwelt, wenn man dabeibleibt."
     },
     {
       "tokens": [

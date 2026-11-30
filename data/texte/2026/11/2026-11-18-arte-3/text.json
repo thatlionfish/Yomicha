@@ -41,10 +41,11 @@
         {"t": "愛知県知多市", "r": "あいちけんちたし", "g": "Chita in der Präfektur Aichi"},
         {"t": "に"},
         {"t": "オープン", "g": "Eröffnung; オープンする = eröffnen"},
-        {"t": "した", "b": "する", "g": "machen; 香りがする = es duftet", "j": 5},
+        {"t": "した", "b": "する", "g": "machen; 香りがする = es duftet", "j": 5, "bg": "tun, machen"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Am 18. wurde in der Stadt Chita in der Präfektur Aichi das „ARTE MUSEUM Nagoya“ eröffnet, ein neues Museum, das Licht, Klang und Düfte einsetzt."
     },
     {
       "tokens": [
@@ -69,7 +70,8 @@
         {"t": "なる", "g": "werden; 〜となる = ist, wird (schriftlich)", "j": 5, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Das Museum stammt ursprünglich aus Südkorea; es ist das erste in Japan und das neunte weltweit."
     },
     {
       "p": true,
@@ -97,7 +99,8 @@
         {"t": "映る", "r": "うつる", "ruby": [["映", "うつ"], ["る", ""]], "g": "erscheinen, projiziert werden", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Im Museum gibt es siebzehn Räume, an deren Wände und Böden große bewegte Bilder projiziert werden."
     },
     {
       "tokens": [
@@ -130,7 +133,8 @@
         {"t": "いう", "g": "sagen; 〜という = es heißt, dass …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Weil in jedem Raum Musik läuft und es duftet, kann man die Werke nicht nur mit den Augen, sondern auch mit Ohren und Nase genießen, heißt es."
     },
     {
       "tokens": [
@@ -144,7 +148,7 @@
         {"t": "を"},
         {"t": "テーマ", "g": "Thema; 〜をテーマにした = mit … als Thema", "j": 2, "gr": "g4"},
         {"t": "に", "gr": "g4"},
-        {"t": "した", "b": "する", "g": "machen; 香りがする = es duftet", "j": 5, "gr": "g4"},
+        {"t": "した", "b": "する", "g": "machen; 香りがする = es duftet", "j": 5, "gr": "g4", "bg": "tun, machen"},
         {"t": "作品", "r": "さくひん", "g": "Werk, Kunstwerk", "j": 3},
         {"t": "も"},
         {"t": "ある", "g": "es gibt, vorhanden sein; 〜にある = liegt in …", "j": 5},
@@ -198,7 +202,8 @@
         {"t": "行きやすい", "r": "いきやすい", "ruby": [["行", "い"], ["きやすい", ""]], "g": "fahren, gehen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Es liegt zwar abseits vom Zentrum Nagoyas, ist aber nur drei Gehminuten vom Bahnhof Shin-Maiko entfernt und gut mit dem Zug zu erreichen."
     },
     {
       "tokens": [
@@ -224,7 +229,8 @@
         {"t": "いう", "g": "sagen; 〜という = es heißt, dass …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Laut dem Museum war auch die Nähe zur Natur einer der Gründe für die Wahl dieses Ortes."
     }
   ],
   "grammar": [

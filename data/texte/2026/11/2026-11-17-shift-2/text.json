@@ -58,7 +58,8 @@
         {"t": "なります", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Im Dezember kaufen viele Kunden Kuchen, deshalb ist im Laden sehr viel los."
     },
     {
       "tokens": [
@@ -77,7 +78,8 @@
         {"t": "か", "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Könnten Sie mir deshalb die Tage nennen, an denen Sie im Dezember arbeiten können?"
     },
     {
       "tokens": [
@@ -94,7 +96,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Schicken Sie sie mir bitte bis nächsten Freitag per E-Mail."
     },
     {
       "tokens": [
@@ -116,7 +119,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "An Tagen, an denen Sie noch nicht wissen, ob Sie arbeiten können, schreiben Sie bitte „?“."
     },
     {
       "p": true,
@@ -136,7 +140,8 @@
         {"t": "なります", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Wer am 24. und 25. arbeitet, bekommt 100 Yen mehr Stundenlohn."
     },
     {
       "tokens": [
@@ -158,7 +163,7 @@
     {
       "tokens": [
         {"t": "よろしく", "g": "よろしくお願いします = vielen Dank im Voraus (Grußformel)", "j": 3},
-        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "b": "お願う", "g": "Bitte"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte", "j": 3},
         {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
         {"t": "。"}
       ],

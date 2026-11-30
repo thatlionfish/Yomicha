@@ -70,11 +70,12 @@
         {"t": "集めます", "r": "あつめます", "ruby": [["集", "あつ"], ["めます", ""]], "b": "集める", "g": "sammeln, abholen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Brennbaren Müll holen wir jeden Montag und Donnerstag ab, Wertstoffe (Flaschen, Dosen, PET-Flaschen) jeden Mittwoch."
     },
     {
       "tokens": [
-        {"t": "燃えない", "r": "もえない", "ruby": [["燃", "も"], ["えない", ""]], "b": "燃える", "g": "nicht brennbar", "j": 3},
+        {"t": "燃えない", "r": "もえない", "ruby": [["燃", "も"], ["えない", ""]], "b": "燃える", "g": "nicht brennbar", "j": 3, "bg": "brennen"},
         {"t": "ごみ", "g": "Müll", "j": 4},
         {"t": "と"},
         {"t": "古紙", "r": "こし", "g": "Altpapier", "j": 3},
@@ -119,11 +120,12 @@
         {"t": "洗って", "r": "あらって", "ruby": [["洗", "あら"], ["って", ""]], "b": "洗う", "g": "waschen, ausspülen", "j": 5},
         {"t": "から", "g": "〜てから = nachdem …"},
         {"t": "出すよう", "r": "だすよう", "ruby": [["出", "だ"], ["すよう", ""]], "b": "出す", "g": "(Müll) rausbringen", "j": 5, "gr": "g2"},
-        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "b": "お願う", "g": "Bitte", "gr": "g2"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte", "gr": "g2", "j": 3},
         {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Wertstoffe stellen Sie bitte erst hinaus, nachdem Sie sie geleert und kurz mit Wasser ausgespült haben."
     },
     {
       "tokens": [
@@ -141,7 +143,8 @@
         {"t": "扱われます", "r": "あつかわれます", "ruby": [["扱", "あつか"], ["われます", ""]], "b": "扱う", "g": "behandeln; 扱われる = behandelt werden", "j": 3, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Ungespültes kann nicht wiederverwertet werden und wird deshalb wie brennbarer Müll behandelt."
     },
     {
       "tokens": [
@@ -195,7 +198,8 @@
         {"t": "なります", "b": "なる", "g": "werden; 〜となります = ist (höflich)", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Am Vorabend hinausgestellter Müll wird leicht von Krähen und Katzen verstreut und belästigt auch die Nachbarschaft."
     },
     {
       "tokens": [
@@ -226,7 +230,7 @@
       "tokens": [
         {"t": "分け方", "r": "わけかた", "ruby": [["分", "わ"], ["け", ""], ["方", "かた"]], "g": "Art zu trennen", "j": 3},
         {"t": "が"},
-        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen, wissen", "j": 5},
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen, wissen", "j": 5, "bg": "verstehen"},
         {"t": "とき", "g": "wenn", "j": 5},
         {"t": "は"},
         {"t": "、"},

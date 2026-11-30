@@ -201,6 +201,12 @@
 "一階": "いっかい"
 }
 },
+"束|たば": {
+"s": "駅前の店で花の[束]を買った。",
+"de": "Im Laden vor dem Bahnhof habe ich einen Blumenstrauß gekauft.",
+"r": "{駅前|えきまえ}の{店|みせ}で{花|はな}の[{束|たば}]を{買|か}った。",
+"bedeutung": "Bündel, Strauß"
+},
 "来|らい": {
 "s": "[来]学期から授業が増える。",
 "de": "Ab dem kommenden Halbjahr gibt es mehr Unterricht.",

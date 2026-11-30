@@ -59,7 +59,8 @@
         {"t": "変わります", "r": "かわります", "ruby": [["変", "か"], ["わります", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Der Geschmack von japanischem Tee ändert sich stark mit der Temperatur des Wassers."
     },
     {
       "tokens": [
@@ -86,7 +87,8 @@
         {"t": "できます", "b": "できる", "g": "können", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Mit heißem Wasser wird er bitter, mit etwas abgekühltem Wasser kann man dagegen die Süße schmecken."
     },
     {
       "p": true,
@@ -113,7 +115,8 @@
         {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Im Kurs erklären die Angestellten nicht nur die Temperatur, sondern auch die Ziehzeit und das Einschenken."
     },
     {
       "tokens": [
@@ -155,7 +158,8 @@
         {"t": "ありません", "b": "ある", "g": "da sein, es gibt", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Die Utensilien stellt der Laden, Sie müssen also nichts mitbringen."
     },
     {
       "p": true,
@@ -200,7 +204,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Wer teilnehmen möchte, melde sich bitte bis Freitag beim Personal an."
     },
     {
       "tokens": [
