@@ -143,6 +143,11 @@
 "r": "[{友人|ゆうじん}]の{結婚式|けっこんしき}に{出席|しゅっせき}した。",
 "bedeutung": "Freund, Freundin (förmlich)"
 },
+"友達|ともだち": {
+"s": "日曜日に[友達]と映画を見に行った。",
+"de": "Am Sonntag war ich mit einer Freundin im Kino.",
+"r": "{日曜日|にちようび}に[{友達|ともだち}]と{映画|えいが}を{見|み}に{行|い}った。"
+},
 "収める|おさめる": {
 "s": "その映画は大きな成功を[収めた]。",
 "de": "Der Film war ein großer Erfolg.",

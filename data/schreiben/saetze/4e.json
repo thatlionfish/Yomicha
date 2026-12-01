@@ -16,6 +16,11 @@
 "de": "Geht es Ihrem Mann gut?",
 "r": "[ご{主人|しゅじん}]はお{元気|げんき}ですか。"
 },
+"その他|そのほか": {
+"s": "名前、住所、[その他]を書いてください。",
+"de": "Bitte schreiben Sie Name, Adresse und Sonstiges auf.",
+"r": "{名前|なまえ}、{住所|じゅうしょ}、[その{他|ほか}]を{書|か}いてください。"
+},
 "一|いち": {
 "s": "クラスで[一番]背が高いのは田中さんだ。",
 "de": "Der Größte in der Klasse ist Tanaka.",
@@ -140,6 +145,11 @@
 "s": "[一月]に二回、料理を習っている。",
 "de": "Zweimal im Monat lerne ich kochen.",
 "r": "[{一月|ひとつき}]に{二回|にかい}、{料理|りょうり}を{習|なら}っている。"
+},
+"一段と|いちだんと": {
+"s": "十二月になって、寒さが[一段と]厳しくなった。",
+"de": "Im Dezember ist die Kälte noch viel strenger geworden.",
+"r": "{十二月|じゅうにがつ}になって、{寒|さむ}さが[{一段|いちだん}と]{厳|きび}しくなった。"
 },
 "一気|いっき": {
 "s": "コップの水を[一気]に飲んだ。",
@@ -353,6 +363,11 @@
 "r": "{飛行機|ひこうき}は{町|まち}の[{上空|じょうくう}]を{通|とお}った。",
 "bedeutung": "Himmel über"
 },
+"上達|じょうたつ": {
+"s": "毎日練習すれば、必ず[上達]する。",
+"de": "Wenn man jeden Tag übt, wird man bestimmt besser.",
+"r": "{毎日|まいにち}{練習|れんしゅう}すれば、{必|かなら}ず[{上達|じょうたつ}]する。"
+},
 "下|か": {
 "s": "雪の重みで屋根の[下]がきしんだ。",
 "de": "Unter der Schneelast knarrte es unter dem Dach.",
@@ -478,6 +493,11 @@
 "de": "An einem Bahnhof unterwegs bin ich ausgestiegen.",
 "r": "{途中|とちゅう}の{駅|えき}で[{下車|げしゃ}]した。",
 "bedeutung": "Aussteigen"
+},
+"下降|かこう": {
+"s": "夜になると、気温は急に[下降]する。",
+"de": "Nachts sinkt die Temperatur plötzlich.",
+"r": "{夜|よる}になると、{気温|きおん}は{急|きゅう}に[{下降|かこう}]する。"
 },
 "不|ふ": {
 "s": "「便利」の反対は「[不]便」だ。",
@@ -804,6 +824,11 @@
 "de": "Mein kleiner Bruder liebt Bücher über Fahrzeuge.",
 "r": "{弟|おとうと}は[{乗|の}り{物|もの}]の{本|ほん}が{大好|だいす}きだ。",
 "bedeutung": "Fahrzeug, Verkehrsmittel"
+},
+"乗り越し|のりこし": {
+"s": "[乗り越し]をしたので、駅で料金を払った。",
+"de": "Ich bin zu weit gefahren und habe am Bahnhof nachgezahlt.",
+"r": "[{乗|の}り{越|こ}し]をしたので、{駅|えき}で{料金|りょうきん}を{払|はら}った。"
 },
 "乗る|のる": {
 "s": "毎朝七時の電車に[乗る]。",
@@ -1246,6 +1271,21 @@
 "r": "{母|はは}は{私|わたし}の{服|ふく}を[{仕立|した}てて]くれた。",
 "bedeutung": "schneidern, herrichten"
 },
+"他|た": {
+"s": "[他]の人の意見も聞いてみたい。",
+"de": "Ich möchte auch die Meinung anderer Leute hören.",
+"r": "[{他|た}]の{人|ひと}の{意見|いけん}も{聞|き}いてみたい。"
+},
+"他|ほか": {
+"s": "この[他]に、質問はありませんか。",
+"de": "Gibt es außer diesem noch Fragen?",
+"r": "この[{他|ほか}]に、{質問|しつもん}はありませんか。"
+},
+"他人|たにん": {
+"s": "[他人]のことを悪く言ってはいけない。",
+"de": "Man soll nicht schlecht über andere reden.",
+"r": "[{他人|たにん}]のことを{悪|わる}く{言|い}ってはいけない。"
+},
 "代|だい": {
 "s": "二十[代]のうちに海外で暮らしたい。",
 "de": "Ich möchte noch in meinen Zwanzigern im Ausland leben.",
@@ -1331,6 +1371,11 @@
 "de": "Seit dem Abschluss habe ich ihn nicht gesehen.",
 "r": "{卒業|そつぎょう}[{以来|いらい}]、{彼|かれ}には{会|あ}っていない。",
 "bedeutung": "seit"
+},
+"以降|いこう": {
+"s": "十時[以降]は、大きな音を出さないでください。",
+"de": "Bitte machen Sie ab zehn Uhr keinen lauten Lärm.",
+"r": "{十時|じゅうじ}[{以降|いこう}]は、{大|おお}きな{音|おと}を{出|だ}さないでください。"
 },
 "任す|まかす": {
 "s": "細かいことは君に[任す]よ。",

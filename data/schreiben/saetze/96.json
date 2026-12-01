@@ -1,4 +1,19 @@
 {
+"降りる|おりる": {
+"s": "次の駅で電車を[降りて]、バスに乗る。",
+"de": "An der nächsten Station steige ich aus der Bahn und nehme den Bus.",
+"r": "{次|つぎ}の{駅|えき}で{電車|でんしゃ}を[{降|お}りて]、バスに{乗|の}る。"
+},
+"降る|ふる": {
+"s": "明日は、午後から雨が[降る]そうだ。",
+"de": "Morgen soll es ab dem Nachmittag regnen.",
+"r": "{明日|あした}は、{午後|ごご}から{雨|あめ}が[{降|ふ}る]そうだ。"
+},
+"降ろす|おろす": {
+"s": "駅の前で、お客さんを車から[降ろした]。",
+"de": "Vor dem Bahnhof ließ ich den Fahrgast aus dem Auto aussteigen.",
+"r": "{駅|えき}の{前|まえ}で、お{客|きゃく}さんを{車|くるま}から[{降|お}ろした]。"
+},
 "限り|かぎり": {
 "s": "私が知る[限り]、あの店は今日休みだ。",
 "de": "Soweit ich weiß, hat der Laden heute geschlossen.",

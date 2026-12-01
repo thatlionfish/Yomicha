@@ -207,6 +207,16 @@
 "r": "{雨|あめ}で{花火|はなび}が{中止|ちゅうし}になって[{残念|ざんねん}]だ。",
 "bedeutung": "schade, bedauerlich"
 },
+"段|だん": {
+"s": "階段の一[段]目で、つまずいてしまった。",
+"de": "Ich bin schon auf der ersten Stufe der Treppe gestolpert.",
+"r": "{階段|かいだん}の{一|いち}[{段|だん}]{目|め}で、つまずいてしまった。"
+},
+"段々|だんだん": {
+"s": "春になって、[段々]暖かくなってきた。",
+"de": "Es ist Frühling, und es wird allmählich wärmer.",
+"r": "{春|はる}になって、[{段々|だんだん}]{暖|あたた}かくなってきた。"
+},
 "母|はは": {
 "s": "[母]は毎朝早く起きる。",
 "de": "Meine Mutter steht jeden Morgen früh auf.",

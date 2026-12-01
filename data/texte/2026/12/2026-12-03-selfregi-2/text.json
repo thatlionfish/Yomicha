@@ -1,0 +1,328 @@
+{
+  "id": "2026-12-03-selfregi-2",
+  "date": "2026-12-03",
+  "topic": "jlpt",
+  "type": "meinung",
+  "stufe": 2,
+  "feinstufe": 2.2,
+  "titleDe": "Meinung: Sind Selbstbedienungskassen praktisch?",
+  "title": [
+    {"t": "セルフレジ", "g": "Selbstbedienungskasse"},
+    {"t": "は"},
+    {"t": "便利", "r": "べんり", "g": "praktisch, bequem", "j": 5},
+    {"t": "です"},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft, in der Nähe", "j": 4},
+        {"t": "の"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "セルフレジ", "g": "Selbstbedienungskasse"},
+        {"t": "が"},
+        {"t": "だんだん", "g": "allmählich, nach und nach", "j": 5},
+        {"t": "増えて", "r": "ふえて", "ruby": [["増", "ふ"], ["えて", ""]], "b": "増える", "g": "zunehmen, mehr werden", "j": 4, "gr": "g1"},
+        {"t": "きました", "b": "くる", "g": "kommen; 増えてきました = hat allmählich zugenommen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In dem Supermarkt in meiner Nachbarschaft gibt es nach und nach mehr Selbstbedienungskassen."
+    },
+    {
+      "tokens": [
+        {"t": "お客さん", "r": "おきゃくさん", "ruby": [["お", ""], ["客", "きゃく"], ["さん", ""]], "g": "Kunde, Kundin"},
+        {"t": "が"},
+        {"t": "自分", "r": "じぶん", "g": "selbst", "j": 5},
+        {"t": "で"},
+        {"t": "品物", "r": "しなもの", "g": "Ware, Artikel", "j": 4},
+        {"t": "を"},
+        {"t": "機械", "r": "きかい", "g": "Maschine, Gerät", "j": 3},
+        {"t": "に"},
+        {"t": "通して", "r": "とおして", "ruby": [["通", "とお"], ["して", ""]], "b": "通す", "g": "durchziehen, durchlaufen lassen (hier: über den Scanner ziehen)", "j": 3},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "を"},
+        {"t": "払います", "r": "はらいます", "ruby": [["払", "はら"], ["います", ""]], "b": "払う", "g": "bezahlen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Die Kundinnen und Kunden ziehen die Waren selbst über den Scanner und bezahlen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたくし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser, diese, dieses", "j": 5},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "は"},
+        {"t": "便利", "r": "べんり", "g": "praktisch, bequem", "j": 5},
+        {"t": "だ"},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, meinen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Ich finde diese Kassen praktisch."
+    },
+    {
+      "tokens": [
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "物", "r": "もの", "g": "Sache, Ding", "j": 5},
+        {"t": "が"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "とき", "g": "Zeit, wenn", "j": 5},
+        {"t": "、"},
+        {"t": "並ばないで", "r": "ならばないで", "ruby": [["並", "なら"], ["ばないで", ""]], "b": "並ぶ", "g": "sich anstellen, Schlange stehen", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort"},
+        {"t": "に"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "が"},
+        {"t": "できる", "g": "können, möglich sein", "j": 5},
+        {"t": "から"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Der Grund ist, dass man bei wenigen Artikeln nicht Schlange stehen muss und sofort einkaufen kann."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Geschäft, Laden", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "レジ", "g": "Kasse", "j": 4},
+        {"t": "の"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "が"},
+        {"t": "減った", "r": "へった", "ruby": [["減", "へ"], ["った", ""]], "b": "減る", "g": "weniger werden, abnehmen", "j": 3},
+        {"t": "ので", "g": "weil (Begründung)"},
+        {"t": "、"},
+        {"t": "お客さん", "r": "おきゃくさん", "ruby": [["お", ""], ["客", "きゃく"], ["さん", ""]], "g": "Kunde, Kundin"},
+        {"t": "の"},
+        {"t": "質問", "r": "しつもん", "g": "Frage", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "früher, vorher", "j": 5},
+        {"t": "より"},
+        {"t": "ゆっくり", "g": "in Ruhe, langsam"},
+        {"t": "答えて", "r": "こたえて", "ruby": [["答", "こた"], ["えて", ""]], "b": "答える", "g": "antworten", "j": 5},
+        {"t": "くれます", "b": "くれる", "g": "〜てくれる = (für mich/uns) tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Weil die Angestellten weniger Arbeit an der Kasse haben, beantworten sie die Fragen der Kunden jetzt ruhiger als früher."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "お年寄り", "r": "おとしより", "ruby": [["お", ""], ["年寄", "としよ"], ["り", ""]], "g": "ältere Menschen", "gr": "g3"},
+        {"t": "の", "gr": "g3"},
+        {"t": "中", "r": "なか", "g": "Mitte, innerhalb; 〜の中には = unter … gibt es auch", "j": 5, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "は", "gr": "g3"},
+        {"t": "、", "gr": "g3"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Art der Benutzung", "gr": "g3"},
+        {"t": "が", "gr": "g3"},
+        {"t": "わからなくて", "b": "わかる", "g": "verstehen, wissen", "j": 5, "gr": "g3"},
+        {"t": "困る", "r": "こまる", "ruby": [["困", "こま"], ["る", ""]], "g": "in Schwierigkeiten sein, nicht weiter wissen", "j": 5, "gr": "g3"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5, "gr": "g3"},
+        {"t": "も", "gr": "g3"},
+        {"t": "います", "b": "いる", "g": "da sein, es gibt (Personen)", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Unter den älteren Menschen gibt es aber auch welche, die nicht wissen, wie man die Kasse bedient, und nicht weiterkommen."
+    },
+    {
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Geschäft, Laden", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Art der Benutzung"},
+        {"t": "を"},
+        {"t": "教える", "r": "おしえる", "ruby": [["教", "おし"], ["える", ""]], "g": "zeigen, beibringen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "を"},
+        {"t": "、"},
+        {"t": "もっと", "g": "mehr", "j": 5},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "hinstellen, einsetzen (Personal)", "j": 5, "gr": "g4"},
+        {"t": "ほしい", "g": "wollen, haben möchten; 〜てほしい = ich möchte, dass jemand …", "j": 5, "gr": "g4"},
+        {"t": "です", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Ich wünsche mir, dass das Geschäft mehr Leute einsetzt, die die Bedienung erklären."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てきました",
+      "j": 3,
+      "de": "て-Form + 来ました: Eine Veränderung hat bis jetzt allmählich stattgefunden. 増えてきました = es sind nach und nach mehr geworden.",
+      "ex": "{最近|さいきん}、{寒|さむ}くなってきました。",
+      "exDe": "In letzter Zeit ist es allmählich kälter geworden."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ないで",
+      "j": 4,
+      "de": "Verneinte て-Form: „ohne zu …“. 並ばないで = ohne sich anzustellen.",
+      "ex": "{朝|あさ}ごはんを{食|た}べないで、{学校|がっこう}へ{行|い}きました。",
+      "exDe": "Ich bin ohne Frühstück zur Schule gegangen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜の中には…人もいる",
+      "j": 3,
+      "de": "Aus einer Gruppe wird ein Teil herausgehoben: „unter … gibt es auch Leute, die …“.",
+      "ex": "{学生|がくせい}の{中|なか}には、{毎日|まいにち}{働|はたら}いている{人|ひと}もいます。",
+      "exDe": "Unter den Studierenden gibt es auch Leute, die jeden Tag arbeiten."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜てほしい",
+      "j": 4,
+      "de": "て-Form + ほしい: Man wünscht sich, dass ein anderer etwas tut. 置いてほしいです = ich wünsche mir, dass sie … einsetzen.",
+      "ex": "{友|とも}だちに、{手伝|てつだ}ってほしいです。",
+      "exDe": "Ich wünsche mir, dass mein Freund mir hilft."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}がセルフレジを{便利|べんり}だと考える{理由|りゆう}として、{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Aus welchem Grund hält die Verfasserin/der Verfasser die Selbstbedienungskasse für praktisch? Welche Antwort passt am besten?",
+      "options": ["買う物を、店の人が{機械|きかい}に通してくれるので、楽だから", "お{客|きゃく}さんが少なくて、店の中をゆっくり見られるので、買い物が楽だから", "少ししか買わないとき、{列|れつ}に立たずにすむから", "{自分|じぶん}で{払|はら}うと、お金が安くなるから"],
+      "answer": 2,
+      "explain": "Satz 4: Wenn man wenig kauft, muss man sich nicht anstellen und kann sofort einkaufen. 列に立たずに umschreibt 並ばないで, すぐ買い物がすむ umschreibt すぐに買い物ができる.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Vertauschte Rollen: Beim Selbstbedienen zieht die Kundin die Ware selbst über den Scanner, nicht die Verkäuferin.",
+          "ja": "品物を{機械|きかい}に通すのは、お{客|きゃく}さんです。",
+          "stellen": [[1, "お客さんが自分で品物を機械に通して"]]
+        },
+        {
+          "de": "Von weniger Kunden oder ruhigem Umsehen im Laden steht nichts im Text.",
+          "ja": "お{客|きゃく}さんが少ないとは書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Richtig: 列に立たずに = 並ばないで, すぐ買い物がすむ = すぐに買い物ができる. Der Grund ist, dass man bei wenig Ware nicht warten muss.",
+          "ja": "買う物が少ないとき、{並|なら}ばないで買い物ができます。",
+          "stellen": [[3, "並ばないで、すぐに買い物ができる"]]
+        },
+        {
+          "de": "Über den Preis wird nichts gesagt; das Selbstbezahlen macht nichts billiger.",
+          "ja": "安くなるとは書いてありません。",
+          "stellen": [[1, "お金を払います"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "店の人について、本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Text über die Angestellten des Ladens überein?",
+      "options": ["会計の作業が少なくなって、{客|きゃく}と話す時間が{増|ふ}えた", "お{客|きゃく}さんの代わりに、品物を{機械|きかい}に通すようになった", "毎日、お{年寄|としよ}りに{機械|きかい}の使い方を教えるようになった", "セルフレジが{増|ふ}えて、お{客|きゃく}さんが{減|へ}ったので、店をやめた人が多い"],
+      "answer": 0,
+      "explain": "Satz 5 (mit Satz 1 zusammen): Weil es mehr Selbstbedienungskassen gibt, haben die Angestellten weniger Arbeit an der Kasse und antworten den Kunden in Ruhe. 話す時間が増えた umschreibt ゆっくり答えてくれます.",
+      "evidence": [0, 4],
+      "why": [
+        {
+          "de": "Richtig: レジの仕事が少なくなって = レジの仕事が減った. Dadurch bleibt Zeit, auf Fragen der Kundschaft ruhig zu antworten (話す時間).",
+          "ja": "レジの仕事が{減|へ}ったので、お{客|きゃく}さんの質問にゆっくり答えられます。",
+          "stellen": [[4, "レジの仕事が減ったので、お客さんの質問に、前よりゆっくり答えてくれます"]]
+        },
+        {
+          "de": "Das Gegenteil: Die Kundschaft zieht die Ware selbst über den Scanner.",
+          "ja": "品物を{機械|きかい}に通すのは、お{客|きゃく}さん{自身|じしん}です。",
+          "stellen": [[1, "お客さんが自分で品物を機械に通して"]]
+        },
+        {
+          "de": "Das wünscht sich die Verfasserin erst für die Zukunft; im Text tun die Angestellten das noch nicht jeden Tag.",
+          "ja": "教える人は、まだ足りません。{筆者|ひっしゃ}が「{置|お}いてほしい」と言っています。",
+          "stellen": [[6, "使い方を教える人を、もっと置いてほしいです"]]
+        },
+        {
+          "de": "Davon, dass Angestellte aufgehört hätten, steht nichts im Text.",
+          "ja": "店をやめた人のことは、書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}は、お店にどんなことをしてほしいと言っていますか。",
+      "qDe": "Was wünscht sich die Verfasserin/der Verfasser vom Geschäft?",
+      "options": ["セルフレジをやめて、前のレジだけにすること", "{機械|きかい}が{苦手|にがて}な人を{助|たす}ける店員を、{増|ふ}やすこと", "お{年寄|としよ}りの買い物を、家まで{届|とど}けること", "使い方を書いた紙を、レジのそばにはること"],
+      "answer": 1,
+      "explain": "Satz 6 und 7 zusammen: Manche Ältere wissen nicht, wie man die Kasse bedient (Satz 6). Deshalb wünscht sich die Verfasserin mehr Leute, die die Bedienung erklären (Satz 7). 助ける店員を増やす umschreibt 教える人をもっと置く.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Die Verfasserin findet die Kassen praktisch und will sie nicht abschaffen.",
+          "ja": "{筆者|ひっしゃ}はセルフレジを{便利|べんり}だと思っています。",
+          "stellen": [[2, "このレジは便利だと思います"]]
+        },
+        {
+          "de": "Richtig: Weil Ältere mit der Bedienung Probleme haben (Satz 6), wünscht sie sich mehr Personal, das hilft: 助ける店員を増やす = 教える人をもっと置く.",
+          "ja": "使い方がわからない人のために、教える人がもっとほしいです。",
+          "stellen": [[5, "使い方がわからなくて困る人もいます"], [6, "使い方を教える人を、もっと置いてほしいです"]]
+        },
+        {
+          "de": "Von einem Lieferdienst nach Hause ist im Text nicht die Rede.",
+          "ja": "家まで{届|とど}けることは、書いてありません。",
+          "stellen": []
+        },
+        {
+          "de": "Nur halb passend: Von Hinweiszetteln steht nichts, gewünscht werden Personen, die die Bedienung zeigen.",
+          "ja": "紙ではなく、人に教えてほしいです。",
+          "stellen": [[6, "使い方を教える人を"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「困る」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 困る?",
+      "options": ["こもる", "つまる", "あまる", "こまる"],
+      "answer": 3,
+      "explain": "困る liest man こまる (in Schwierigkeiten sein). こもる ist 籠もる (sich einschließen), つまる ist 詰まる (verstopft sein), あまる ist 余る (übrig bleiben).",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "こもる schreibt man 籠もる und heißt sich einschließen.",
+          "ja": "「こもる」は「籠もる」と書きます。",
+          "stellen": [[5, "困る"]]
+        },
+        {
+          "de": "つまる schreibt man 詰まる und heißt verstopft sein.",
+          "ja": "「つまる」は「詰まる」と書きます。",
+          "stellen": [[5, "困る"]]
+        },
+        {
+          "de": "あまる schreibt man 余る und heißt übrig bleiben.",
+          "ja": "「あまる」は「余る」と書きます。",
+          "stellen": [[5, "困る"]]
+        },
+        {
+          "de": "Richtig: 困る = こまる, in Schwierigkeiten sein.",
+          "ja": "「困る」は「こまる」と読みます。",
+          "stellen": [[5, "困る"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

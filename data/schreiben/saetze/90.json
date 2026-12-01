@@ -153,6 +153,11 @@
 "r": "{雨|あめ}の{日|ひ}は、{車|くるま}の[{速度|そくど}]を{落|お}としてください。",
 "bedeutung": "Geschwindigkeit, Tempo"
 },
+"速達|そくたつ": {
+"s": "急ぎの手紙を[速達]で送った。",
+"de": "Ich habe den eiligen Brief per Eilpost geschickt.",
+"r": "{急|いそ}ぎの{手紙|てがみ}を[{速達|そくたつ}]で{送|おく}った。"
+},
 "週|しゅう": {
 "s": "雨の少ない[週]だった。",
 "de": "Es war eine regenarme Woche.",
@@ -232,6 +237,11 @@
 "de": "Zweimal die Woche übe ich in der Übungshalle.",
 "r": "{週|しゅう}に{二回|にかい}、[{道場|どうじょう}]でけいこをする。",
 "bedeutung": "Übungshalle (Kampfkunst)"
+},
+"達する|たっする": {
+"s": "気温は昼ごろに三十度に[達する]だろう。",
+"de": "Die Temperatur wird gegen Mittag wohl 30 Grad erreichen.",
+"r": "{気温|きおん}は{昼|ひる}ごろに{三十度|さんじゅうど}に[{達|たっ}する]だろう。"
 },
 "適する|てきする": {
 "s": "この土地は、お茶を育てるのに[適する]と言われている。",

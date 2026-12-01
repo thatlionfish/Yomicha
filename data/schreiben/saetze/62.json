@@ -72,6 +72,11 @@
 "r": "{先輩|せんぱい}の{仕事|しごと}ぶりを[{手本|てほん}]にする。",
 "bedeutung": "Vorbild, Vorlage"
 },
+"手段|しゅだん": {
+"s": "問題を解決する[手段]を、みんなで考えた。",
+"de": "Wir haben gemeinsam über ein Mittel zur Lösung des Problems nachgedacht.",
+"r": "{問題|もんだい}を{解決|かいけつ}する[{手段|しゅだん}]を、みんなで{考|かんが}えた。"
+},
 "手紙|てがみ": {
 "s": "国の両親に[手紙]を出した。",
 "de": "Ich habe meinen Eltern daheim einen Brief geschickt.",

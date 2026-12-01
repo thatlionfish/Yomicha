@@ -1,4 +1,9 @@
 {
+"頭痛|ずつう": {
+"s": "[頭痛]がひどいので、今日は早く寝る。",
+"de": "Ich habe starke Kopfschmerzen und gehe heute früh schlafen.",
+"r": "[{頭痛|ずつう}]がひどいので、{今日|きょう}は{早|はや}く{寝|ね}る。"
+},
 "題|だい": {
 "s": "作文の[題]を自分で決めた。",
 "de": "Den Titel des Aufsatzes habe ich selbst gewählt.",
@@ -54,6 +59,41 @@
 "de": "Auf dem Hügel steht eine große Windmühle.",
 "r": "{丘|おか}の{上|うえ}に{大|おお}きな[{風車|ふうしゃ}]が{立|た}っている。",
 "bedeutung": "Windmühle"
+},
+"飛ばす|とばす": {
+"s": "子どもたちが、公園で紙飛行機を[飛ばして]いる。",
+"de": "Kinder lassen im Park Papierflieger fliegen.",
+"r": "{子|こ}どもたちが、{公園|こうえん}で{紙|かみ}{飛行機|ひこうき}を[{飛|と}ばして]いる。"
+},
+"飛び出す|とびだす": {
+"s": "犬が急に道へ[飛び出して]きて、驚いた。",
+"de": "Ein Hund sprang plötzlich auf die Straße, ich erschrak.",
+"r": "{犬|いぬ}が{急|きゅう}に{道|みち}へ[{飛|と}び{出|だ}して]きて、{驚|おどろ}いた。"
+},
+"飛び込む|とびこむ": {
+"s": "暑かったので、川に[飛び込んで]泳いだ。",
+"de": "Es war heiß, also sprang ich in den Fluss und schwamm.",
+"r": "{暑|あつ}かったので、{川|かわ}に[{飛|と}び{込|こ}んで]{泳|およ}いだ。"
+},
+"飛ぶ|とぶ": {
+"s": "空を鳥が気持ちよさそうに[飛んで]いる。",
+"de": "Am Himmel fliegt ein Vogel, als ob es ihm Spaß macht.",
+"r": "{空|そら}を{鳥|とり}が{気持|きも}ちよさそうに[{飛|と}んで]いる。"
+},
+"飛行|ひこう": {
+"s": "東京までの[飛行]時間は、約二時間だ。",
+"de": "Die Flugzeit bis Tokio beträgt etwa zwei Stunden.",
+"r": "{東京|とうきょう}までの[{飛行|ひこう}]{時間|じかん}は、{約|やく}{二時間|にじかん}だ。"
+},
+"飛行場|ひこうじょう": {
+"s": "友達を[飛行場]まで見送りに行った。",
+"de": "Ich habe meine Freundin zum Flugplatz gebracht.",
+"r": "{友達|ともだち}を[{飛行場|ひこうじょう}]まで{見送|みおく}りに{行|い}った。"
+},
+"飛行機|ひこうき": {
+"s": "[飛行機]は三十分遅れて出発した。",
+"de": "Das Flugzeug ist mit 30 Minuten Verspätung gestartet.",
+"r": "[{飛行機|ひこうき}]は{三十分|さんじゅうぶん}{遅|おく}れて{出発|しゅっぱつ}した。"
 },
 "食う|くう": {
 "s": "腹がへったな。何か[食おう]。",

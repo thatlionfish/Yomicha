@@ -263,6 +263,11 @@
 "r": "{古|ふる}い[{書物|しょもつ}]を{大切|たいせつ}に{保管|ほかん}する。",
 "bedeutung": "Buch, Schrift"
 },
+"書留|かきとめ": {
+"s": "大切な書類は、[書留]で送ったほうがいい。",
+"de": "Wichtige Unterlagen schickt man besser per Einschreiben.",
+"r": "{大切|たいせつ}な{書類|しょるい}は、[{書留|かきとめ}]で{送|おく}ったほうがいい。"
+},
 "書道|しょどう": {
 "s": "週に一度、[書道]の教室に通っている。",
 "de": "Einmal die Woche gehe ich zur Kalligrafie.",

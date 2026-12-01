@@ -92,6 +92,11 @@
 "r": "{私|わたし}は{人|ひと}の{前|まえ}で{話|はな}すのが[{苦手|にがて}]だ。",
 "bedeutung": "Schwäche; nicht gut in etwas, Abneigung"
 },
+"苦痛|くつう": {
+"s": "長い会議は、私にとって[苦痛]だ。",
+"de": "Lange Besprechungen sind für mich eine Qual.",
+"r": "{長|なが}い{会議|かいぎ}は、{私|わたし}にとって[{苦痛|くつう}]だ。"
+},
 "英字|えいじ": {
 "s": "父は毎朝、[英字]新聞を読む。",
 "de": "Mein Vater liest jeden Morgen eine englische Zeitung.",

@@ -9,6 +9,11 @@
 "de": "Ich möchte in der Lotterie gewinnen und reich werden.",
 "r": "{宝|たから}くじに{当|あ}たって[お{金持|かねも}ち]になりたい。"
 },
+"配達|はいたつ": {
+"s": "荷物の[配達]は夕方になるそうだ。",
+"de": "Das Paket wird angeblich erst am Abend zugestellt.",
+"r": "{荷物|にもつ}の[{配達|はいたつ}]は{夕方|ゆうがた}になるそうだ。"
+},
 "重|じゅう": {
 "s": "夏の外の仕事は[重]労働だ。",
 "de": "Arbeit im Freien ist im Sommer Schwerarbeit.",

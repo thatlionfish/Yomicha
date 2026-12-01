@@ -217,6 +217,11 @@
 "de": "Freut mich, mein Name ist Tanaka.",
 "r": "はじめまして、{田中|たなか}と[{申|もう}します]。"
 },
+"申告|しんこく": {
+"s": "空港で、持ち物を税関に[申告]した。",
+"de": "Am Flughafen habe ich dem Zoll meine Mitbringsel angemeldet.",
+"r": "{空港|くうこう}で、{持|も}ち{物|もの}を{税関|ぜいかん}に[{申告|しんこく}]した。"
+},
 "男|おとこ": {
 "s": "あの[男]の人を知っていますか。",
 "de": "Kennen Sie den Mann dort?",
@@ -286,6 +291,31 @@
 "界": "かい"
 }
 },
+"留まる|とどまる": {
+"s": "雪のため、私たちは山小屋に[留まる]ことにした。",
+"de": "Wegen des Schnees beschlossen wir, in der Berghütte zu bleiben.",
+"r": "{雪|ゆき}のため、{私|わたし}たちは{山小屋|やまごや}に[{留|とど}まる]ことにした。"
+},
+"留まる|とまる": {
+"s": "小さな鳥が、木の枝に[留まって]いる。",
+"de": "Ein kleiner Vogel sitzt auf dem Ast.",
+"r": "{小|ちい}さな{鳥|とり}が、{木|き}の{枝|えだ}に[{留|と}まって]いる。"
+},
+"留める|とめる": {
+"s": "大事な紙を、クリップで[留めて]おいた。",
+"de": "Ich habe das wichtige Papier mit einer Büroklammer befestigt.",
+"r": "{大事|だいじ}な{紙|かみ}を、クリップで[{留|と}めて]おいた。"
+},
+"留学|りゅうがく": {
+"s": "姉は来年、ドイツへ[留学]する。",
+"de": "Meine Schwester studiert nächstes Jahr in Deutschland.",
+"r": "{姉|あね}は{来年|らいねん}、ドイツへ[{留学|りゅうがく}]する。"
+},
+"留学生|りゅうがくせい": {
+"s": "私のクラスには、[留学生]が五人いる。",
+"de": "In meiner Klasse gibt es fünf Austauschstudenten.",
+"r": "{私|わたし}のクラスには、[{留学生|りゅうがくせい}]が{五人|ごにん}いる。"
+},
 "疑う|うたがう": {
 "s": "彼の話を[疑う]理由は何もない。",
 "de": "Es gibt keinen Grund, seine Geschichte anzuzweifeln.",
@@ -320,5 +350,15 @@
 "s": "熱が下がらないので[病院]へ行った。",
 "de": "Das Fieber sank nicht, also ging ich ins Krankenhaus.",
 "r": "{熱|ねつ}が{下|さ}がらないので[{病院|びょういん}]へ{行|い}った。"
+},
+"痛い|いたい": {
+"s": "朝から歯が[痛くて]、何も食べられない。",
+"de": "Seit dem Morgen tut mein Zahn weh, ich kann nichts essen.",
+"r": "{朝|あさ}から{歯|は}が[{痛|いた}くて]、{何|なに}も{食|た}べられない。"
+},
+"痛み|いたみ": {
+"s": "薬を飲んだら、[痛み]が少し楽になった。",
+"de": "Nach der Tablette ließ der Schmerz etwas nach.",
+"r": "{薬|くすり}を{飲|の}んだら、[{痛|いた}み]が{少|すこ}し{楽|らく}になった。"
 }
 }

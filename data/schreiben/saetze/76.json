@@ -71,6 +71,11 @@
 "r": "まもなく[{発車|はっしゃ}]します。",
 "bedeutung": "Abfahrt (eines Fahrzeugs)"
 },
+"発達|はったつ": {
+"s": "子どもの体は、運動で大きく[発達]する。",
+"de": "Der Körper von Kindern entwickelt sich durch Bewegung stark.",
+"r": "{子|こ}どもの{体|からだ}は、{運動|うんどう}で{大|おお}きく[{発達|はったつ}]する。"
+},
 "発電|はつでん": {
 "s": "この川の水は[発電]に使われている。",
 "de": "Das Wasser dieses Flusses dient der Stromerzeugung.",
