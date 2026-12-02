@@ -404,6 +404,11 @@
 "r": "{自信|じしん}を[{失|うしな}わないで]、もう{一度|いちど}やってみよう。",
 "bedeutung": "verlieren"
 },
+"失望|しつぼう": {
+"s": "試合の結果に、多くのファンが[失望]した。",
+"de": "Viele Fans waren vom Ergebnis des Spiels enttäuscht.",
+"r": "{試合|しあい}の{結果|けっか}に、{多|おお}くのファンが[{失望|しつぼう}]した。"
+},
 "失業|しつぎょう": {
 "s": "国は[失業]した人への支援を増やした。",
 "de": "Der Staat hat die Hilfe für Menschen, die arbeitslos geworden sind, ausgebaut.",

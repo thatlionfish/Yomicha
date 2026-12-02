@@ -4,6 +4,16 @@
 "de": "Zu Neujahr bin ich mit der Familie zum Schrein gegangen.",
 "r": "{正月|しょうがつ}に{家族|かぞく}で{神社|じんじゃ}へ[お{参|まい}り]に{行|い}った。"
 },
+"包み|つつみ": {
+"s": "机の上に小さな[包み]が置いてあった。",
+"de": "Auf dem Tisch lag ein kleines Päckchen.",
+"r": "{机|つくえ}の{上|うえ}に{小|ちい}さな[{包|つつ}み]が{置|お}いてあった。"
+},
+"包む|つつむ": {
+"s": "店の人がプレゼントをきれいな紙で[包んで]くれた。",
+"de": "Die Verkäuferin hat das Geschenk in schönes Papier eingepackt.",
+"r": "{店|みせ}の{人|ひと}がプレゼントをきれいな{紙|かみ}で[{包|つつ}んで]くれた。"
+},
 "北|きた": {
 "s": "台風は[北]へ進んでいる。",
 "de": "Der Taifun zieht nach Norden.",

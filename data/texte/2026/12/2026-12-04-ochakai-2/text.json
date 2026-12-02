@@ -1,0 +1,359 @@
+{
+  "id": "2026-12-04-ochakai-2",
+  "date": "2026-12-04",
+  "topic": "tee",
+  "type": "aushang",
+  "stufe": 2,
+  "feinstufe": 2.2,
+  "titleDe": "Aushang: Teetreffen im Winter",
+  "title": [
+    {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+    {"t": "の"},
+    {"t": "お茶会", "r": "おちゃかい", "ruby": [["お", ""], ["茶会", "ちゃかい"]], "g": "Teetreffen, Teezusammenkunft"},
+    {"t": "の"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung, Bekanntmachung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "十九日", "r": "じゅうくにち", "say": "じゅうくにち", "g": "der Neunzehnte (Tag im Monat)"},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "公民館", "r": "こうみんかん", "g": "Gemeindezentrum, Bürgerhaus"},
+        {"t": "の"},
+        {"t": "和室", "r": "わしつ", "g": "japanisches Zimmer (mit Tatami)"},
+        {"t": "で"},
+        {"t": "「"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "の"},
+        {"t": "お茶会", "r": "おちゃかい", "ruby": [["お", ""], ["茶会", "ちゃかい"]], "g": "Teetreffen, Teezusammenkunft"},
+        {"t": "」"},
+        {"t": "を"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten, abhalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am Samstag, dem 19. Dezember, veranstalten wir im japanischen Zimmer des Gemeindezentrums ein „Teetreffen im Winter“."
+    },
+    {
+      "tokens": [
+        {"t": "お茶会", "r": "おちゃかい", "ruby": [["お", ""], ["茶会", "ちゃかい"]], "g": "Teetreffen, Teezusammenkunft"},
+        {"t": "は"},
+        {"t": "午前", "r": "ごぜん", "g": "vormittags", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer", "j": 5, "gr": "g4"},
+        {"t": "でも", "g": "(nach Fragewort) egal …; だれでも = jeder", "j": 5, "gr": "g4"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme; 参加する = teilnehmen", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das Teetreffen findet nur am Vormittag statt, und jeder kann teilnehmen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Lehrer(in)", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "抹茶", "r": "まっちゃ", "g": "Matcha (Pulvertee)"},
+        {"t": "の"},
+        {"t": "おいしい", "g": "lecker", "j": 5},
+        {"t": "飲み方", "r": "のみかた", "ruby": [["飲", "の"], ["み", ""], ["方", "かた"]], "g": "Art zu trinken"},
+        {"t": "を"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "beibringen, zeigen", "j": 5},
+        {"t": "くれます", "b": "くれる", "g": "(etwas) für einen tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Eine Lehrerin bzw. ein Lehrer zeigt uns, wie man Matcha so trinkt, dass er gut schmeckt."
+    },
+    {
+      "tokens": [
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "を"},
+        {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5, "gr": "g2"},
+        {"t": "前", "r": "まえ", "say": "まえ", "g": "vor; 〜前に = bevor …", "j": 5, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "、"},
+        {"t": "季節", "r": "きせつ", "g": "Jahreszeit", "j": 4},
+        {"t": "の"},
+        {"t": "お菓子", "r": "おかし", "ruby": [["お", ""], ["菓子", "かし"]], "g": "Süßigkeit, (japanisches) Gebäck", "j": 5},
+        {"t": "を"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "eins, ein Stück", "j": 5},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bevor man den Tee trinkt, isst man ein Stück Süßes der Jahreszeit."
+    },
+    {
+      "tokens": [
+        {"t": "足", "r": "あし", "g": "Bein, Fuß", "j": 5},
+        {"t": "が"},
+        {"t": "痛く", "r": "いたく", "ruby": [["痛", "いた"], ["く", ""]], "b": "痛い", "g": "schmerzhaft (wehtun)", "bg": "schmerzhaft, wehtun", "j": 5},
+        {"t": "なりやすい", "g": "leicht … werden, schnell … werden"},
+        {"t": "方", "r": "かた", "say": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "いす", "g": "Stuhl", "j": 5},
+        {"t": "の"},
+        {"t": "席", "r": "せき", "g": "Platz, Sitzplatz", "j": 4},
+        {"t": "も"},
+        {"t": "あります", "b": "ある", "g": "es gibt", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Für Menschen, denen leicht die Beine wehtun, gibt es auch Plätze auf Stühlen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "道具", "r": "どうぐ", "g": "Utensilien, Werkzeug", "j": 4},
+        {"t": "は"},
+        {"t": "公民館", "r": "こうみんかん", "g": "Gemeindezentrum, Bürgerhaus"},
+        {"t": "で"},
+        {"t": "用意", "r": "ようい", "g": "Vorbereitung; 用意する = bereitstellen", "j": 4},
+        {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "何", "r": "なに", "g": "was; 何も…ない = gar nichts", "j": 5},
+        {"t": "も"},
+        {"t": "持たず", "r": "もたず", "ruby": [["持", "も"], ["たず", ""]], "b": "持つ", "g": "ohne mitzubringen", "bg": "halten, mitbringen", "j": 5, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Utensilien stellt das Gemeindezentrum bereit, kommen Sie also bitte, ohne etwas mitzubringen."
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, pro Person", "j": 5},
+        {"t": "五百円", "r": "ごひゃくえん", "g": "500 Yen"},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "その", "g": "dieser, jener", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Anmeldung (Schalter)", "j": 4},
+        {"t": "で"},
+        {"t": "払って", "r": "はらって", "ruby": [["払", "はら"], ["って", ""]], "b": "払う", "g": "bezahlen", "j": 4},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Die Teilnahme kostet 500 Yen pro Person; bitte bezahlen Sie am Tag selbst am Empfang."
+    },
+    {
+      "tokens": [
+        {"t": "席", "r": "せき", "g": "Platz, Sitzplatz", "j": 4},
+        {"t": "は"},
+        {"t": "二十", "r": "にじゅう", "g": "zwanzig"},
+        {"t": "しか", "g": "nur (mit Verneinung)"},
+        {"t": "ない", "g": "nicht (vorhanden)", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "十二日", "r": "じゅうににち", "g": "der Zwölfte (Tag im Monat)"},
+        {"t": "まで"},
+        {"t": "に"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon", "j": 5},
+        {"t": "で"},
+        {"t": "お申し込み", "r": "おもうしこみ", "ruby": [["お", ""], ["申", "もう"], ["し", ""], ["込", "こ"], ["み", ""]], "g": "Anmeldung (höflich)", "gr": "g1"},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Da es nur zwanzig Plätze gibt, melden Sie sich bitte bis zum 12. Dezember telefonisch an."
+    },
+    {
+      "tokens": [
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "と"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Kinder kommen bitte zusammen mit jemandem aus der Familie."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "お〜ください",
+      "j": 4,
+      "de": "お + Verbstamm (oder Nomen) + ください: höfliche Bitte, wie sie in Aushängen und Mitteilungen steht. お申し込みください = melden Sie sich bitte an.",
+      "ex": "{会場|かいじょう}には{電車|でんしゃ}でお{越|こ}しください。",
+      "exDe": "Bitte kommen Sie mit dem Zug zum Veranstaltungsort."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜前に",
+      "j": 4,
+      "de": "Wörterbuchform + 前に: „bevor …“. Die Handlung im Hauptsatz kommt zuerst. 飲む前に = bevor man trinkt.",
+      "ex": "{寝|ね}る{前|まえ}に、{歯|は}をみがきます。",
+      "exDe": "Bevor ich schlafe, putze ich mir die Zähne."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ずに",
+      "j": 3,
+      "de": "ない-Stamm + ずに: „ohne zu …“, schriftlicher als 〜ないで. 持たずに = ohne etwas mitzubringen. Ausnahme: する → せずに.",
+      "ex": "{朝|あさ}ごはんを{食|た}べずに{学校|がっこう}へ{行|い}きました。",
+      "exDe": "Ich bin ohne Frühstück zur Schule gegangen."
+    },
+    {
+      "id": "g4",
+      "pattern": "だれでも・いつでも",
+      "j": 4,
+      "de": "Fragewort + でも: „egal wer / wann / was“, also jeder, immer, alles. だれでも参加できます = jeder kann teilnehmen.",
+      "ex": "{質問|しつもん}があれば、いつでも{聞|き}いてください。",
+      "exDe": "Wenn Sie Fragen haben, fragen Sie jederzeit."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "お茶会に{参加|さんか}したい人は、まず何をしなければなりませんか。",
+      "qDe": "Was muss jemand, der am Teetreffen teilnehmen möchte, zuerst tun?",
+      "options": ["十九日に{公民館|こうみんかん}の{受付|うけつけ}へ行って、名前を書く", "先に五百円を{払|はら}って、{自分|じぶん}の{席|せき}を{取|と}っておく", "十二日より前に、電話で{参加|さんか}したいと{伝|つた}える", "{自分|じぶん}で使うお茶の{道具|どうぐ}を、家で用意しておく"],
+      "answer": 2,
+      "explain": "Satz 8: Man meldet sich bis zum 12. Dezember telefonisch an. Bezahlt wird erst am Tag selbst am Empfang (Satz 7). 十二日より前に umschreibt 十二日までに, 参加したいと伝える umschreibt お申し込みください.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Zum Empfang geht man erst am Tag des Treffens, und zwar zum Bezahlen. Anmelden muss man sich vorher per Telefon.",
+          "ja": "{受付|うけつけ}には、お茶会の日に行きます。その前に電話で{申|もう}し{込|こ}みます。",
+          "stellen": [[6, "その日に受付で払ってください"]]
+        },
+        {
+          "de": "Falsche Zeit: Die 500 Yen zahlt man erst am Tag des Treffens, nicht vorher.",
+          "ja": "お金は、お茶会の日に{払|はら}います。",
+          "stellen": [[6, "その日に受付で払ってください"]]
+        },
+        {
+          "de": "Richtig: 十二日より前に umschreibt 十二月十二日までに, und 電話で参加したいと伝える ist dasselbe wie 電話でお申し込みください.",
+          "ja": "十二日までに電話で{申|もう}し{込|こ}みます。",
+          "stellen": [[7, "十二月十二日までに電話でお申し込みください"]]
+        },
+        {
+          "de": "Das Gegenteil: Die Utensilien stellt das Gemeindezentrum bereit.",
+          "ja": "{道具|どうぐ}は{公民館|こうみんかん}が用意します。",
+          "stellen": [[5, "道具は公民館で用意します"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「何も持たずに来てください」とありますが、それはなぜですか。",
+      "qDe": "Im Text steht „Kommen Sie bitte, ohne etwas mitzubringen“. Warum?",
+      "options": ["{席|せき}が二十しかなく、{部屋|へや}がせまいから", "お金を{払|はら}わなくても、だれでも{参加|さんか}できるから", "先生が、{抹茶|まっちゃ}の飲み方を教えてくれるから", "使う物は、{公民館|こうみんかん}がぜんぶ{準備|じゅんび}しておくから"],
+      "answer": 3,
+      "explain": "Satz 6: Die Utensilien bereitet das Gemeindezentrum vor (用意しますので), deshalb braucht man nichts mitzubringen. 使う物 umschreibt 道具, 準備しておく umschreibt 用意します.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Dass es nur zwanzig Plätze gibt, ist der Grund für die Anmeldung, nicht dafür, nichts mitzubringen. Von einem engen Raum steht nichts im Text.",
+          "ja": "二十人{分|ぶん}の{席|せき}は、{申|もう}し{込|こ}みの話です。",
+          "stellen": [[7, "席は二十しかないので"]]
+        },
+        {
+          "de": "Falsch: Das Treffen kostet 500 Yen pro Person.",
+          "ja": "一人五百円を{払|はら}います。",
+          "stellen": [[6, "お金は一人五百円"]]
+        },
+        {
+          "de": "Die Lehrerin bzw. der Lehrer zeigt das Trinken – das steht im Text, ist aber nicht der Grund, warum man nichts mitbringen muss.",
+          "ja": "先生の話は{本当|ほんとう}ですが、{理由|りゆう}ではありません。",
+          "stellen": [[2, "先生が、抹茶のおいしい飲み方を教えてくれます"]]
+        },
+        {
+          "de": "Richtig: 使う物 umschreibt 道具, und 公民館が準備しておく ist dasselbe wie 公民館で用意します. Das ので zeigt den Grund.",
+          "ja": "{道具|どうぐ}は{公民館|こうみんかん}が用意するので、持ってこなくていいです。",
+          "stellen": [[5, "道具は公民館で用意しますので"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["お茶会は、十二月の日曜日の朝に開かれる", "子どもがひとりで来ることはできない", "お金は、電話で{申|もう}し{込|こ}むときに{払|はら}う", "いすの{席|せき}は、ぜんぶで二十用意してある"],
+      "answer": 1,
+      "explain": "Satz 9: Kinder sollen mit jemandem aus der Familie kommen – allein dürfen sie also nicht kommen. ひとりで来ることはできない umschreibt 家族の人といっしょに来てください.",
+      "evidence": [8],
+      "why": [
+        {
+          "de": "Falscher Tag: Das Treffen ist am Samstag, dem 19. Dezember, nicht am Sonntag.",
+          "ja": "お茶会は土曜日です。",
+          "stellen": [[0, "十二月十九日の土曜日に"]]
+        },
+        {
+          "de": "Richtig: Wenn Kinder mit der Familie kommen sollen, können sie nicht allein kommen (言い換え von 家族の人といっしょに来てください).",
+          "ja": "子どもは家族といっしょに来ます。",
+          "stellen": [[8, "家族の人といっしょに来てください"]]
+        },
+        {
+          "de": "Falsche Zeit: Am Telefon meldet man sich nur an; bezahlt wird am Tag selbst am Empfang.",
+          "ja": "お金は、その日に{受付|うけつけ}で{払|はら}います。",
+          "stellen": [[6, "その日に受付で払ってください"]]
+        },
+        {
+          "de": "Vertauscht: Zwanzig Plätze gibt es insgesamt. Stühle gibt es nur zusätzlich für Menschen, denen leicht die Beine wehtun.",
+          "ja": "二十人{分|ぶん}は、ぜんぶの{席|せき}の{数|かず}です。",
+          "stellen": [[4, "いすの席もあります"], [7, "席は二十しかない"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「用意」の読み方として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 用意?",
+      "options": ["ゆうい", "よおい", "ようい", "ようき"],
+      "answer": 2,
+      "explain": "用意 liest man ようい (Vorbereitung). ゆうい und よおい gibt es so nicht, ようき ist 容器 (Behälter).",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "ゆうい ist hier falsch: 用 liest man よう, mit langem o.",
+          "ja": "「用」は「よう」と読みます。",
+          "stellen": [[5, "用意"]]
+        },
+        {
+          "de": "Das lange o schreibt man bei よう mit う, nicht mit お.",
+          "ja": "「よおい」ではなく、「ようい」と書きます。",
+          "stellen": [[5, "用意"]]
+        },
+        {
+          "de": "Richtig: 用意 = ようい, Vorbereitung. 用意する heißt bereitstellen.",
+          "ja": "「用意」は「ようい」と読みます。",
+          "stellen": [[5, "用意"]]
+        },
+        {
+          "de": "ようき ist ein anderes Wort (容器, Behälter). 意 liest man い.",
+          "ja": "「ようき」は「容器」です。「意」は「い」と読みます。",
+          "stellen": [[5, "用意"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -64,6 +64,16 @@
 "r": "{橋|はし}の[{真下|ました}]を{船|ふね}が{通|とお}る。",
 "bedeutung": "genau unter"
 },
+"真似|まね": {
+"s": "子どもは親の[真似]をして覚える。",
+"de": "Kinder lernen, indem sie ihre Eltern nachahmen.",
+"r": "{子|こ}どもは{親|おや}の[{真似|まね}]をして{覚|おぼ}える。"
+},
+"真似る|まねる": {
+"s": "先生の発音を[真似て]、何度も練習した。",
+"de": "Ich habe die Aussprache der Lehrerin nachgeahmt und immer wieder geübt.",
+"r": "{先生|せんせい}の{発音|はつおん}を[{真似|まね}て]、{何度|なんど}も{練習|れんしゅう}した。"
+},
 "真心|まごころ": {
 "s": "[真心]をこめておくり物を選んだ。",
 "de": "Ich habe das Geschenk mit Herz ausgesucht.",

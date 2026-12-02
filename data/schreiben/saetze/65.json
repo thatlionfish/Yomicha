@@ -19,6 +19,17 @@
 "de": "Bist du schon fertig zum Ausgehen?",
 "r": "{出|で}かける[{支度|したく}]はもうできた？"
 },
+"支払|しはらい": {
+"s": "電気代の[支払]は来週の金曜日までだ。",
+"de": "Die Stromrechnung ist bis nächsten Freitag zu bezahlen.",
+"r": "{電気代|でんきだい}の[{支払|しはらい}]は{来週|らいしゅう}の{金曜日|きんようび}までだ。",
+"bedeutung": "Zahlung"
+},
+"支払う|しはらう": {
+"s": "家賃は毎月銀行で[支払って]いる。",
+"de": "Die Miete bezahle ich jeden Monat bei der Bank.",
+"r": "{家賃|やちん}は{毎月|まいつき}{銀行|ぎんこう}で[{支払|しはら}って]いる。"
+},
 "支持|しじ": {
 "s": "多くの人がその案を[支持]している。",
 "de": "Viele Menschen unterstützen diesen Vorschlag.",
@@ -82,6 +93,31 @@
 "s": "子どもの[教育]にはお金がかかる。",
 "de": "Die Ausbildung von Kindern kostet Geld.",
 "r": "{子|こ}どもの[{教育|きょういく}]にはお{金|かね}がかかる。"
+},
+"散らかす|ちらかす": {
+"s": "弟はいつも部屋におもちゃを[散らかす]。",
+"de": "Mein kleiner Bruder verstreut immer Spielzeug im Zimmer.",
+"r": "{弟|おとうと}はいつも{部屋|へや}におもちゃを[{散|ち}らかす]。"
+},
+"散らかる|ちらかる": {
+"s": "部屋が[散らかって]いて、友達を呼べない。",
+"de": "Mein Zimmer ist so unordentlich, dass ich keine Freunde einladen kann.",
+"r": "{部屋|へや}が[{散|ち}らかって]いて、{友達|ともだち}を{呼|よ}べない。"
+},
+"散らす|ちらす": {
+"s": "強い風が花びらを道に[散らした]。",
+"de": "Der starke Wind verstreute die Blütenblätter auf der Straße.",
+"r": "{強|つよ}い{風|かぜ}が{花|はな}びらを{道|みち}に[{散|ち}らした]。"
+},
+"散る|ちる": {
+"s": "雨で桜の花がほとんど[散って]しまった。",
+"de": "Durch den Regen sind die Kirschblüten fast alle abgefallen.",
+"r": "{雨|あめ}で{桜|さくら}の{花|はな}がほとんど[{散|ち}って]しまった。"
+},
+"散歩|さんぽ": {
+"s": "毎朝、犬と公園を[散歩]する。",
+"de": "Jeden Morgen gehe ich mit dem Hund im Park spazieren.",
+"r": "{毎朝|まいあさ}、{犬|いぬ}と{公園|こうえん}を[{散歩|さんぽ}]する。"
 },
 "敬う|うやまう": {
 "s": "お年寄りを[敬う]気持ちが大切だ。",

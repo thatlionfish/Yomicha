@@ -96,6 +96,11 @@
 "r": "この{服|ふく}は[{生地|きじ}]がやわらかい。",
 "bedeutung": "Stoff"
 },
+"生存|せいぞん": {
+"s": "この寒さの中での[生存]はむずかしい。",
+"de": "In dieser Kälte ist Überleben schwierig.",
+"r": "この{寒|さむ}さの{中|なか}での[{生存|せいぞん}]はむずかしい。"
+},
 "生年月日|せいねんがっぴ": {
 "s": "ここに[生年月日]を書いてください。",
 "de": "Tragen Sie hier bitte Ihr Geburtsdatum ein.",

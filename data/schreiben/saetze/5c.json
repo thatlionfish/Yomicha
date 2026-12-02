@@ -39,6 +39,11 @@
 "r": "{社長|しゃちょう}は{代金|だいきん}を[{小切手|こぎって}]ではらった。",
 "bedeutung": "Scheck"
 },
+"小包|こづつみ": {
+"s": "母から野菜の入った[小包]が届いた。",
+"de": "Von meiner Mutter kam ein Päckchen mit Gemüse an.",
+"r": "{母|はは}から{野菜|やさい}の{入|はい}った[{小包|こづつみ}]が{届|とど}いた。"
+},
 "小売|こうり": {
 "s": "この会社は[小売]の店を増やしている。",
 "de": "Die Firma baut ihre Einzelhandelsläden aus.",

@@ -73,6 +73,16 @@
 "de": "Diese Kleidung lässt sich leicht waschen.",
 "r": "この[{服|ふく}]は{洗|あら}いやすい。"
 },
+"望み|のぞみ": {
+"s": "まだ合格の[望み]は残っている。",
+"de": "Es gibt noch Hoffnung, die Prüfung zu bestehen.",
+"r": "まだ{合格|ごうかく}の[{望|のぞ}み]は{残|のこ}っている。"
+},
+"望む|のぞむ": {
+"s": "多くの人が平和な生活を[望んで]いる。",
+"de": "Viele Menschen wünschen sich ein friedliches Leben.",
+"r": "{多|おお}くの{人|ひと}が{平和|へいわ}な{生活|せいかつ}を[{望|のぞ}んで]いる。"
+},
 "朝|あさ": {
 "s": "気持ちのいい[朝]ですね。",
 "de": "Ein angenehmer Morgen, nicht wahr?",

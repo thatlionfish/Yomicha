@@ -94,6 +94,16 @@
 "r": "{市民|しみん}[{会館|かいかん}]でコンサートがある。",
 "bedeutung": "Versammlungshaus"
 },
+"似る|にる": {
+"s": "彼女は声がお母さんによく[似て]いる。",
+"de": "Ihre Stimme ähnelt sehr der ihrer Mutter.",
+"r": "{彼女|かのじょ}は{声|こえ}がお{母|かあ}さんによく[{似|に}て]いる。"
+},
+"似合う|にあう": {
+"s": "その青いシャツ、とても[似合って]いるね。",
+"de": "Das blaue Hemd steht dir sehr gut.",
+"r": "その{青|あお}いシャツ、とても[{似合|にあ}って]いるね。"
+},
 "位|い": {
 "s": "妹はマラソン大会で[三位]になった。",
 "de": "Meine kleine Schwester wurde beim Marathon Dritte.",

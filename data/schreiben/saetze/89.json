@@ -210,5 +210,10 @@
 "de": "Mein alter Herr angelt gern.",
 "r": "うちの[{親父|おやじ}]はつりが{好|す}きだ。",
 "bedeutung": "Vater (salopp)"
+},
+"解散|かいさん": {
+"s": "練習のあと、駅の前で[解散]した。",
+"de": "Nach dem Training haben wir uns vor dem Bahnhof getrennt.",
+"r": "{練習|れんしゅう}のあと、{駅|えき}の{前|まえ}で[{解散|かいさん}]した。"
 }
 }

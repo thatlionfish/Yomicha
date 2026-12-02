@@ -16,6 +16,19 @@
 "r": "[{洋風|ようふう}]の{家|いえ}に{住|す}んでみたい。",
 "bedeutung": "westlicher Stil"
 },
+"洗う|あらう": {
+"s": "食事の前に、石けんで手を[洗う]。",
+"de": "Vor dem Essen wasche ich mir die Hände mit Seife.",
+"r": "{食事|しょくじ}の{前|まえ}に、{石|せっ}けんで{手|て}を[{洗|あら}う]。"
+},
+"洗面|せんめん": {
+"s": "朝はまず[洗面所]で顔を洗う。",
+"de": "Morgens wasche ich mir zuerst im Waschraum das Gesicht.",
+"r": "{朝|あさ}はまず[{洗面所|せんめんじょ}]で{顔|かお}を{洗|あら}う。",
+"lesungen": {
+"洗面所": "せんめんじょ"
+}
+},
 "海|うみ": {
 "s": "[海]の見える部屋にとまりたい。",
 "de": "Ich möchte in einem Zimmer mit Meerblick übernachten.",
@@ -63,5 +76,25 @@
 "s": "冬は電気の[消費]が多くなる。",
 "de": "Im Winter steigt der Stromverbrauch.",
 "r": "{冬|ふゆ}は{電気|でんき}の[{消費|しょうひ}]が{多|おお}くなる。"
+},
+"深い|ふかい": {
+"s": "この川は思ったより[深い]。",
+"de": "Dieser Fluss ist tiefer, als ich dachte.",
+"r": "この{川|かわ}は{思|おも}ったより[{深|ふか}い]。"
+},
+"深まる|ふかまる": {
+"s": "十一月になって、秋が[深まって]きた。",
+"de": "Im November ist der Herbst weiter fortgeschritten.",
+"r": "{十一月|じゅういちがつ}になって、{秋|あき}が[{深|ふか}まって]きた。"
+},
+"深める|ふかめる": {
+"s": "留学して、日本文化への理解を[深めた]。",
+"de": "Durch das Auslandsstudium habe ich mein Verständnis der japanischen Kultur vertieft.",
+"r": "{留学|りゅうがく}して、{日本|にほん}{文化|ぶんか}への{理解|りかい}を[{深|ふか}めた]。"
+},
+"深夜|しんや": {
+"s": "[深夜]まで仕事をして、とても疲れた。",
+"de": "Ich habe bis tief in die Nacht gearbeitet und bin sehr müde.",
+"r": "[{深夜|しんや}]まで{仕事|しごと}をして、とても{疲|つか}れた。"
 }
 }

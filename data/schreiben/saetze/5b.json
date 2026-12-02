@@ -9,6 +9,11 @@
 "de": "Ich komme morgen um drei Uhr zu Ihnen nach Hause.",
 "r": "{明日|あした}の{三時|さんじ}に[お{宅|たく}]へ{伺|うかが}います。"
 },
+"ご存じ|ごぞんじ": {
+"s": "この店の場所を[ご存じ]ですか。",
+"de": "Wissen Sie, wo dieser Laden ist?",
+"r": "この{店|みせ}の{場所|ばしょ}を[ご{存|ぞん}じ]ですか。"
+},
 "ローマ字|ろーまじ": {
 "s": "名前を[ローマ字]で書いてください。",
 "de": "Schreiben Sie Ihren Namen bitte in lateinischer Schrift.",
@@ -35,6 +40,14 @@
 "de": "Dieses Buch nutzt eine gut lesbare Schrift.",
 "r": "この{本|ほん}は{読|よ}みやすい[{字体|じたい}]を{使|つか}っている。",
 "bedeutung": "Schriftart"
+},
+"存在|そんざい": {
+"s": "宇宙人の[存在]を信じますか。",
+"de": "Glauben Sie an die Existenz von Außerirdischen?",
+"r": "{宇宙|うちゅう}{人|じん}の[{存在|そんざい}]を{信|しん}じますか。",
+"lesungen": {
+"人": "じん"
+}
 },
 "学|がく": {
 "s": "祖母は[学]のある人として知られていた。",

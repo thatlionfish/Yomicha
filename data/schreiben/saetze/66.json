@@ -228,6 +228,29 @@
 "r": "{今年|ことし}の{夏|なつ}は{本当|ほんとう}に[{暑|あつ}い]ね。",
 "bedeutung": "heiß (Wetter)"
 },
+"暮らし|くらし": {
+"s": "田舎での[暮らし]にもう慣れた。",
+"de": "An das Leben auf dem Land habe ich mich schon gewöhnt.",
+"r": "{田舎|いなか}での[{暮|く}らし]にもう{慣|な}れた。"
+},
+"暮らす|くらす": {
+"s": "祖母は一人で東京に[暮らして]いる。",
+"de": "Meine Großmutter lebt allein in Tokio.",
+"r": "{祖母|そぼ}は{一人|ひとり}で{東京|とうきょう}に[{暮|く}らして]いる。"
+},
+"暮れ|くれ": {
+"s": "年の[暮れ]は、どこの店も込んでいる。",
+"de": "Zum Jahresende sind alle Geschäfte voll.",
+"r": "{年|とし}の[{暮|く}れ]は、どこの{店|みせ}も{込|こ}んでいる。",
+"lesungen": {
+"年": "とし"
+}
+},
+"暮れる|くれる": {
+"s": "冬は五時ごろに日が[暮れる]。",
+"de": "Im Winter wird es gegen fünf Uhr dunkel.",
+"r": "{冬|ふゆ}は{五時|ごじ}ごろに{日|ひ}が[{暮|く}れる]。"
+},
 "曜日|ようび": {
 "s": "会議の[曜日]を決めましょう。",
 "de": "Legen wir den Wochentag der Besprechung fest.",

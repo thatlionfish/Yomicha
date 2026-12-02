@@ -102,6 +102,11 @@
 "r": "{野菜|やさい}の[{水気|みずけ}]をよく{切|き}ってください。",
 "bedeutung": "Feuchtigkeit"
 },
+"水洗|すいせん": {
+"s": "この古い家のトイレも[水洗]になった。",
+"de": "Auch die Toilette in diesem alten Haus hat jetzt eine Wasserspülung.",
+"r": "この{古|ふる}い{家|いえ}のトイレも[{水洗|すいせん}]になった。"
+},
 "水田|すいでん": {
 "s": "[水田]に青い空が映っている。",
 "de": "Im Reisfeld spiegelt sich der blaue Himmel.",

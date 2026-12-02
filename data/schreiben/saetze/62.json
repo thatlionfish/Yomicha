@@ -5,6 +5,11 @@
 "r": "この{問題|もんだい}はむずかしくて[お{手上|てあ}げ]だ。",
 "bedeutung": "aufgeben müssen"
 },
+"お手洗い|おてあらい": {
+"s": "すみません、[お手洗い]はどこですか。",
+"de": "Entschuldigung, wo ist die Toilette?",
+"r": "すみません、[お{手洗|てあら}い]はどこですか。"
+},
 "成果|せいか": {
 "s": "毎日の練習の[成果]が出てきた。",
 "de": "Das tägliche Üben zeigt langsam Wirkung.",
@@ -77,6 +82,11 @@
 "de": "Wir haben gemeinsam über ein Mittel zur Lösung des Problems nachgedacht.",
 "r": "{問題|もんだい}を{解決|かいけつ}する[{手段|しゅだん}]を、みんなで{考|かんが}えた。"
 },
+"手洗い|てあらい": {
+"s": "かぜを防ぐには、[手洗い]が大切だ。",
+"de": "Um Erkältungen vorzubeugen, ist Händewaschen wichtig.",
+"r": "かぜを{防|ふせ}ぐには、[{手洗|てあら}い]が{大切|たいせつ}だ。"
+},
 "手紙|てがみ": {
 "s": "国の両親に[手紙]を出した。",
 "de": "Ich habe meinen Eltern daheim einen Brief geschickt.",
@@ -143,6 +153,16 @@
 "r": "{両国|りょうこく}は{問題|もんだい}の[{打開|だかい}]に{向|む}けて{話|はな}し{合|あ}った。",
 "bedeutung": "Durchbruch, Ausweg"
 },
+"払い込む|はらいこむ": {
+"s": "授業料を来週までに[払い込んで]ください。",
+"de": "Bitte zahlen Sie die Studiengebühren bis nächste Woche ein.",
+"r": "{授業料|じゅぎょうりょう}を{来週|らいしゅう}までに[{払|はら}い{込|こ}んで]ください。"
+},
+"払う|はらう": {
+"s": "レストランでカードで[払った]。",
+"de": "Im Restaurant habe ich mit Karte bezahlt.",
+"r": "レストランでカードで[{払|はら}った]。"
+},
 "投げる|なげる": {
 "s": "子どもが公園でボールを[投げて]いる。",
 "de": "Die Kinder werfen im Park einen Ball.",
@@ -170,5 +190,26 @@
 "de": "Mein Vater investiert seit seiner Jugend in Aktien.",
 "r": "{父|ちち}は{若|わか}いころから{株|かぶ}に[{投資|とうし}]している。",
 "bedeutung": "Investition"
+},
+"抱える|かかえる": {
+"s": "彼女は重い荷物を両手で[抱えて]いた。",
+"de": "Sie hielt das schwere Gepäck mit beiden Armen.",
+"r": "{彼女|かのじょ}は{重|おも}い{荷物|にもつ}を{両手|りょうて}で[{抱|かか}えて]いた。"
+},
+"抱く|いだく": {
+"s": "彼は子どものころから大きな夢を[抱いて]いた。",
+"de": "Er hegte schon als Kind einen großen Traum.",
+"r": "{彼|かれ}は{子|こ}どものころから{大|おお}きな{夢|ゆめ}を[{抱|いだ}いて]いた。",
+"lesungen": {
+"抱いて": "いだいて"
+}
+},
+"抱く|だく": {
+"s": "父は眠っている赤ちゃんをそっと[抱いた]。",
+"de": "Der Vater nahm das schlafende Baby sanft in den Arm.",
+"r": "{父|ちち}は{眠|ねむ}っている{赤|あか}ちゃんをそっと[{抱|だ}いた]。",
+"lesungen": {
+"抱い": "だい"
+}
 }
 }
