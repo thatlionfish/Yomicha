@@ -13,6 +13,11 @@
 "de": "Ich möchte etwas arbeiten, das der Gesellschaft nützt.",
 "r": "[{社会|しゃかい}]のために{役|やく}に{立|た}つ{仕事|しごと}がしたい。"
 },
+"社会科学|しゃかいかがく": {
+"s": "経済学は[社会科学]の一つだ。",
+"de": "Wirtschaftswissenschaft ist eine der Sozialwissenschaften.",
+"r": "{経済学|けいざいがく}は[{社会科学|しゃかいかがく}]の{一|ひと}つだ。"
+},
 "社長|しゃちょう": {
 "s": "新しい[社長]があいさつをした。",
 "de": "Der neue Firmenchef hat sich vorgestellt.",
@@ -56,5 +61,20 @@
 "s": "[秋]は読書にいい季節だ。",
 "de": "Der Herbst ist eine gute Jahreszeit zum Lesen.",
 "r": "[{秋|あき}]は{読書|どくしょ}にいい{季節|きせつ}だ。"
+},
+"科|か": {
+"s": "兄は大学で英文[科]に入った。",
+"de": "Mein älterer Bruder ist an der Uni in die Abteilung für Anglistik gekommen.",
+"r": "{兄|あに}は{大学|だいがく}で{英文|えいぶん}[{科|か}]に{入|はい}った。"
+},
+"科学|かがく": {
+"s": "[科学]の進歩で生活が便利になった。",
+"de": "Durch den Fortschritt der Wissenschaft ist das Leben bequemer geworden.",
+"r": "[{科学|かがく}]の{進歩|しんぽ}で{生活|せいかつ}が{便利|べんり}になった。"
+},
+"科目|かもく": {
+"s": "一番好きな[科目]は数学だ。",
+"de": "Mein Lieblingsfach ist Mathematik.",
+"r": "{一番|いちばん}{好|す}きな[{科目|かもく}]は{数学|すうがく}だ。"
 }
 }

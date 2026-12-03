@@ -39,6 +39,11 @@
 "r": "{走|はし}って、{先|さき}に{出|で}た{友達|ともだち}に[{追|お}い{付|つ}いた]。",
 "bedeutung": "einholen, aufholen"
 },
+"追い越す|おいこす": {
+"s": "前の車を[追い越して]はいけない。",
+"de": "Man darf das Auto vor einem nicht überholen.",
+"r": "{前|まえ}の{車|くるま}を[{追|お}い{越|こ}して]はいけない。"
+},
 "追う|おう": {
 "s": "犬がボールを[追って]走っていった。",
 "de": "Der Hund rannte dem Ball hinterher.",

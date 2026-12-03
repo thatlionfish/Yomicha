@@ -102,5 +102,20 @@
 "s": "ベランダでトマトを[育てて]いる。",
 "de": "Ich ziehe auf dem Balkon Tomaten.",
 "r": "ベランダでトマトを[{育|そだ}てて]いる。"
+},
+"背|せい": {
+"s": "弟は私より[背]が高い。",
+"de": "Mein jüngerer Bruder ist größer als ich.",
+"r": "{弟|おとうと}は{私|わたし}より[{背|せい}]が{高|たか}い。"
+},
+"背中|せなか": {
+"s": "重い荷物を運んで、[背中]が痛い。",
+"de": "Ich habe schweres Gepäck getragen und mir tut der Rücken weh.",
+"r": "{重|おも}い{荷物|にもつ}を{運|はこ}んで、[{背中|せなか}]が{痛|いた}い。"
+},
+"背広|せびろ": {
+"s": "父は毎朝[背広]を着て出かける。",
+"de": "Mein Vater zieht jeden Morgen einen Anzug an und geht aus dem Haus.",
+"r": "{父|ちち}は{毎朝|まいあさ}[{背広|せびろ}]を{着|き}て{出|で}かける。"
 }
 }

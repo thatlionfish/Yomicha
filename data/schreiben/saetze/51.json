@@ -367,6 +367,11 @@
 "de": "Fassen Sie bitte den Inhalt dieses Buches kurz zusammen.",
 "r": "この{本|ほん}の[{内容|ないよう}]を{短|みじか}くまとめてください。"
 },
+"内科|ないか": {
+"s": "熱があるので、[内科]に行った。",
+"de": "Weil ich Fieber hatte, bin ich zum Internisten gegangen.",
+"r": "{熱|ねつ}があるので、[{内科|ないか}]に{行|い}った。"
+},
 "円|えん": {
 "s": "切手は一まい百[円]です。",
 "de": "Eine Briefmarke kostet hundert Yen.",
@@ -509,6 +514,11 @@
 "de": "Wegen eines Brandes rückte die Feuerwehr aus.",
 "r": "{火事|かじ}で{消防車|しょうぼうしゃ}が[{出動|しゅつどう}]した。",
 "bedeutung": "Einsatz, Ausrücken"
+},
+"出勤|しゅっきん": {
+"s": "明日は八時までに[出勤]してください。",
+"de": "Bitte kommen Sie morgen bis acht Uhr zur Arbeit.",
+"r": "{明日|あした}は{八時|はちじ}までに[{出勤|しゅっきん}]してください。"
 },
 "出口|でぐち": {
 "s": "駅の[出口]で友だちを待っている。",

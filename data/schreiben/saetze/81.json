@@ -43,6 +43,11 @@
 "de": "Zu Beginn des Vorstellungsgesprächs habe ich mich kurz vorgestellt.",
 "r": "{面接|めんせつ}の{初|はじ}めに、{短|みじか}く[{自己|じこ}]{紹介|しょうかい}をした。"
 },
+"自然科学|しぜんかがく": {
+"s": "物理や化学は[自然科学]に入る。",
+"de": "Physik und Chemie gehören zu den Naturwissenschaften.",
+"r": "{物理|ぶつり}や{化学|かがく}は[{自然科学|しぜんかがく}]に{入|はい}る。"
+},
 "自立|じりつ": {
 "s": "卒業したら親から[自立]したい。",
 "de": "Nach dem Abschluss will ich auf eigenen Beinen stehen.",
@@ -65,5 +70,15 @@
 "s": "[自転車]で町を回ってみた。",
 "de": "Ich bin mit dem Rad durch die Stadt gefahren.",
 "r": "[{自転車|じてんしゃ}]で{町|まち}を{回|まわ}ってみた。"
+},
+"至る|いたる": {
+"s": "この道は駅前に[至る]。",
+"de": "Dieser Weg führt zum Bahnhofsvorplatz.",
+"r": "この{道|みち}は{駅前|えきまえ}に[{至|いた}る]。"
+},
+"至急|しきゅう": {
+"s": "[至急]、部長に連絡してください。",
+"de": "Bitte benachrichtigen Sie dringend den Abteilungsleiter.",
+"r": "[{至急|しきゅう}]、{部長|ぶちょう}に{連絡|れんらく}してください。"
 }
 }

@@ -1,0 +1,365 @@
+{
+  "id": "2026-12-05-videotsuwa-2",
+  "date": "2026-12-05",
+  "topic": "jlpt",
+  "type": "email",
+  "stufe": 2,
+  "feinstufe": 2.2,
+  "titleDe": "E-Mail: Wollen wir mal einen Videoanruf probieren?",
+  "title": [
+    {"t": "ビデオ", "g": "Video", "j": 3},
+    {"t": "通話", "r": "つうわ", "g": "Gespräch (am Telefon); ビデオ通話 = Videoanruf"},
+    {"t": "を"},
+    {"t": "して", "b": "する", "g": "machen, tun", "j": 5},
+    {"t": "みません", "b": "みる", "g": "(etwas) ausprobieren; してみませんか = wollen wir … mal probieren?", "j": 5},
+    {"t": "か"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "おばあちゃん", "g": "Oma"},
+        {"t": "、"},
+        {"t": "お元気", "r": "おげんき", "ruby": [["お", ""], ["元気", "げんき"]], "g": "gesund, munter; お元気ですか = Wie geht es dir?"},
+        {"t": "です"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr (die ersten Tage des Jahres)"},
+        {"t": "は"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "が"},
+        {"t": "忙しくて", "r": "いそがしくて", "ruby": [["忙", "いそが"], ["しくて", ""]], "b": "忙しい", "g": "weil (ich) viel zu tun habe", "bg": "beschäftigt, viel zu tun", "j": 5},
+        {"t": "、"},
+        {"t": "そちら", "g": "dort (bei dir), zu dir", "j": 5},
+        {"t": "へ"},
+        {"t": "帰れません", "r": "かえれません", "ruby": [["帰", "かえ"], ["れません", ""]], "b": "帰れる", "g": "kann nicht nach Hause fahren", "bg": "nach Hause fahren können"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Über Neujahr habe ich bei der Arbeit viel zu tun und kann nicht zu dir nach Hause kommen."
+    },
+    {
+      "tokens": [
+        {"t": "だから", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "ビデオ", "g": "Video", "j": 3},
+        {"t": "通話", "r": "つうわ", "g": "Gespräch (am Telefon); ビデオ通話 = Videoanruf"},
+        {"t": "を"},
+        {"t": "して", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "みません", "b": "みる", "g": "(etwas) ausprobieren; してみませんか = wollen wir … mal probieren?", "j": 5},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wollen wir deshalb mal einen Videoanruf ausprobieren?"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ビデオ", "g": "Video", "j": 3},
+        {"t": "通話", "r": "つうわ", "g": "Gespräch (am Telefon); ビデオ通話 = Videoanruf"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "で"},
+        {"t": "顔", "r": "かお", "g": "Gesicht", "j": 5},
+        {"t": "を"},
+        {"t": "見", "r": "み", "b": "見る", "g": "sehen", "j": 5},
+        {"t": "ながら", "g": "während, und dabei"},
+        {"t": "話せる", "r": "はなせる", "ruby": [["話", "はな"], ["せる", ""]], "g": "sprechen können"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon, Anruf", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Ein Videoanruf ist ein Telefonat, bei dem man sich mit dem Smartphone ins Gesicht sehen und dabei sprechen kann."
+    },
+    {
+      "tokens": [
+        {"t": "公民館", "r": "こうみんかん", "g": "Gemeindezentrum, Bürgerhaus"},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "お年寄り", "r": "おとしより", "ruby": [["お", ""], ["年寄", "としよ"], ["り", ""]], "g": "ältere Menschen, Senioren"},
+        {"t": "の"},
+        {"t": "ため", "g": "für; 〜のための = für …", "j": 4},
+        {"t": "の"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "教室", "r": "きょうしつ", "g": "Kurs, Unterricht; スマホ教室 = Smartphone-Kurs", "j": 5},
+        {"t": "が"},
+        {"t": "毎週", "r": "まいしゅう", "g": "jede Woche", "j": 5},
+        {"t": "ある", "g": "es gibt, stattfinden", "j": 5},
+        {"t": "そう", "g": "angeblich, wie man hört (〜そうです = habe gehört, dass …)", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Im Gemeindezentrum gibt es angeblich jede Woche einen Smartphone-Kurs für ältere Menschen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort", "j": 5},
+        {"t": "で"},
+        {"t": "習えば", "r": "ならえば", "ruby": [["習", "なら"], ["えば", ""]], "b": "習う", "g": "lernen (bei jemandem)", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Bedienung, wie man etwas benutzt"},
+        {"t": "は"},
+        {"t": "すぐ", "g": "sofort, schnell"},
+        {"t": "に"},
+        {"t": "分かるように", "r": "わかるように", "ruby": [["分", "わ"], ["かるように", ""]], "b": "分かる", "g": "verstehen", "j": 5, "gr": "g1"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g1"},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, glauben", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn du es dort lernst, wirst du die Bedienung bestimmt schnell verstehen."
+    },
+    {
+      "tokens": [
+        {"t": "分からない", "r": "わからない", "ruby": [["分", "わ"], ["からない", ""]], "b": "分かる", "g": "verstehen", "j": 5},
+        {"t": "こと", "g": "Sache, Angelegenheit", "j": 4},
+        {"t": "が"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, stattfinden", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "ぼく", "g": "ich (von Männern und Jungen)", "j": 4},
+        {"t": "も"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon, Anruf", "j": 5},
+        {"t": "で"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, beibringen", "j": 5, "gr": "g3"},
+        {"t": "あげます", "b": "あげる", "g": "(für jemanden) tun; 教えてあげる = (dir) zeigen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn du etwas nicht verstehst, zeige ich es dir auch am Telefon."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "の"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "は"},
+        {"t": "小さくて", "r": "ちいさくて", "ruby": [["小", "ちい"], ["さくて", ""]], "b": "小さい", "g": "klein (und deshalb)", "bg": "klein", "j": 5},
+        {"t": "、"},
+        {"t": "見えにくい", "r": "みえにくい", "ruby": [["見", "み"], ["えにくい", ""]], "g": "schlecht zu sehen", "gr": "g4"},
+        {"t": "か", "gr": "g4"},
+        {"t": "も", "gr": "g4"},
+        {"t": "しれません", "b": "しれる", "g": "(in かもしれません) vielleicht, es kann sein", "bg": "(in かもしれない) vielleicht, es kann sein", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Der Bildschirm des Smartphones ist klein und vielleicht schlecht zu sehen."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "dieser, jener", "j": 5},
+        {"t": "とき", "g": "Zeit; そのときは = in dem Fall", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "テレビ", "g": "Fernseher", "j": 5},
+        {"t": "に"},
+        {"t": "つなぐ", "g": "verbinden, anschließen", "j": 3},
+        {"t": "こと", "g": "Sache, Angelegenheit", "j": 4},
+        {"t": "も"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "In dem Fall kann man es auch an den Fernseher anschließen."
+    },
+    {
+      "tokens": [
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr (die ersten Tage des Jahres)"},
+        {"t": "の"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "画面", "r": "がめん", "g": "Bildschirm"},
+        {"t": "の"},
+        {"t": "向こう", "r": "むこう", "ruby": [["向", "む"], ["こう", ""]], "g": "die andere Seite; 画面の向こう = auf der anderen Seite des Bildschirms", "j": 5},
+        {"t": "で"},
+        {"t": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に"},
+        {"t": "おぞうに", "g": "Ozōni (Neujahrssuppe mit Mochi)"},
+        {"t": "を"},
+        {"t": "食べましょう", "r": "たべましょう", "ruby": [["食", "た"], ["べましょう", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Am Neujahrsmorgen essen wir dann zusammen Ozōni – jeder auf seiner Seite des Bildschirms."
+    },
+    {
+      "tokens": [
+        {"t": "わくわく", "g": "voller Vorfreude, aufgeregt"},
+        {"t": "しています", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s11.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようになる",
+      "j": 4,
+      "de": "Wörterbuchform (oft Potenzialform) + ようになる: Ein Zustand ändert sich allmählich – „(endlich) können, so weit kommen, dass …“. 分かるようになる = es nach und nach verstehen.",
+      "ex": "{毎日|まいにち}{練習|れんしゅう}して、{泳|およ}げるようになりました。",
+      "exDe": "Weil ich jeden Tag geübt habe, kann ich jetzt schwimmen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ば",
+      "j": 4,
+      "de": "ば-Form: „wenn …, dann …“. Bedingung, aus der etwas folgt. 習えば (von 習う) = wenn du es lernst; あれば (von ある) = wenn es gibt.",
+      "ex": "{駅|えき}まで{走|はし}れば、{電車|でんしゃ}に{間|ま}に{合|あ}います。",
+      "exDe": "Wenn du zum Bahnhof rennst, erreichst du den Zug noch."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜てあげる",
+      "j": 4,
+      "de": "て-Form + あげる: Ich tue etwas für jemand anderen. 教えてあげます = ich zeige es dir. Gegenüber Älteren kann es etwas von oben herab klingen; unter Familie ist es ganz normal.",
+      "ex": "{妹|いもうと}に{本|ほん}を{読|よ}んであげました。",
+      "exDe": "Ich habe meiner kleinen Schwester ein Buch vorgelesen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜かもしれない",
+      "j": 4,
+      "de": "Plain-Form (bei な-Adjektiven und Nomen ohne だ) + かもしれない: „vielleicht …, es kann sein, dass …“. Höflich: かもしれません.",
+      "ex": "{午後|ごご}は{雨|あめ}が{降|ふ}るかもしれません。",
+      "exDe": "Am Nachmittag regnet es vielleicht."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "書いた人がビデオ通話をしたいと思った{理由|りゆう}として、{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Was ist der passendste Grund dafür, dass die schreibende Person einen Videoanruf machen möchte?",
+      "options": ["おばあちゃんが、毎週スマホ教室に行っているから", "お正月に、おばあちゃんの家へ行くことができないから", "仕事で、ビデオ通話を使うことが多いから", "スマホの{画面|がめん}が小さくて、{顔|かお}が見えにくいから"],
+      "answer": 1,
+      "explain": "Satz 2 und 3 zusammen: Über Neujahr kann die Person wegen der Arbeit nicht nach Hause fahren – deshalb (だから) schlägt sie einen Videoanruf vor. 家へ行くことができない umschreibt そちらへ帰れません.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Im Text steht nur, dass es den Kurs jede Woche gibt – nicht, dass die Oma schon hingeht.",
+          "ja": "スマホ教室は毎週あります。でも、おばあちゃんが行っているとは書いてありません。",
+          "stellen": [[4, "スマホ教室が毎週あるそうです"]]
+        },
+        {
+          "de": "Richtig: おばあちゃんの家へ行くことができない sagt dasselbe wie そちらへ帰れません, und だから zeigt, dass das der Grund ist.",
+          "ja": "お正月はそちらへ帰れません。だから、ビデオ通話をします。",
+          "stellen": [[1, "そちらへ帰れません"], [2, "だから"]]
+        },
+        {
+          "de": "Die Arbeit ist nur der Grund, warum sie nicht heimfahren kann. Dass sie bei der Arbeit Videoanrufe macht, steht nicht im Text.",
+          "ja": "仕事は{忙|いそが}しいですが、仕事でビデオ通話を使うとは書いてありません。",
+          "stellen": [[1, "仕事が忙しくて"]]
+        },
+        {
+          "de": "Der kleine Bildschirm ist ein mögliches Problem beim Videoanruf, nicht der Grund dafür.",
+          "ja": "{画面|がめん}が小さいことは、ビデオ通話をする{理由|りゆう}ではありません。",
+          "stellen": [[7, "画面は小さくて、見えにくいかもしれません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「そこ」は何を{指|さ}していますか。",
+      "qDe": "Worauf bezieht sich „dort“ (そこ)?",
+      "options": ["お正月に帰る、おばあちゃんの町", "{顔|かお}を見ながら話せる、スマホの{画面|がめん}", "年をとった人のための、{公民館|こうみんかん}の教室", "書いた人が{働|はたら}いている、町の会社"],
+      "answer": 2,
+      "explain": "Satz 5 und 6 zusammen: そこ verweist auf den Smartphone-Kurs für ältere Menschen im Gemeindezentrum. 年をとった人 umschreibt お年寄り.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Die Oma wohnt zwar in dem Ort, aber そこ meint die Stelle, an der man lernen kann – den Kurs im Satz davor.",
+          "ja": "「そこで習えば」の「そこ」は、前の文のスマホ教室です。",
+          "stellen": [[4, "公民館で"]]
+        },
+        {
+          "de": "Auf dem Bildschirm lernt man nicht. Der Satz über das Gesicht beschreibt nur, was ein Videoanruf ist.",
+          "ja": "{画面|がめん}では習いません。{顔|かお}を見ながら話すのはビデオ通話です。",
+          "stellen": [[3, "顔を見ながら話せる電話です"]]
+        },
+        {
+          "de": "Richtig: 年をとった人のための umschreibt お年寄りのための, und gemeint ist die スマホ教室 im Gemeindezentrum.",
+          "ja": "「そこ」は、{公民館|こうみんかん}のお{年寄|としよ}りのためのスマホ教室です。",
+          "stellen": [[4, "お年寄りのためのスマホ教室"], [5, "そこで習えば"]]
+        },
+        {
+          "de": "Wo die Person arbeitet, steht nicht im Text.",
+          "ja": "書いた人の会社のことは、書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["スマホ教室は、お正月の間だけ開かれている", "書いた人は、{公民館|こうみんかん}でおばあちゃんに使い方を教える", "お正月の朝、書いた人はおばあちゃんの家でおぞうにを食べる", "よく見えないときは、もっと大きな{画面|がめん}で見る{方法|ほうほう}もある"],
+      "answer": 3,
+      "explain": "Satz 8 und 9 zusammen: Wenn der Smartphone-Bildschirm schlecht zu sehen ist, kann man ihn an den Fernseher anschließen – also auf einem größeren Bildschirm schauen.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Falsche Zeit: Den Kurs gibt es jede Woche, nicht nur über Neujahr.",
+          "ja": "スマホ教室は毎週あります。",
+          "stellen": [[4, "毎週あるそうです"]]
+        },
+        {
+          "de": "Falscher Ort: Die Person hilft per Telefon, nicht im Gemeindezentrum.",
+          "ja": "書いた人は、電話で教えます。",
+          "stellen": [[6, "電話で教えてあげます"]]
+        },
+        {
+          "de": "Die Person kann über Neujahr nicht heimfahren. Sie essen zusammen, aber nur über den Bildschirm.",
+          "ja": "書いた人は帰れません。{画面|がめん}の{向|む}こうでいっしょに食べます。",
+          "stellen": [[1, "そちらへ帰れません"], [9, "画面の向こうで"]]
+        },
+        {
+          "de": "Richtig: よく見えない umschreibt 見えにくい, und テレビにつなぐ heißt, auf einem größeren Bildschirm zu schauen.",
+          "ja": "見えにくいときは、テレビにつなげば大きく見えます。",
+          "stellen": [[7, "見えにくいかもしれません"], [8, "テレビにつなぐこともできます"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{画面|がめん}」の読み方として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 画面?",
+      "options": ["かめん", "がめん", "がまん", "がめい"],
+      "answer": 1,
+      "explain": "画面 liest man がめん (Bildschirm). かめん ist 仮面 (Maske), がまん ist 我慢 (Geduld).",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "かめん ist ein anderes Wort (仮面, Maske). 画 liest man hier が, mit Dakuten.",
+          "ja": "「かめん」は「仮面（かめん）」です。「画」は「が」と読みます。",
+          "stellen": [[7, "画面"]]
+        },
+        {
+          "de": "Richtig: 画面 = がめん, Bildschirm.",
+          "ja": "「画面」は「がめん」と読みます。",
+          "stellen": [[7, "画面"]]
+        },
+        {
+          "de": "がまん ist ein anderes Wort (我慢, Geduld). 面 liest man めん.",
+          "ja": "「がまん」は「我慢（がまん）」です。「面」は「めん」と読みます。",
+          "stellen": [[7, "画面"]]
+        },
+        {
+          "de": "面 endet auf ん: めん, nicht めい.",
+          "ja": "「面」は「めん」と読みます。",
+          "stellen": [[7, "画面"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

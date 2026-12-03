@@ -240,6 +240,31 @@
 "r": "[{何気|なにげ}ない]{一言|ひとこと}に{元気|げんき}をもらった。",
 "bedeutung": "beiläufig"
 },
+"余り|あまり": {
+"s": "料理の[余り]を弁当に入れた。",
+"de": "Die Reste vom Essen habe ich in die Lunchbox getan.",
+"r": "{料理|りょうり}の[{余|あま}り]を{弁当|べんとう}に{入|い}れた。"
+},
+"余る|あまる": {
+"s": "パーティーで料理がたくさん[余った]。",
+"de": "Bei der Party ist viel Essen übrig geblieben.",
+"r": "パーティーで{料理|りょうり}がたくさん[{余|あま}った]。"
+},
+"余分|よぶん": {
+"s": "念のため、[余分]にコピーしておいた。",
+"de": "Sicherheitshalber habe ich ein paar Kopien mehr gemacht.",
+"r": "{念|ねん}のため、[{余分|よぶん}]にコピーしておいた。"
+},
+"余所|よそ": {
+"s": "[余所]の家に行くときは、手土産を持っていく。",
+"de": "Wenn man zu fremden Leuten nach Hause geht, bringt man ein kleines Geschenk mit.",
+"r": "[{余所|よそ}]の{家|いえ}に{行|い}くときは、{手土産|てみやげ}を{持|も}っていく。"
+},
+"余計|よけい": {
+"s": "[余計]なことを言って、友だちを怒らせた。",
+"de": "Ich habe etwas Unnötiges gesagt und meinen Freund verärgert.",
+"r": "[{余計|よけい}]なことを{言|い}って、{友|とも}だちを{怒|おこ}らせた。"
+},
 "作|さく": {
 "s": "これはこの画家の代表[作]だ。",
 "de": "Dies ist das Hauptwerk dieses Malers.",

@@ -77,6 +77,11 @@
 "de": "Vom Klassenzimmerfenster sieht man den Sportplatz.",
 "r": "[{教室|きょうしつ}]の{窓|まど}からグラウンドが{見|み}える。"
 },
+"教科書|きょうかしょ": {
+"s": "[教科書]の二十ページを開いてください。",
+"de": "Schlagt bitte Seite zwanzig im Lehrbuch auf.",
+"r": "[{教科書|きょうかしょ}]の{二十|にじゅう}ページを{開|ひら}いてください。"
+},
 "教習|きょうしゅう": {
 "s": "車の[教習]を受けている。",
 "de": "Ich nehme Fahrstunden.",

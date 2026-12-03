@@ -210,6 +210,11 @@
 "de": "Die Interessen beider Länder stimmten überein, und die Gespräche kamen voran.",
 "r": "{両国|りょうこく}の[{利害|りがい}]が{一致|いっち}して、{話|はな}し{合|あ}いが{進|すす}んだ。"
 },
+"到着|とうちゃく": {
+"s": "飛行機は予定より早く[到着]した。",
+"de": "Das Flugzeug ist früher als geplant angekommen.",
+"r": "{飛行機|ひこうき}は{予定|よてい}より{早|はや}く[{到着|とうちゃく}]した。"
+},
 "制限|せいげん": {
 "s": "この道は速度が[制限]されている。",
 "de": "Auf dieser Straße ist die Geschwindigkeit begrenzt.",
@@ -381,5 +386,15 @@
 "de": "Bei diesem Spiel war bis zum Schluss offen, wer gewinnt.",
 "r": "この{試合|しあい}は、{最後|さいご}まで[{勝負|しょうぶ}]がわからなかった。",
 "bedeutung": "Sieg oder Niederlage; Wettkampf, Partie"
+},
+"勤め|つとめ": {
+"s": "[勤め]の帰りに、スーパーに寄った。",
+"de": "Auf dem Heimweg von der Arbeit bin ich im Supermarkt vorbeigegangen.",
+"r": "[{勤|つと}め]の{帰|かえ}りに、スーパーに{寄|よ}った。"
+},
+"勤める|つとめる": {
+"s": "姉は銀行に[勤めて]いる。",
+"de": "Meine ältere Schwester arbeitet bei einer Bank.",
+"r": "{姉|あね}は{銀行|ぎんこう}に[{勤|つと}めて]いる。"
 }
 }

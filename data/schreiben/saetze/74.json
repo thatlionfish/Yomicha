@@ -11,5 +11,10 @@
 "lesungen": {
 "球": "たま"
 }
+},
+"理科|りか": {
+"s": "小学校では[理科]の実験が楽しかった。",
+"de": "In der Grundschule haben mir die Versuche im Naturkundeunterricht Spaß gemacht.",
+"r": "{小学校|しょうがっこう}では[{理科|りか}]の{実験|じっけん}が{楽|たの}しかった。"
 }
 }

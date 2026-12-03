@@ -448,6 +448,11 @@
 "r": "この{仕事|しごと}には{学生時代|がくせいじだい}の{経験|けいけん}が[{下地|したじ}]にある。",
 "bedeutung": "Grundlage"
 },
+"下宿|げしゅく": {
+"s": "大学の近くに[下宿]している。",
+"de": "Ich wohne zur Miete in einem Zimmer in der Nähe der Uni.",
+"r": "{大学|だいがく}の{近|ちか}くに[{下宿|げしゅく}]している。"
+},
 "下心|したごころ": {
 "s": "親切の裏に[下心]があるようだ。",
 "de": "Hinter der Freundlichkeit scheint eine Absicht zu stecken.",
@@ -1064,6 +1069,11 @@
 "de": "Drücken Sie bitte mit dem Zeigefinger leicht auf den Knopf.",
 "r": "[{人差指|ひとさしゆび}]でボタンを{軽|かる}く{押|お}してください。",
 "bedeutung": "Zeigefinger"
+},
+"人文科学|じんぶんかがく": {
+"s": "歴史や文学は[人文科学]と呼ばれる。",
+"de": "Geschichte und Literatur nennt man Geisteswissenschaften.",
+"r": "{歴史|れきし}や{文学|ぶんがく}は[{人文科学|じんぶんかがく}]と{呼|よ}ばれる。"
 },
 "人格|じんかく": {
 "s": "子どもの[人格]を大切にする教育が必要だ。",

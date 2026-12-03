@@ -110,6 +110,11 @@
 "r": "{病院|びょういん}の[{外来|がいらい}]は{午前中|ごぜんちゅう}だけです。",
 "bedeutung": "ambulant"
 },
+"外科|げか": {
+"s": "足をけがして、[外科]で見てもらった。",
+"de": "Ich habe mir das Bein verletzt und mich in der Chirurgie untersuchen lassen.",
+"r": "{足|あし}をけがして、[{外科|げか}]で{見|み}てもらった。"
+},
 "多い|おおい": {
 "s": "この町は公園が[多い]。",
 "de": "In dieser Stadt gibt es viele Parks.",

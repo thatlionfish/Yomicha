@@ -14,6 +14,11 @@
 "de": "Die Verkäuferin hat das Geschenk in schönes Papier eingepackt.",
 "r": "{店|みせ}の{人|ひと}がプレゼントをきれいな{紙|かみ}で[{包|つつ}んで]くれた。"
 },
+"包丁|ほうちょう": {
+"s": "この[包丁]はよく切れる。",
+"de": "Dieses Küchenmesser schneidet gut.",
+"r": "この[{包丁|ほうちょう}]はよく{切|き}れる。"
+},
 "北|きた": {
 "s": "台風は[北]へ進んでいる。",
 "de": "Der Taifun zieht nach Norden.",

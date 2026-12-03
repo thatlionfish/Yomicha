@@ -106,6 +106,11 @@
 "de": "Auf dieser Straße fahren oft große Lastwagen.",
 "r": "この{道|みち}は{大|おお}きいトラックがよく[{通|とお}る]。"
 },
+"通勤|つうきん": {
+"s": "[通勤]に一時間かかる。",
+"de": "Der Weg zur Arbeit dauert eine Stunde.",
+"r": "[{通勤|つうきん}]に{一時間|いちじかん}かかる。"
+},
 "通学|つうがく": {
 "s": "[通学]には一時間かかる。",
 "de": "Der Schulweg dauert eine Stunde.",

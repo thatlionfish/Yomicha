@@ -1,4 +1,19 @@
 {
+"倒す|たおす": {
+"s": "子どもがコップを[倒して]しまった。",
+"de": "Das Kind hat das Glas umgestoßen.",
+"r": "{子|こ}どもがコップを[{倒|たお}して]しまった。"
+},
+"倒れる|たおれる": {
+"s": "強い風で、庭の木が[倒れた]。",
+"de": "Durch den starken Wind ist der Baum im Garten umgefallen.",
+"r": "{強|つよ}い{風|かぜ}で、{庭|にわ}の{木|き}が[{倒|たお}れた]。"
+},
+"倒産|とうさん": {
+"s": "父の会社が去年[倒産]した。",
+"de": "Die Firma meines Vaters ist letztes Jahr in Konkurs gegangen.",
+"r": "{父|ちち}の{会社|かいしゃ}が{去年|きょねん}[{倒産|とうさん}]した。"
+},
 "借り|かり": {
 "s": "あなたには大きな[借り]がある。",
 "de": "Ich stehe tief in deiner Schuld.",

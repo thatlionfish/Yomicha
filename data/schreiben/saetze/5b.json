@@ -41,6 +41,16 @@
 "r": "この{本|ほん}は{読|よ}みやすい[{字体|じたい}]を{使|つか}っている。",
 "bedeutung": "Schriftart"
 },
+"存じる|ぞんじる": {
+"s": "その件については、よく[存じて]おります。",
+"de": "Über diese Angelegenheit weiß ich gut Bescheid.",
+"r": "その{件|けん}については、よく[{存|ぞん}じて]おります。"
+},
+"存ずる|ぞんずる": {
+"s": "皆様のご協力を、大変ありがたく[存ずる]。",
+"de": "Für die Mithilfe aller bin ich sehr dankbar.",
+"r": "{皆|みな}{様|さま}のご{協力|きょうりょく}を、{大変|たいへん}ありがたく[{存|ぞん}ずる]。"
+},
 "存在|そんざい": {
 "s": "宇宙人の[存在]を信じますか。",
 "de": "Glauben Sie an die Existenz von Außerirdischen?",
@@ -95,6 +105,11 @@
 "de": "Studierende kommen zum halben Preis hinein.",
 "r": "[{学生|がくせい}]は{半分|はんぶん}の{料金|りょうきん}で{入|い}れる。"
 },
+"学科|がっか": {
+"s": "どの[学科]に進むか、まだ決めていない。",
+"de": "Ich habe noch nicht entschieden, welches Studienfach ich wähle.",
+"r": "どの[{学科|がっか}]に{進|すす}むか、まだ{決|き}めていない。"
+},
 "学習|がくしゅう": {
 "s": "パソコンで外国語を[学習]している。",
 "de": "Ich lerne am Computer eine Fremdsprache.",
@@ -138,6 +153,21 @@
 "s": "母の声を聞いて[安心]した。",
 "de": "Als ich die Stimme meiner Mutter hörte, war ich beruhigt.",
 "r": "{母|はは}の{声|こえ}を{聞|き}いて[{安心|あんしん}]した。"
+},
+"完了|かんりょう": {
+"s": "申し込みはこれで[完了]です。",
+"de": "Damit ist die Anmeldung abgeschlossen.",
+"r": "{申|もう}し{込|こ}みはこれで[{完了|かんりょう}]です。"
+},
+"完全|かんぜん": {
+"s": "かぜはもう[完全]に治った。",
+"de": "Die Erkältung ist schon vollständig ausgeheilt.",
+"r": "かぜはもう[{完全|かんぜん}]に{治|なお}った。"
+},
+"完成|かんせい": {
+"s": "新しい駅ビルが来月[完成]する。",
+"de": "Das neue Bahnhofsgebäude wird nächsten Monat fertiggestellt.",
+"r": "{新|あたら}しい{駅|えき}ビルが{来月|らいげつ}[{完成|かんせい}]する。"
 },
 "定規|じょうぎ": {
 "s": "[定規]を使ってまっすぐな線を引いた。",
@@ -229,6 +259,16 @@
 "de": "Preiserhöhungen treffen die Haushaltskasse hart.",
 "r": "{値上|ねあ}げは[{家計|かけい}]に{大|おお}きくひびく。",
 "bedeutung": "Haushaltsfinanzen"
+},
+"宿|やど": {
+"s": "旅行の[宿]をネットで予約した。",
+"de": "Ich habe die Unterkunft für die Reise im Internet gebucht.",
+"r": "{旅行|りょこう}の[{宿|やど}]をネットで{予約|よやく}した。"
+},
+"宿題|しゅくだい": {
+"s": "夕ごはんの前に[宿題]を終わらせた。",
+"de": "Ich habe die Hausaufgaben vor dem Abendessen fertig gemacht.",
+"r": "{夕|ゆう}ごはんの{前|まえ}に[{宿題|しゅくだい}]を{終|お}わらせた。"
 },
 "寸法|すんぽう": {
 "s": "棚を買う前に、部屋の[寸法]を測った。",
