@@ -33,6 +33,11 @@
 "r": "{留学|りゅうがく}のため{一年間|いちねんかん}[{休学|きゅうがく}]した。",
 "bedeutung": "Beurlaubung vom Studium"
 },
+"休息|きゅうそく": {
+"s": "仕事の後は十分な[休息]が必要だ。",
+"de": "Nach der Arbeit braucht man genügend Erholung.",
+"r": "{仕事|しごと}の{後|あと}は{十分|じゅうぶん}な[{休息|きゅうそく}]が{必要|ひつよう}だ。"
+},
 "休業|きゅうぎょう": {
 "s": "年末年始は[休業]いたします。",
 "de": "Zum Jahreswechsel haben wir geschlossen.",
@@ -409,5 +414,10 @@
 "de": "Der Firmenchef genießt das Vertrauen der Angestellten.",
 "r": "{社長|しゃちょう}は{社員|しゃいん}の[{信任|しんにん}]を{得|え}ている。",
 "bedeutung": "Vertrauen"
+},
+"信号|しんごう": {
+"s": "[信号]が青になるまで待ちましょう。",
+"de": "Warten wir, bis die Ampel grün wird.",
+"r": "[{信号|しんごう}]が{青|あお}になるまで{待|ま}ちましょう。"
 }
 }

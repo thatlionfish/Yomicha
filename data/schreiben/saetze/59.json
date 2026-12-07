@@ -403,6 +403,11 @@
 "de": "Laut Wettervorhersage soll es morgen schneien.",
 "r": "[{天気予報|てんきよほう}]によると、{明日|あした}は{雪|ゆき}らしい。"
 },
+"夫婦|ふうふ": {
+"s": "隣の[夫婦]はいつも仲がいい。",
+"de": "Das Ehepaar nebenan versteht sich immer gut.",
+"r": "{隣|となり}の[{夫婦|ふうふ}]はいつも{仲|なか}がいい。"
+},
 "失う|うしなう": {
 "s": "自信を[失わないで]、もう一度やってみよう。",
 "de": "Verlier nicht das Selbstvertrauen und versuch es noch einmal.",

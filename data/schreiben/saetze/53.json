@@ -102,6 +102,40 @@
 "r": "この{国|くに}は[{南北|なんぼく}]に{長|なが}い。",
 "bedeutung": "Süden und Norden"
 },
+"単なる|たんなる": {
+"s": "それは[単なる]うわさにすぎない。",
+"de": "Das ist nichts als ein bloßes Gerücht.",
+"r": "それは[{単|たん}なる]うわさにすぎない。"
+},
+"単に|たんに": {
+"s": "私は[単に]理由を知りたいだけです。",
+"de": "Ich möchte lediglich den Grund wissen.",
+"r": "{私|わたし}は[{単|たん}に]{理由|りゆう}を{知|し}りたいだけです。"
+},
+"単位|たんい": {
+"s": "卒業するには[単位]が足りない。",
+"de": "Für den Abschluss fehlen mir Leistungspunkte.",
+"r": "{卒業|そつぎょう}するには[{単位|たんい}]が{足|た}りない。"
+},
+"単数|たんすう": {
+"s": "この名詞は[単数]の形で使います。",
+"de": "Dieses Nomen verwendet man im Singular.",
+"r": "この{名詞|めいし}は[{単数|たんすう}]の{形|かたち}で{使|つか}います。"
+},
+"単語|たんご": {
+"s": "毎日、新しい[単語]を十個覚えている。",
+"de": "Ich lerne jeden Tag zehn neue Vokabeln.",
+"r": "{毎日|まいにち}、{新|あたら}しい[{単語|たんご}]を{十個|じゅっこ}{覚|おぼ}えている。",
+"lesungen": {
+"十": "じゅっ",
+"十個": "じゅっこ"
+}
+},
+"卸す|おろす": {
+"s": "この会社は野菜を店に[卸して]いる。",
+"de": "Diese Firma beliefert Läden im Großhandel mit Gemüse.",
+"r": "この{会社|かいしゃ}は{野菜|やさい}を{店|みせ}に[{卸|おろ}して]いる。"
+},
 "原則|げんそく": {
 "s": "この部屋は[原則]として飲食禁止です。",
 "de": "In diesem Raum ist Essen und Trinken grundsätzlich verboten.",
@@ -235,5 +269,10 @@
 "s": "次の角を[右]に曲がってください。",
 "de": "Biegen Sie an der nächsten Ecke rechts ab.",
 "r": "{次|つぎ}の{角|かど}を[{右|みぎ}]に{曲|ま}がってください。"
+},
+"号|ごう": {
+"s": "雑誌の来月[号]は旅行の特集だ。",
+"de": "Die Ausgabe der Zeitschrift vom nächsten Monat hat Reisen als Schwerpunkt.",
+"r": "{雑誌|ざっし}の{来月|らいげつ}[{号|ごう}]は{旅行|りょこう}の{特集|とくしゅう}だ。"
 }
 }

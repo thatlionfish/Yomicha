@@ -1,0 +1,29 @@
+{
+ "s01.mp3": "ok",
+ "s02.mp3": "ok",
+ "s03.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "なか"
+  ],
+  "gehoert": "そして、なかのカフェで、いすのうらになまえをかきました。"
+ },
+ "s04.mp3": "ok",
+ "s05.mp3": "ok",
+ "s06.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "へん"
+  ],
+  "gehoert": "せんせいは、かがくのあるへんかをけんきゅうしてきました。"
+ },
+ "s07.mp3": "ok",
+ "s08.mp3": "ok",
+ "s09.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "と"
+  ],
+  "gehoert": "しょうをわたす。しきはじゅうにがつとおかにひらかれます。"
+ }
+}

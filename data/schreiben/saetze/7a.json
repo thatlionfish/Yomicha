@@ -5,6 +5,11 @@
 "r": "{春|はる}になったら、{庭|にわ}に{花|はな}の[{種|たね}]をまこう。",
 "bedeutung": "Samen, Kern; Stoff (für etwas), Ursache"
 },
+"種類|しゅるい": {
+"s": "この店にはお茶の[種類]がたくさんある。",
+"de": "In diesem Laden gibt es viele Teesorten.",
+"r": "この{店|みせ}にはお{茶|ちゃ}の[{種類|しゅるい}]がたくさんある。"
+},
 "空|から": {
 "s": "[空]のびんは箱に入れてください。",
 "de": "Legen Sie leere Flaschen bitte in die Kiste.",

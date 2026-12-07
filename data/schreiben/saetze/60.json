@@ -94,6 +94,16 @@
 "de": "Meine große Schwester hat ein fröhliches Wesen und viele Freunde.",
 "r": "{姉|あね}は{明|あか}るい[{性格|せいかく}]で、{友達|ともだち}が{多|おお}い。"
 },
+"息|いき": {
+"s": "寒い朝は[息]が白くなる。",
+"de": "An kalten Morgen wird der Atem weiß.",
+"r": "{寒|さむ}い{朝|あさ}は[{息|いき}]が{白|しろ}くなる。"
+},
+"息子|むすこ": {
+"s": "[息子]は来年、小学生になります。",
+"de": "Mein Sohn kommt nächstes Jahr in die Grundschule.",
+"r": "[{息子|むすこ}]は{来年|らいねん}、{小学生|しょうがくせい}になります。"
+},
 "悪|あく": {
 "s": "物語では[悪]がかならず負ける。",
 "de": "In Geschichten verliert immer das Böse.",

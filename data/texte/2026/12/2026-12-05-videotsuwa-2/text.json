@@ -19,7 +19,7 @@
       "tokens": [
         {"t": "おばあちゃん", "g": "Oma"},
         {"t": "、"},
-        {"t": "お元気", "r": "おげんき", "ruby": [["お", ""], ["元気", "げんき"]], "g": "gesund, munter; お元気ですか = Wie geht es dir?"},
+        {"t": "お元気", "r": "おげんき", "ruby": [["お", ""], ["元気", "げんき"]], "g": "gesund, munter; お元気ですか = Wie geht es dir?", "j": 5},
         {"t": "です"},
         {"t": "か"},
         {"t": "。"}
@@ -28,7 +28,7 @@
     },
     {
       "tokens": [
-        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr (die ersten Tage des Jahres)"},
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr (die ersten Tage des Jahres)", "j": 4},
         {"t": "は"},
         {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
         {"t": "が"},
@@ -130,7 +130,7 @@
         {"t": "電話", "r": "でんわ", "g": "Telefon, Anruf", "j": 5},
         {"t": "で"},
         {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "zeigen, beibringen", "j": 5, "gr": "g3"},
-        {"t": "あげます", "b": "あげる", "g": "(für jemanden) tun; 教えてあげる = (dir) zeigen", "j": 5, "gr": "g3"},
+        {"t": "あげます", "b": "あげる", "g": "(für jemanden) tun; 教えてあげる = (dir) zeigen", "j": 4, "gr": "g3"},
         {"t": "。"}
       ],
       "audio": "s07.mp3",
@@ -145,7 +145,7 @@
         {"t": "は"},
         {"t": "小さくて", "r": "ちいさくて", "ruby": [["小", "ちい"], ["さくて", ""]], "b": "小さい", "g": "klein (und deshalb)", "bg": "klein", "j": 5},
         {"t": "、"},
-        {"t": "見えにくい", "r": "みえにくい", "ruby": [["見", "み"], ["えにくい", ""]], "g": "schlecht zu sehen", "gr": "g4"},
+        {"t": "見えにくい", "r": "みえにくい", "ruby": [["見", "み"], ["えにくい", ""]], "g": "schlecht zu sehen", "gr": "g4", "j": 4},
         {"t": "か", "gr": "g4"},
         {"t": "も", "gr": "g4"},
         {"t": "しれません", "b": "しれる", "g": "(in かもしれません) vielleicht, es kann sein", "bg": "(in かもしれない) vielleicht, es kann sein", "gr": "g4"},
@@ -173,7 +173,7 @@
     },
     {
       "tokens": [
-        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr (die ersten Tage des Jahres)"},
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr (die ersten Tage des Jahres)", "j": 4},
         {"t": "の"},
         {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
         {"t": "は"},

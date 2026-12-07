@@ -92,6 +92,11 @@
 "de": "Durch das Auslandsstudium habe ich mein Verständnis der japanischen Kultur vertieft.",
 "r": "{留学|りゅうがく}して、{日本|にほん}{文化|ぶんか}への{理解|りかい}を[{深|ふか}めた]。"
 },
+"深刻|しんこく": {
+"s": "水不足は[深刻]な問題になっている。",
+"de": "Der Wassermangel ist zu einem ernsten Problem geworden.",
+"r": "{水不足|みずぶそく}は[{深刻|しんこく}]な{問題|もんだい}になっている。"
+},
 "深夜|しんや": {
 "s": "[深夜]まで仕事をして、とても疲れた。",
 "de": "Ich habe bis tief in die Nacht gearbeitet und bin sehr müde.",

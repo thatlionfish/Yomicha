@@ -43,6 +43,11 @@
 "de": "Ich habe die Sommerreise geplant.",
 "r": "{夏|なつ}の{旅行|りょこう}の[{計画|けいかく}]を{立|た}てた。"
 },
+"記号|きごう": {
+"s": "地図の[記号]の意味を調べた。",
+"de": "Ich habe die Bedeutung der Zeichen auf der Karte nachgeschlagen.",
+"r": "{地図|ちず}の[{記号|きごう}]の{意味|いみ}を{調|しら}べた。"
+},
 "記念|きねん": {
 "s": "旅行の[記念]に写真を撮った。",
 "de": "Zur Erinnerung an die Reise haben wir ein Foto gemacht.",

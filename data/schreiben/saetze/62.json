@@ -211,5 +211,28 @@
 "lesungen": {
 "抱い": "だい"
 }
+},
+"押える|おさえる": {
+"s": "風が強いので、帽子を手で[押えた]。",
+"de": "Weil der Wind stark war, hielt ich meinen Hut mit der Hand fest.",
+"r": "{風|かぜ}が{強|つよ}いので、{帽子|ぼうし}を{手|て}で[{押|おさ}えた]。"
+},
+"押さえる|おさえる": {
+"s": "紙が飛ばないように[押さえて]ください。",
+"de": "Halten Sie bitte das Papier fest, damit es nicht wegfliegt.",
+"r": "{紙|かみ}が{飛|と}ばないように[{押|お}さえて]ください。"
+},
+"押し入れ|おしいれ": {
+"s": "使わない布団は[押し入れ]にしまう。",
+"de": "Futons, die man nicht benutzt, räumt man in den Wandschrank.",
+"r": "{使|つか}わない{布団|ふとん}は[{押|お}し{入|い}れ]にしまう。"
+},
+"押す|おす": {
+"s": "このボタンを[押す]とドアが開きます。",
+"de": "Wenn man diesen Knopf drückt, geht die Tür auf.",
+"r": "このボタンを[{押|お}す]とドアが{開|あ}きます。",
+"lesungen": {
+"開き": "あき"
+}
 }
 }

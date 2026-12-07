@@ -196,6 +196,29 @@
 "r": "{前者|ぜんしゃ}は{安|やす}く、[{後者|こうしゃ}]は{丈夫|じょうぶ}だ。",
 "bedeutung": "letzterer"
 },
+"御|おん": {
+"s": "[御礼]を申し上げます。",
+"de": "Ich möchte Ihnen meinen Dank aussprechen.",
+"r": "[{御礼|おんれい}]を{申|もう}し{上|あ}げます。",
+"lesungen": {
+"御礼": "おんれい"
+}
+},
+"御|ご": {
+"s": "何かあれば、いつでも[御連絡]ください。",
+"de": "Wenn etwas ist, melden Sie sich bitte jederzeit.",
+"r": "{何|なに}かあれば、いつでも[{御|ご}{連絡|れんらく}]ください。"
+},
+"御中|おんちゅう": {
+"s": "会社あての手紙には「[御中]」と書く。",
+"de": "Auf Briefe an Firmen schreibt man „onchū“.",
+"r": "{会社|かいしゃ}あての{手紙|てがみ}には「[{御中|おんちゅう}]」と{書|か}く。"
+},
+"御飯|ごはん": {
+"s": "炊きたての[御飯]はとてもおいしい。",
+"de": "Frisch gekochter Reis schmeckt sehr gut.",
+"r": "{炊|た}きたての[{御飯|ごはん}]はとてもおいしい。"
+},
 "心|こころ": {
 "s": "その話を聞いて[心]が温かくなった。",
 "de": "Bei dieser Geschichte wurde mir warm ums Herz.",

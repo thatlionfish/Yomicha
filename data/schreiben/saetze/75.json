@@ -321,6 +321,11 @@
 "de": "In meiner Klasse gibt es fünf Austauschstudenten.",
 "r": "{私|わたし}のクラスには、[{留学生|りゅうがくせい}]が{五人|ごにん}いる。"
 },
+"番号|ばんごう": {
+"s": "ここに電話[番号]を書いてください。",
+"de": "Bitte schreiben Sie hier Ihre Telefonnummer hin.",
+"r": "ここに{電話|でんわ}[{番号|ばんごう}]を{書|か}いてください。"
+},
 "疑う|うたがう": {
 "s": "彼の話を[疑う]理由は何もない。",
 "de": "Es gibt keinen Grund, seine Geschichte anzuzweifeln.",

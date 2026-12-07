@@ -221,6 +221,11 @@
 "r": "この{道|みち}は{速度|そくど}が[{制限|せいげん}]されている。",
 "bedeutung": "Beschränkung, Begrenzung"
 },
+"刻む|きざむ": {
+"s": "ねぎを細かく[刻んで]、スープに入れる。",
+"de": "Man schneidet den Lauch fein und gibt ihn in die Suppe.",
+"r": "ねぎを{細|こま}かく[{刻|きざ}んで]、スープに{入|い}れる。"
+},
 "前|ぜん": {
 "s": "[前]首相がこの町を訪れた。",
 "de": "Der frühere Premierminister besuchte die Stadt.",

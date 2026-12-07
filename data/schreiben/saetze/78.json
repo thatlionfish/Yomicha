@@ -15,6 +15,26 @@
 "de": "Die Professorin ist in ihrem Büro.",
 "r": "{先生|せんせい}は[{研究室|けんきゅうしつ}]にいらっしゃいます。"
 },
+"破く|やぶく": {
+"s": "子どもが本のページを[破いて]しまった。",
+"de": "Das Kind hat eine Seite des Buches zerrissen.",
+"r": "{子|こ}どもが{本|ほん}のページを[{破|やぶ}いて]しまった。"
+},
+"破る|やぶる": {
+"s": "約束を[破る]のはよくないことだ。",
+"de": "Es ist nicht gut, ein Versprechen zu brechen.",
+"r": "{約束|やくそく}を[{破|やぶ}る]のはよくないことだ。"
+},
+"破れる|やぶれる": {
+"s": "古い紙袋が[破れて]、本が落ちた。",
+"de": "Die alte Papiertüte riss und die Bücher fielen heraus.",
+"r": "{古|ふる}い{紙袋|かみぶくろ}が[{破|やぶ}れて]、{本|ほん}が{落|お}ちた。"
+},
+"破産|はさん": {
+"s": "不景気で、その会社は[破産]した。",
+"de": "Wegen der Wirtschaftsflaute ging die Firma bankrott.",
+"r": "{不景気|ふけいき}で、その{会社|かいしゃ}は[{破産|はさん}]した。"
+},
 "確認|かくにん": {
 "s": "出かける前に、窓が閉まっているか[確認]した。",
 "de": "Bevor ich aus dem Haus ging, habe ich geprüft, ob die Fenster zu sind.",

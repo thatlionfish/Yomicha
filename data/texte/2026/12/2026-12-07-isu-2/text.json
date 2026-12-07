@@ -1,0 +1,373 @@
+{
+  "id": "2026-12-07-isu-2",
+  "date": "2026-12-07",
+  "topic": "welt",
+  "type": "nachricht",
+  "stufe": 2,
+  "feinstufe": 2.4,
+  "titleDe": "Nachricht: Ein Nobelpreisträger signiert einen Stuhl",
+  "title": [
+    {"t": "いす", "g": "Stuhl", "j": 5},
+    {"t": "の"},
+    {"t": "裏", "r": "うら", "g": "Unterseite, Rückseite", "j": 4},
+    {"t": "に"},
+    {"t": "サイン", "g": "Unterschrift, Signatur", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "ノーベル", "g": "Nobel"},
+        {"t": "化学賞", "r": "かがくしょう", "g": "Preis für Chemie"},
+        {"t": "に"},
+        {"t": "選ばれた", "r": "えらばれた", "ruby": [["選", "えら"], ["ばれた", ""]], "b": "選ぶ", "g": "auswählen", "j": 4},
+        {"t": "ソアイ", "g": "Soai (Prof. Kenso Soai, Tokyo University of Science)"},
+        {"t": "先生", "r": "せんせい", "g": "Professor, Lehrer (höfliche Anrede)", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "スウェーデン", "g": "Schweden"},
+        {"t": "に"},
+        {"t": "います", "b": "いる", "g": "sein, sich aufhalten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Professor Soai, der dieses Jahr den Nobelpreis für Chemie bekommt, ist jetzt in Schweden."
+    },
+    {
+      "tokens": [
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "六日", "r": "むいか", "g": "der Sechste (Tag im Monat)", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ノーベル", "g": "Nobel"},
+        {"t": "博物館", "r": "はくぶつかん", "g": "Museum", "j": 3},
+        {"t": "を"},
+        {"t": "たずねました", "b": "たずねる", "g": "besuchen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am 6. Dezember hat er das Nobelpreismuseum besucht."
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "innen, drinnen", "j": 5},
+        {"t": "の"},
+        {"t": "カフェ", "g": "Café"},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "いす", "g": "Stuhl", "j": 5},
+        {"t": "の"},
+        {"t": "裏", "r": "うら", "g": "Unterseite, Rückseite", "j": 4},
+        {"t": "に"},
+        {"t": "名前", "r": "なまえ", "g": "Name", "j": 5},
+        {"t": "を"},
+        {"t": "書きました", "r": "かきました", "ruby": [["書", "か"], ["きました", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Dann hat er im Café dort seinen Namen auf die Unterseite eines Stuhls geschrieben."
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "dies", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "賞", "r": "しょう", "g": "Preis, Auszeichnung", "j": 3},
+        {"t": "を"},
+        {"t": "受ける", "r": "うける", "ruby": [["受", "う"], ["ける", ""]], "g": "bekommen, entgegennehmen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "する", "g": "machen, tun", "j": 5},
+        {"t": "こと", "g": "Sache, etwas, das man tut", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Das tun die Preisträgerinnen und Preisträger jedes Jahr."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese(r, s)", "j": 5},
+        {"t": "いす", "g": "Stuhl", "j": 5},
+        {"t": "を"},
+        {"t": "実際", "r": "じっさい", "g": "Wirklichkeit; 実際に = tatsächlich", "j": 3},
+        {"t": "に"},
+        {"t": "客", "r": "きゃく", "g": "Gast", "j": 4},
+        {"t": "が"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5, "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "聞いて", "r": "きいて", "ruby": [["聞", "き"], ["いて", ""]], "b": "聞く", "g": "hören, erfahren", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "先生", "r": "せんせい", "g": "Professor, Lehrer (höfliche Anrede)", "j": 5},
+        {"t": "は"},
+        {"t": "おどろいた", "b": "おどろく", "g": "überrascht sein, staunen", "j": 4, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "いう", "g": "sagen; 〜ということです = wie es heißt", "j": 5, "gr": "g2"},
+        {"t": "こと", "g": "gehört zu ということです = wie es heißt", "j": 4, "gr": "g2"},
+        {"t": "です", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Als er hörte, dass Gäste diesen Stuhl tatsächlich benutzen, sei der Professor überrascht gewesen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "先生", "r": "せんせい", "g": "Professor, Lehrer (höfliche Anrede)", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "化学", "r": "かがく", "g": "Chemie", "j": 3},
+        {"t": "の"},
+        {"t": "ある", "g": "ein(e) bestimmte(r, s)", "j": 5},
+        {"t": "変化", "r": "へんか", "g": "Veränderung (hier: chemische Reaktion)", "j": 3},
+        {"t": "を"},
+        {"t": "研究", "r": "けんきゅう", "g": "Forschung", "j": 4},
+        {"t": "して", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "きました", "b": "くる", "g": "〜てくる = bis jetzt (immer wieder) tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Der Professor hat eine bestimmte chemische Veränderung (Reaktion) erforscht."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "diese(r, s)", "j": 5},
+        {"t": "変化", "r": "へんか", "g": "Veränderung (hier: chemische Reaktion)", "j": 3},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "できた", "b": "できる", "g": "entstehen", "j": 5},
+        {"t": "物", "r": "もの", "g": "Ding, Stoff", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "selbst, sich selbst", "j": 5},
+        {"t": "と"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich", "j": 5},
+        {"t": "物", "r": "もの", "g": "Ding, Stoff", "j": 5},
+        {"t": "を"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "herstellen, bilden", "j": 5, "gr": "g3"},
+        {"t": "の", "gr": "g3"},
+        {"t": "を", "gr": "g3"},
+        {"t": "助けます", "r": "たすけます", "ruby": [["助", "たす"], ["けます", ""]], "b": "助ける", "g": "helfen", "j": 3, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bei dieser Veränderung hilft der entstandene Stoff dabei, den gleichen Stoff wie er selbst zu bilden."
+    },
+    {
+      "tokens": [
+        {"t": "この", "g": "diese(r, s)", "j": 5},
+        {"t": "研究", "r": "けんきゅう", "g": "Forschung", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "生命", "r": "せいめい", "g": "Leben", "j": 3},
+        {"t": "の"},
+        {"t": "始まり", "r": "はじまり", "ruby": [["始", "はじ"], ["まり", ""]], "g": "Anfang, Ursprung", "j": 3},
+        {"t": "を"},
+        {"t": "知る", "r": "しる", "ruby": [["知", "し"], ["る", ""]], "g": "erfahren, wissen", "j": 5},
+        {"t": "ヒント", "g": "Hinweis", "j": 1},
+        {"t": "に"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と"},
+        {"t": "言われています", "r": "いわれています", "ruby": [["言", "い"], ["われています", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Man sagt, diese Forschung gebe einen Hinweis darauf, wie das Leben begonnen hat."
+    },
+    {
+      "tokens": [
+        {"t": "賞", "r": "しょう", "g": "Preis, Auszeichnung", "j": 3},
+        {"t": "を"},
+        {"t": "わたす", "g": "überreichen", "j": 5},
+        {"t": "式", "r": "しき", "g": "Feier, Zeremonie", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "十日", "r": "とおか", "g": "der Zehnte (Tag im Monat)", "j": 5},
+        {"t": "に"},
+        {"t": "開かれます", "r": "ひらかれます", "ruby": [["開", "ひら"], ["かれます", ""]], "b": "開く", "g": "(eine Veranstaltung) abhalten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Die Preisverleihung findet am 10. Dezember statt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と聞いて",
+      "j": 4,
+      "de": "Satz + と聞いて: „als ich/er hörte, dass …“. Danach folgt meist eine Reaktion wie Freude oder Staunen.",
+      "ex": "{友|とも}だちが{結婚|けっこん}すると{聞|き}いて、うれしくなりました。",
+      "exDe": "Als ich hörte, dass meine Freundin bzw. mein Freund heiratet, habe ich mich gefreut."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ということです",
+      "j": 3,
+      "de": "Satz + ということです: „wie es heißt“, „…, heißt es“. So gibt man in Nachrichten weiter, was jemand gesagt oder berichtet hat.",
+      "ex": "{駅|えき}の{人|ひと}によると、{次|つぎ}の{電車|でんしゃ}は{十分|じゅっぷん}{遅|おく}れるということです。",
+      "exDe": "Laut dem Bahnpersonal hat der nächste Zug zehn Minuten Verspätung."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜のを助ける",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + の + を助ける/手伝う: „helfen, … zu tun“. Das の macht aus dem Satzteil davor eine Sache.",
+      "ex": "{母|はは}が{料理|りょうり}を{作|つく}るのを{手伝|てつだ}いました。",
+      "exDe": "Ich habe meiner Mutter beim Kochen geholfen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "先生がおどろいたということですが、それはなぜですか。",
+      "qDe": "Es heißt, der Professor sei überrascht gewesen. Warum?",
+      "options": ["サインをしたいすに、これから{本当|ほんとう}にほかの人がすわると知ったから", "{博物館|はくぶつかん}のいすの{裏|うら}に、{昔|むかし}の{客|きゃく}の名前がたくさん書いてあったから", "{賞|しょう}を{受|う}ける人が毎年サインをすることを、その日にはじめて知ったから", "カフェの{客|きゃく}が、先生の研究について聞くために{実際|じっさい}に集まったから"],
+      "answer": 0,
+      "explain": "Satz 5: Er hörte, dass Gäste diesen Stuhl tatsächlich benutzen. ほかの人がすわる umschreibt 客が使う.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: ほかの人がすわる sagt mit anderen Worten dasselbe wie 客が使う, und 本当に steht für 実際に.",
+          "ja": "そのいすを{客|きゃく}が{本当|ほんとう}に使うと聞いたからです。",
+          "stellen": [[4, "実際に客が使うと聞いて"]]
+        },
+        {
+          "de": "Von Namen früherer Gäste steht nichts im Text. Den Namen auf die Unterseite schreibt der Professor selbst.",
+          "ja": "{昔|むかし}の{客|きゃく}の名前のことは書いてありません。",
+          "stellen": [[2, "いすの裏に名前を書きました"]]
+        },
+        {
+          "de": "Die jährliche Tradition wird im Text erklärt, aber nicht als Grund für sein Staunen genannt.",
+          "ja": "毎年することは、おどろいた{理由|りゆう}ではありません。",
+          "stellen": [[3, "毎年することです"]]
+        },
+        {
+          "de": "Es kamen keine Gäste, um ihn zu befragen. Das 聞いて im Text bedeutet, dass er etwas gehört hat.",
+          "ja": "{客|きゃく}が集まったことは書いてありません。聞いたのは先生です。",
+          "stellen": [[4, "聞いて、先生はおどろいた"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「これ」は何を{指|さ}していますか。",
+      "qDe": "Worauf bezieht sich „これ“?",
+      "options": ["{賞|しょう}を{受|う}ける前に、{博物館|はくぶつかん}で{化学|かがく}の研究について話すこと", "ノーベル{賞|しょう}の{博物館|はくぶつかん}に、{記念|きねん}の新しいいすを送ること", "カフェで使ういすの下の方に、{自分|じぶん}のサインをすること", "{賞|しょう}をわたす{式|しき}の後で、カフェに来た{客|きゃく}といすにすわること"],
+      "answer": 2,
+      "explain": "これ in Satz 4 verweist auf Satz 3: im Café den Namen auf die Unterseite eines Stuhls schreiben. 下の方にサインをする umschreibt 裏に名前を書く.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Von einem Vortrag im Museum steht nichts im Text. Er hat das Museum besucht und etwas geschrieben.",
+          "ja": "話したことは書いてありません。",
+          "stellen": [[1, "博物館をたずねました"]]
+        },
+        {
+          "de": "Er bringt keinen Stuhl mit. Er schreibt auf einen Stuhl, der schon im Café steht.",
+          "ja": "いすを送ったのではなく、いすに書きました。",
+          "stellen": [[2, "いすの裏に名前を書きました"]]
+        },
+        {
+          "de": "Richtig: 下の方にサインをする umschreibt 裏に名前を書きました, und これ meint genau den Satz davor.",
+          "ja": "「これ」は、いすの{裏|うら}に名前を書くことです。",
+          "stellen": [[2, "中のカフェで、いすの裏に名前を書きました"]]
+        },
+        {
+          "de": "Die Preisfeier kommt erst noch, und vom gemeinsamen Sitzen mit Gästen ist nicht die Rede.",
+          "ja": "{式|しき}はまだです。{客|きゃく}とすわることではありません。",
+          "stellen": [[8, "賞をわたす式は"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "先生が研究してきた{変化|へんか}は、どんな{変化|へんか}ですか。",
+      "qDe": "Was für eine chemische Veränderung hat der Professor erforscht?",
+      "options": ["できた物が少しずつ小さくなって、{最後|さいご}には{消|き}えてしまう{変化|へんか}", "できた物の力で、そっくりな物がさらに{増|ふ}えていく{変化|へんか}", "できた物が{自分|じぶん}と{違|ちが}う物に{変|か}わって、別の物を作る{変化|へんか}", "生きている物が近くにいるときだけ、物ができる{変化|へんか}"],
+      "answer": 1,
+      "explain": "Satz 6 und 7 zusammen: Bei dieser Veränderung hilft der entstandene Stoff dabei, den gleichen Stoff zu bilden. そっくりな物がさらに増えていく umschreibt 同じ物を作るのを助けます.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das Gegenteil: Es wird nicht weniger, sondern es entsteht noch mehr vom gleichen Stoff.",
+          "ja": "物は{消|き}えません。同じ物が作られます。",
+          "stellen": [[6, "同じ物を作る"]]
+        },
+        {
+          "de": "Richtig: そっくりな物がさらに増えていく umschreibt, dass der Stoff beim Bilden des gleichen Stoffs hilft.",
+          "ja": "できた物が、同じ物を作るのを{助|たす}けます。",
+          "stellen": [[6, "できた物が、自分と同じ物を作るのを助けます"]]
+        },
+        {
+          "de": "Es geht um 同じ物, also den gleichen Stoff, nicht um einen anderen.",
+          "ja": "{違|ちが}う物ではなく、同じ物です。",
+          "stellen": [[6, "自分と同じ物"]]
+        },
+        {
+          "de": "Dass Lebewesen in der Nähe sein müssen, steht nicht da. Das Leben kommt nur als Frage nach seinem Ursprung vor.",
+          "ja": "{生命|せいめい}は、研究がヒントになる話です。",
+          "stellen": [[7, "生命の始まりを知るヒント"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「裏」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 裏?",
+      "options": ["おもて", "よこ", "そこ", "うら"],
+      "answer": 3,
+      "explain": "裏 liest man うら (Rückseite, Unterseite). おもて ist 表 (Vorderseite), よこ ist 横 (Seite), そこ ist 底 (Boden).",
+      "evidence": [2],
+      "why": [
+        {
+          "de": "おもて schreibt man 表 und heißt Vorderseite, also das Gegenteil.",
+          "ja": "「おもて」は「表」と書きます。",
+          "stellen": [[2, "裏"]]
+        },
+        {
+          "de": "よこ schreibt man 横 und heißt Seite.",
+          "ja": "「よこ」は「横」と書きます。",
+          "stellen": [[2, "裏"]]
+        },
+        {
+          "de": "そこ schreibt man 底 und heißt Boden, etwa einer Schale.",
+          "ja": "「そこ」は「底」と書きます。",
+          "stellen": [[2, "裏"]]
+        },
+        {
+          "de": "Richtig: 裏 = うら, die Rückseite oder Unterseite.",
+          "ja": "「裏」は「うら」と読みます。",
+          "stellen": [[2, "裏"]]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "読売新聞（Infoseek） – ノーベル博物館で椅子の裏にサイン (6.12.2026)",
+      "url": "https://news.infoseek.co.jp/article/yomiuri_20261206_gyt1t00124/"
+    },
+    {
+      "name": "テレビ朝日（KSB） – 恒例行事、博物館の椅子にサイン",
+      "url": "https://news.ksb.co.jp/ann/article/17110361"
+    },
+    {
+      "name": "日本経済新聞 – ノーベル賞関連行事",
+      "url": "https://www.nikkei.com/article/DGXZQOGR03B4V0T01C26A2000000/"
+    },
+    {
+      "name": "東京理科大学 – ノーベル化学賞記念ページ",
+      "url": "https://www.tus.ac.jp/about/nobelprize2026/index.html"
+    }
+  ]
+}

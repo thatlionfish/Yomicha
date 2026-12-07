@@ -88,6 +88,11 @@
 "de": "Ein angenehmer Morgen, nicht wahr?",
 "r": "{気持|きも}ちのいい[{朝|あさ}]ですね。"
 },
+"朝御飯|あさごはん": {
+"s": "今朝は[朝御飯]を食べる時間がなかった。",
+"de": "Heute Morgen hatte ich keine Zeit zu frühstücken.",
+"r": "{今朝|けさ}は[{朝御飯|あさごはん}]を{食|た}べる{時間|じかん}がなかった。"
+},
 "期限|きげん": {
 "s": "レポートの提出[期限]は金曜日だ。",
 "de": "Die Abgabefrist für den Bericht ist Freitag.",

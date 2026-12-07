@@ -146,6 +146,11 @@
 "de": "In der Mittagspause war ich bei der Bank.",
 "r": "[{昼休|ひるやす}み]に{銀行|ぎんこう}へ{行|い}ってきた。"
 },
+"昼御飯|ひるごはん": {
+"s": "公園で[昼御飯]を食べませんか。",
+"de": "Wollen wir im Park zu Mittag essen?",
+"r": "{公園|こうえん}で[{昼御飯|ひるごはん}]を{食|た}べませんか。"
+},
 "昼間|ひるま": {
 "s": "この通りは[昼間]もあまり人がいない。",
 "de": "Diese Straße ist selbst tagsüber recht leer.",
@@ -182,6 +187,11 @@
 "s": "今はスマホで何でもできる[時代]だ。",
 "de": "Heute ist eine Zeit, in der man mit dem Handy alles kann.",
 "r": "{今|いま}はスマホで{何|なん}でもできる[{時代|じだい}]だ。"
+},
+"時刻|じこく": {
+"s": "駅で電車の出発[時刻]を確かめた。",
+"de": "Am Bahnhof habe ich die Abfahrtszeit des Zuges nachgesehen.",
+"r": "{駅|えき}で{電車|でんしゃ}の{出発|しゅっぱつ}[{時刻|じこく}]を{確|たし}かめた。"
 },
 "時計|とけい": {
 "s": "[時計]が五分おくれている。",

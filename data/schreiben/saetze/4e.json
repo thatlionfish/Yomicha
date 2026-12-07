@@ -786,6 +786,11 @@
 "r": "この{活動|かつどう}は{学生|がくせい}が[{主体|しゅたい}]だ。",
 "bedeutung": "Hauptträger"
 },
+"主婦|しゅふ": {
+"s": "この料理教室には[主婦]が多く通っている。",
+"de": "Diese Kochschule besuchen viele Hausfrauen.",
+"r": "この{料理|りょうり}{教室|きょうしつ}には[{主婦|しゅふ}]が{多|おお}く{通|かよ}っている。"
+},
 "主役|しゅやく": {
 "s": "彼女は初めて映画の[主役]に選ばれた。",
 "de": "Sie wurde zum ersten Mal für die Hauptrolle in einem Film ausgewählt.",

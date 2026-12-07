@@ -174,6 +174,32 @@
 "de": "Ich bin seit zwei Wochen in Japan.",
 "r": "{日本|にほん}に{来|き}て{二|に}[{週間|しゅうかん}]になる。"
 },
+"遅い|おそい": {
+"s": "もう[遅い]から、そろそろ帰ります。",
+"de": "Es ist schon spät, ich gehe langsam nach Hause.",
+"r": "もう[{遅|おそ}い]から、そろそろ{帰|かえ}ります。"
+},
+"遅れ|おくれ": {
+"s": "工事の[遅れ]を取り戻すのは難しい。",
+"de": "Es ist schwer, den Rückstand bei den Bauarbeiten aufzuholen.",
+"r": "{工事|こうじ}の[{遅|おく}れ]を{取|と}り{戻|もど}すのは{難|むずか}しい。"
+},
+"遅れる|おくれる": {
+"s": "雪のため、電車が三十分[遅れた]。",
+"de": "Wegen des Schnees hatte der Zug dreißig Minuten Verspätung.",
+"r": "{雪|ゆき}のため、{電車|でんしゃ}が{三十分|さんじゅっぷん}[{遅|おく}れた]。",
+"lesungen": {
+"三十": "さんじゅっ",
+"十": "じゅっ",
+"分": "ぷん",
+"三十分": "さんじゅっぷん"
+}
+},
+"遅刻|ちこく": {
+"s": "寝坊して、会社に[遅刻]してしまった。",
+"de": "Ich habe verschlafen und bin zu spät zur Arbeit gekommen.",
+"r": "{寝坊|ねぼう}して、{会社|かいしゃ}に[{遅刻|ちこく}]してしまった。"
+},
 "運|うん": {
 "s": "[運]よく最後の席が取れた。",
 "de": "Zum Glück bekam ich den letzten Platz.",
