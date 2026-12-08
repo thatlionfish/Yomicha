@@ -1,0 +1,361 @@
+{
+  "id": "2026-12-08-kasa-2",
+  "date": "2026-12-08",
+  "topic": "jlpt",
+  "type": "essay",
+  "stufe": 2,
+  "feinstufe": 2.3,
+  "titleDe": "Essay: Ein Regenschirm wird repariert",
+  "title": [
+    {"t": "傘", "r": "かさ", "g": "Regenschirm", "j": 5},
+    {"t": "を"},
+    {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4},
+    {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先週", "r": "せんしゅう", "g": "letzte Woche", "j": 5},
+        {"t": "の"},
+        {"t": "強い", "r": "つよい", "ruby": [["強", "つよ"], ["い", ""]], "g": "stark", "j": 5},
+        {"t": "風", "r": "かぜ", "g": "Wind", "j": 5},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "傘", "r": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "の"},
+        {"t": "骨", "r": "ほね", "g": "Knochen; hier: Speiche des Schirms", "j": 3},
+        {"t": "が"},
+        {"t": "一本", "r": "いちぽん", "g": "ein Stück (Zählwort für lange Dinge)", "j": 5},
+        {"t": "曲がって", "r": "まがって", "ruby": [["曲", "ま"], ["がって", ""]], "b": "曲がる", "g": "sich verbiegen"},
+        {"t": "しまいました", "b": "しまう", "g": "〜てしまう = leider passiert", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Beim starken Wind letzte Woche hat sich leider eine Speiche meines Schirms verbogen."
+    },
+    {
+      "tokens": [
+        {"t": "三年", "r": "さんねん", "g": "drei Jahre", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vor; vorn", "j": 5},
+        {"t": "に"},
+        {"t": "父", "r": "ちち", "g": "(mein) Vater", "j": 5},
+        {"t": "が"},
+        {"t": "くれた", "b": "くれる", "g": "(mir) geben, schenken", "j": 4},
+        {"t": "、"},
+        {"t": "青い", "r": "あおい", "ruby": [["青", "あお"], ["い", ""]], "g": "blau", "j": 5},
+        {"t": "傘", "r": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Es ist ein blauer Schirm, den mir mein Vater vor drei Jahren geschenkt hat."
+    },
+    {
+      "tokens": [
+        {"t": "駅", "r": "えき", "g": "Bahnhof", "j": 5},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vor; vorn", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "傘", "r": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "を"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "売っています", "r": "うっています", "ruby": [["売", "う"], ["っています", ""]], "b": "売る", "g": "verkaufen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "In den Läden vor dem Bahnhof gibt es viele billige Schirme zu kaufen."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "aber, jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "捨てる", "r": "すてる", "ruby": [["捨", "す"], ["てる", ""]], "g": "wegwerfen", "j": 4},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "もったい", "g": "gehört zu もったいない = schade drum", "gr": "g1"},
+        {"t": "ない", "g": "gehört zu もったいない = schade drum", "j": 5, "gr": "g1"},
+        {"t": "気", "r": "き", "g": "Gefühl; 気がする = das Gefühl haben", "j": 4, "gr": "g1"},
+        {"t": "が", "gr": "g1"},
+        {"t": "して", "b": "する", "g": "machen, tun; 気がする = das Gefühl haben", "j": 5, "gr": "g1"},
+        {"t": "、"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "の"},
+        {"t": "小さい", "r": "ちいさい", "ruby": [["小", "ちい"], ["さい", ""]], "g": "klein", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden, Geschäft", "j": 5},
+        {"t": "に"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, tragen; 持っていく = hinbringen", "j": 5},
+        {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen; 持って行く = hinbringen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Aber ich fand es zu schade, ihn wegzuwerfen, und habe ihn in einen kleinen Laden in der Nähe gebracht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden, Geschäft", "j": 5},
+        {"t": "の"},
+        {"t": "おじいさん", "g": "alter Mann", "j": 5},
+        {"t": "は"},
+        {"t": "傘", "r": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "を"},
+        {"t": "開いて", "r": "ひらいて", "ruby": [["開", "ひら"], ["いて", ""]], "b": "開く", "g": "öffnen, aufspannen", "j": 4},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "まだまだ", "g": "noch lange"},
+        {"t": "使えます", "r": "つかえます", "ruby": [["使", "つか"], ["えます", ""]], "b": "使える", "g": "benutzbar sein, noch gehen"},
+        {"t": "よ"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言いました", "r": "いいました", "ruby": [["言", "い"], ["いました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Der alte Mann im Laden spannte den Schirm auf und sagte: „Den kann man noch lange benutzen.“"
+    },
+    {
+      "tokens": [
+        {"t": "そして", "g": "und dann", "j": 5},
+        {"t": "、"},
+        {"t": "十分", "r": "じゅっぷん", "g": "zehn Minuten", "j": 4},
+        {"t": "ぐらい"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "きれいに", "b": "きれい", "g": "schön, ordentlich", "bg": "schön, sauber", "j": 5},
+        {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4},
+        {"t": "くれました", "b": "くれる", "g": "(mir) geben, schenken", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Dann hat er ihn in etwa zehn Minuten schön repariert."
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld; hier: Preis", "j": 5},
+        {"t": "は"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig", "j": 5},
+        {"t": "傘", "r": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "を"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "の"},
+        {"t": "と"},
+        {"t": "あまり", "g": "(mit Verneinung) nicht besonders", "j": 5},
+        {"t": "変わりません", "r": "かわりません", "ruby": [["変", "か"], ["わりません", ""]], "b": "変わる", "g": "sich unterscheiden, sich ändern", "j": 4},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Der Preis war nicht viel anders, als wenn ich einen billigen Schirm gekauft hätte."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "gehört zu それでも = trotzdem", "j": 4},
+        {"t": "も"},
+        {"t": "、"},
+        {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren", "j": 4, "gr": "g2"},
+        {"t": "もらって", "b": "もらう", "g": "〜てもらう = etwas für sich tun lassen", "j": 4, "gr": "g2"},
+        {"t": "よかった", "b": "よい", "g": "gut (gewesen), zum Glück", "bg": "gut", "j": 5, "gr": "g2"},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, finden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Trotzdem bin ich froh, dass ich ihn habe reparieren lassen."
+    },
+    {
+      "tokens": [
+        {"t": "ざあざあ", "g": "in Strömen (Regen)"},
+        {"t": "降る", "r": "ふる", "ruby": [["降", "ふ"], ["る", ""]], "g": "fallen (Regen)", "j": 5},
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "、"},
+        {"t": "この", "g": "diese(r, s)", "j": 5},
+        {"t": "傘", "r": "かさ", "g": "Regenschirm", "j": 5},
+        {"t": "が"},
+        {"t": "前", "r": "まえ", "g": "vor; vorn", "j": 5},
+        {"t": "より", "g": "als; mehr als"},
+        {"t": "大切に", "r": "たいせつに", "ruby": [["大切", "たいせつ"], ["に", ""]], "b": "大切", "g": "wertvoll", "bg": "wichtig, wertvoll", "j": 5},
+        {"t": "思えます", "r": "おもえます", "ruby": [["思", "おも"], ["えます", ""]], "b": "思える", "g": "(einem) vorkommen, erscheinen"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "An Tagen, an denen es in Strömen regnet, kommt mir dieser Schirm wertvoller vor als früher."
+    },
+    {
+      "tokens": [
+        {"t": "物", "r": "もの", "g": "Ding, Sache", "j": 5},
+        {"t": "を"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lange", "bg": "lang", "j": 5},
+        {"t": "使い", "r": "つかい", "ruby": [["使", "つか"], ["い", ""]], "b": "使う", "g": "benutzen", "j": 5, "gr": "g3"},
+        {"t": "続ければ", "r": "つづければ", "ruby": [["続", "つづ"], ["ければ", ""]], "b": "続ける", "g": "fortsetzen; Verbstamm + 続ける = weiter …", "j": 4, "gr": "g3"},
+        {"t": "、"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "も"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "weniger", "bg": "wenig", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "でしょう", "b": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Wenn man Dinge lange weiterbenutzt, wird es wohl auch weniger Müll geben."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜気がする",
+      "j": 3,
+      "de": "Satz + 気がする: „ich habe das Gefühl, dass …“. Man sagt damit vorsichtig, was man empfindet.",
+      "ex": "この{道|みち}は{前|まえ}に{来|き}たことがある{気|き}がします。",
+      "exDe": "Ich habe das Gefühl, schon einmal auf diesem Weg gewesen zu sein."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てよかった",
+      "j": 4,
+      "de": "Verb in て-Form + よかった: „gut, dass …“, „ich bin froh, dass …“. Mit てもらって: froh, dass jemand etwas für mich getan hat.",
+      "ex": "{傘|かさ}を{持|も}ってきてよかったです。",
+      "exDe": "Gut, dass ich einen Schirm mitgebracht habe."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜続ける",
+      "j": 3,
+      "de": "Verbstamm (ます-Form ohne ます) + 続ける: etwas weiter tun, ohne aufzuhören.",
+      "ex": "{雨|あめ}は{朝|あさ}から{降|ふ}り{続|つづ}けています。",
+      "exDe": "Es regnet seit dem Morgen ununterbrochen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が{傘|かさ}を店に持っていった{理由|りゆう}として{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Was ist der passendste Grund dafür, dass die Person, die erzählt, den Schirm in den Laden gebracht hat?",
+      "options": ["駅の前で売っている{傘|かさ}は、すぐに{骨|ほね}が{曲|ま}がりそうだと思ったから", "古い{傘|かさ}を{直|なお}すほうが、新しいのを買うよりずっと安いと知っていたから", "まだ{役|やく}に立ちそうな物をごみにするのは、よくないと{感|かん}じたから", "店のおじいさんが、まだまだ使えるから{直|なお}そうと言ってくれたから"],
+      "answer": 2,
+      "explain": "Satz 4: Wegwerfen kam der Person zu schade vor (もったいない). ごみにするのはよくない umschreibt das.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Über die Qualität der Schirme am Bahnhof steht nichts im Text, nur dass sie billig sind.",
+          "ja": "駅の前の{傘|かさ}が{弱|よわ}いとは書いてありません。",
+          "stellen": [[2, "安い傘をたくさん売っています"]]
+        },
+        {
+          "de": "Die Reparatur war nicht viel billiger: Der Preis war etwa so hoch wie für einen billigen neuen Schirm.",
+          "ja": "{直|なお}すお金は、安い{傘|かさ}とあまり{変|か}わりませんでした。",
+          "stellen": [[6, "あまり変わりませんでした"]]
+        },
+        {
+          "de": "Richtig: まだ役に立ちそうな物をごみにするのはよくない sagt mit anderen Worten dasselbe wie 捨てるのはもったいない.",
+          "ja": "{捨|す}てるのはもったいないと思ったからです。",
+          "stellen": [[3, "捨てるのはもったいない気がして"]]
+        },
+        {
+          "de": "Zeitlich vertauscht: Der alte Mann sagt das erst, nachdem der Schirm schon im Laden ist.",
+          "ja": "おじいさんが話したのは、店に行った後です。",
+          "stellen": [[4, "「まだまだ使えますよ」と言いました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["{傘|かさ}はあまり待たずに{直|なお}り、かかったお金は一本新しくするのと大きく{違|ちが}わなかった。", "{傘|かさ}を{直|なお}すには何日もかかったが、お金は少しも{払|はら}わなくてよかった。", "三年前に{傘|かさ}をくれた父が、{曲|ま}がった{傘|かさ}を小さい店まで持っていった。", "おじいさんは{傘|かさ}を開いて見て、安い新しい{傘|かさ}を買うようにすすめた。"],
+      "answer": 0,
+      "explain": "Satz 6 und 7 zusammen: Die Reparatur dauerte etwa zehn Minuten, und der Preis war nicht viel anders als für einen billigen Schirm.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Richtig: あまり待たずに steht für 十分ぐらいで, und 大きく違わなかった umschreibt あまり変わりませんでした.",
+          "ja": "{十分|じゅうふん}ぐらいで{直|なお}り、お金は安い{傘|かさ}と同じぐらいでした。",
+          "stellen": [[5, "十分ぐらいで"], [6, "あまり変わりませんでした"]]
+        },
+        {
+          "de": "Beides ist falsch: Es dauerte nur etwa zehn Minuten, und es hat Geld gekostet.",
+          "ja": "何日もかかっていません。お金も{払|はら}いました。",
+          "stellen": [[5, "十分ぐらいで"]]
+        },
+        {
+          "de": "Vertauschte Person: Der Vater hat den Schirm geschenkt, in den Laden gebracht hat ihn die erzählende Person.",
+          "ja": "店に持っていったのは、父ではなく{筆者|ひっしゃ}です。",
+          "stellen": [[1, "父がくれた"], [3, "持って行きました"]]
+        },
+        {
+          "de": "Das Gegenteil: Der alte Mann meint, der Schirm sei noch lange zu gebrauchen.",
+          "ja": "おじいさんは、まだ使えると言いました。",
+          "stellen": [[4, "まだまだ使えますよ"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに{合|あ}うものはどれですか。",
+      "qDe": "Was entspricht der Meinung der Person, die schreibt?",
+      "options": ["安い{傘|かさ}はたくさんあるから、こわれたらすぐに買ったほうがいい。", "雨の日にこまらないように、大切な{傘|かさ}は何本も持つほうがいい。", "父がくれた{傘|かさ}は、こわれないように、使わないで{置|お}くほうがいい。", "手元の物を{直|なお}しながら大事にすることは、{環境|かんきょう}のためにもなる。"],
+      "answer": 3,
+      "explain": "Satz 9 und 10: Der Schirm ist der Person jetzt wertvoller, und wer Dinge lange benutzt, macht weniger Müll. 環境のためになる umschreibt ごみも少なくなる.",
+      "evidence": [8, 9],
+      "why": [
+        {
+          "de": "Das Gegenteil: Trotz der billigen Schirme ist die Person froh, den alten repariert zu haben.",
+          "ja": "{筆者|ひっしゃ}は、{直|なお}してよかったと思っています。",
+          "stellen": [[7, "直してもらってよかった"]]
+        },
+        {
+          "de": "Von mehreren Schirmen als Vorrat steht nichts im Text.",
+          "ja": "何本も持つことは書いてありません。",
+          "stellen": [[9, "物を長く使い続ければ"]]
+        },
+        {
+          "de": "Die Person will die Dinge lange benutzen, nicht unbenutzt aufheben.",
+          "ja": "使わないのではなく、長く使います。",
+          "stellen": [[9, "長く使い続ければ"]]
+        },
+        {
+          "de": "Richtig: 直しながら大事にする steht für 長く使い続ける, und 環境のためになる umschreibt, dass es weniger Müll gibt.",
+          "ja": "長く使うと、ごみが少なくなると考えています。",
+          "stellen": [[9, "物を長く使い続ければ、ごみも少なくなる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「曲がって」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 曲がって?",
+      "options": ["さがって", "まがって", "ころがって", "ひろがって"],
+      "answer": 1,
+      "explain": "曲がる liest man まがる (sich verbiegen, abbiegen).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "さがって schreibt man 下がって und heißt sinken oder zurücktreten.",
+          "ja": "「さがって」は「下がって」と書きます。",
+          "stellen": [[0, "曲がって"]]
+        },
+        {
+          "de": "Richtig: 曲がって = まがって, verbogen.",
+          "ja": "「曲がって」は「まがって」と読みます。",
+          "stellen": [[0, "曲がって"]]
+        },
+        {
+          "de": "ころがって schreibt man 転がって und heißt rollen.",
+          "ja": "「ころがって」は「転がって」と書きます。",
+          "stellen": [[0, "曲がって"]]
+        },
+        {
+          "de": "ひろがって schreibt man 広がって und heißt sich ausbreiten.",
+          "ja": "「ひろがって」は「広がって」と書きます。",
+          "stellen": [[0, "曲がって"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

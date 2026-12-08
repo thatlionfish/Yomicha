@@ -592,6 +592,16 @@
 "r": "{明日|あした}は{八時|はちじ}に[{出社|しゅっしゃ}]します。",
 "bedeutung": "zur Arbeit kommen"
 },
+"出迎え|でむかえ": {
+"s": "空港で会社の人の[出迎え]を受けた。",
+"de": "Am Flughafen wurde ich von jemandem aus der Firma abgeholt.",
+"r": "{空港|くうこう}で{会社|かいしゃ}の{人|ひと}の[{出迎|でむか}え]を{受|う}けた。"
+},
+"出迎える|でむかえる": {
+"s": "店の主人が笑顔で客を[出迎えた]。",
+"de": "Der Ladeninhaber empfing die Gäste mit einem Lächeln.",
+"r": "{店|みせ}の{主人|しゅじん}が{笑顔|えがお}で{客|きゃく}を[{出迎|でむか}えた]。"
+},
 "出題|しゅつだい": {
 "s": "試験はこの本から[出題]される。",
 "de": "Die Prüfungsfragen kommen aus diesem Buch.",

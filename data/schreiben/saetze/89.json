@@ -1,4 +1,9 @@
 {
+"お見舞い|おみまい": {
+"s": "入院した友だちの[お見舞い]に行った。",
+"de": "Ich habe meinen Freund im Krankenhaus besucht.",
+"r": "{入院|にゅういん}した{友|とも}だちの[お{見舞|みま}い]に{行|い}った。"
+},
 "西|にし": {
 "s": "夕日が[西]の空にしずむ。",
 "de": "Die Abendsonne sinkt am westlichen Himmel.",
@@ -126,6 +131,16 @@
 "r": "{先輩|せんぱい}の{仕事|しごと}ぶりを[{見習|みなら}う]。",
 "bedeutung": "sich ein Beispiel nehmen"
 },
+"見舞い|みまい": {
+"s": "[見舞い]の花を病室にかざった。",
+"de": "Ich habe die Blumen vom Krankenbesuch im Krankenzimmer aufgestellt.",
+"r": "[{見舞|みま}い]の{花|はな}を{病室|びょうしつ}にかざった。"
+},
+"見舞う|みまう": {
+"s": "週末に入院中の祖父を[見舞う]つもりだ。",
+"de": "Am Wochenende will ich meinen Großvater im Krankenhaus besuchen.",
+"r": "{週末|しゅうまつ}に{入院中|にゅういんちゅう}の{祖父|そふ}を[{見舞|みま}う]つもりだ。"
+},
 "見計らう|みはからう": {
 "s": "時間を[見計らって]電話した。",
 "de": "Ich habe zu einem passenden Zeitpunkt angerufen.",
@@ -210,6 +225,11 @@
 "de": "Mein alter Herr angelt gern.",
 "r": "うちの[{親父|おやじ}]はつりが{好|す}きだ。",
 "bedeutung": "Vater (salopp)"
+},
+"親類|しんるい": {
+"s": "正月には[親類]が家に集まる。",
+"de": "Zu Neujahr kommen die Verwandten bei uns zu Hause zusammen.",
+"r": "{正月|しょうがつ}には[{親類|しんるい}]が{家|いえ}に{集|あつ}まる。"
 },
 "解散|かいさん": {
 "s": "練習のあと、駅の前で[解散]した。",

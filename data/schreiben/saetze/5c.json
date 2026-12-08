@@ -137,6 +137,21 @@
 "de": "Die Post vor dem Bahnhof öffnet um neun Uhr.",
 "r": "{駅前|えきまえ}の[{郵便局|ゆうびんきょく}]は{九時|くじ}に{開|ひら}く。"
 },
+"居る|いる": {
+"s": "今日はずっと家に[居る]予定だ。",
+"de": "Heute habe ich vor, die ganze Zeit zu Hause zu sein.",
+"r": "{今日|きょう}はずっと{家|いえ}に[{居|い}る]{予定|よてい}だ。"
+},
+"居眠り|いねむり": {
+"s": "電車の中でつい[居眠り]をしてしまった。",
+"de": "Im Zug bin ich unversehens eingedöst.",
+"r": "{電車|でんしゃ}の{中|なか}でつい[{居眠|いねむ}り]をしてしまった。"
+},
+"居間|いま": {
+"s": "家族は[居間]でテレビを見ている。",
+"de": "Die Familie sieht im Wohnzimmer fern.",
+"r": "{家族|かぞく}は[{居間|いま}]でテレビを{見|み}ている。"
+},
 "屋|や": {
 "s": "駅前の[パン屋]は朝七時に開く。",
 "de": "Die Bäckerei am Bahnhof öffnet um sieben.",

@@ -1,4 +1,14 @@
 {
+"迎え|むかえ": {
+"s": "雨なので、母が車で[迎え]に来てくれた。",
+"de": "Weil es regnete, hat mich meine Mutter mit dem Auto abgeholt.",
+"r": "{雨|あめ}なので、{母|はは}が{車|くるま}で[{迎|むか}え]に{来|き}てくれた。"
+},
+"迎える|むかえる": {
+"s": "駅まで友だちを[迎え]に行きます。",
+"de": "Ich gehe zum Bahnhof, um meine Freundin abzuholen.",
+"r": "{駅|えき}まで{友|とも}だちを[{迎|むか}え]に{行|い}きます。"
+},
 "近々|ちかぢか": {
 "s": "[近々]そちらへうかがいます。",
 "de": "Ich komme demnächst bei Ihnen vorbei.",
@@ -20,6 +30,11 @@
 "de": "Dies ist ein typisches Bauwerk der Moderne.",
 "r": "これは[{近代|きんだい}]の{建築|けんちく}を{代表|だいひょう}する{建物|たてもの}だ。",
 "bedeutung": "Neuzeit, Moderne"
+},
+"近寄る|ちかよる": {
+"s": "危ないから、工事の場所に[近寄らない]でください。",
+"de": "Es ist gefährlich, bitte nähern Sie sich nicht der Baustelle.",
+"r": "{危|あぶ}ないから、{工事|こうじ}の{場所|ばしょ}に[{近寄|ちかよ}らない]でください。"
 },
 "返済|へんさい": {
 "s": "毎月、ローンを[返済]している。",

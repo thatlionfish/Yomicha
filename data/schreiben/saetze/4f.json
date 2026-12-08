@@ -146,6 +146,11 @@
 "de": "In der Nähe des Bahnhofs entstehen immer mehr neue Wohnhäuser.",
 "r": "{駅|えき}の{近|ちか}くに{新|あたら}しい[{住宅|じゅうたく}]が{増|ふ}えている。"
 },
+"住居|じゅうきょ": {
+"s": "駅の近くに新しい[住居]を探している。",
+"de": "Ich suche eine neue Wohnung in Bahnhofsnähe.",
+"r": "{駅|えき}の{近|ちか}くに{新|あたら}しい[{住居|じゅうきょ}]を{探|さが}している。"
+},
 "体|からだ": {
 "s": "[体]をこわさないように気をつけてね。",
 "de": "Pass auf, dass du nicht krank wirst.",
@@ -419,5 +424,10 @@
 "s": "[信号]が青になるまで待ちましょう。",
 "de": "Warten wir, bis die Ampel grün wird.",
 "r": "[{信号|しんごう}]が{青|あお}になるまで{待|ま}ちましょう。"
+},
+"信頼|しんらい": {
+"s": "彼女はみんなから[信頼]されている。",
+"de": "Sie genießt das Vertrauen aller.",
+"r": "{彼女|かのじょ}はみんなから[{信頼|しんらい}]されている。"
 }
 }

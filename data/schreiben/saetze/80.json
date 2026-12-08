@@ -117,5 +117,10 @@
 "s": "父は毎朝[背広]を着て出かける。",
 "de": "Mein Vater zieht jeden Morgen einen Anzug an und geht aus dem Haus.",
 "r": "{父|ちち}は{毎朝|まいあさ}[{背広|せびろ}]を{着|き}て{出|で}かける。"
+},
+"背負う|せおう": {
+"s": "子どもが大きなかばんを[背負って]歩いている。",
+"de": "Ein Kind läuft mit einer großen Tasche auf dem Rücken.",
+"r": "{子|こ}どもが{大|おお}きなかばんを[{背負|せお}って]{歩|ある}いている。"
 }
 }

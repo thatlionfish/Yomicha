@@ -42,6 +42,27 @@
 "r": "{問題|もんだい}を{別|べつ}の[{側面|そくめん}]から{考|かんが}えてみよう。",
 "bedeutung": "Seite, Aspekt"
 },
+"偶|たま": {
+"s": "祖母とは[偶]に電話で話すだけだ。",
+"de": "Mit meiner Großmutter telefoniere ich nur ab und zu.",
+"r": "{祖母|そぼ}とは[{偶|たま}]に{電話|でんわ}で{話|はな}すだけだ。",
+"bedeutung": "selten, gelegentlich (偶に: ab und zu)"
+},
+"偶々|たまたま": {
+"s": "その日は[偶々]仕事が休みだった。",
+"de": "An dem Tag hatte ich zufällig frei.",
+"r": "その{日|ひ}は[{偶々|たまたま}]{仕事|しごと}が{休|やす}みだった。"
+},
+"偶数|ぐうすう": {
+"s": "[偶数]の番号の席は右側にあります。",
+"de": "Die Plätze mit geraden Nummern sind auf der rechten Seite.",
+"r": "[{偶数|ぐうすう}]の{番号|ばんごう}の{席|せき}は{右側|みぎがわ}にあります。"
+},
+"偶然|ぐうぜん": {
+"s": "駅で昔の友だちに[偶然]会った。",
+"de": "Am Bahnhof habe ich zufällig einen alten Freund getroffen.",
+"r": "{駅|えき}で{昔|むかし}の{友|とも}だちに[{偶然|ぐうぜん}]{会|あ}った。"
+},
 "備える|そなえる": {
 "s": "地震に[備えて]、水を買っておいた。",
 "de": "Für den Fall eines Erdbebens habe ich Wasser gekauft.",

@@ -10,6 +10,11 @@
 "de": "In diesem Laden gibt es viele Teesorten.",
 "r": "この{店|みせ}にはお{茶|ちゃ}の[{種類|しゅるい}]がたくさんある。"
 },
+"穴|あな": {
+"s": "くつ下に小さな[穴]があいた。",
+"de": "In meiner Socke ist ein kleines Loch.",
+"r": "くつ{下|した}に{小|ちい}さな[{穴|あな}]があいた。"
+},
 "空|から": {
 "s": "[空]のびんは箱に入れてください。",
 "de": "Legen Sie leere Flaschen bitte in die Kiste.",
@@ -87,6 +92,31 @@
 "r": "{部屋|へや}に{広|ひろ}い[{空間|くうかん}]を{作|つく}った。",
 "bedeutung": "Raum"
 },
+"突き当たり|つきあたり": {
+"s": "この道の[突き当たり]を左に曲がってください。",
+"de": "Biegen Sie am Ende dieser Straße links ab.",
+"r": "この{道|みち}の[{突|つ}き{当|あ}たり]を{左|ひだり}に{曲|ま}がってください。"
+},
+"突き当たる|つきあたる": {
+"s": "まっすぐ行くと、川に[突き当たります]。",
+"de": "Wenn man geradeaus geht, stößt man auf den Fluss.",
+"r": "まっすぐ{行|い}くと、{川|かわ}に[{突|つ}き{当|あ}たります]。"
+},
+"突く|つく": {
+"s": "老人はつえを[突いて]ゆっくり歩いた。",
+"de": "Der alte Mensch ging langsam am Stock.",
+"r": "{老人|ろうじん}はつえを[{突|つ}いて]ゆっくり{歩|ある}いた。"
+},
+"突っ込む|つっこむ": {
+"s": "彼は手をポケットに[突っ込んで]立っていた。",
+"de": "Er stand da, die Hände in den Taschen vergraben.",
+"r": "{彼|かれ}は{手|て}をポケットに[{突|つ}っ{込|こ}んで]{立|た}っていた。"
+},
+"突然|とつぜん": {
+"s": "[突然]、空が暗くなって雨が降り出した。",
+"de": "Plötzlich wurde der Himmel dunkel und es begann zu regnen.",
+"r": "[{突然|とつぜん}]、{空|そら}が{暗|くら}くなって{雨|あめ}が{降|ふ}り{出|だ}した。"
+},
 "立ち上がる|たちあがる": {
 "s": "名前を呼ばれて[立ち上がった]。",
 "de": "Als mein Name fiel, stand ich auf.",
@@ -135,5 +165,10 @@
 "lesungen": {
 "一": "いち"
 }
+},
+"竹|たけ": {
+"s": "庭の[竹]が風にゆれている。",
+"de": "Der Bambus im Garten wiegt sich im Wind.",
+"r": "{庭|にわ}の[{竹|たけ}]が{風|かぜ}にゆれている。"
 }
 }

@@ -270,11 +270,31 @@
 "de": "Ich habe die Hausaufgaben vor dem Abendessen fertig gemacht.",
 "r": "{夕|ゆう}ごはんの{前|まえ}に[{宿題|しゅくだい}]を{終|お}わらせた。"
 },
+"寄せる|よせる": {
+"s": "机を窓のほうに[寄せた]。",
+"de": "Ich habe den Tisch ans Fenster gerückt.",
+"r": "{机|つくえ}を{窓|まど}のほうに[{寄|よ}せた]。"
+},
+"寄る|よる": {
+"s": "帰りに本屋に[寄って]もいいですか。",
+"de": "Darf ich auf dem Heimweg kurz beim Buchladen vorbeischauen?",
+"r": "{帰|かえ}りに{本屋|ほんや}に[{寄|よ}って]もいいですか。"
+},
+"寄付|きふ": {
+"s": "古い本を学校に[寄付]した。",
+"de": "Ich habe der Schule alte Bücher gespendet.",
+"r": "{古|ふる}い{本|ほん}を{学校|がっこう}に[{寄付|きふ}]した。"
+},
 "寸法|すんぽう": {
 "s": "棚を買う前に、部屋の[寸法]を測った。",
 "de": "Bevor ich das Regal gekauft habe, habe ich das Zimmer ausgemessen.",
 "r": "{棚|たな}を{買|か}う{前|まえ}に、{部屋|へや}の[{寸法|すんぽう}]を{測|はか}った。",
 "bedeutung": "Maße, Abmessungen"
+},
+"寺|てら": {
+"s": "京都で古い[寺]をいくつも見た。",
+"de": "In Kyoto habe ich viele alte Tempel gesehen.",
+"r": "{京都|きょうと}で{古|ふる}い[{寺|てら}]をいくつも{見|み}た。"
 },
 "対談|たいだん": {
 "s": "雑誌に作家と歌手の[対談]が載っている。",

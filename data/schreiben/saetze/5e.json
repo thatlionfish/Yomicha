@@ -69,6 +69,11 @@
 "r": "{店|みせ}には{色々|いろいろ}な[{年代|ねんだい}]の{客|きゃく}が{来|く}る。",
 "bedeutung": "Altersgruppe"
 },
+"年寄|としより": {
+"s": "この町には[年寄り]が多く住んでいる。",
+"de": "In dieser Stadt wohnen viele alte Menschen.",
+"r": "この{町|まち}には[{年寄|としよ}り]が{多|おお}く{住|す}んでいる。"
+},
 "年度|ねんど": {
 "s": "新しい[年度]は四月に始まる。",
 "de": "Das neue Geschäftsjahr beginnt im April.",

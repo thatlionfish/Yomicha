@@ -1,4 +1,9 @@
 {
+"舞台|ぶたい": {
+"s": "初めて[舞台]に立って、とても緊張した。",
+"de": "Als ich zum ersten Mal auf der Bühne stand, war ich sehr nervös.",
+"r": "{初|はじ}めて[{舞台|ぶたい}]に{立|た}って、とても{緊張|きんちょう}した。"
+},
 "色|いろ": {
 "s": "どの[色]にするか迷っている。",
 "de": "Ich überlege noch, welche Farbe ich nehme.",

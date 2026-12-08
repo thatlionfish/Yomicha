@@ -4,6 +4,21 @@
 "de": "Ich habe starke Kopfschmerzen und gehe heute früh schlafen.",
 "r": "[{頭痛|ずつう}]がひどいので、{今日|きょう}は{早|はや}く{寝|ね}る。"
 },
+"頼む|たのむ": {
+"s": "兄に荷物を運ぶのを[頼んだ]。",
+"de": "Ich habe meinen älteren Bruder gebeten, das Gepäck zu tragen.",
+"r": "{兄|あに}に{荷物|にもつ}を{運|はこ}ぶのを[{頼|たの}んだ]。"
+},
+"頼もしい|たのもしい": {
+"s": "新しい仲間はとても[頼もしい]。",
+"de": "Auf die neuen Kollegen kann man sich sehr verlassen.",
+"r": "{新|あたら}しい{仲間|なかま}はとても[{頼|たの}もしい]。"
+},
+"頼る|たよる": {
+"s": "いつまでも親に[頼る]わけにはいかない。",
+"de": "Ich kann mich nicht ewig auf meine Eltern verlassen.",
+"r": "いつまでも{親|おや}に[{頼|たよ}る]わけにはいかない。"
+},
 "題|だい": {
 "s": "作文の[題]を自分で決めた。",
 "de": "Den Titel des Aufsatzes habe ich selbst gewählt.",

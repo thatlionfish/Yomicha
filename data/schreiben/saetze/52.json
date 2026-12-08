@@ -81,6 +81,11 @@
 "r": "{彼|かれ}は{医学|いがく}の[{分野|ぶんや}]で{有名|ゆうめい}だ。",
 "bedeutung": "Fachgebiet"
 },
+"分類|ぶんるい": {
+"s": "図書館の本は内容で[分類]されている。",
+"de": "Die Bücher in der Bibliothek sind nach Inhalt eingeteilt.",
+"r": "{図書館|としょかん}の{本|ほん}は{内容|ないよう}で[{分類|ぶんるい}]されている。"
+},
 "切っ掛け|きっかけ": {
 "s": "この映画を見たことが[切っ掛け]で、日本語を始めた。",
 "de": "Dass ich diesen Film gesehen habe, war der Anlass, mit Japanisch anzufangen.",
