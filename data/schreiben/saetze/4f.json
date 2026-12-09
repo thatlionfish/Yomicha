@@ -309,6 +309,11 @@
 "de": "Ich habe einen Aufsatz über die Sommerferien geschrieben.",
 "r": "{夏休|なつやす}みについて[{作文|さくぶん}]を{書|か}いた。"
 },
+"作曲|さっきょく": {
+"s": "この歌は兄が[作曲]した。",
+"de": "Dieses Lied hat mein älterer Bruder komponiert.",
+"r": "この{歌|うた}は{兄|あに}が[{作曲|さっきょく}]した。"
+},
 "作業|さぎょう": {
 "s": "[作業]の前に手順を確かめる。",
 "de": "Vor der Arbeit prüfe ich den Ablauf.",

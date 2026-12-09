@@ -180,6 +180,11 @@
 "r": "[{参議院|さんぎいん}]の{選挙|せんきょ}が{行|おこな}われた。",
 "bedeutung": "Oberhaus (des japanischen Parlaments)"
 },
+"及ぼす|およぼす": {
+"s": "気温の変化は農業に影響を[及ぼす]。",
+"de": "Temperaturveränderungen wirken sich auf die Landwirtschaft aus.",
+"r": "{気温|きおん}の{変化|へんか}は{農業|のうぎょう}に{影響|えいきょう}を[{及|およ}ぼす]。"
+},
 "友|とも": {
 "s": "彼とは長年の[友]だ。",
 "de": "Mit ihm bin ich seit vielen Jahren befreundet.",

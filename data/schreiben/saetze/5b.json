@@ -180,6 +180,16 @@
 "r": "[{実例|じつれい}]を{見|み}れば、{使|つか}い{方|かた}がよくわかる。",
 "bedeutung": "konkretes Beispiel, Beispiel aus der Praxis"
 },
+"客|きゃく": {
+"s": "週末は店に[客]がたくさん来る。",
+"de": "Am Wochenende kommen viele Kunden ins Geschäft.",
+"r": "{週末|しゅうまつ}は{店|みせ}に[{客|きゃく}]がたくさん{来|く}る。"
+},
+"客間|きゃくま": {
+"s": "泊まりに来た友人を[客間]に案内した。",
+"de": "Ich habe den Freund, der über Nacht blieb, ins Gästezimmer geführt.",
+"r": "{泊|と}まりに{来|き}た{友人|ゆうじん}を[{客間|きゃくま}]に{案内|あんない}した。"
+},
 "室|しつ": {
 "s": "この宿には客間が二[室]ある。",
 "de": "Die Herberge hat zwei Gästezimmer.",
@@ -291,10 +301,20 @@
 "r": "{棚|たな}を{買|か}う{前|まえ}に、{部屋|へや}の[{寸法|すんぽう}]を{測|はか}った。",
 "bedeutung": "Maße, Abmessungen"
 },
+"寺|じ": {
+"s": "京都旅行で[金閣寺]を見学した。",
+"de": "Auf der Reise nach Kyoto habe ich den Kinkaku-Tempel besichtigt.",
+"r": "{京都|きょうと}{旅行|りょこう}で[{金閣|きんかく}{寺|じ}]を{見学|けんがく}した。"
+},
 "寺|てら": {
 "s": "京都で古い[寺]をいくつも見た。",
 "de": "In Kyoto habe ich viele alte Tempel gesehen.",
 "r": "{京都|きょうと}で{古|ふる}い[{寺|てら}]をいくつも{見|み}た。"
+},
+"寺院|じいん": {
+"s": "この町には古い[寺院]が多い。",
+"de": "In dieser Stadt gibt es viele alte Tempel.",
+"r": "この{町|まち}には{古|ふる}い[{寺院|じいん}]が{多|おお}い。"
 },
 "対談|たいだん": {
 "s": "雑誌に作家と歌手の[対談]が載っている。",

@@ -5,6 +5,11 @@
 "r": "{長|なが}い{間|あいだ}[お{世話|せわ}になりました]。",
 "bedeutung": "Danke für Ihre Betreuung"
 },
+"お互い|おたがい": {
+"s": "これからも[お互い]に助け合いましょう。",
+"de": "Lasst uns einander auch in Zukunft helfen.",
+"r": "これからも[お{互|たが}い]に{助|たす}け{合|あ}いましょう。"
+},
 "お代わり|おかわり": {
 "s": "ご飯の[お代わり]はいかがですか。",
 "de": "Möchten Sie noch etwas Reis?",
@@ -362,6 +367,11 @@
 "de": "Das Flugzeug flog über die Stadt.",
 "r": "{飛行機|ひこうき}は{町|まち}の[{上空|じょうくう}]を{通|とお}った。",
 "bedeutung": "Himmel über"
+},
+"上等|じょうとう": {
+"s": "お祝いに[上等]なお茶をもらった。",
+"de": "Zur Feier habe ich erstklassigen Tee bekommen.",
+"r": "お{祝|いわ}いに[{上等|じょうとう}]なお{茶|ちゃ}をもらった。"
 },
 "上達|じょうたつ": {
 "s": "毎日練習すれば、必ず[上達]する。",
@@ -846,6 +856,11 @@
 "r": "{毎朝|まいあさ}{七時|しちじ}の{電車|でんしゃ}に[{乗|の}る]。",
 "bedeutung": "einsteigen, fahren (mit)"
 },
+"乗客|じょうきゃく": {
+"s": "バスの[乗客]は私だけだった。",
+"de": "Ich war der einzige Fahrgast im Bus.",
+"r": "バスの[{乗客|じょうきゃく}]は{私|わたし}だけだった。"
+},
 "乗車|じょうしゃ": {
 "s": "[乗車]する前に、切符を買ってください。",
 "de": "Bitte kaufen Sie vor dem Einsteigen eine Fahrkarte.",
@@ -995,6 +1010,11 @@
 "s": "[二日]前から少し熱が続いている。",
 "de": "Seit zwei Tagen habe ich leichtes Fieber.",
 "r": "[{二日|ふつか}]{前|まえ}から{少|すこ}し{熱|ねつ}が{続|つづ}いている。"
+},
+"互い|たがい": {
+"s": "二人は[互い]の意見を大切にしている。",
+"de": "Die beiden achten die Meinung des jeweils anderen.",
+"r": "{二人|ふたり}は[{互|たが}い]の{意見|いけん}を{大切|たいせつ}にしている。"
 },
 "五|ご": {
 "s": "[五]番の窓口へどうぞ。",

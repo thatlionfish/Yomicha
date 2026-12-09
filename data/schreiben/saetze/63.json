@@ -25,6 +25,26 @@
 "de": "Bitte bringen Sie am Tag selbst ein Lunchpaket mit.",
 "r": "{当日|とうじつ}はお{弁当|べんとう}を[{持参|じさん}]してください。"
 },
+"捕える|とらえる": {
+"s": "カメラは鳥が飛ぶ瞬間を[捕えた]。",
+"de": "Die Kamera hat den Moment eingefangen, in dem der Vogel losflog.",
+"r": "カメラは{鳥|とり}が{飛|と}ぶ{瞬間|しゅんかん}を[{捕|とら}えた]。"
+},
+"捕まえる|つかまえる": {
+"s": "子どもが庭で虫を[捕まえた]。",
+"de": "Das Kind hat im Garten ein Insekt gefangen.",
+"r": "{子|こ}どもが{庭|にわ}で{虫|むし}を[{捕|つか}まえた]。"
+},
+"捕まる|つかまる": {
+"s": "逃げていた犯人がついに[捕まった]。",
+"de": "Der flüchtige Täter wurde endlich gefasst.",
+"r": "{逃|に}げていた{犯人|はんにん}がついに[{捕|つか}まった]。"
+},
+"捕る|とる": {
+"s": "うちの猫はねずみを[捕る]のが上手だ。",
+"de": "Unsere Katze ist gut darin, Mäuse zu fangen.",
+"r": "うちの{猫|ねこ}はねずみを[{捕|と}る]のが{上手|じょうず}だ。"
+},
 "掛ける|かける": {
 "s": "コートは、入り口の横に[掛けて]ください。",
 "de": "Hängen Sie Ihren Mantel bitte neben dem Eingang auf.",

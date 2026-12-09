@@ -1,4 +1,30 @@
 {
+"等|とう": {
+"s": "くじ引きで[一等]の旅行券が当たった。",
+"de": "Bei der Verlosung habe ich als ersten Preis einen Reisegutschein gewonnen.",
+"r": "くじ{引|び}きで[{一等|いっとう}]の{旅行券|りょこうけん}が{当|あ}たった。",
+"lesungen": {
+"一": "いっ"
+}
+},
+"等|ら": {
+"s": "[彼等]は毎週ここで練習している。",
+"de": "Sie üben jede Woche hier.",
+"r": "[{彼|かれ}{等|ら}]は{毎週|まいしゅう}ここで{練習|れんしゅう}している。"
+},
+"等しい|ひとしい": {
+"s": "この二つの線は長さが[等しい]。",
+"de": "Diese beiden Linien sind gleich lang.",
+"r": "この{二|ふた}つの{線|せん}は{長|なが}さが[{等|ひと}しい]。"
+},
+"等分|とうぶん": {
+"s": "ケーキを六つに[等分]した。",
+"de": "Ich habe den Kuchen in sechs gleiche Teile geteilt.",
+"r": "ケーキを{六|むっ}つに[{等分|とうぶん}]した。",
+"lesungen": {
+"六": "むっ"
+}
+},
 "答|こたえ": {
 "s": "何度考えても[答]が出ない。",
 "de": "So oft ich nachdenke, ich finde keine Antwort.",

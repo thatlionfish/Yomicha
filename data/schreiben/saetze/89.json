@@ -231,6 +231,26 @@
 "de": "Zu Neujahr kommen die Verwandten bei uns zu Hause zusammen.",
 "r": "{正月|しょうがつ}には[{親類|しんるい}]が{家|いえ}に{集|あつ}まる。"
 },
+"観|かん": {
+"s": "その本を読んで[人生観]が変わった。",
+"de": "Durch das Buch hat sich meine Sicht auf das Leben verändert.",
+"r": "その{本|ほん}を{読|よ}んで[{人生観|じんせいかん}]が{変|か}わった。"
+},
+"観光|かんこう": {
+"s": "午後は市内を[観光]する予定だ。",
+"de": "Am Nachmittag wollen wir die Stadt besichtigen.",
+"r": "{午後|ごご}は{市内|しない}を[{観光|かんこう}]する{予定|よてい}だ。"
+},
+"観客|かんきゃく": {
+"s": "映画館は[観客]でいっぱいだった。",
+"de": "Das Kino war voller Zuschauer.",
+"r": "{映画館|えいがかん}は[{観客|かんきゃく}]でいっぱいだった。"
+},
+"観念|かんねん": {
+"s": "あの人は時間の[観念]がないようだ。",
+"de": "Diese Person scheint kein Zeitgefühl zu haben.",
+"r": "あの{人|ひと}は{時間|じかん}の[{観念|かんねん}]がないようだ。"
+},
 "解散|かいさん": {
 "s": "練習のあと、駅の前で[解散]した。",
 "de": "Nach dem Training haben wir uns vor dem Bahnhof getrennt.",

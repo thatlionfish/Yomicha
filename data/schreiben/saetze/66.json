@@ -267,6 +267,11 @@
 "r": "{会議|かいぎ}の[{曜日|ようび}]を{決|き}めましょう。",
 "bedeutung": "Wochentag"
 },
+"曲がる|まがる": {
+"s": "次の角を右に[曲がって]ください。",
+"de": "Bitte biegen Sie an der nächsten Ecke rechts ab.",
+"r": "{次|つぎ}の{角|かど}を{右|みぎ}に[{曲|ま}がって]ください。"
+},
 "更ける|ふける": {
 "s": "夜が[更ける]につれて、町は静かになる。",
 "de": "Je später die Nacht wird, desto stiller wird die Stadt.",

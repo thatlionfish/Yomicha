@@ -113,6 +113,11 @@
 "r": "[{雨天|うてん}]の{場合|ばあい}は{体育館|たいいくかん}で{行|おこな}う。",
 "bedeutung": "Regenwetter"
 },
+"雨戸|あまど": {
+"s": "台風が来る前に[雨戸]を閉めた。",
+"de": "Bevor der Taifun kam, habe ich die Regenläden geschlossen.",
+"r": "{台風|たいふう}が{来|く}る{前|まえ}に[{雨戸|あまど}]を{閉|し}めた。"
+},
 "電力|でんりょく": {
 "s": "夏は[電力]の使用がふえる。",
 "de": "Im Sommer steigt der Stromverbrauch.",

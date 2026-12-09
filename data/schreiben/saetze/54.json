@@ -117,6 +117,16 @@
 "r": "ここは{桜|さくら}で[{名高|なだか}い]{寺|てら}だ。",
 "bedeutung": "berühmt"
 },
+"吸う|すう": {
+"s": "山の上で新しい空気を[吸った]。",
+"de": "Oben auf dem Berg habe ich frische Luft eingeatmet.",
+"r": "{山|やま}の{上|うえ}で{新|あたら}しい{空気|くうき}を[{吸|す}った]。"
+},
+"吸収|きゅうしゅう": {
+"s": "このタオルは水をよく[吸収]する。",
+"de": "Dieses Handtuch saugt Wasser gut auf.",
+"r": "このタオルは{水|みず}をよく[{吸収|きゅうしゅう}]する。"
+},
 "告げる|つげる": {
 "s": "彼は何も[告げず]に出ていった。",
 "de": "Er ging, ohne etwas zu sagen.",
@@ -164,6 +174,26 @@
 "de": "Ich bin immer auf deiner Seite.",
 "r": "{私|わたし}はいつでもあなたの[{味方|みかた}]だ。",
 "bedeutung": "Verbündete(r)"
+},
+"呼び出す|よびだす": {
+"s": "放課後、先生に[呼び出された]。",
+"de": "Nach dem Unterricht wurde ich zur Lehrkraft gerufen.",
+"r": "{放課後|ほうかご}、{先生|せんせい}に[{呼|よ}び{出|だ}された]。"
+},
+"呼び掛ける|よびかける": {
+"s": "市は市民に節水を[呼び掛けて]いる。",
+"de": "Die Stadt ruft die Bürger zum Wassersparen auf.",
+"r": "{市|し}は{市民|しみん}に{節水|せっすい}を[{呼|よ}び{掛|か}けて]いる。"
+},
+"呼ぶ|よぶ": {
+"s": "具合が悪い人がいたので、駅員を[呼んだ]。",
+"de": "Weil es jemandem schlecht ging, habe ich das Bahnpersonal gerufen.",
+"r": "{具合|ぐあい}が{悪|わる}い{人|ひと}がいたので、{駅員|えきいん}を[{呼|よ}んだ]。"
+},
+"呼吸|こきゅう": {
+"s": "緊張したら、ゆっくり[呼吸]しよう。",
+"de": "Wenn du nervös bist, atme langsam.",
+"r": "{緊張|きんちょう}したら、ゆっくり[{呼吸|こきゅう}]しよう。"
 },
 "命令|めいれい": {
 "s": "犬は主人の[命令]をよく聞く。",

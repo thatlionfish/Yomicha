@@ -47,6 +47,16 @@
 "de": "Der Bus war voller Oberschüler.",
 "r": "バスは[{高校生|こうこうせい}]でいっぱいだった。"
 },
+"高等|こうとう": {
+"s": "彼はこの学校で[高等]教育を受けた。",
+"de": "Er hat an dieser Schule eine höhere Bildung erhalten.",
+"r": "{彼|かれ}はこの{学校|がっこう}で[{高等|こうとう}]{教育|きょういく}を{受|う}けた。"
+},
+"高等学校|こうとうがっこう": {
+"s": "姉は県立の[高等学校]に通っている。",
+"de": "Meine ältere Schwester besucht eine Oberschule der Präfektur.",
+"r": "{姉|あね}は{県|けん}{立|りつ}の[{高等学校|こうとうがっこう}]に{通|かよ}っている。"
+},
 "高速|こうそく": {
 "s": "新幹線は線路の上を[高速]で走る。",
 "de": "Der Shinkansen fährt mit hoher Geschwindigkeit über die Schienen.",

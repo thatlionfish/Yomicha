@@ -21,6 +21,21 @@
 "de": "Mein Großvater hat mir vom Krieg in seiner Kindheit erzählt.",
 "r": "{祖父|そふ}は{子|こ}どものころの[{戦争|せんそう}]の{話|はなし}をしてくれた。"
 },
+"戸|と": {
+"s": "寒いので、[戸]を閉めてください。",
+"de": "Es ist kalt, bitte schließen Sie die Tür.",
+"r": "{寒|さむ}いので、[{戸|と}]を{閉|し}めてください。"
+},
+"戻す|もどす": {
+"s": "読んだ本は元の場所に[戻して]ください。",
+"de": "Bitte stellen Sie gelesene Bücher an ihren Platz zurück.",
+"r": "{読|よ}んだ{本|ほん}は{元|もと}の{場所|ばしょ}に[{戻|もど}して]ください。"
+},
+"戻る|もどる": {
+"s": "忘れ物をしたので、家に[戻った]。",
+"de": "Ich hatte etwas vergessen und bin nach Hause zurückgegangen.",
+"r": "{忘|わす}れ{物|もの}をしたので、{家|いえ}に[{戻|もど}った]。"
+},
 "手|しゅ": {
 "s": "好きな野球選[手]に会えた。",
 "de": "Ich habe meinen Lieblings-Baseballspieler getroffen.",
@@ -152,6 +167,11 @@
 "de": "Die beiden Länder verhandelten über einen Ausweg aus dem Problem.",
 "r": "{両国|りょうこく}は{問題|もんだい}の[{打開|だかい}]に{向|む}けて{話|はな}し{合|あ}った。",
 "bedeutung": "Durchbruch, Ausweg"
+},
+"払い戻す|はらいもどす": {
+"s": "電車が止まったので、料金が[払い戻された]。",
+"de": "Weil der Zug nicht fuhr, wurde der Fahrpreis erstattet.",
+"r": "{電車|でんしゃ}が{止|と}まったので、{料金|りょうきん}が[{払|はら}い{戻|もど}された]。"
 },
 "払い込む|はらいこむ": {
 "s": "授業料を来週までに[払い込んで]ください。",

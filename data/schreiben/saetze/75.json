@@ -321,6 +321,16 @@
 "de": "In meiner Klasse gibt es fünf Austauschstudenten.",
 "r": "{私|わたし}のクラスには、[{留学生|りゅうがくせい}]が{五人|ごにん}いる。"
 },
+"留守|るす": {
+"s": "友達の家に行ったが、[留守]だった。",
+"de": "Ich war bei meinem Freund, aber es war niemand zu Hause.",
+"r": "{友達|ともだち}の{家|いえ}に{行|い}ったが、[{留守|るす}]だった。"
+},
+"留守番|るすばん": {
+"s": "弟は一人で[留守番]をしている。",
+"de": "Mein kleiner Bruder hütet allein das Haus.",
+"r": "{弟|おとうと}は{一人|ひとり}で[{留守番|るすばん}]をしている。"
+},
 "番号|ばんごう": {
 "s": "ここに電話[番号]を書いてください。",
 "de": "Bitte schreiben Sie hier Ihre Telefonnummer hin.",

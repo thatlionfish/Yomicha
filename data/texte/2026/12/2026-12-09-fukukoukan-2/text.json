@@ -1,0 +1,372 @@
+{
+  "id": "2026-12-09-fukukoukan-2",
+  "date": "2026-12-09",
+  "topic": "mode",
+  "type": "infoblatt",
+  "stufe": 2,
+  "feinstufe": 2.2,
+  "titleDe": "Infoblatt: So funktioniert die Kleidertauschbörse",
+  "title": [
+    {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+    {"t": "の"},
+    {"t": "交換", "r": "こうかん", "g": "Tausch; 交換する = tauschen", "j": 3},
+    {"t": "会", "r": "かい", "g": "Treffen, Veranstaltung", "j": 4},
+    {"t": "の"},
+    {"t": "案内", "r": "あんない", "g": "Information, Hinweis", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "駅前", "r": "えきまえ", "g": "vor dem Bahnhof"},
+        {"t": "の"},
+        {"t": "公民館", "r": "こうみんかん", "g": "Gemeindezentrum, Bürgerhaus"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "毎月", "r": "まいつき", "g": "jeden Monat", "j": 5},
+        {"t": "第二", "r": "だいに", "g": "der zweite", "j": 5},
+        {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
+        {"t": "に"},
+        {"t": "「"},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "の"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch; 交換する = tauschen", "j": 3},
+        {"t": "会", "r": "かい", "g": "Treffen, Veranstaltung", "j": 4},
+        {"t": "」"},
+        {"t": "を"},
+        {"t": "開いています", "r": "ひらいています", "ruby": [["開", "ひら"], ["いています", ""]], "b": "開く", "g": "veranstalten, abhalten", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Im Gemeindezentrum vor dem Bahnhof veranstalten wir jeden Monat am zweiten Sonntag eine „Kleidertauschbörse“."
+    },
+    {
+      "tokens": [
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "着られる", "r": "きられる", "ruby": [["着", "き"], ["られる", ""]], "b": "着る", "g": "tragen können, noch tragbar", "bg": "anziehen, tragen", "j": 5, "gr": "g1"},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "を"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
+        {"t": "くる", "g": "(her)kommen; 持ってくる = mitbringen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "ほか", "g": "anderer", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の"},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "と"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch; 交換する = tauschen", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wenn Sie Kleidung mitbringen, die man noch tragen kann, können Sie sie gegen die Kleidung anderer Leute tauschen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
+        {"t": "くる", "g": "(her)kommen; 持ってくる = mitbringen", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "一人", "r": "ひとり", "g": "eine Person, pro Person", "j": 5},
+        {"t": "五まい", "r": "ごまい", "ruby": [["五", "ご"], ["まい", ""]], "g": "fünf Stück (flache Dinge)", "j": 5},
+        {"t": "まで", "g": "bis, höchstens"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Pro Person dürfen Sie höchstens fünf Kleidungsstücke mitbringen."
+    },
+    {
+      "tokens": [
+        {"t": "家", "r": "いえ", "g": "Haus, Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "洗って", "r": "あらって", "ruby": [["洗", "あら"], ["って", ""]], "b": "洗う", "g": "waschen", "j": 5},
+        {"t": "から"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
+        {"t": "きて", "b": "くる", "g": "(her)kommen", "bg": "(her)kommen; 持ってくる = mitbringen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Bitte waschen Sie sie zu Hause, bevor Sie sie mitbringen."
+    },
+    {
+      "tokens": [
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "gekauft", "bg": "kaufen", "j": 5, "gr": "g2"},
+        {"t": "ばかり", "g": "〜たばかり = gerade erst …", "gr": "g2"},
+        {"t": "の"},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "は"},
+        {"t": "喜ばれます", "r": "よろこばれます", "ruby": [["喜", "よろこ"], ["ばれます", ""]], "b": "喜ぶ", "g": "sehr willkommen sein (man freut sich darüber)", "bg": "sich freuen", "j": 4},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "ぼろぼろ", "g": "zerschlissen, abgetragen"},
+        {"t": "の"},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "は"},
+        {"t": "受け取れません", "r": "うけとれません", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["れません", ""]], "b": "受け取れる", "g": "nicht annehmen können", "bg": "annehmen können"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Über gerade erst gekaufte Kleidung freut man sich, zerschlissene Kleidung können wir aber nicht annehmen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "受付", "r": "うけつけ", "g": "Empfang, Annahme (Tisch)", "j": 4},
+        {"t": "で"},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "を"},
+        {"t": "わたす", "g": "übergeben", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich, derselbe", "j": 5},
+        {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
+        {"t": "の"},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "が"},
+        {"t": "もらえます", "b": "もらえる", "g": "bekommen können"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn Sie am Empfang Ihre Kleidung abgeben, bekommen Sie gleich viele Karten."
+    },
+    {
+      "tokens": [
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein Stück (flaches Ding)", "j": 5},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "mögen; 好きな = beliebig, was einem gefällt", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "が"},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein Stück (flaches Ding)", "j": 5},
+        {"t": "もらえます", "b": "もらえる", "g": "bekommen können"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Für eine Karte bekommen Sie ein Kleidungsstück, das Ihnen gefällt."
+    },
+    {
+      "tokens": [
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "を"},
+        {"t": "持っていない", "r": "もっていない", "ruby": [["持", "も"], ["っていない", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
+        {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "百円", "r": "ひゃくえん", "g": "100 Yen", "j": 5},
+        {"t": "で"},
+        {"t": "カード", "g": "Karte", "j": 3},
+        {"t": "を"},
+        {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein Stück (flaches Ding)", "j": 5},
+        {"t": "買えます", "r": "かえます", "ruby": [["買", "か"], ["えます", ""]], "b": "買える", "g": "kaufen können"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wer keine Kleidung dabeihat, kann für 100 Yen eine Karte kaufen."
+    },
+    {
+      "tokens": [
+        {"t": "いろいろな", "b": "いろいろ", "g": "verschieden, allerlei", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "が"},
+        {"t": "ある", "g": "es gibt", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "見る", "r": "みる", "ruby": [["見", "み"], ["る", ""]], "g": "ansehen", "j": 5, "gr": "g3"},
+        {"t": "だけ", "g": "nur", "gr": "g3"},
+        {"t": "でも", "g": "auch; 〜だけでも = schon allein …", "j": 5, "gr": "g3"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "macht Spaß, schön", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Es gibt allerlei Kleidung, deshalb macht schon das Anschauen Spaß."
+    },
+    {
+      "tokens": [
+        {"t": "残った", "r": "のこった", "ruby": [["残", "のこ"], ["った", ""]], "b": "残る", "g": "übrig geblieben", "bg": "übrig bleiben", "j": 4},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
+        {"t": "が"},
+        {"t": "必要", "r": "ひつよう", "g": "nötig; 服が必要な人 = Menschen, die Kleidung brauchen", "j": 4},
+        {"t": "な", "b": "だ"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に"},
+        {"t": "送らせて", "r": "おくらせて", "ruby": [["送", "おく"], ["らせて", ""]], "b": "送る", "g": "schicken (dürfen)", "bg": "schicken", "j": 4, "gr": "g4"},
+        {"t": "いただきます", "b": "いただく", "g": "(bescheiden) bekommen", "bg": "(bescheiden) bekommen; 〜させていただきます = wir werden …", "j": 4, "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Übrig gebliebene Kleidung schicken wir an Menschen, die Kleidung brauchen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "可能形（〜られる）",
+      "j": 4,
+      "de": "Verben auf る wie 着る bilden „können“ mit 〜られる: 着られる = man kann es (noch) tragen. まだ着られる服 = Kleidung, die man noch tragen kann.",
+      "ex": "この{魚|さかな}は{生|なま}で{食|た}べられます。",
+      "exDe": "Diesen Fisch kann man roh essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たばかり",
+      "j": 4,
+      "de": "た-Form + ばかり: „gerade erst …“. Vor einem Nomen steht の: 買ったばかりの服 = gerade erst gekaufte Kleidung.",
+      "ex": "{日本|にほん}に{来|き}たばかりです。",
+      "exDe": "Ich bin gerade erst nach Japan gekommen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜だけでも",
+      "j": 3,
+      "de": "Verb (Wörterbuchform) + だけでも: „auch wenn man nur …“, „schon allein …“. 見るだけでも楽しい = schon das Anschauen macht Spaß.",
+      "ex": "{話|はなし}を{聞|き}くだけでも{勉強|べんきょう}になります。",
+      "exDe": "Auch wenn man nur zuhört, lernt man etwas."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜させていただきます",
+      "j": 3,
+      "de": "Kausativ-て-Form + いただきます: sehr höflich „wir werden … (mit Ihrer Erlaubnis)“. Häufig in Mitteilungen von Firmen und Ämtern.",
+      "ex": "{今日|きょう}はこれで{帰|かえ}らせていただきます。",
+      "exDe": "Ich verabschiede mich für heute."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["毎週の日曜日に行けば、いつでも服を{交換|こうかん}できる", "持ってきた服は、{受付|うけつけ}の人が{洗|あら}ってくれる", "わたした服と同じだけ、別の服を手に入れられる", "ぼろぼろの服でも、百円を{払|はら}えば{受|う}け{取|と}ってもらえる"],
+      "answer": 2,
+      "explain": "Satz 6 und 7 zusammen: Für die abgegebenen Stücke bekommt man gleich viele Karten, und jede Karte ist ein Kleidungsstück wert. Man erhält also so viele, wie man abgegeben hat.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Falsche Häufigkeit: Die Börse findet nur am zweiten Sonntag im Monat statt, nicht jede Woche.",
+          "ja": "{交換|こうかん}会は、毎週ではありません。",
+          "stellen": [[0, "毎月第二日曜日"]]
+        },
+        {
+          "de": "Vertauschte Person: Waschen muss man die Kleidung selbst zu Hause, bevor man sie mitbringt.",
+          "ja": "服は、{自分|じぶん}の家で{洗|あら}います。",
+          "stellen": [[3, "家で洗ってから持ってきてください"]]
+        },
+        {
+          "de": "Richtig: 同じ数のカード und カード一まいで服が一まい ergeben zusammen, dass man so viele Stücke bekommt, wie man abgibt.",
+          "ja": "服の{数|かず}と同じカードをもらって、服と{交換|こうかん}します。",
+          "stellen": [[5, "同じ数のカードがもらえます"], [6, "好きな服が一まいもらえます"]]
+        },
+        {
+          "de": "Falsch: Zerschlissene Kleidung wird gar nicht angenommen. Die 100 Yen sind für eine Karte, wenn man keine Kleidung dabeihat.",
+          "ja": "ぼろぼろの服は出せません。百円はカードのお金です。",
+          "stellen": [[4, "ぼろぼろの服は受け取れません"], [7, "百円でカードを一まい買えます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "服を持っていかなかった人は、どうすれば服がもらえますか。",
+      "qDe": "Wie bekommt jemand, der keine Kleidung mitgebracht hat, trotzdem Kleidung?",
+      "options": ["{受付|うけつけ}で名前を書いて、カードを借りる", "お金を{払|はら}って、カードを手に入れる", "{最後|さいご}に{残|のこ}った服の中から、ただで{選|えら}ぶ", "{次|つぎ}の月に服を持ってくると{約束|やくそく}する"],
+      "answer": 1,
+      "explain": "Satz 8: Wer keine Kleidung hat, kann für 100 Yen eine Karte kaufen. お金を払って手に入れる umschreibt 百円で買えます.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Vom Namenaufschreiben oder Leihen steht nichts im Text. Am Empfang gibt man Kleidung ab.",
+          "ja": "カードを借りる話はありません。",
+          "stellen": [[5, "受付で服をわたすと"]]
+        },
+        {
+          "de": "Richtig: お金を払って手に入れる umschreibt 百円で…買えます.",
+          "ja": "百円でカードを買います。",
+          "stellen": [[7, "百円でカードを一まい買えます"]]
+        },
+        {
+          "de": "Übrig gebliebene Kleidung wird nicht verschenkt, sondern an Menschen geschickt, die sie brauchen.",
+          "ja": "{残|のこ}った服は、{必要|ひつよう}な人に送ります。",
+          "stellen": [[9, "残った服は、服が必要な人に送らせていただきます"]]
+        },
+        {
+          "de": "Von einem Versprechen für den nächsten Monat steht nichts im Text.",
+          "ja": "{次|つぎ}の月の{約束|やくそく}は、書いてありません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「{残|のこ}った服」とありますが、どんな服のことですか。",
+      "qDe": "„Übrig gebliebene Kleidung“ – welche Kleidung ist damit gemeint?",
+      "options": ["持ってきた人が、家に持って帰る服", "よごれていて、{受付|うけつけ}で{返|かえ}された服", "五まいより多くて、出せなかった服", "{交換|こうかん}会で、だれももらわなかった服"],
+      "answer": 3,
+      "explain": "Gemeint sind die Stücke, die bei der Börse niemand mitgenommen hat (Satz 10, im Zusammenhang mit Satz 6 und 7). Sie werden an Bedürftige geschickt.",
+      "evidence": [6, 9],
+      "why": [
+        {
+          "de": "Was man wieder mit nach Hause nimmt, kann der Veranstalter nicht verschicken. Davon steht auch nichts im Text.",
+          "ja": "持って帰る服は、送ることができません。",
+          "stellen": [[9, "残った服は"]]
+        },
+        {
+          "de": "Von zurückgegebener schmutziger Kleidung steht nichts im Text; man soll vorher waschen.",
+          "ja": "{返|かえ}された服の話は、ありません。",
+          "stellen": [[3, "家で洗ってから持ってきてください"]]
+        },
+        {
+          "de": "Mehr als fünf Stück darf man nicht abgeben – das sind keine Reste der Börse.",
+          "ja": "五まいは、持ってくる服の{数|かず}です。",
+          "stellen": [[2, "一人五まいまでです"]]
+        },
+        {
+          "de": "Richtig: Übrig bleibt, was am Ende niemand mit seinen Karten genommen hat.",
+          "ja": "だれも{選|えら}ばなかった服は、会に{残|のこ}ります。",
+          "stellen": [[6, "好きな服が一まいもらえます"], [9, "残った服は"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ぼろぼろの服」とは、どんな服ですか。",
+      "qDe": "Was für Kleidung ist ぼろぼろの服?",
+      "options": ["古くて、ひどくいたんでいる服", "大きすぎて、体に{合|あ}わない服", "一度も着ていない新しい服", "{洗|あら}ったばかりで、まだぬれている服"],
+      "answer": 0,
+      "explain": "ぼろぼろ heißt zerschlissen, abgetragen. Im Satz steht es als Gegensatz zu gerade erst gekaufter Kleidung.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: ぼろぼろ beschreibt Dinge, die alt und stark beschädigt sind.",
+          "ja": "「ぼろぼろ」は、古（ふる）くて、こわれている様子（ようす）です。",
+          "stellen": [[4, "ぼろぼろの服"]]
+        },
+        {
+          "de": "Zu weite Kleidung nennt man ぶかぶか.",
+          "ja": "大（おお）きすぎる服は「ぶかぶか」と言（い）います。",
+          "stellen": [[4, "ぼろぼろの服"]]
+        },
+        {
+          "de": "Das Gegenteil: Neue Kleidung ist willkommen, ぼろぼろ wird nicht angenommen.",
+          "ja": "新（あたら）しい服は、喜（よろこ）ばれます。",
+          "stellen": [[4, "買ったばかりの服は喜ばれます"]]
+        },
+        {
+          "de": "Nasse Kleidung beschreibt man mit びしょびしょ.",
+          "ja": "ぬれている服は「びしょびしょ」と言（い）います。",
+          "stellen": [[4, "ぼろぼろの服"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}
