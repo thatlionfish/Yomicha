@@ -20,6 +20,11 @@
 "de": "Ich komme am Vierten von der Reise zurück.",
 "r": "{旅行|りょこう}から{帰|かえ}るのは[{四日|よっか}]だ。"
 },
+"因る|よる": {
+"s": "この遅れは、大雪に[因る]ものだ。",
+"de": "Diese Verspätung kommt vom starken Schneefall.",
+"r": "この{遅|おく}れは、{大雪|おおゆき}に[{因|よ}る]ものだ。"
+},
 "図|ず": {
 "s": "下の[図]を見てください。",
 "de": "Sehen Sie sich bitte die Abbildung unten an.",

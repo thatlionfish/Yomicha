@@ -1,0 +1,354 @@
+{
+  "id": "2026-12-11-kyusu-2",
+  "date": "2026-12-11",
+  "topic": "tee",
+  "type": "meinung",
+  "stufe": 2,
+  "feinstufe": 2.2,
+  "titleDe": "Meinung: Tee aus der Teekanne",
+  "title": [
+    {"t": "急須", "r": "きゅうす", "g": "Kyūsu (japanische Teekanne mit Seitengriff)"},
+    {"t": "で"},
+    {"t": "いれる", "g": "(Tee) zubereiten, aufgießen", "j": 5},
+    {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "in letzter Zeit", "j": 4},
+        {"t": "、"},
+        {"t": "急須", "r": "きゅうす", "g": "Kyūsu (japanische Teekanne mit Seitengriff)"},
+        {"t": "で"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を"},
+        {"t": "いれる", "g": "(Tee) zubereiten, aufgießen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person; Leute", "j": 5},
+        {"t": "が", "g": "aber"},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig(e); 少なくなる = weniger werden", "bg": "wenig(e)", "j": 5},
+        {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In letzter Zeit gießen immer weniger Leute Tee in einem Kyūsu auf."
+    },
+    {
+      "tokens": [
+        {"t": "ペットボトル", "g": "PET-Flasche, Plastikflasche"},
+        {"t": "の"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "は"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "買える", "r": "かえる", "ruby": [["買", "か"], ["える", ""]], "g": "kaufen können", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "お湯", "r": "おゆ", "ruby": [["お", ""], ["湯", "ゆ"]], "g": "heißes Wasser", "j": 4},
+        {"t": "を"},
+        {"t": "わかす", "g": "(Wasser) zum Kochen bringen, aufkochen", "j": 4},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person; Leute", "j": 5},
+        {"t": "が", "g": "aber"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig(e)", "j": 5},
+        {"t": "の"},
+        {"t": "でしょう", "b": "です", "g": "wohl, vermutlich"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Tee in PET-Flaschen kann man sofort kaufen, deshalb kochen wohl nur wenige Leute Wasser auf."
+    },
+    {
+      "tokens": [
+        {"t": "わたし", "g": "ich", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "前", "r": "まえ", "g": "früher, vorher", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ペットボトル", "g": "PET-Flasche, Plastikflasche"},
+        {"t": "の"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を"},
+        {"t": "ごくごく", "g": "in großen Schlucken (trinken)"},
+        {"t": "飲んでいました", "r": "のんでいました", "ruby": [["飲", "の"], ["んでいました", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch ich habe früher Flaschentee in großen Schlucken getrunken."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "でも", "g": "aber", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "の"},
+        {"t": "家", "r": "いえ", "g": "Haus, Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "急須", "r": "きゅうす", "g": "Kyūsu (japanische Teekanne mit Seitengriff)"},
+        {"t": "の"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を"},
+        {"t": "飲んで", "r": "のんで", "ruby": [["飲", "の"], ["んで", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "、"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke, Meinung", "j": 3},
+        {"t": "が", "g": "aber"},
+        {"t": "変わりました", "r": "かわりました", "ruby": [["変", "か"], ["わりました", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Aber als ich bei einer Freundin Tee aus dem Kyūsu getrunken habe, hat sich meine Meinung geändert."
+    },
+    {
+      "tokens": [
+        {"t": "香り", "r": "かおり", "ruby": [["香", "かお"], ["り", ""]], "g": "Duft, Aroma", "j": 3},
+        {"t": "が", "g": "aber"},
+        {"t": "よくて", "b": "よい", "g": "gut", "j": 5},
+        {"t": "、"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "も", "g": "auch"},
+        {"t": "やさしかった", "b": "やさしい", "g": "sanft, mild", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Er duftete gut und schmeckte auch mild."
+    },
+    {
+      "tokens": [
+        {"t": "それから", "g": "seitdem; danach", "j": 5},
+        {"t": "、"},
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "急須", "r": "きゅうす", "g": "Kyūsu (japanische Teekanne mit Seitengriff)"},
+        {"t": "で"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を"},
+        {"t": "いれるように", "b": "いれる", "g": "(Tee) zubereiten, aufgießen", "j": 5, "gr": "g1"},
+        {"t": "しています", "b": "する", "g": "machen, tun; 〜ようにしている = achtet darauf, … zu tun", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Seitdem achte ich darauf, jeden Morgen Tee im Kyūsu aufzugießen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "急須", "r": "きゅうす", "g": "Kyūsu (japanische Teekanne mit Seitengriff)"},
+        {"t": "は"},
+        {"t": "洗いにくい", "r": "あらいにくい", "ruby": [["洗", "あら"], ["いにくい", ""]], "g": "waschen, spülen", "gr": "g2", "j": 5},
+        {"t": "と"},
+        {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person; Leute", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "います", "b": "いる", "g": "(〜ている) gerade/gewohnheitsmäßig tun", "j": 5},
+        {"t": "が", "g": "aber"},
+        {"t": "、"},
+        {"t": "お湯", "r": "おゆ", "ruby": [["お", ""], ["湯", "ゆ"]], "g": "heißes Wasser", "j": 4},
+        {"t": "で"},
+        {"t": "流す", "r": "ながす", "ruby": [["流", "なが"], ["す", ""]], "g": "ausspülen, abspülen", "j": 3, "gr": "g3"},
+        {"t": "だけ", "g": "nur; 〜だけで = schon allein mit …", "gr": "g3"},
+        {"t": "で", "gr": "g3"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber", "j": 5},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Manche sagen, ein Kyūsu sei schwer zu reinigen, aber schon mit Ausspülen mit heißem Wasser wird er sauber."
+    },
+    {
+      "tokens": [
+        {"t": "急須", "r": "きゅうす", "g": "Kyūsu (japanische Teekanne mit Seitengriff)"},
+        {"t": "が", "g": "aber"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "と"},
+        {"t": "思う", "r": "おもう", "ruby": [["思", "おも"], ["う", ""]], "g": "denken, meinen", "j": 4, "gr": "g4"},
+        {"t": "の", "gr": "g4"},
+        {"t": "は", "gr": "g4"},
+        {"t": "、"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を"},
+        {"t": "待つ", "r": "まつ", "ruby": [["待", "ま"], ["つ", ""]], "g": "warten", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "に"},
+        {"t": "心", "r": "こころ", "g": "Herz, Gemüt", "j": 4},
+        {"t": "が", "g": "aber"},
+        {"t": "休まる", "r": "やすまる", "ruby": [["休", "やす"], ["まる", ""]], "g": "sich erholen, zur Ruhe kommen", "gr": "g4"},
+        {"t": "から", "g": "weil; 〜のは〜からです = der Grund ist, dass …", "gr": "g4"},
+        {"t": "です", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dass ich den Kyūsu gut finde, liegt daran, dass mein Gemüt in der Zeit, in der ich auf den Tee warte, zur Ruhe kommt."
+    },
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "alle (Anrede: Sie alle)", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "一度", "r": "いちど", "g": "einmal", "j": 4},
+        {"t": "ためして", "b": "ためす", "g": "ausprobieren", "j": 3},
+        {"t": "みて", "b": "みる", "g": "(mal) versuchen; 〜てみる = mal ausprobieren", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Probieren Sie es doch auch einmal aus."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ようにしている",
+      "j": 4,
+      "de": "Wörterbuchform + ようにしている: Man achtet bewusst darauf, etwas regelmäßig zu tun (eine Gewohnheit, die man sich vorgenommen hat).",
+      "ex": "{毎日|まいにち}{野菜|やさい}を{食|た}べるようにしています。",
+      "exDe": "Ich achte darauf, jeden Tag Gemüse zu essen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にくい",
+      "j": 4,
+      "de": "Verbstamm + にくい: „schwer zu …“, etwas lässt sich schlecht tun. Gegenteil: 〜やすい.",
+      "ex": "この{本|ほん}は{字|じ}が{小|ちい}さくて{読|よ}みにくいです。",
+      "exDe": "Dieses Buch ist schwer zu lesen, weil die Schrift klein ist."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜だけで",
+      "j": 4,
+      "de": "„schon allein mit …“, „nur indem man …“: Es braucht nicht mehr als das.",
+      "ex": "ボタンを{押|お}すだけで{電気|でんき}がつきます。",
+      "exDe": "Schon mit einem Druck auf den Knopf geht das Licht an."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜のは〜からです",
+      "j": 3,
+      "de": "Den Grund hervorheben: „Dass …, liegt daran, dass …“. Zuerst steht die Sache (〜のは), am Ende der Grund (〜からです).",
+      "ex": "{遅|おく}れたのは、{電車|でんしゃ}が{止|と}まったからです。",
+      "exDe": "Dass ich zu spät war, lag daran, dass der Zug stehen geblieben ist."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「考えが{変|か}わりました」とあるが、それはなぜか。",
+      "qDe": "Es heißt „meine Meinung hat sich geändert“. Warum?",
+      "options": ["ペットボトルのお茶が買えなくなったから", "友だちの家で{急須|きゅうす}の{洗|あら}い{方|かた}を聞いたから", "友だちの家で飲んだお茶がとてもおいしかったから", "お茶をいれる人が少なくなったから"],
+      "answer": 2,
+      "explain": "Satz 4 und 5 zusammen: Bei einer Freundin hat die Verfasserin Tee aus dem Kyūsu getrunken – er duftete gut und schmeckte mild. Das heißt: Er war sehr lecker.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Steht nicht im Text: Im Text heißt es im Gegenteil, dass man Flaschentee sofort kaufen kann.",
+          "ja": "本文では、ペットボトルのお茶はすぐ買えると書いてあります。",
+          "stellen": [[1, "すぐ買える"]]
+        },
+        {
+          "de": "Bei der Freundin hat sie Tee getrunken, aber von einer Anleitung zum Spülen ist dort keine Rede. Das Spülen kommt erst am Ende vor und ist nicht der Grund für den Sinneswandel.",
+          "ja": "友だちの家では、お茶を飲みました。{洗|あら}い{方|かた}を聞いたとは書いてありません。",
+          "stellen": [[6, "お湯で流すだけできれいになります"]]
+        },
+        {
+          "de": "Richtig: „duftete gut und schmeckte mild“ (香りがよくて、味もやさしかった) wird hier mit „sehr lecker“ (とてもおいしかった) umschrieben.",
+          "ja": "友だちの家のお茶は、{香|かお}りがよくて味もやさしかったです。",
+          "stellen": [[3, "友だちの家で急須のお茶を飲んで"], [4, "香りがよくて、味もやさしかった"]]
+        },
+        {
+          "de": "Dass weniger Leute Tee aufgießen, steht am Anfang, ist aber eine allgemeine Beobachtung und nicht der Grund für ihre neue Meinung.",
+          "ja": "これは{最近|さいきん}のようすで、考えが{変|か}わった{理由|りゆう}ではありません。",
+          "stellen": [[0, "お茶をいれる人が少なくなりました"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["{筆者|ひっしゃ}は今、朝になると{急須|きゅうす}を使っている", "{筆者|ひっしゃ}は今も、ペットボトルのお茶をよく飲んでいる", "{筆者|ひっしゃ}の友だちの家には、{急須|きゅうす}がない", "{急須|きゅうす}を{洗|あら}うには、お{湯|ゆ}がたくさんいる"],
+      "answer": 0,
+      "explain": "Satz 6: Seitdem gießt die Verfasserin jeden Morgen Tee im Kyūsu auf – sie benutzt also morgens den Kyūsu.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Richtig: „jeden Morgen im Kyūsu Tee aufgießen“ (毎朝急須でお茶をいれる) wird zu „wenn es Morgen wird, benutzt sie den Kyūsu“ umschrieben.",
+          "ja": "毎朝、{急須|きゅうす}でお茶をいれていると書いてあります。",
+          "stellen": [[5, "毎朝急須でお茶をいれるようにしています"]]
+        },
+        {
+          "de": "Falsche Zeit: Flaschentee hat sie früher (前は) getrunken, nicht heute.",
+          "ja": "ペットボトルのお茶を飲んでいたのは前のことです。",
+          "stellen": [[2, "前は"]]
+        },
+        {
+          "de": "Gegenteil: Bei der Freundin hat sie gerade Tee aus dem Kyūsu getrunken, also hat die Freundin einen.",
+          "ja": "友だちの家で{急須|きゅうす}のお茶を飲みました。",
+          "stellen": [[3, "友だちの家で急須のお茶を飲んで"]]
+        },
+        {
+          "de": "Steht nicht im Text: Es heißt nur, dass Ausspülen mit heißem Wasser reicht, nicht, dass man viel davon braucht.",
+          "ja": "お{湯|ゆ}で{流|なが}すだけと書いてありますが、たくさんいるとは書いてありません。",
+          "stellen": [[6, "お湯で流すだけで"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに{合|あ}うものはどれか。",
+      "qDe": "Was passt zur Meinung der Verfasserin?",
+      "options": ["{急須|きゅうす}は{洗|あら}いにくいので、あまり使わないほうがいい", "ペットボトルのお茶は、{急須|きゅうす}のお茶より{香|かお}りがいい", "お茶をいれる時間がないなら、飲まなくてもいい", "お茶ができるまで待っていると、気持ちが楽になる"],
+      "answer": 3,
+      "explain": "Satz 8: Sie findet den Kyūsu gut, weil beim Warten auf den Tee das Gemüt zur Ruhe kommt – man fühlt sich also entspannter.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das sagen andere Leute; die Verfasserin widerspricht: Ausspülen mit heißem Wasser genügt.",
+          "ja": "{洗|あら}いにくいと言うのはほかの人です。{筆者|ひっしゃ}はお{湯|ゆ}で{流|なが}すだけでいいと考えています。",
+          "stellen": [[6, "洗いにくいと言う人もいますが"]]
+        },
+        {
+          "de": "Gegenteil: Gerade den Duft des Kyūsu-Tees lobt sie; einen Vergleich zugunsten des Flaschentees gibt es nicht.",
+          "ja": "{香|かお}りがよかったのは{急須|きゅうす}のお茶です。",
+          "stellen": [[4, "香りがよくて"]]
+        },
+        {
+          "de": "Steht nicht im Text: Über Zeitmangel sagt sie nichts – sie empfiehlt eher, es einmal auszuprobieren.",
+          "ja": "本文には書いてありません。{筆者|ひっしゃ}は、一度ためしてみてくださいと言っています。",
+          "stellen": [[8, "一度ためしてみてください"]]
+        },
+        {
+          "de": "Richtig: „beim Warten auf den Tee kommt das Gemüt zur Ruhe“ (お茶を待つ時間に心が休まる) wird mit „man fühlt sich entspannter“ (気持ちが楽になる) umschrieben.",
+          "ja": "お茶を待つ時間に心が休まると書いてあります。",
+          "stellen": [[7, "お茶を待つ時間に心が休まる"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「香り」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれか。",
+      "qDe": "Welche Lesung von 香り ist am besten?",
+      "options": ["こおり", "かおり", "かいり", "こうり"],
+      "answer": 1,
+      "explain": "香り liest man かおり (Duft, Aroma). こおり ist 氷 (Eis).",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "こおり ist 氷 (Eis) – klingt ähnlich, ist aber ein anderes Wort.",
+          "ja": "こおりは「氷（こおり）」です。",
+          "stellen": [[4, "香り"]]
+        },
+        {
+          "de": "Richtig: 香り liest man かおり.",
+          "ja": "香りは「かおり」と読みます。",
+          "stellen": [[4, "香り"]]
+        },
+        {
+          "de": "かいり gibt es als Lesung von 香り nicht.",
+          "ja": "「かいり」という読み方はありません。",
+          "stellen": [[4, "香り"]]
+        },
+        {
+          "de": "こう ist die On-Lesung von 香 (z. B. in 香水 こうすい), aber 香り mit Okurigana liest man かおり.",
+          "ja": "香水（こうすい）の「こう」です。香りは「かおり」です。",
+          "stellen": [[4, "香り"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

@@ -45,10 +45,30 @@
 "de": "In der Besprechung kann jeder seine Meinung sagen.",
 "r": "{会議|かいぎ}ではだれでも[{意見|いけん}]が{言|い}える。"
 },
+"意識|いしき": {
+"s": "最近、健康を[意識]して野菜を食べている。",
+"de": "In letzter Zeit esse ich bewusst Gemüse, um auf meine Gesundheit zu achten.",
+"r": "{最近|さいきん}、{健康|けんこう}を[{意識|いしき}]して{野菜|やさい}を{食|た}べている。"
+},
 "感覚|かんかく": {
 "s": "寒さで、指の[感覚]がなくなった。",
 "de": "Vor Kälte hatte ich kein Gefühl mehr in den Fingern.",
 "r": "{寒|さむ}さで、{指|ゆび}の[{感覚|かんかく}]がなくなった。",
 "bedeutung": "Empfindung, Gefühl, Sinn"
+},
+"慣らす|ならす": {
+"s": "新しい靴を少しずつ足に[慣らす]。",
+"de": "Ich gewöhne meine Füße nach und nach an die neuen Schuhe.",
+"r": "{新|あたら}しい{靴|くつ}を{少|すこ}しずつ{足|あし}に[{慣|な}らす]。"
+},
+"慣れる|なれる": {
+"s": "日本の生活にもう[慣れました]か。",
+"de": "Haben Sie sich schon an das Leben in Japan gewöhnt?",
+"r": "{日本|にほん}の{生活|せいかつ}にもう[{慣|な}れました]か。"
+},
+"慣行|かんこう": {
+"s": "この会社には、古い[慣行]がまだ残っている。",
+"de": "In dieser Firma gibt es noch alte Gepflogenheiten.",
+"r": "この{会社|かいしゃ}には、{古|ふる}い[{慣行|かんこう}]がまだ{残|のこ}っている。"
 }
 }

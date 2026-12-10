@@ -1,4 +1,15 @@
 {
+"程|ほど": {
+"s": "駅から歩いて十分[程]のところに住んでいる。",
+"de": "Ich wohne etwa zehn Minuten zu Fuß vom Bahnhof entfernt.",
+"r": "{駅|えき}から{歩|ある}いて{十分|じゅうふん}[{程|ほど}]のところに{住|す}んでいる。",
+"bedeutung": "etwa, ungefähr; Maß"
+},
+"程度|ていど": {
+"s": "一日三十分[程度]なら、毎日歩けそうだ。",
+"de": "Etwa dreißig Minuten am Tag könnte ich wohl jeden Tag gehen.",
+"r": "{一日|いちにち}{三十分|さんじゅうふん}[{程度|ていど}]なら、{毎日|まいにち}{歩|ある}けそうだ。"
+},
 "種|たね": {
 "s": "春になったら、庭に花の[種]をまこう。",
 "de": "Wenn der Frühling kommt, säen wir Blumensamen im Garten.",

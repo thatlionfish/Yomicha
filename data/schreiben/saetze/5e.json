@@ -42,6 +42,16 @@
 "de": "Sie ist stets freundlich zu den Menschen um sie herum.",
 "r": "{彼女|かのじょ}は[{常|つね}に]{周|まわ}りの{人|ひと}に{優|やさ}しい。"
 },
+"常識|じょうしき": {
+"s": "電車の中で大きな声で話さないのは[常識]だ。",
+"de": "Im Zug nicht laut zu sprechen, ist selbstverständlich.",
+"r": "{電車|でんしゃ}の{中|なか}で{大|おお}きな{声|こえ}で{話|はな}さないのは[{常識|じょうしき}]だ。"
+},
+"平凡|へいぼん": {
+"s": "[平凡]な毎日だが、わたしは幸せだ。",
+"de": "Mein Alltag ist gewöhnlich, aber ich bin glücklich.",
+"r": "[{平凡|へいぼん}]な{毎日|まいにち}だが、わたしは{幸|しあわ}せだ。"
+},
 "平常|へいじょう": {
 "s": "雪がやんで、電車は[平常]どおりに動いている。",
 "de": "Der Schnee hat aufgehört, und die Züge fahren wieder wie gewohnt.",

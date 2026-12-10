@@ -1,4 +1,9 @@
 {
+"お酒|おさけ": {
+"s": "父は[お酒]をあまり飲まない。",
+"de": "Mein Vater trinkt nicht viel Alkohol.",
+"r": "{父|ちち}は[お{酒|さけ}]をあまり{飲|の}まない。"
+},
 "お金|おかね": {
 "s": "旅行のために[お金]をためている。",
 "de": "Ich spare Geld für eine Reise.",
@@ -13,6 +18,21 @@
 "s": "荷物の[配達]は夕方になるそうだ。",
 "de": "Das Paket wird angeblich erst am Abend zugestellt.",
 "r": "{荷物|にもつ}の[{配達|はいたつ}]は{夕方|ゆうがた}になるそうだ。"
+},
+"酒|さけ": {
+"s": "この町は[酒]づくりで有名だ。",
+"de": "Diese Stadt ist für ihre Sake-Herstellung berühmt.",
+"r": "この{町|まち}は[{酒|さけ}]づくりで{有名|ゆうめい}だ。"
+},
+"酒|しゅ": {
+"s": "お正月に[日本酒]を少し飲んだ。",
+"de": "Zu Neujahr habe ich ein wenig japanischen Sake getrunken.",
+"r": "お{正月|しょうがつ}に[{日本酒|にほんしゅ}]を{少|すこ}し{飲|の}んだ。"
+},
+"酒場|さかば": {
+"s": "駅の近くに古い[酒場]がある。",
+"de": "In der Nähe des Bahnhofs gibt es eine alte Kneipe.",
+"r": "{駅|えき}の{近|ちか}くに{古|ふる}い[{酒場|さかば}]がある。"
 },
 "重|じゅう": {
 "s": "夏の外の仕事は[重]労働だ。",

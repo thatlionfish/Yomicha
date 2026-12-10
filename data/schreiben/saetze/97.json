@@ -39,6 +39,16 @@
 "r": "{火事|かじ}のときは、[{非常口|ひじょうぐち}]から{外|そと}に{出|で}てください。",
 "bedeutung": "Un-, Nicht- (Vorsilbe)"
 },
+"非常|ひじょう": {
+"s": "[非常]の時は、この階段を使ってください。",
+"de": "Benutzen Sie im Notfall bitte diese Treppe.",
+"r": "[{非常|ひじょう}]の{時|とき}は、この{階段|かいだん}を{使|つか}ってください。"
+},
+"非常に|ひじょうに": {
+"s": "今年の夏は[非常に]暑かった。",
+"de": "Dieser Sommer war äußerst heiß.",
+"r": "{今年|ことし}の{夏|なつ}は[{非常|ひじょう}に]{暑|あつ}かった。"
+},
 "非行|ひこう": {
 "s": "町では、若者の[非行]を防ぐ活動が続いている。",
 "de": "In der Stadt laufen weiter Aktionen, die Jugenddelinquenz verhindern sollen.",

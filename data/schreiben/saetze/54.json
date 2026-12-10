@@ -117,6 +117,16 @@
 "r": "ここは{桜|さくら}で[{名高|なだか}い]{寺|てら}だ。",
 "bedeutung": "berühmt"
 },
+"否|いや": {
+"s": "[否]、その話は聞いていない。",
+"de": "Nein, davon habe ich nichts gehört.",
+"r": "[{否|いや}]、その{話|はなし}は{聞|き}いていない。"
+},
+"否定|ひてい": {
+"s": "彼はうわさをはっきり[否定]した。",
+"de": "Er hat das Gerücht klar dementiert.",
+"r": "{彼|かれ}はうわさをはっきり[{否定|ひてい}]した。"
+},
 "吸う|すう": {
 "s": "山の上で新しい空気を[吸った]。",
 "de": "Oben auf dem Berg habe ich frische Luft eingeatmet.",

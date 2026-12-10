@@ -110,6 +110,11 @@
 "r": "{今日|きょう}の{相手|あいて}はとても[{強気|つよき}]だ。",
 "bedeutung": "forsch, selbstbewusst"
 },
+"強盗|ごうとう": {
+"s": "そのドラマで、彼は[強盗]の役をしている。",
+"de": "In dieser Serie spielt er die Rolle eines Räubers.",
+"r": "そのドラマで、{彼|かれ}は[{強盗|ごうとう}]の{役|やく}をしている。"
+},
 "強行|きょうこう": {
 "s": "雨の中で試合を[強行]した。",
 "de": "Man zog das Spiel trotz Regens durch.",

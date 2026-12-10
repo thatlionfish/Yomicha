@@ -150,6 +150,11 @@
 "r": "[{先着|せんちゃく}]{百名|ひゃくめい}に{記念品|きねんひん}を{差|さ}し{上|あ}げます。",
 "bedeutung": "Reihenfolge des Eintreffens"
 },
+"先程|さきほど": {
+"s": "[先程]お電話した田中です。",
+"de": "Hier ist Tanaka, ich habe vorhin angerufen.",
+"r": "[{先程|さきほど}]お{電話|でんわ}した{田中|たなか}です。"
+},
 "先行|せんこう": {
 "s": "うわさばかりが[先行]している。",
 "de": "Die Gerüchte eilen den Tatsachen voraus.",

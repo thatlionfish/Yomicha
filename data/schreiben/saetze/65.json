@@ -46,6 +46,11 @@
 "de": "Dieses Land wurde lange von einem König beherrscht.",
 "r": "この{国|くに}は{長|なが}い{間|あいだ}、{王|おう}に[{支配|しはい}]されていた。"
 },
+"敗|はい": {
+"s": "今年のチームは五勝[二敗]だった。",
+"de": "Die Mannschaft hatte dieses Jahr fünf Siege und zwei Niederlagen.",
+"r": "{今年|ことし}のチームは{五勝|ごしょう}[{二敗|にはい}]だった。"
+},
 "教|きょう": {
 "s": "この国ではキリスト[教]を信じる人が多い。",
 "de": "In diesem Land sind viele Menschen Christen.",
@@ -311,6 +316,11 @@
 "r": "{今年|ことし}から{試験|しけん}の[{方式|ほうしき}]が{変|か}わった。",
 "bedeutung": "Methode, Verfahren, System"
 },
+"方程式|ほうていしき": {
+"s": "数学の授業で[方程式]を習った。",
+"de": "Im Matheunterricht haben wir Gleichungen gelernt.",
+"r": "{数学|すうがく}の{授業|じゅぎょう}で[{方程式|ほうていしき}]を{習|なら}った。"
+},
 "方言|ほうげん": {
 "s": "祖父の話す[方言]は分かりにくい。",
 "de": "Den Dialekt meines Großvaters versteht man schwer.",
@@ -435,6 +445,11 @@
 "de": "Im Laden am Bahnhof habe ich Dinge für den Alltag gekauft.",
 "r": "{駅前|えきまえ}の{店|みせ}で[{日用品|にちようひん}]を{買|か}った。",
 "bedeutung": "Gegenstände des täglichen Bedarfs"
+},
+"日程|にってい": {
+"s": "旅行の[日程]が決まったら教えてください。",
+"de": "Sag mir bitte Bescheid, wenn der Reiseplan feststeht.",
+"r": "{旅行|りょこう}の[{日程|にってい}]が{決|き}まったら{教|おし}えてください。"
 },
 "早い|はやい": {
 "s": "今朝はいつもより[早く]目がさめた。",

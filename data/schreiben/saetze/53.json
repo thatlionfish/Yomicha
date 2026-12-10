@@ -142,6 +142,11 @@
 "r": "この{部屋|へや}は[{原則|げんそく}]として{飲食|いんしょく}{禁止|きんし}です。",
 "bedeutung": "Grundsatz, Prinzip"
 },
+"原因|げんいん": {
+"s": "事故の[原因]はまだ分かっていない。",
+"de": "Die Ursache des Unfalls ist noch nicht bekannt.",
+"r": "{事故|じこ}の[{原因|げんいん}]はまだ{分|わ}かっていない。"
+},
 "去る|さる": {
 "s": "台風が[去って]、空が晴れた。",
 "de": "Der Taifun zog ab und der Himmel klarte auf.",

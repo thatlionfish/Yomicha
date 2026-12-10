@@ -201,5 +201,10 @@
 "de": "Durch eine Bekannte habe ich Arbeit gefunden.",
 "r": "[{知人|ちじん}]の{紹介|しょうかい}で{仕事|しごと}が{見|み}つかった。",
 "bedeutung": "Bekannte(r)"
+},
+"知識|ちしき": {
+"s": "この仕事には、お茶の[知識]が必要だ。",
+"de": "Für diese Arbeit braucht man Wissen über Tee.",
+"r": "この{仕事|しごと}には、お{茶|ちゃ}の[{知識|ちしき}]が{必要|ひつよう}だ。"
 }
 }

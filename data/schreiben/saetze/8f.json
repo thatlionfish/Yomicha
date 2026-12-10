@@ -42,6 +42,11 @@
 "r": "{毎月|まいつき}、ローンを[{返済|へんさい}]している。",
 "bedeutung": "Rückzahlung"
 },
+"迷う|まよう": {
+"s": "どちらの服を買うか、まだ[迷って]いる。",
+"de": "Ich bin mir noch unschlüssig, welches Kleidungsstück ich kaufen soll.",
+"r": "どちらの{服|ふく}を{買|か}うか、まだ[{迷|まよ}って]いる。"
+},
 "追いかける|おいかける": {
 "s": "忘れ物に気づいて、友達を[追いかけた]。",
 "de": "Als ich bemerkte, dass etwas vergessen worden war, lief ich meiner Freundin nach.",

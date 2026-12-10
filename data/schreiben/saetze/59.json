@@ -248,6 +248,11 @@
 "de": "Wegen des Visums war ich bei der Botschaft.",
 "r": "ビザのことで[{大使館|たいしかん}]へ{行|い}った。"
 },
+"大凡|おおよそ": {
+"s": "家から会社まで[大凡]一時間かかる。",
+"de": "Von zu Hause bis zur Firma braucht man ungefähr eine Stunde.",
+"r": "{家|いえ}から{会社|かいしゃ}まで[{大凡|おおよそ}]{一時間|いちじかん}かかる。"
+},
 "大分|だいぶ": {
 "s": "熱は[大分]下がりました。",
 "de": "Das Fieber ist deutlich gesunken.",
@@ -413,6 +418,11 @@
 "de": "Verlier nicht das Selbstvertrauen und versuch es noch einmal.",
 "r": "{自信|じしん}を[{失|うしな}わないで]、もう{一度|いちど}やってみよう。",
 "bedeutung": "verlieren"
+},
+"失敗|しっぱい": {
+"s": "初めてのケーキ作りは[失敗]した。",
+"de": "Mein erster Versuch, einen Kuchen zu backen, ist misslungen.",
+"r": "{初|はじ}めてのケーキ{作|つく}りは[{失敗|しっぱい}]した。"
 },
 "失望|しつぼう": {
 "s": "試合の結果に、多くのファンが[失望]した。",

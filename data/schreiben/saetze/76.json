@@ -1,4 +1,9 @@
 {
+"お皿|おさら": {
+"s": "食べ終わったら、[お皿]を洗ってね。",
+"de": "Wenn du fertig gegessen hast, spül bitte den Teller.",
+"r": "{食|た}べ{終|お}わったら、[お{皿|さら}]を{洗|あら}ってね。"
+},
 "お目に掛かる|おめにかかる": {
 "s": "またいつか[お目に掛かる]日を楽しみにしております。",
 "de": "Ich freue mich auf den Tag, an dem ich Sie wiedersehen darf.",
@@ -121,6 +126,21 @@
 "s": "彼の言葉には少し[皮肉]が感じられた。",
 "de": "In seinen Worten war ein wenig Spott zu spüren.",
 "r": "{彼|かれ}の{言葉|ことば}には{少|すこ}し[{皮肉|ひにく}]が{感|かん}じられた。"
+},
+"皿|さら": {
+"s": "カレーを大きな[皿]に入れた。",
+"de": "Ich habe das Curry auf einen großen Teller getan.",
+"r": "カレーを{大|おお}きな[{皿|さら}]に{入|い}れた。"
+},
+"盗む|ぬすむ": {
+"s": "駅で自転車を[盗まれて]しまった。",
+"de": "Am Bahnhof wurde mir das Fahrrad gestohlen.",
+"r": "{駅|えき}で{自転車|じてんしゃ}を[{盗|ぬす}まれて]しまった。"
+},
+"盗難|とうなん": {
+"s": "[盗難]に気をつけて、かぎをかけよう。",
+"de": "Pass auf Diebstahl auf und schließ ab.",
+"r": "[{盗難|とうなん}]に{気|き}をつけて、かぎをかけよう。"
 },
 "目|め": {
 "s": "長く本を読んで[目]がつかれた。",

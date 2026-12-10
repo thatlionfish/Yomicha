@@ -244,6 +244,11 @@
 "r": "{大事|だいじ}なファイルを{消|け}したのは、{私|わたし}の[{過失|かしつ}]です。",
 "bedeutung": "Versehen, Fehler, Fahrlässigkeit"
 },
+"過程|かてい": {
+"s": "結果だけでなく、[過程]も大切だ。",
+"de": "Nicht nur das Ergebnis, auch der Weg dorthin ist wichtig.",
+"r": "{結果|けっか}だけでなく、[{過程|かてい}]も{大切|たいせつ}だ。"
+},
 "道|どう": {
 "s": "弟は柔[道]を習っている。",
 "de": "Mein Bruder lernt Judo.",

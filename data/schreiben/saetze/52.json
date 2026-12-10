@@ -391,6 +391,11 @@
 "de": "Seit meiner Kindheit mag ich Tiere.",
 "r": "{子|こ}どものころから[{動物|どうぶつ}]が{好|す}きだ。"
 },
+"勝敗|しょうはい": {
+"s": "最後の一点で[勝敗]が決まった。",
+"de": "Der letzte Punkt hat über Sieg und Niederlage entschieden.",
+"r": "{最後|さいご}の{一点|いちてん}で[{勝敗|しょうはい}]が{決|き}まった。"
+},
 "勝負|しょうぶ": {
 "s": "この試合は、最後まで[勝負]がわからなかった。",
 "de": "Bei diesem Spiel war bis zum Schluss offen, wer gewinnt.",
