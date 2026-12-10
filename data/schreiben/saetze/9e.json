@@ -1,4 +1,14 @@
 {
+"黄色|きいろ": {
+"s": "信号が[黄色]に変わったら、止まりましょう。",
+"de": "Wenn die Ampel auf Gelb springt, halten wir an.",
+"r": "{信号|しんごう}が[{黄色|きいろ}]に{変|か}わったら、{止|と}まりましょう。"
+},
+"黄色い|きいろい": {
+"s": "秋になると、この道は[黄色い]葉でいっぱいになる。",
+"de": "Im Herbst ist dieser Weg voller gelber Blätter.",
+"r": "{秋|あき}になると、この{道|みち}は[{黄色|きいろ}い]{葉|は}でいっぱいになる。"
+},
 "黒|くろ": {
 "s": "[黒]のペンで記入してください。",
 "de": "Bitte füllen Sie mit schwarzem Stift aus.",

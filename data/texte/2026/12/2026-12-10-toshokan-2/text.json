@@ -1,0 +1,346 @@
+{
+  "id": "2026-12-10-toshokan-2",
+  "date": "2026-12-10",
+  "topic": "jlpt",
+  "type": "nachricht",
+  "stufe": 2,
+  "feinstufe": 2.2,
+  "titleDe": "Nachricht: Die Bücherei hat jetzt auch abends offen",
+  "title": [
+    {"t": "図書館", "r": "としょかん", "g": "Bücherei, Bibliothek", "j": 5},
+    {"t": "が"},
+    {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+    {"t": "も"},
+    {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "geöffnet sein, öffnen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みどり市", "r": "みどりし", "ruby": [["みどり", ""], ["市", "し"]], "g": "Midori (ausgedachte Stadt)"},
+        {"t": "の"},
+        {"t": "図書館", "r": "としょかん", "g": "Bücherei, Bibliothek", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "来週", "r": "らいしゅう", "g": "nächste Woche", "j": 5},
+        {"t": "から"},
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "まで", "g": "bis"},
+        {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "geöffnet sein, öffnen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "今まで", "r": "いままで", "ruby": [["今", "いま"], ["まで", ""]], "g": "bisher"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "六時", "r": "ろくじ", "g": "sechs Uhr", "j": 5},
+        {"t": "に"},
+        {"t": "閉まっていました", "r": "しまっていました", "ruby": [["閉", "し"], ["まっていました", ""]], "b": "閉まる", "g": "geschlossen werden, schließen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Bisher schloss sie um sechs Uhr."
+    },
+    {
+      "tokens": [
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "に"},
+        {"t": "なる", "g": "werden; 〜なければならない = müssen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "試験", "r": "しけん", "g": "Prüfung", "j": 4},
+        {"t": "が"},
+        {"t": "近い", "r": "ちかい", "ruby": [["近", "ちか"], ["い", ""]], "g": "nah", "j": 5},
+        {"t": "中学生", "r": "ちゅうがくせい", "g": "Mittelschüler(in)"},
+        {"t": "や"},
+        {"t": "高校生", "r": "こうこうせい", "g": "Oberschüler(in)", "j": 4},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "来", "r": "き", "b": "来る", "g": "kommen", "j": 5, "gr": "g1"},
+        {"t": "はじめます", "b": "はじめる", "g": "Verbstamm + はじめる = anfangen zu …", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "aber, jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "席", "r": "せき", "g": "Platz, Sitzplatz", "j": 4},
+        {"t": "が"},
+        {"t": "足りなくて", "r": "たりなくて", "ruby": [["足", "た"], ["りなくて", ""]], "b": "足りる", "g": "ausreichen", "j": 4},
+        {"t": "、"},
+        {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "nach Hause gehen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も"},
+        {"t": "多かったらしい", "r": "おおかったらしい", "ruby": [["多", "おお"], ["かったらしい", ""]], "b": "多い", "g": "viele", "j": 5, "gr": "g2"},
+        {"t": "です", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Aber anscheinend reichten die Plätze nicht, und viele gingen wieder nach Hause."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "学生", "r": "がくせい", "g": "Schüler(in), Student(in)", "j": 5},
+        {"t": "が"},
+        {"t": "静かに", "r": "しずかに", "ruby": [["静", "しず"], ["かに", ""]], "b": "静か", "g": "ruhig", "bg": "ruhig, leise", "j": 5},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5, "gr": "g3"},
+        {"t": "できるように", "b": "できる", "g": "können", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "二階", "r": "にかい", "g": "erster Stock (zweite Etage)", "j": 5},
+        {"t": "の"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "部屋", "r": "へや", "g": "Raum, Zimmer", "j": 5},
+        {"t": "を"},
+        {"t": "開けます", "r": "あけます", "ruby": [["開", "あ"], ["けます", ""]], "b": "開ける", "g": "öffnen, aufmachen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Deshalb öffnet die Bücherei einen großen Raum im ersten Stock, damit die Schülerinnen und Schüler in Ruhe lernen können."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "この", "g": "diese(r, s)", "j": 5},
+        {"t": "部屋", "r": "へや", "g": "Raum, Zimmer", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "机", "r": "つくえ", "g": "Tisch, Schreibtisch", "j": 5},
+        {"t": "が"},
+        {"t": "四十", "r": "よんじゅう", "g": "vierzig"},
+        {"t": "あって", "b": "ある", "g": "es gibt, vorhanden sein", "j": 5},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "は"},
+        {"t": "かかりません", "b": "かかる", "g": "(Geld) kosten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "In diesem Raum gibt es vierzig Tische, und er kostet nichts."
+    },
+    {
+      "tokens": [
+        {"t": "予約", "r": "よやく", "g": "Reservierung", "j": 4},
+        {"t": "も"},
+        {"t": "いりません", "b": "いる", "g": "〜ている: Zustand, Verlauf", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "中学生", "r": "ちゅうがくせい", "g": "Mittelschüler(in)"},
+        {"t": "は"},
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "に"},
+        {"t": "帰らなければ", "r": "かえらなければ", "ruby": [["帰", "かえ"], ["らなければ", ""]], "b": "帰る", "g": "nach Hause gehen", "j": 5},
+        {"t": "なりません", "b": "なる", "g": "werden; 〜なければならない = müssen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Eine Reservierung ist auch nicht nötig, aber Mittelschüler müssen bis 20 Uhr nach Hause gehen."
+    },
+    {
+      "tokens": [
+        {"t": "図書館", "r": "としょかん", "g": "Bücherei, Bibliothek", "j": 5},
+        {"t": "の"},
+        {"t": "森さん", "r": "もりさん", "ruby": [["森", "もり"], ["さん", ""]], "g": "Mori (Familienname)"},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "こつこつ", "g": "stetig, beharrlich"},
+        {"t": "勉強", "r": "べんきょう", "g": "Lernen", "j": 5},
+        {"t": "する", "g": "machen, tun", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の"},
+        {"t": "力", "r": "ちから", "g": "Kraft; 力になる = helfen, eine Stütze sein", "j": 4},
+        {"t": "に"},
+        {"t": "なりたい", "b": "なる", "g": "werden; 〜なければならない = müssen", "j": 5},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "話しています", "r": "はなしています", "ruby": [["話", "はな"], ["しています", ""]], "b": "話す", "g": "sagen, erzählen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Mori von der Bücherei sagt: „Ich möchte Menschen helfen, die beharrlich lernen.“"
+    },
+    {
+      "tokens": [
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "九時", "r": "くじ", "g": "neun Uhr", "j": 1},
+        {"t": "まで", "g": "bis"},
+        {"t": "開く", "r": "ひらく", "ruby": [["開", "ひら"], ["く", ""]], "g": "geöffnet sein, öffnen", "j": 4},
+        {"t": "の"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "二月", "r": "にがつ", "g": "Februar", "j": 5},
+        {"t": "の"},
+        {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende", "j": 4},
+        {"t": "まで", "g": "bis"},
+        {"t": "の"},
+        {"t": "予定", "r": "よてい", "g": "Plan, vorgesehen", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜はじめる",
+      "j": 4,
+      "de": "Verbstamm (ます-Form ohne ます) + はじめる: anfangen, etwas zu tun. Oft für etwas, das sich langsam verändert oder mehr wird.",
+      "ex": "{雨|あめ}が{降|ふ}りはじめました。",
+      "exDe": "Es hat angefangen zu regnen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜らしい",
+      "j": 4,
+      "de": "Satz (einfache Form) + らしい: „anscheinend, wie man hört“. Man gibt etwas wieder, das man gehört oder gelesen hat, ohne es selbst gesehen zu haben.",
+      "ex": "あの{店|みせ}は{来月|らいげつ}{閉|し}まるらしいです。",
+      "exDe": "Der Laden dort soll anscheinend nächsten Monat schließen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ように（目的）",
+      "j": 3,
+      "de": "Mögliches oder unwillkürliches Verb (できる, 分かる, 聞こえる …) + ように: „damit …“, „sodass …“. Zeigt das Ziel einer Handlung.",
+      "ex": "{後|うし}ろの{人|ひと}にも{聞|き}こえるように、{大|おお}きい{声|こえ}で{話|はな}します。",
+      "exDe": "Ich spreche laut, damit auch die Leute hinten es hören."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "図書館が{二階|にかい}の{部屋|へや}を開ける{理由|りゆう}として{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Was ist der passendste Grund dafür, dass die Bücherei den Raum im ersten Stock öffnet?",
+      "options": ["夜おそくまで、家に帰りたくない学生が多いから", "{二階|にかい}の{部屋|へや}は、今まで使う人がいなかったから", "すわる{所|ところ}がなくて、勉強せずに帰る学生がいたから", "中学生が、家では{静|しず}かに勉強できないと言ったから"],
+      "answer": 2,
+      "explain": "Satz 4 und 5: Weil die Plätze nicht reichten, gingen viele wieder nach Hause; deshalb (そこで) öffnet die Bücherei den Raum. すわる所がない umschreibt 席が足りない.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Dass Schüler nicht nach Hause wollen, steht nirgends. Sie gingen im Gegenteil nach Hause, weil kein Platz frei war.",
+          "ja": "帰りたくないとは書いてありません。{席|せき}がなくて帰りました。",
+          "stellen": [[3, "帰る人も多かった"]]
+        },
+        {
+          "de": "Über die bisherige Nutzung des Raums im ersten Stock sagt der Text nichts.",
+          "ja": "{二階|にかい}の{部屋|へや}が今までどうだったかは書いてありません。",
+          "stellen": [[4, "二階の大きい部屋を開けます"]]
+        },
+        {
+          "de": "Richtig: すわる所がなくて umschreibt 席が足りなくて, und 勉強せずに帰る entspricht 帰る人も多かった.",
+          "ja": "{席|せき}が足りなくて帰る人が多かったからです。",
+          "stellen": [[3, "席が足りなくて、帰る人も多かった"]]
+        },
+        {
+          "de": "Das haben die Mittelschüler laut Text nicht gesagt. Ruhiges Lernen ist das Ziel der Bücherei, nicht eine Klage der Schüler.",
+          "ja": "中学生がそう言ったとは書いてありません。",
+          "stellen": [[4, "静かに勉強できるように"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["中学生も高校生も、夜九時まで{二階|にかい}の{部屋|へや}を使える。", "{二階|にかい}の{部屋|へや}は、前もって{申|もう}し{込|こ}まなくても使える。", "今までも、図書館は冬だけ夜おそくまで開いていた。", "{二階|にかい}の{部屋|へや}を使う人は、少しお金をはらう。"],
+      "answer": 1,
+      "explain": "Satz 7: Eine Reservierung ist nicht nötig. 前もって申し込まなくても umschreibt 予約もいりません.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Nur halb richtig: Mittelschüler müssen schon um 20 Uhr gehen.",
+          "ja": "中学生は夜八時までに帰ります。",
+          "stellen": [[6, "中学生は夜八時までに帰らなければなりません"]]
+        },
+        {
+          "de": "Richtig: 前もって申し込まなくても使える sagt dasselbe wie 予約もいりません.",
+          "ja": "{予約|よやく}はいりません。",
+          "stellen": [[6, "予約もいりません"]]
+        },
+        {
+          "de": "Falsch: Bisher schloss die Bücherei um 18 Uhr.",
+          "ja": "今までは六時に{閉|し}まっていました。",
+          "stellen": [[1, "六時に閉まっていました"]]
+        },
+        {
+          "de": "Das Gegenteil: Der Raum kostet nichts.",
+          "ja": "お金はかかりません。",
+          "stellen": [[5, "お金はかかりません"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{森|もり}さんは、どんな人の力になりたいと考えていますか。",
+      "qDe": "Wem möchte Frau/Herr Mori eine Stütze sein?",
+      "options": ["図書館で、{静|しず}かに勉強しない学生", "家で、一人で勉強できる学生", "夜八時までに家に帰る中学生", "毎日、少しずつまじめに学ぶ人"],
+      "answer": 3,
+      "explain": "Satz 8: Mori will Menschen helfen, die beharrlich (こつこつ) lernen. 少しずつまじめに学ぶ umschreibt こつこつ勉強する.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Das Gegenteil: Der Raum ist gerade für ruhiges Lernen da.",
+          "ja": "{静|しず}かに勉強できるように{部屋|へや}を開けます。",
+          "stellen": [[4, "静かに勉強できるように"]]
+        },
+        {
+          "de": "Von Schülern, die allein zu Hause lernen, spricht Mori nicht.",
+          "ja": "家で勉強する人のことは話していません。",
+          "stellen": [[7, "こつこつ勉強する人"]]
+        },
+        {
+          "de": "Die Uhrzeit 20 Uhr ist eine Regel für Mittelschüler, nicht der Wunsch von Mori.",
+          "ja": "八時はきまりです。{森|もり}さんの話ではありません。",
+          "stellen": [[6, "夜八時までに帰らなければなりません"]]
+        },
+        {
+          "de": "Richtig: 少しずつまじめに学ぶ umschreibt こつこつ勉強する.",
+          "ja": "こつこつ勉強する人の力になりたいと話しています。",
+          "stellen": [[7, "こつこつ勉強する人の力になりたい"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「閉まって」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 閉まって?",
+      "options": ["とまって", "こまって", "しまって", "きまって"],
+      "answer": 2,
+      "explain": "閉まる liest man しまる (geschlossen werden).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "とまって schreibt man 止まって und heißt anhalten.",
+          "ja": "「とまって」は「止まって」と書きます。",
+          "stellen": [[1, "閉まって"]]
+        },
+        {
+          "de": "こまって schreibt man 困って und heißt in Schwierigkeiten sein.",
+          "ja": "「こまって」は「困って」と書きます。",
+          "stellen": [[1, "閉まって"]]
+        },
+        {
+          "de": "Richtig: 閉まって = しまって, geschlossen.",
+          "ja": "「閉まって」は「しまって」と読みます。",
+          "stellen": [[1, "閉まって"]]
+        },
+        {
+          "de": "きまって schreibt man 決まって und heißt festgelegt werden.",
+          "ja": "「きまって」は「決まって」と書きます。",
+          "stellen": [[1, "閉まって"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

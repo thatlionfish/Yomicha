@@ -1,4 +1,19 @@
 {
+"横|よこ": {
+"s": "駅の[横]に、新しいパン屋ができた。",
+"de": "Neben dem Bahnhof hat eine neue Bäckerei aufgemacht.",
+"r": "{駅|えき}の[{横|よこ}]に、{新|あたら}しいパン{屋|や}ができた。"
+},
+"横切る|よこぎる": {
+"s": "目の前を、黒い猫が[横切った]。",
+"de": "Eine schwarze Katze lief direkt vor mir vorbei.",
+"r": "{目|め}の{前|まえ}を、{黒|くろ}い{猫|ねこ}が[{横切|よこぎ}った]。"
+},
+"横断|おうだん": {
+"s": "道路を[横断]するときは、左右をよく見よう。",
+"de": "Beim Überqueren der Straße sollte man gut nach links und rechts schauen.",
+"r": "{道路|どうろ}を[{横断|おうだん}]するときは、{左右|さゆう}をよく{見|み}よう。"
+},
 "機構|きこう": {
 "s": "国際的な[機構]がその問題を調査している。",
 "de": "Eine internationale Organisation untersucht dieses Problem.",

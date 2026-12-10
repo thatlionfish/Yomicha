@@ -220,6 +220,16 @@
 "r": "{三|さん}[{時間目|じかんめ}]は{音楽|おんがく}の{授業|じゅぎょう}だ。",
 "bedeutung": "… Unterrichtsstunde"
 },
+"晩|ばん": {
+"s": "朝から[晩]まで、ずっと雨が降っていた。",
+"de": "Von morgens bis abends hat es ununterbrochen geregnet.",
+"r": "{朝|あさ}から[{晩|ばん}]まで、ずっと{雨|あめ}が{降|ふ}っていた。"
+},
+"晩御飯|ばんごはん": {
+"s": "[晩御飯]の前に、宿題を終わらせなさい。",
+"de": "Mach vor dem Abendessen deine Hausaufgaben fertig.",
+"r": "[{晩御飯|ばんごはん}]の{前|まえ}に、{宿題|しゅくだい}を{終|お}わらせなさい。"
+},
 "景気|けいき": {
 "s": "最近は[景気]がよくなってきたと言われる。",
 "de": "Es heißt, die Wirtschaftslage habe sich in letzter Zeit gebessert.",
@@ -271,6 +281,11 @@
 "s": "次の角を右に[曲がって]ください。",
 "de": "Bitte biegen Sie an der nächsten Ecke rechts ab.",
 "r": "{次|つぎ}の{角|かど}を{右|みぎ}に[{曲|ま}がって]ください。"
+},
+"曲げる|まげる": {
+"s": "ひざを少し[曲げて]、ゆっくり座ってください。",
+"de": "Beugen Sie die Knie ein wenig und setzen Sie sich langsam hin.",
+"r": "ひざを{少|すこ}し[{曲|ま}げて]、ゆっくり{座|すわ}ってください。"
 },
 "更ける|ふける": {
 "s": "夜が[更ける]につれて、町は静かになる。",

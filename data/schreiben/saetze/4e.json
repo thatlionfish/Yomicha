@@ -1229,6 +1229,11 @@
 "今日": "こんにち"
 }
 },
+"今晩|こんばん": {
+"s": "[今晩]は家族と鍋を食べる予定だ。",
+"de": "Heute Abend will ich mit der Familie Eintopf essen.",
+"r": "[{今晩|こんばん}]は{家族|かぞく}と{鍋|なべ}を{食|た}べる{予定|よてい}だ。"
+},
 "今月|こんげつ": {
 "s": "[今月]は出張が二回ある。",
 "de": "Diesen Monat habe ich zwei Dienstreisen.",

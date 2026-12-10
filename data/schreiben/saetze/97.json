@@ -33,6 +33,17 @@
 "r": "{彼|かれ}は[{青白|あおじろ}い]{顔|かお}をしていた。",
 "bedeutung": "bleich"
 },
+"非|ひ": {
+"s": "火事のときは、[非常口]から外に出てください。",
+"de": "Gehen Sie bei einem Brand durch den Notausgang nach draußen.",
+"r": "{火事|かじ}のときは、[{非常口|ひじょうぐち}]から{外|そと}に{出|で}てください。",
+"bedeutung": "Un-, Nicht- (Vorsilbe)"
+},
+"非行|ひこう": {
+"s": "町では、若者の[非行]を防ぐ活動が続いている。",
+"de": "In der Stadt laufen weiter Aktionen, die Jugenddelinquenz verhindern sollen.",
+"r": "{町|まち}では、{若者|わかもの}の[{非行|ひこう}]を{防|ふせ}ぐ{活動|かつどう}が{続|つづ}いている。"
+},
 "面倒|めんどう": {
 "s": "毎日料理をするのは[面倒]だ。",
 "de": "Jeden Tag zu kochen ist lästig.",

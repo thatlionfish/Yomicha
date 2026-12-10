@@ -167,6 +167,11 @@
 "r": "{朝|あさ}の{海|うみ}で{見|み}た{美|うつく}しい[{光景|こうけい}]が{忘|わす}れられない。",
 "bedeutung": "Anblick, Szene"
 },
+"免許|めんきょ": {
+"s": "姉は去年、車の[免許]を取った。",
+"de": "Meine ältere Schwester hat letztes Jahr den Führerschein gemacht.",
+"r": "{姉|あね}は{去年|きょねん}、{車|くるま}の[{免許|めんきょ}]を{取|と}った。"
+},
 "入る|はいる": {
 "s": "寒いので早く部屋に[入ろう]。",
 "de": "Es ist kalt, lass uns schnell ins Zimmer gehen.",

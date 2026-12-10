@@ -274,6 +274,11 @@
 "de": "Für die Gesundheit gehe ich jeden Tag zu Fuß.",
 "r": "{健康|けんこう}のために[{毎日|まいにち}]{歩|ある}いている。"
 },
+"毎晩|まいばん": {
+"s": "[毎晩]、寝る前に日記を書いている。",
+"de": "Jeden Abend schreibe ich vor dem Schlafen Tagebuch.",
+"r": "[{毎晩|まいばん}]、{寝|ね}る{前|まえ}に{日記|にっき}を{書|か}いている。"
+},
 "毎月|まいげつ": {
 "s": "[毎月]少しずつ貯金している。",
 "de": "Jeden Monat lege ich etwas zurück.",
@@ -288,5 +293,10 @@
 "s": "[毎週]日曜日にテニスをしている。",
 "de": "Jeden Sonntag spiele ich Tennis.",
 "r": "[{毎週|まいしゅう}]{日曜日|にちようび}にテニスをしている。"
+},
+"比べる|くらべる": {
+"s": "去年と[比べて]、今年の冬は暖かい。",
+"de": "Verglichen mit letztem Jahr ist dieser Winter warm.",
+"r": "{去年|きょねん}と[{比|くら}べて]、{今年|ことし}の{冬|ふゆ}は{暖|あたた}かい。"
 }
 }

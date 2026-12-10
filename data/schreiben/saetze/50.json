@@ -31,6 +31,16 @@
 "r": "{車|くるま}を{買|か}うために[{借金|しゃっきん}]をした。",
 "bedeutung": "Schulden"
 },
+"値|ね": {
+"s": "この古い皿には、高い[値]がついた。",
+"de": "Für diesen alten Teller wurde ein hoher Preis angesetzt.",
+"r": "この{古|ふる}い{皿|さら}には、{高|たか}い[{値|ね}]がついた。"
+},
+"値段|ねだん": {
+"s": "野菜の[値段]が、先月より上がった。",
+"de": "Die Gemüsepreise sind seit letztem Monat gestiegen.",
+"r": "{野菜|やさい}の[{値段|ねだん}]が、{先月|せんげつ}より{上|あ}がった。"
+},
 "側|がわ": {
 "s": "道の[右側]を歩いてください。",
 "de": "Bitte gehen Sie auf der rechten Straßenseite.",

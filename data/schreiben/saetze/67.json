@@ -35,6 +35,11 @@
 "r": "{家賃|やちん}は[{月末|げつまつ}]までに{払|はら}ってください。",
 "bedeutung": "Monatsende"
 },
+"月給|げっきゅう": {
+"s": "新しい仕事は、前より[月給]が高い。",
+"de": "Bei der neuen Arbeit ist das Monatsgehalt höher als vorher.",
+"r": "{新|あたら}しい{仕事|しごと}は、{前|まえ}より[{月給|げっきゅう}]が{高|たか}い。"
+},
 "有する|ゆうする": {
 "s": "彼は高い技術を[有する]。",
 "de": "Er verfügt über hohes Können.",

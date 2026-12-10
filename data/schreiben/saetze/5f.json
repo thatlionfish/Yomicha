@@ -214,6 +214,11 @@
 "de": "Auf Briefe an Firmen schreibt man „onchū“.",
 "r": "{会社|かいしゃ}あての{手紙|てがみ}には「[{御中|おんちゅう}]」と{書|か}く。"
 },
+"御免|ごめん": {
+"s": "遅れて[御免]なさい。電車が止まっていたんです。",
+"de": "Entschuldige die Verspätung. Der Zug stand still.",
+"r": "{遅|おく}れて[{御免|ごめん}]なさい。{電車|でんしゃ}が{止|と}まっていたんです。"
+},
 "御飯|ごはん": {
 "s": "炊きたての[御飯]はとてもおいしい。",
 "de": "Frisch gekochter Reis schmeckt sehr gut.",

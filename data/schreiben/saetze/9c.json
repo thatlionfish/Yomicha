@@ -3,5 +3,20 @@
 "s": "朝は[鳥]の声で目がさめる。",
 "de": "Morgens wecken mich die Vogelstimmen.",
 "r": "{朝|あさ}は[{鳥|とり}]の{声|こえ}で{目|め}がさめる。"
+},
+"鳴く|なく": {
+"s": "朝早くから、庭で鳥が[鳴いて]いる。",
+"de": "Schon früh am Morgen singen im Garten die Vögel.",
+"r": "{朝|あさ}{早|はや}くから、{庭|にわ}で{鳥|とり}が[{鳴|な}いて]いる。"
+},
+"鳴らす|ならす": {
+"s": "自転車のベルを[鳴らして]、道をあけてもらった。",
+"de": "Ich habe geklingelt, damit man mir mit dem Fahrrad Platz macht.",
+"r": "{自転車|じてんしゃ}のベルを[{鳴|な}らして]、{道|みち}をあけてもらった。"
+},
+"鳴る|なる": {
+"s": "授業中に、だれかの電話が[鳴った]。",
+"de": "Während des Unterrichts klingelte jemandes Telefon.",
+"r": "{授業|じゅぎょう}{中|ちゅう}に、だれかの{電話|でんわ}が[{鳴|な}った]。"
 }
 }

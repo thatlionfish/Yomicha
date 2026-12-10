@@ -64,6 +64,16 @@
 "de": "Der Firmenchef besucht nächsten Monat eine Fabrik im Ausland.",
 "r": "{社長|しゃちょう}は{来月|らいげつ}、{海外|かいがい}の{工場|こうじょう}を[{訪問|ほうもん}]する。"
 },
+"許す|ゆるす": {
+"s": "友達はすぐに私を[許して]くれた。",
+"de": "Mein Freund hat mir sofort verziehen.",
+"r": "{友達|ともだち}はすぐに{私|わたし}を[{許|ゆる}して]くれた。"
+},
+"許可|きょか": {
+"s": "ここで写真をとるには[許可]が必要です。",
+"de": "Um hier zu fotografieren, braucht man eine Genehmigung.",
+"r": "ここで{写真|しゃしん}をとるには[{許可|きょか}]が{必要|ひつよう}です。"
+},
 "試し|ためし": {
 "s": "[試し]に新しい方法を使ってみた。",
 "de": "Probeweise habe ich eine neue Methode benutzt.",

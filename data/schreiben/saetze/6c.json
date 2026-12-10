@@ -102,6 +102,11 @@
 "r": "{野菜|やさい}の[{水気|みずけ}]をよく{切|き}ってください。",
 "bedeutung": "Feuchtigkeit"
 },
+"水泳|すいえい": {
+"s": "弟は週に二回、[水泳]を習っている。",
+"de": "Mein jüngerer Bruder hat zweimal pro Woche Schwimmunterricht.",
+"r": "{弟|おとうと}は{週|しゅう}に{二回|にかい}、[{水泳|すいえい}]を{習|なら}っている。"
+},
 "水洗|すいせん": {
 "s": "この古い家のトイレも[水洗]になった。",
 "de": "Auch die Toilette in diesem alten Haus hat jetzt eine Wasserspülung.",
@@ -123,6 +128,11 @@
 "s": "この国では[水道]の水がそのまま飲める。",
 "de": "In diesem Land kann man Leitungswasser trinken.",
 "r": "この{国|くに}では[{水道|すいどう}]の{水|みず}がそのまま{飲|の}める。"
+},
+"永遠|えいえん": {
+"s": "楽しい時間が[永遠]に続けばいいのに。",
+"de": "Wenn die schöne Zeit doch ewig dauern würde.",
+"r": "{楽|たの}しい{時間|じかん}が[{永遠|えいえん}]に{続|つづ}けばいいのに。"
 },
 "求める|もとめる": {
 "s": "市民は安全な町を[求めて]いる。",
@@ -186,5 +196,15 @@
 "de": "Die neue Technik findet Beachtung.",
 "r": "{新|あたら}しい{技術|ぎじゅつ}が[{注目|ちゅうもく}]されている。",
 "bedeutung": "Aufmerksamkeit, Beachtung"
+},
+"泳ぎ|およぎ": {
+"s": "父は昔から[泳ぎ]が得意だ。",
+"de": "Mein Vater ist seit jeher ein guter Schwimmer.",
+"r": "{父|ちち}は{昔|むかし}から[{泳|およ}ぎ]が{得意|とくい}だ。"
+},
+"泳ぐ|およぐ": {
+"s": "夏休みには、毎日海で[泳いだ]。",
+"de": "In den Sommerferien bin ich jeden Tag im Meer geschwommen.",
+"r": "{夏休|なつやす}みには、{毎日|まいにち}{海|うみ}で[{泳|およ}いだ]。"
 }
 }

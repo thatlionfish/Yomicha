@@ -274,6 +274,21 @@
 "de": "Die Temperatur wird gegen Mittag wohl 30 Grad erreichen.",
 "r": "{気温|きおん}は{昼|ひる}ごろに{三十度|さんじゅうど}に[{達|たっ}する]だろう。"
 },
+"遠い|とおい": {
+"s": "会社は家から少し[遠い]けど、景色がいい。",
+"de": "Die Firma ist etwas weit von zu Hause, aber die Aussicht ist schön.",
+"r": "{会社|かいしゃ}は{家|いえ}から{少|すこ}し[{遠|とお}い]けど、{景色|けしき}がいい。"
+},
+"遠く|とおく": {
+"s": "[遠く]に、白い山が見える。",
+"de": "In der Ferne sieht man einen weißen Berg.",
+"r": "[{遠|とお}く]に、{白|しろ}い{山|やま}が{見|み}える。"
+},
+"遠足|えんそく": {
+"s": "明日の[遠足]は、雨なら中止になる。",
+"de": "Der Ausflug morgen fällt aus, wenn es regnet.",
+"r": "{明日|あした}の[{遠足|えんそく}]は、{雨|あめ}なら{中止|ちゅうし}になる。"
+},
 "適する|てきする": {
 "s": "この土地は、お茶を育てるのに[適する]と言われている。",
 "de": "Dieser Boden gilt als geeignet, um Tee anzubauen.",

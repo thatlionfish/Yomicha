@@ -211,6 +211,26 @@
 "r": "{父|ちち}は{若|わか}いころから{株|かぶ}に[{投資|とうし}]している。",
 "bedeutung": "Investition"
 },
+"折る|おる": {
+"s": "子どもたちが、紙で鶴を[折って]いる。",
+"de": "Die Kinder falten Kraniche aus Papier.",
+"r": "{子|こ}どもたちが、{紙|かみ}で{鶴|つる}を[{折|お}って]いる。"
+},
+"折れる|おれる": {
+"s": "強い風で、木の枝が[折れて]しまった。",
+"de": "Durch den starken Wind ist ein Ast abgebrochen.",
+"r": "{強|つよ}い{風|かぜ}で、{木|き}の{枝|えだ}が[{折|お}れて]しまった。"
+},
+"抜く|ぬく": {
+"s": "忙しくて、つい昼ご飯を[抜いて]しまった。",
+"de": "Ich war so beschäftigt, dass ich das Mittagessen ausgelassen habe.",
+"r": "{忙|いそが}しくて、つい{昼|ひる}ご{飯|はん}を[{抜|ぬ}いて]しまった。"
+},
+"抜ける|ぬける": {
+"s": "この名簿は、一人の名前が[抜けて]いる。",
+"de": "In dieser Liste fehlt ein Name.",
+"r": "この{名簿|めいぼ}は、{一人|ひとり}の{名前|なまえ}が[{抜|ぬ}けて]いる。"
+},
 "抱える|かかえる": {
 "s": "彼女は重い荷物を両手で[抱えて]いた。",
 "de": "Sie hielt das schwere Gepäck mit beiden Armen.",

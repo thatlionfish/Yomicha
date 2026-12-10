@@ -36,6 +36,11 @@
 "r": "{多|おお}くの{人|ひと}がその{案|あん}を[{支持|しじ}]している。",
 "bedeutung": "Unterstützung, Zustimmung"
 },
+"支給|しきゅう": {
+"s": "交通費は会社から[支給]されます。",
+"de": "Die Fahrtkosten werden von der Firma gezahlt.",
+"r": "{交通費|こうつうひ}は{会社|かいしゃ}から[{支給|しきゅう}]されます。"
+},
 "支配|しはい": {
 "s": "この国は長い間、王に[支配]されていた。",
 "de": "Dieses Land wurde lange von einem König beherrscht.",

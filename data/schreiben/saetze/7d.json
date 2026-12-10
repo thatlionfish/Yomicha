@@ -55,5 +55,10 @@
 "s": "日本の[経済]について調べている。",
 "de": "Ich recherchiere über die japanische Wirtschaft.",
 "r": "{日本|にほん}の[{経済|けいざい}]について{調|しら}べている。"
+},
+"給料|きゅうりょう": {
+"s": "[給料]は毎月二十五日に入る。",
+"de": "Das Gehalt kommt jeden Monat am 25. aufs Konto.",
+"r": "[{給料|きゅうりょう}]は{毎月|まいつき}{二十五日|にじゅうごにち}に{入|はい}る。"
 }
 }

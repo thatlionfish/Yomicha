@@ -396,6 +396,11 @@
 "de": "Ich bin als Begleitung des Abteilungsleiters nach Osaka gereist.",
 "r": "{部長|ぶちょう}の[お{供|とも}]で{大阪|おおさか}へ{出張|しゅっちょう}した。"
 },
+"供給|きょうきゅう": {
+"s": "この工場は、町に電気を[供給]している。",
+"de": "Diese Fabrik versorgt die Stadt mit Strom.",
+"r": "この{工場|こうじょう}は、{町|まち}に{電気|でんき}を[{供給|きょうきゅう}]している。"
+},
 "便|びん": {
 "s": "次の[便]は午後三時に出発します。",
 "de": "Der nächste Flug startet um drei Uhr nachmittags.",
