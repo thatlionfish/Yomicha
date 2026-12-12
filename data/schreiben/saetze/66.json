@@ -79,6 +79,11 @@
 "r": "どちらが{正|ただ}しいかは[{明白|めいはく}]だ。",
 "bedeutung": "offenkundig"
 },
+"易しい|やさしい": {
+"s": "子ども向けの[易しい]本を読んだ。",
+"de": "Ich habe ein leichtes Buch für Kinder gelesen.",
+"r": "{子|こ}ども{向|む}けの[{易|やさ}しい]{本|ほん}を{読|よ}んだ。"
+},
 "映える|はえる": {
 "s": "白い花は緑の中でよく[映える]。",
 "de": "Weiße Blüten kommen im Grün gut zur Geltung.",

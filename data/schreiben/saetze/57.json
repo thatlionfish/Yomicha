@@ -1,4 +1,10 @@
 {
+"園|えん": {
+"s": "妹は毎朝バスで[幼稚園]に通っている。",
+"de": "Meine jüngere Schwester fährt jeden Morgen mit dem Bus in den Kindergarten.",
+"r": "{妹|いもうと}は{毎朝|まいあさ}バスで[{幼稚園|ようちえん}]に{通|かよ}っている。",
+"bedeutung": "-garten"
+},
 "土|つち": {
 "s": "雨のあとは[土]のにおいがする。",
 "de": "Nach dem Regen riecht es nach Erde.",

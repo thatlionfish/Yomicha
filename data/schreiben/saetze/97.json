@@ -59,6 +59,11 @@
 "de": "Jeden Tag zu kochen ist lästig.",
 "r": "{毎日|まいにち}{料理|りょうり}をするのは[{面倒|めんどう}]だ。"
 },
+"面積|めんせき": {
+"s": "この公園の[面積]はとても広い。",
+"de": "Die Fläche dieses Parks ist sehr groß.",
+"r": "この{公園|こうえん}の[{面積|めんせき}]はとても{広|ひろ}い。"
+},
 "音|おと": {
 "s": "台所から水の[音]がする。",
 "de": "Aus der Küche hört man Wasser.",

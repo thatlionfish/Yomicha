@@ -168,6 +168,11 @@
 "r": "{弟|おとうと}はスポーツを{始|はじ}めてから[{体格|たいかく}]がよくなった。",
 "bedeutung": "Körperbau, Statur"
 },
+"体積|たいせき": {
+"s": "箱の[体積]を計算してください。",
+"de": "Berechnen Sie bitte das Volumen der Kiste.",
+"r": "{箱|ばこ}の[{体積|たいせき}]を{計算|けいさん}してください。"
+},
 "体育|たいいく": {
 "s": "雨の日の[体育]は体育館で行う。",
 "de": "An Regentagen findet der Sportunterricht in der Turnhalle statt.",

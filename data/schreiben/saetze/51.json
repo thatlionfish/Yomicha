@@ -260,6 +260,11 @@
 "de": "Bitte rauchen Sie nicht an öffentlichen Orten.",
 "r": "[{公共|こうきょう}]の{場所|ばしょ}ではたばこを{吸|す}わないでください。"
 },
+"公園|こうえん": {
+"s": "日曜日は[公園]で子どもと遊ぶ。",
+"de": "Am Sonntag spiele ich mit meinem Kind im Park.",
+"r": "{日曜日|にちようび}は[{公園|こうえん}]で{子|こ}どもと{遊|あそ}ぶ。"
+},
 "公害|こうがい": {
 "s": "この町は昔、工場の[公害]に苦しんだ。",
 "de": "Diese Stadt litt früher unter der Umweltverschmutzung durch Fabriken.",

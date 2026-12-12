@@ -1,4 +1,9 @@
 {
+"怖い|こわい": {
+"s": "夜の暗い道は一人だと[怖い]。",
+"de": "Eine dunkle Straße bei Nacht macht mir allein Angst.",
+"r": "{夜|よる}の{暗|くら}い{道|みち}は{一人|ひとり}だと[{怖|こわ}い]。"
+},
 "思いっきり|おもいっきり": {
 "s": "休みの日に[思いっきり]遊んだ。",
 "de": "An freien Tagen habe ich mich richtig ausgetobt.",

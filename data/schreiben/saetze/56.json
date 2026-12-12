@@ -25,6 +25,16 @@
 "de": "Diese Verspätung kommt vom starken Schneefall.",
 "r": "この{遅|おく}れは、{大雪|おおゆき}に[{因|よ}る]ものだ。"
 },
+"困る|こまる": {
+"s": "道が分からなくて[困って]いる。",
+"de": "Ich weiß den Weg nicht und bin ratlos.",
+"r": "{道|みち}が{分|わ}からなくて[{困|こま}って]いる。"
+},
+"困難|こんなん": {
+"s": "一人でこの仕事をするのは[困難]だ。",
+"de": "Diese Arbeit allein zu machen, ist schwierig.",
+"r": "{一人|ひとり}でこの{仕事|しごと}をするのは[{困難|こんなん}]だ。"
+},
 "図|ず": {
 "s": "下の[図]を見てください。",
 "de": "Sehen Sie sich bitte die Abbildung unten an.",

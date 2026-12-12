@@ -153,6 +153,11 @@
 "de": "Im Untergeschoss ist die Lebensmittelabteilung.",
 "r": "{地下|ちか}には[{食料品|しょくりょうひん}]の{売|う}り{場|ば}がある。"
 },
+"食欲|しょくよく": {
+"s": "夏は暑くて、[食欲]がなくなる。",
+"de": "Im Sommer ist es heiß, und der Appetit vergeht.",
+"r": "{夏|なつ}は{暑|あつ}くて、[{食欲|しょくよく}]がなくなる。"
+},
 "食物|しょくもつ": {
 "s": "災害に備えて[食物]をたくわえる。",
 "de": "Für Katastrophen lagert man Lebensmittel.",

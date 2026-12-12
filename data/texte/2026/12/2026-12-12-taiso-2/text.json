@@ -1,0 +1,335 @@
+{
+  "id": "2026-12-12-taiso-2",
+  "date": "2026-12-12",
+  "topic": "jlpt",
+  "type": "aushang",
+  "stufe": 2,
+  "feinstufe": 2.2,
+  "titleDe": "Aushang: Morgengymnastik im Park",
+  "title": [
+    {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+    {"t": "の", "g": "(Nominalisierung: das Treffen)"},
+    {"t": "ラジオ", "g": "Radio", "j": 5},
+    {"t": "体操", "r": "たいそう", "g": "Gymnastik, Turnübung", "j": 2},
+    {"t": "の", "g": "(Nominalisierung: das Treffen)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung, Bekanntmachung"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "alle, ihr alle (höfliche Anrede)", "j": 5},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "の", "g": "(Nominalisierung: das Treffen)"},
+        {"t": "ラジオ", "g": "Radio", "j": 5},
+        {"t": "体操", "r": "たいそう", "g": "Gymnastik, Turnübung", "j": 2},
+        {"t": "に"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3, "gr": "g1"},
+        {"t": "しません", "b": "する", "g": "machen, tun", "j": 5, "gr": "g1"},
+        {"t": "か", "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Möchten Sie nicht bei der Morgengymnastik mitmachen?"
+    },
+    {
+      "tokens": [
+        {"t": "毎朝", "r": "まいあさ", "g": "jeden Morgen", "j": 5},
+        {"t": "六時半", "r": "ろくじはん", "g": "halb sieben (6:30 Uhr)", "j": 5},
+        {"t": "から", "g": "ab, seit, von"},
+        {"t": "、"},
+        {"t": "さくら", "g": "Kirschbaum, Kirschblüte (Name des Parks)", "j": 3},
+        {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
+        {"t": "で"},
+        {"t": "始まります", "r": "はじまります", "ruby": [["始", "はじ"], ["まります", ""]], "b": "始まる", "g": "beginnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Sie beginnt jeden Morgen um halb sieben im Sakura-Park."
+    },
+    {
+      "tokens": [
+        {"t": "体操", "r": "たいそう", "g": "Gymnastik, Turnübung", "j": 2},
+        {"t": "は"},
+        {"t": "十分", "r": "じゅうふん", "g": "zehn Minuten", "j": 4},
+        {"t": "ぐらい", "g": "ungefähr, etwa"},
+        {"t": "で", "b": "だ"},
+        {"t": "、"},
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "でも", "g": "auch; だれでも = jeder", "j": 5},
+        {"t": "できます", "b": "できる", "g": "können, möglich sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Die Übungen dauern etwa zehn Minuten, und jeder kann sie machen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "体操", "r": "たいそう", "g": "Gymnastik, Turnübung", "j": 2},
+        {"t": "が"},
+        {"t": "終わって", "r": "おわって", "ruby": [["終", "お"], ["わって", ""]], "b": "終わる", "g": "enden, zu Ende gehen", "gr": "g2"},
+        {"t": "から", "g": "ab, seit, von", "gr": "g2"},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle zusammen", "j": 5},
+        {"t": "で"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "を"},
+        {"t": "飲みます", "r": "のみます", "ruby": [["飲", "の"], ["みます", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn die Gymnastik zu Ende ist, trinken wir alle zusammen Tee."
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "を"},
+        {"t": "動かす", "r": "うごかす", "ruby": [["動", "うご"], ["かす", ""]], "g": "bewegen", "j": 3, "gr": "g3"},
+        {"t": "ので", "g": "weil, da", "gr": "g3"},
+        {"t": "、"},
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "は"},
+        {"t": "ぐっすり", "g": "tief und fest (schlafen)", "j": 3},
+        {"t": "眠れます", "r": "ねむれます", "ruby": [["眠", "ねむ"], ["れます", ""]], "b": "眠れる", "g": "schlafen können"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Weil man am Morgen den Körper bewegt, schläft man abends tief und fest."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
+        {"t": "の", "g": "(Nominalisierung: das Treffen)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "公民館", "r": "こうみんかん", "g": "Gemeindezentrum, Bürgerhaus"},
+        {"t": "の", "g": "(Nominalisierung: das Treffen)"},
+        {"t": "体育館", "r": "たいいくかん", "g": "Turnhalle"},
+        {"t": "で"},
+        {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "An Regentagen findet sie in der Turnhalle des Gemeindezentrums statt."
+    },
+    {
+      "tokens": [
+        {"t": "タオル", "g": "Handtuch", "j": 3},
+        {"t": "と"},
+        {"t": "飲み物", "r": "のみもの", "ruby": [["飲", "の"], ["み", ""], ["物", "もの"]], "g": "Getränk", "j": 5},
+        {"t": "を"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, tragen, mitnehmen", "j": 5},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bitte bringen Sie ein Handtuch und etwas zu trinken mit."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "場所", "r": "ばしょ", "g": "Ort, Platz", "j": 4, "gr": "g4"},
+        {"t": "や", "gr": "g4"},
+        {"t": "時間", "r": "じかん", "g": "Zeit, Uhrzeit", "j": 5, "gr": "g4"},
+        {"t": "に", "gr": "g4"},
+        {"t": "ついて", "b": "つく", "g": "(in について) über, zu einem Thema", "j": 5, "gr": "g4"},
+        {"t": "、"},
+        {"t": "聞きたい", "r": "ききたい", "ruby": [["聞", "き"], ["きたい", ""]], "b": "聞く", "g": "fragen; hören", "j": 5},
+        {"t": "こと", "g": "Sache, Angelegenheit", "j": 4},
+        {"t": "が"},
+        {"t": "あれば", "b": "ある", "g": "es gibt, vorhanden sein", "j": 5},
+        {"t": "、"},
+        {"t": "公民館", "r": "こうみんかん", "g": "Gemeindezentrum, Bürgerhaus"},
+        {"t": "に"},
+        {"t": "電話", "r": "でんわ", "g": "Telefon, Anruf", "j": 5},
+        {"t": "して", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn Sie Fragen zu Ort und Zeit haben, rufen Sie bitte im Gemeindezentrum an."
+    },
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "alle, ihr alle (höfliche Anrede)", "j": 5},
+        {"t": "に"},
+        {"t": "会える", "r": "あえる", "ruby": [["会", "あ"], ["える", ""]], "g": "treffen können"},
+        {"t": "の", "g": "(Nominalisierung: das Treffen)"},
+        {"t": "を"},
+        {"t": "楽しみ", "r": "たのしみ", "ruby": [["楽", "たの"], ["しみ", ""]], "g": "Vorfreude", "j": 4},
+        {"t": "に"},
+        {"t": "しています", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wir freuen uns darauf, Sie zu treffen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ませんか",
+      "j": 5,
+      "de": "ます-Stamm + ませんか: freundliche Einladung, „Wollen wir nicht …?“ Klingt weicher als eine Aufforderung. 参加しませんか = Möchten Sie nicht mitmachen?",
+      "ex": "{一緒|いっしょ}に{昼|ひる}ご{飯|はん}を{食|た}べませんか。",
+      "exDe": "Wollen wir nicht zusammen zu Mittag essen?"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てから",
+      "j": 4,
+      "de": "て-Form + から: „nachdem …, danach …“. Erst geschieht das eine, dann das andere. 終わってから = nachdem es zu Ende ist.",
+      "ex": "{手|て}を{洗|あら}ってから、{食|た}べます。",
+      "exDe": "Ich esse, nachdem ich die Hände gewaschen habe."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ので",
+      "j": 4,
+      "de": "Einfache Form + ので: „weil …, da …“. Ein sachlicher, höflicher Grund. Bei な-Adjektiven und Nomen steht なので. 動かすので = weil man sich bewegt.",
+      "ex": "{雨|あめ}が{降|ふ}っているので、{傘|かさ}を{持|も}って{行|い}きます。",
+      "exDe": "Weil es regnet, nehme ich einen Regenschirm mit."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜について",
+      "j": 4,
+      "de": "Nomen + について: „über …, zu …, bezüglich …“. Nennt das Thema einer Frage, eines Gesprächs oder eines Textes. 場所や時間について = zu Ort und Zeit.",
+      "ex": "{日本|にほん}の{文化|ぶんか}について{調|しら}べました。",
+      "exDe": "Ich habe mich über die japanische Kultur informiert."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このお知らせで{一番|いちばん}{伝|つた}えたいことは何ですか。",
+      "qDe": "Was möchte dieser Aushang am meisten mitteilen?",
+      "options": ["{公園|こうえん}や{公民館|こうみんかん}の使い方を、みんなに{守|まも}ってほしい", "朝に体を動かす集まりに、いっしょに来てほしい", "夜よく{眠|ねむ}れるお茶の飲み方を、みんなに教えたい", "{公民館|こうみんかん}で{働|はたら}く人を、新しく何人か集めたい"],
+      "answer": 1,
+      "explain": "Satz 1: Der Aushang lädt zur Morgengymnastik ein (参加しませんか). 朝に体を動かす集まり umschreibt 朝のラジオ体操, いっしょに来てほしい umschreibt 参加しませんか.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Park und Gemeindezentrum werden nur als Orte genannt. Von Benutzungsregeln steht nichts im Text.",
+          "ja": "{公園|こうえん}や{公民館|こうみんかん}は{場所|ばしょ}です。使い方のルールは書いてありません。",
+          "stellen": [[1, "さくら公園で"]]
+        },
+        {
+          "de": "Richtig: 朝に体を動かす集まり umschreibt 朝のラジオ体操, und 来てほしい ist die Einladung 参加しませんか.",
+          "ja": "朝の{体操|たいそう}に来てほしい、というお知らせです。",
+          "stellen": [[0, "朝のラジオ体操に参加しませんか"]]
+        },
+        {
+          "de": "Es gibt Tee nach der Übung, aber der Text erklärt keine Art, Tee zu trinken oder zuzubereiten.",
+          "ja": "お茶は{体操|たいそう}のあとに飲みますが、飲み方は書いてありません。",
+          "stellen": [[3, "みんなでお茶を飲みます"]]
+        },
+        {
+          "de": "Das Gemeindezentrum nimmt nur Anrufe entgegen und hat bei Regen die Halle. Mitarbeiter werden nicht gesucht.",
+          "ja": "{公民館|こうみんかん}は電話で聞くところです。人を集めるとは書いてありません。",
+          "stellen": [[7, "公民館に電話してください"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「夜はぐっすり{眠|ねむ}れます」とあるが、それはなぜですか。",
+      "qDe": "Es heißt „abends schläft man tief“ – warum?",
+      "options": ["{体操|たいそう}のあとで、みんなでお茶を飲んで話すから", "雨の日は、{体育館|たいいくかん}で{体操|たいそう}ができるから", "六時半から、{公園|こうえん}で{体操|たいそう}が始まるから", "朝のうちに運動をしておくと、夜はよく休めるから"],
+      "answer": 3,
+      "explain": "Satz 5: Der Grund steht vor ので: Man bewegt den Körper am Morgen. 朝のうちに運動をしておくと、夜はよく休める umschreibt 朝に体を動かすので、夜はぐっすり眠れます.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Der Tee kommt im Text, wird aber nicht als Grund für den guten Schlaf genannt.",
+          "ja": "お茶を飲むことは、よく{眠|ねむ}れる{理由|りゆう}ではありません。",
+          "stellen": [[3, "お茶を飲みます"]]
+        },
+        {
+          "de": "Die Halle ist nur der Ort bei Regen und hat mit dem Schlaf nichts zu tun.",
+          "ja": "{体育館|たいいくかん}は、雨の日の{場所|ばしょ}です。{眠|ねむ}ることとは{関係|かんけい}がありません。",
+          "stellen": [[5, "公民館の体育館で"]]
+        },
+        {
+          "de": "Die Uhrzeit nennt nur den Beginn der Gymnastik, nicht den Grund für den Schlaf.",
+          "ja": "六時半は、{体操|たいそう}が始まる時間です。",
+          "stellen": [[1, "六時半から"]]
+        },
+        {
+          "de": "Richtig: 朝のうちに運動をしておく umschreibt 朝に体を動かす, und よく休める sagt dasselbe wie ぐっすり眠れる. ので zeigt, dass das der Grund ist.",
+          "ja": "朝に体を動かすので、夜はぐっすり{眠|ねむ}れます。",
+          "stellen": [[4, "朝に体を動かすので"], [4, "ぐっすり眠れます"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "雨の日に{体操|たいそう}に行く人は、どうすればよいですか。",
+      "qDe": "Was sollte jemand tun, der an einem Regentag zur Gymnastik gehen möchte?",
+      "options": ["{屋内|おくない}の会場へ、{汗|あせ}をふくものと{水分|すいぶん}を持って行く", "さくら{公園|こうえん}へ、タオルと飲み物を持たずに行く", "{公民館|こうみんかん}に電話して、{体操|たいそう}をする日を{決|き}める", "お茶を持って、さくら{公園|こうえん}にいつもより早く集まる"],
+      "answer": 0,
+      "explain": "Satz 6 und 7 zusammen: Bei Regen findet die Gymnastik in der Turnhalle statt, und man soll Handtuch und Getränk mitbringen. 屋内の会場 umschreibt 体育館, 汗をふくもの = タオル, 水分 = 飲み物.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Richtig: 屋内の会場 umschreibt 公民館の体育館, 汗をふくもの = タオル, 水分 = 飲み物 – und 持って行く entspricht 持って来てください.",
+          "ja": "雨の日は{体育館|たいいくかん}へ、タオルと飲み物を持って行きます。",
+          "stellen": [[5, "公民館の体育館で"], [6, "タオルと飲み物を持って来てください"]]
+        },
+        {
+          "de": "Bei Regen ist nicht der Park der Ort, sondern die Turnhalle. Und Handtuch und Getränk soll man gerade mitbringen.",
+          "ja": "雨の日は{公園|こうえん}ではなく、{体育館|たいいくかん}です。タオルと飲み物も持って来ます。",
+          "stellen": [[5, "雨の日は"], [6, "持って来てください"]]
+        },
+        {
+          "de": "Angerufen wird nur bei Fragen. Dass man den Tag selbst bestimmt, steht nicht im Text – die Gymnastik ist jeden Morgen.",
+          "ja": "電話は、聞きたいことがあるときにします。{体操|たいそう}は毎朝あります。",
+          "stellen": [[7, "聞きたいことがあれば"]]
+        },
+        {
+          "de": "Tee mitzubringen steht nicht im Text, und die Uhrzeit ändert sich bei Regen nicht.",
+          "ja": "お茶を持って来るとは書いてありません。時間も{変|か}わりません。",
+          "stellen": []
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{体操|たいそう}」の読み方として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 体操?",
+      "options": ["ていそう", "たいぞう", "たいそう", "だいそう"],
+      "answer": 2,
+      "explain": "体操 liest man たいそう (Gymnastik). 体 wird hier たい gelesen, 操 そう.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "体 liest man hier nicht てい, sondern たい.",
+          "ja": "「体」は「たい」と読みます。「てい」ではありません。",
+          "stellen": [[0, "体操"]]
+        },
+        {
+          "de": "操 liest man そう, ohne Dakuten.",
+          "ja": "「操」は「そう」と読みます。「ぞう」ではありません。",
+          "stellen": [[0, "体操"]]
+        },
+        {
+          "de": "Richtig: 体操 = たいそう, Gymnastik.",
+          "ja": "「体操」は「たいそう」と読みます。",
+          "stellen": [[0, "体操"]]
+        },
+        {
+          "de": "体 liest man hier たい ohne Dakuten, nicht だい.",
+          "ja": "「体」は「たい」と読みます。「だい」ではありません。",
+          "stellen": [[0, "体操"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

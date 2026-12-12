@@ -30,6 +30,17 @@
 "de": "Überqueren wir die Straße erst, wenn die Ampel grün ist.",
 "r": "{信号|しんごう}が{青|あお}になってから、{道|みち}を[{渡|わた}り]ましょう。"
 },
+"港|こう": {
+"s": "この町には、有名な漁[港]がある。",
+"de": "In dieser Stadt gibt es einen bekannten Fischereihafen.",
+"r": "この{町|まち}には、{有名|ゆうめい}な{漁|りょう}[{港|こう}]がある。",
+"bedeutung": "-hafen"
+},
+"港|みなと": {
+"s": "大きな船が[港]に入ってきた。",
+"de": "Ein großes Schiff lief in den Hafen ein.",
+"r": "{大|おお}きな{船|ふね}が[{港|みなと}]に{入|はい}ってきた。"
+},
 "満ちる|みちる": {
 "s": "公園は春の花の香りに[満ちて]いた。",
 "de": "Der Park war erfüllt vom Duft der Frühlingsblumen.",

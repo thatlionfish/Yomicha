@@ -154,6 +154,11 @@
 "de": "Als ich die Stimme meiner Mutter hörte, war ich beruhigt.",
 "r": "{母|はは}の{声|こえ}を{聞|き}いて[{安心|あんしん}]した。"
 },
+"安易|あんい": {
+"s": "[安易]な気持ちで引き受けてはいけない。",
+"de": "Man sollte so etwas nicht leichtfertig übernehmen.",
+"r": "[{安易|あんい}]な{気持|きも}ちで{引|ひ}き{受|う}けてはいけない。"
+},
 "完了|かんりょう": {
 "s": "申し込みはこれで[完了]です。",
 "de": "Damit ist die Anmeldung abgeschlossen.",
@@ -184,6 +189,11 @@
 "s": "週末は店に[客]がたくさん来る。",
 "de": "Am Wochenende kommen viele Kunden ins Geschäft.",
 "r": "{週末|しゅうまつ}は{店|みせ}に[{客|きゃく}]がたくさん{来|く}る。"
+},
+"客席|きゃくせき": {
+"s": "[客席]の明かりが消えて、劇が始まった。",
+"de": "Das Licht im Zuschauerraum ging aus, und das Theaterstück begann.",
+"r": "[{客席|きゃくせき}]の{明|あ}かりが{消|き}えて、{劇|げき}が{始|はじ}まった。"
 },
 "客間|きゃくま": {
 "s": "泊まりに来た友人を[客間]に案内した。",
@@ -269,6 +279,16 @@
 "de": "Preiserhöhungen treffen die Haushaltskasse hart.",
 "r": "{値上|ねあ}げは[{家計|かけい}]に{大|おお}きくひびく。",
 "bedeutung": "Haushaltsfinanzen"
+},
+"容易|ようい": {
+"s": "新しい言葉を覚えるのは[容易]ではない。",
+"de": "Neue Wörter zu lernen ist nicht leicht.",
+"r": "{新|あたら}しい{言葉|ことば}を{覚|おぼ}えるのは[{容易|ようい}]ではない。"
+},
+"容積|ようせき": {
+"s": "この冷蔵庫は[容積]が大きい。",
+"de": "Dieser Kühlschrank hat ein großes Fassungsvermögen.",
+"r": "この{冷蔵庫|れいぞうこ}は[{容積|ようせき}]が{大|おお}きい。"
 },
 "宿|やど": {
 "s": "旅行の[宿]をネットで予約した。",

@@ -259,6 +259,11 @@
 "r": "{作文|さくぶん}では[{句読点|くとうてん}]を{正|ただ}しく{使|つか}おう。",
 "bedeutung": "Satzzeichen (Punkt und Komma)"
 },
+"召し上がる|めしあがる": {
+"s": "どうぞ、温かいうちに[召し上がって]ください。",
+"de": "Bitte greifen Sie zu, solange es noch warm ist.",
+"r": "どうぞ、{温|あたた}かいうちに[{召|め}し{上|あ}がって]ください。"
+},
 "台|だい": {
 "s": "家には車が二[台]ある。",
 "de": "Wir haben zu Hause zwei Autos.",

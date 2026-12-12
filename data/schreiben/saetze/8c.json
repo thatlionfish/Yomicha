@@ -29,6 +29,16 @@
 "de": "Beim Spiel gegen meinen kleinen Bruder habe ich schon wieder verloren.",
 "r": "{弟|おとうと}とのゲームで、また[{負|ま}けて]しまった。"
 },
+"責める|せめる": {
+"s": "失敗した友達を[責めて]はいけない。",
+"de": "Man darf einem Freund, dem etwas misslungen ist, keine Vorwürfe machen.",
+"r": "{失敗|しっぱい}した{友達|ともだち}を[{責|せ}めて]はいけない。"
+},
+"責任|せきにん": {
+"s": "自分の仕事には[責任]を持ちたい。",
+"de": "Für meine eigene Arbeit möchte ich Verantwortung übernehmen.",
+"r": "{自分|じぶん}の{仕事|しごと}には[{責任|せきにん}]を{持|も}ちたい。"
+},
 "買い物|かいもの": {
 "s": "仕事の帰りに[買い物]をする。",
 "de": "Auf dem Heimweg von der Arbeit kaufe ich ein.",

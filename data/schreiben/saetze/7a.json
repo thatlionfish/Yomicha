@@ -21,6 +21,16 @@
 "de": "In diesem Laden gibt es viele Teesorten.",
 "r": "この{店|みせ}にはお{茶|ちゃ}の[{種類|しゅるい}]がたくさんある。"
 },
+"積む|つむ": {
+"s": "トラックに荷物を[積んで]出発した。",
+"de": "Wir luden das Gepäck auf den Lastwagen und fuhren los.",
+"r": "トラックに{荷物|にもつ}を[{積|つ}んで]{出発|しゅっぱつ}した。"
+},
+"積もる|つもる": {
+"s": "昨夜の雪が庭に[積もって]いる。",
+"de": "Der Schnee der letzten Nacht liegt im Garten.",
+"r": "{昨夜|さくや}の{雪|ゆき}が{庭|にわ}に[{積|つ}もって]いる。"
+},
 "穴|あな": {
 "s": "くつ下に小さな[穴]があいた。",
 "de": "In meiner Socke ist ein kleines Loch.",
@@ -96,6 +106,11 @@
 "s": "山の[空気]はとてもおいしい。",
 "de": "Die Bergluft ist herrlich.",
 "r": "{山|やま}の[{空気|くうき}]はとてもおいしい。"
+},
+"空港|くうこう": {
+"s": "友達を[空港]まで迎えに行く。",
+"de": "Ich hole eine Freundin vom Flughafen ab.",
+"r": "{友達|ともだち}を[{空港|くうこう}]まで{迎|むか}えに{行|い}く。"
 },
 "空間|くうかん": {
 "s": "部屋に広い[空間]を作った。",

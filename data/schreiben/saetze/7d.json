@@ -56,6 +56,11 @@
 "de": "Ich recherchiere über die japanische Wirtschaft.",
 "r": "{日本|にほん}の[{経済|けいざい}]について{調|しら}べている。"
 },
+"給与|きゅうよ": {
+"s": "来月から[給与]が少し上がる。",
+"de": "Ab nächstem Monat steigt das Gehalt ein wenig.",
+"r": "{来月|らいげつ}から[{給与|きゅうよ}]が{少|すこ}し{上|あ}がる。"
+},
 "給料|きゅうりょう": {
 "s": "[給料]は毎月二十五日に入る。",
 "de": "Das Gehalt kommt jeden Monat am 25. aufs Konto.",

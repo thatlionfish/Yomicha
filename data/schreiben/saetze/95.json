@@ -43,6 +43,26 @@
 "r": "[{長男|ちょうなん}]は{銀行|ぎんこう}に{勤|つと}めている。",
 "bedeutung": "ältester Sohn"
 },
+"閉じる|とじる": {
+"s": "目を[閉じて]、静かな音楽を聞いた。",
+"de": "Ich schloss die Augen und hörte ruhige Musik.",
+"r": "{目|め}を[{閉|と}じて]、{静|しず}かな{音楽|おんがく}を{聞|き}いた。"
+},
+"閉まる|しまる": {
+"s": "夜九時に店のドアが[閉まる]。",
+"de": "Um neun Uhr abends schließt die Ladentür.",
+"r": "{夜|よる}{九時|くじ}に{店|みせ}のドアが[{閉|し}まる]。"
+},
+"閉める|しめる": {
+"s": "寒いので、窓を[閉めて]ください。",
+"de": "Bitte schließen Sie das Fenster, es ist kalt.",
+"r": "{寒|さむ}いので、{窓|まど}を[{閉|し}めて]ください。"
+},
+"閉会|へいかい": {
+"s": "大会は午後五時に[閉会]した。",
+"de": "Die Veranstaltung wurde um fünf Uhr nachmittags beendet.",
+"r": "{大会|たいかい}は{午後|ごご}{五時|ごじ}に[{閉会|へいかい}]した。"
+},
 "開く|あく": {
 "s": "このドアは自動で[開く]。",
 "de": "Diese Tür geht von selbst auf.",

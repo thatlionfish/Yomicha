@@ -124,6 +124,11 @@
 "r": "この{料理|りょうり}は[{手間|てま}]がかかる。",
 "bedeutung": "Mühe, Zeitaufwand"
 },
+"才能|さいのう": {
+"s": "彼女には音楽の[才能]がある。",
+"de": "Sie hat Talent für Musik.",
+"r": "{彼女|かのじょ}には{音楽|おんがく}の[{才能|さいのう}]がある。"
+},
 "打ち切る|うちきる": {
 "s": "人気がなくて、番組は三か月で[打ち切られた]。",
 "de": "Weil sie nicht beliebt war, wurde die Sendung nach drei Monaten abgesetzt.",
@@ -274,5 +279,15 @@
 "lesungen": {
 "開き": "あき"
 }
+},
+"招く|まねく": {
+"s": "お客様を家に[招いて]、食事をした。",
+"de": "Wir haben Gäste zu uns nach Hause eingeladen und zusammen gegessen.",
+"r": "お{客様|きゃくさま}を{家|いえ}に[{招|まね}いて]、{食事|しょくじ}をした。"
+},
+"招待|しょうたい": {
+"s": "友達の結婚式に[招待]された。",
+"de": "Ich wurde zur Hochzeit einer Freundin eingeladen.",
+"r": "{友達|ともだち}の{結婚式|けっこんしき}に[{招待|しょうたい}]された。"
 }
 }

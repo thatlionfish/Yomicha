@@ -47,6 +47,16 @@
 "de": "Ich bin mir noch unschlüssig, welches Kleidungsstück ich kaufen soll.",
 "r": "どちらの{服|ふく}を{買|か}うか、まだ[{迷|まよ}って]いる。"
 },
+"迷信|めいしん": {
+"s": "夜に爪を切ると不幸になるというのは[迷信]だ。",
+"de": "Dass es Unglück bringt, nachts die Nägel zu schneiden, ist ein Aberglaube.",
+"r": "{夜|よる}に{爪|つめ}を{切|き}ると{不幸|ふこう}になるというのは[{迷信|めいしん}]だ。"
+},
+"迷子|まいご": {
+"s": "デパートで[迷子]になった子どもを助けた。",
+"de": "Ich habe ein Kind geholfen, das sich im Kaufhaus verirrt hatte.",
+"r": "デパートで[{迷子|まいご}]になった{子|こ}どもを{助|たす}けた。"
+},
 "追いかける|おいかける": {
 "s": "忘れ物に気づいて、友達を[追いかけた]。",
 "de": "Als ich bemerkte, dass etwas vergessen worden war, lief ich meiner Freundin nach.",

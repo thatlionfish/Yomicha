@@ -114,6 +114,22 @@
 "de": "Die nächste Besprechung ist am Donnerstag um drei.",
 "r": "{次|つぎ}の{会議|かいぎ}は[{木曜日|もくようび}]の{三時|さんじ}です。"
 },
+"未|み": {
+"s": "この問題はまだ[未解決]のままだ。",
+"de": "Dieses Problem ist immer noch ungelöst.",
+"r": "この{問題|もんだい}はまだ[{未解決|みかいけつ}]のままだ。",
+"bedeutung": "noch nicht …, un-"
+},
+"未来|みらい": {
+"s": "子どもたちの[未来]のために木を植える。",
+"de": "Wir pflanzen Bäume für die Zukunft der Kinder.",
+"r": "{子|こ}どもたちの[{未来|みらい}]のために{木|き}を{植|う}える。"
+},
+"未満|みまん": {
+"s": "十八歳[未満]の人は入れません。",
+"de": "Personen unter 18 Jahren dürfen nicht hinein.",
+"r": "{十八歳|じゅうはちさい}[{未満|みまん}]の{人|ひと}は{入|い}れません。"
+},
 "末|すえ": {
 "s": "長い話し合いの[末]、ようやく案が決まった。",
 "de": "Nach langen Beratungen stand endlich der Plan fest.",
