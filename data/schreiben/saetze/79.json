@@ -1,4 +1,9 @@
 {
+"お祭り|おまつり": {
+"s": "夏の[お祭り]で花火を見た。",
+"de": "Beim Sommerfest habe ich das Feuerwerk gesehen.",
+"r": "{夏|なつ}の[お{祭|まつ}り]で{花火|はなび}を{見|み}た。"
+},
 "社|しゃ": {
 "s": "この町には出版社が三[社]ある。",
 "de": "In dieser Stadt gibt es drei Verlage.",
@@ -22,6 +27,21 @@
 "s": "新しい[社長]があいさつをした。",
 "de": "Der neue Firmenchef hat sich vorgestellt.",
 "r": "{新|あたら}しい[{社長|しゃちょう}]があいさつをした。"
+},
+"祭|まつり": {
+"s": "来週、大学で[祭]が行われる。",
+"de": "Nächste Woche findet an der Universität ein Fest statt.",
+"r": "{来週|らいしゅう}、{大学|だいがく}で[{祭|まつり}]が{行|おこな}われる。"
+},
+"祭る|まつる": {
+"s": "この神社は学問の神を[祭って]いる。",
+"de": "In diesem Schrein wird der Gott der Gelehrsamkeit verehrt.",
+"r": "この{神社|じんじゃ}は{学問|がくもん}の{神|かみ}を[{祭|まつ}って]いる。"
+},
+"祭日|さいじつ": {
+"s": "[祭日]は銀行が休みになる。",
+"de": "An Feiertagen haben die Banken geschlossen.",
+"r": "[{祭日|さいじつ}]は{銀行|ぎんこう}が{休|やす}みになる。"
 },
 "私|わたくし": {
 "s": "[私]、山田と申します。",

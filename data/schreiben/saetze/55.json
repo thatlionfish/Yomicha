@@ -78,5 +78,15 @@
 "s": "この[問題]は思ったより難しい。",
 "de": "Diese Aufgabe ist schwerer als gedacht.",
 "r": "この[{問題|もんだい}]は{思|おも}ったより{難|むずか}しい。"
+},
+"喜び|よろこび": {
+"s": "合格の[喜び]を家族に伝えた。",
+"de": "Ich habe meiner Familie die Freude über die bestandene Prüfung mitgeteilt.",
+"r": "{合格|ごうかく}の[{喜|よろこ}び]を{家族|かぞく}に{伝|つた}えた。"
+},
+"喜ぶ|よろこぶ": {
+"s": "母は花をもらって[喜んだ]。",
+"de": "Meine Mutter hat sich über die Blumen gefreut.",
+"r": "{母|はは}は{花|はな}をもらって[{喜|よろこ}んだ]。"
 }
 }

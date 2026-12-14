@@ -151,6 +151,11 @@
 "de": "Zweimal im Monat lerne ich kochen.",
 "r": "[{一月|ひとつき}]に{二回|にかい}、{料理|りょうり}を{習|なら}っている。"
 },
+"一杯|いっぱい": {
+"s": "仕事の後で[一杯]どうですか。",
+"de": "Wie wäre es nach der Arbeit mit einem Gläschen?",
+"r": "{仕事|しごと}の{後|あと}で[{一杯|いっぱい}]どうですか。"
+},
 "一段と|いちだんと": {
 "s": "十二月になって、寒さが[一段と]厳しくなった。",
 "de": "Im Dezember ist die Kälte noch viel strenger geworden.",

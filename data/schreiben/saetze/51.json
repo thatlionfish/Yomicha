@@ -462,6 +462,11 @@
 "r": "{果物|くだもの}は{冷蔵庫|れいぞうこ}で[{冷|ひ}やして]おきます。",
 "bedeutung": "kühlen"
 },
+"冷静|れいせい": {
+"s": "困った時こそ[冷静]に考えよう。",
+"de": "Gerade wenn man in Not ist, sollte man ruhig nachdenken.",
+"r": "{困|こま}った{時|とき}こそ[{冷静|れいせい}]に{考|かんが}えよう。"
+},
 "出|で": {
 "s": "急に雨がふって、人の[出]が少なかった。",
 "de": "Wegen des plötzlichen Regens waren wenig Leute unterwegs.",

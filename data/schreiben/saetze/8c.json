@@ -7,6 +7,15 @@
 "深い": "ふかい"
 }
 },
+"豆|まめ": {
+"s": "この[豆]は一晩水につけます。",
+"de": "Diese Bohnen legt man eine Nacht in Wasser ein.",
+"r": "この[{豆|まめ}]は{一晩|ひとばん}{水|みず}につけます。",
+"lesungen": {
+"一晩": "ひとばん",
+"一": "ひと"
+}
+},
 "貝|かい": {
 "s": "海岸できれいな[貝]を拾った。",
 "de": "Am Strand habe ich eine schöne Muschel aufgesammelt.",
@@ -28,6 +37,16 @@
 "s": "弟とのゲームで、また[負けて]しまった。",
 "de": "Beim Spiel gegen meinen kleinen Bruder habe ich schon wieder verloren.",
 "r": "{弟|おとうと}とのゲームで、また[{負|ま}けて]しまった。"
+},
+"財布|さいふ": {
+"s": "駅で[財布]を落としてしまった。",
+"de": "Ich habe am Bahnhof meine Geldbörse verloren.",
+"r": "{駅|えき}で[{財布|さいふ}]を{落|お}としてしまった。"
+},
+"財産|ざいさん": {
+"s": "健康は何より大切な[財産]だ。",
+"de": "Gesundheit ist ein Vermögen, das wichtiger ist als alles andere.",
+"r": "{健康|けんこう}は{何|なん}より{大切|たいせつ}な[{財産|ざいさん}]だ。"
 },
 "責める|せめる": {
 "s": "失敗した友達を[責めて]はいけない。",

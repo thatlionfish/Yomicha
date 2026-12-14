@@ -251,6 +251,11 @@
 "de": "Das Kino war voller Zuschauer.",
 "r": "{映画館|えいがかん}は[{観客|かんきゃく}]でいっぱいだった。"
 },
+"観察|かんさつ": {
+"s": "子供たちは毎朝、花を[観察]した。",
+"de": "Die Kinder haben jeden Morgen die Blumen beobachtet.",
+"r": "{子供|こども}たちは{毎朝|まいあさ}、{花|はな}を[{観察|かんさつ}]した。"
+},
 "観念|かんねん": {
 "s": "あの人は時間の[観念]がないようだ。",
 "de": "Diese Person scheint kein Zeitgefühl zu haben.",

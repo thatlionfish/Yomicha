@@ -165,6 +165,21 @@
 "r": "{自転車|じてんしゃ}は[{歩道|ほどう}]をゆっくり{走|はし}ってください。",
 "bedeutung": "Gehweg"
 },
+"歯|は": {
+"s": "寝る前に[歯]をよく磨きます。",
+"de": "Vor dem Schlafen putze ich mir gründlich die Zähne.",
+"r": "{寝|ね}る{前|まえ}に[{歯|は}]をよく{磨|みが}きます。"
+},
+"歯医者|はいしゃ": {
+"s": "午後、[歯医者]の予約がある。",
+"de": "Am Nachmittag habe ich einen Termin beim Zahnarzt.",
+"r": "{午後|ごご}、[{歯医者|はいしゃ}]の{予約|よやく}がある。"
+},
+"歯車|はぐるま": {
+"s": "時計の中で小さな[歯車]が回る。",
+"de": "In der Uhr drehen sich kleine Zahnräder.",
+"r": "{時計|とけい}の{中|なか}で{小|ちい}さな[{歯車|はぐるま}]が{回|まわ}る。"
+},
 "死|し": {
 "s": "人はだれでも[死]をさけられない。",
 "de": "Dem Tod kann kein Mensch entgehen.",

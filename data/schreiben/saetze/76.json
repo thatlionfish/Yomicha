@@ -92,6 +92,25 @@
 "de": "Ich habe meine englische Aussprache korrigieren lassen.",
 "r": "{英語|えいご}の[{発音|はつおん}]を{直|なお}してもらった。"
 },
+"登る|のぼる": {
+"s": "いつか富士山に[登って]みたい。",
+"de": "Irgendwann möchte ich einmal den Fuji besteigen.",
+"r": "いつか{富士山|ふじさん}に[{登|のぼ}って]みたい。",
+"lesungen": {
+"富士山": "ふじさん",
+"山": "さん"
+}
+},
+"登場|とうじょう": {
+"s": "新しい商品が店に[登場]した。",
+"de": "Ein neues Produkt ist in den Geschäften aufgetaucht.",
+"r": "{新|あたら}しい{商品|しょうひん}が{店|みせ}に[{登場|とうじょう}]した。"
+},
+"登山|とざん": {
+"s": "父の趣味は[登山]です。",
+"de": "Das Hobby meines Vaters ist Bergsteigen.",
+"r": "{父|ちち}の{趣味|しゅみ}は[{登山|とざん}]です。"
+},
 "白|しろ": {
 "s": "このかばんは黒と[白]があります。",
 "de": "Diese Tasche gibt es in Schwarz und Weiß.",

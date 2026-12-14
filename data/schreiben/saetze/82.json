@@ -1,4 +1,9 @@
 {
+"ご苦労様|ごくろうさま": {
+"s": "遅くまで[ご苦労様]でした。",
+"de": "Vielen Dank für die Mühe bis so spät.",
+"r": "{遅|おそ}くまで[ご{苦労様|くろうさま}]でした。"
+},
 "舞台|ぶたい": {
 "s": "初めて[舞台]に立って、とても緊張した。",
 "de": "Als ich zum ersten Mal auf der Bühne stand, war ich sehr nervös.",
@@ -78,6 +83,11 @@
 "de": "Viele Menschen leiden an Heuschnupfen.",
 "r": "{多|おお}くの{人|ひと}が{花粉症|かふんしょう}に[{苦|くる}しんで]いる。",
 "bedeutung": "leiden, sich quälen"
+},
+"苦労|くろう": {
+"s": "初めは言葉が分からず[苦労]した。",
+"de": "Am Anfang hatte ich Mühe, weil ich die Sprache nicht verstand.",
+"r": "{初|はじ}めは{言葉|ことば}が{分|わ}からず[{苦労|くろう}]した。"
 },
 "苦心|くしん": {
 "s": "[苦心]して書いた作文が、先生にほめられた。",

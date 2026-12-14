@@ -1,4 +1,19 @@
 {
+"辞める|やめる": {
+"s": "兄は来月、会社を[辞める]そうだ。",
+"de": "Mein älterer Bruder kündigt angeblich nächsten Monat in der Firma.",
+"r": "{兄|あに}は{来月|らいげつ}、{会社|かいしゃ}を[{辞|や}める]そうだ。"
+},
+"辞書|じしょ": {
+"s": "知らない言葉を[辞書]で調べた。",
+"de": "Ich habe ein unbekanntes Wort im Wörterbuch nachgeschlagen.",
+"r": "{知|し}らない{言葉|ことば}を[{辞書|じしょ}]で{調|しら}べた。"
+},
+"辞退|じたい": {
+"s": "都合が悪く、招待を[辞退]した。",
+"de": "Weil es mir nicht passte, habe ich die Einladung abgelehnt.",
+"r": "{都合|つごう}が{悪|わる}く、{招待|しょうたい}を[{辞退|じたい}]した。"
+},
 "迎え|むかえ": {
 "s": "雨なので、母が車で[迎え]に来てくれた。",
 "de": "Weil es regnete, hat mich meine Mutter mit dem Auto abgeholt.",

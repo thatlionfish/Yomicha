@@ -247,11 +247,30 @@
 "r": "{山|やま}の{上|うえ}から{見|み}た[{景色|けしき}]はすばらしかった。",
 "bedeutung": "Landschaft, Aussicht"
 },
+"晴れ|はれ": {
+"s": "明日の天気は[晴れ]だそうです。",
+"de": "Morgen soll das Wetter heiter sein.",
+"r": "{明日|あした}の{天気|てんき}は[{晴|は}れ]だそうです。"
+},
 "暑い|あつい": {
 "s": "今年の夏は本当に[暑い]ね。",
 "de": "Der Sommer ist dieses Jahr wirklich heiß, nicht wahr?",
 "r": "{今年|ことし}の{夏|なつ}は{本当|ほんとう}に[{暑|あつ}い]ね。",
 "bedeutung": "heiß (Wetter)"
+},
+"暗い|くらい": {
+"s": "冬は五時になると、もう[暗い]。",
+"de": "Im Winter ist es um fünf Uhr schon dunkel.",
+"r": "{冬|ふゆ}は{五時|ごじ}になると、もう[{暗|くら}い]。"
+},
+"暗記|あんき": {
+"s": "毎日、単語を十個[暗記]している。",
+"de": "Ich lerne jeden Tag zehn Vokabeln auswendig.",
+"r": "{毎日|まいにち}、{単語|たんご}を{十個|じゅっこ}[{暗記|あんき}]している。",
+"lesungen": {
+"十個": "じゅっこ",
+"十": "じゅっ"
+}
 },
 "暮らし|くらし": {
 "s": "田舎での[暮らし]にもう慣れた。",

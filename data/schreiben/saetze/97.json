@@ -33,6 +33,16 @@
 "r": "{彼|かれ}は[{青白|あおじろ}い]{顔|かお}をしていた。",
 "bedeutung": "bleich"
 },
+"静か|しずか": {
+"s": "図書館では[静か]にしてください。",
+"de": "Bitte seien Sie in der Bücherei leise.",
+"r": "{図書館|としょかん}では[{静|しず}か]にしてください。"
+},
+"静まる|しずまる": {
+"s": "先生が来ると、教室は[静まった]。",
+"de": "Als die Lehrkraft kam, wurde es im Klassenzimmer still.",
+"r": "{先生|せんせい}が{来|く}ると、{教室|きょうしつ}は[{静|しず}まった]。"
+},
 "非|ひ": {
 "s": "火事のときは、[非常口]から外に出てください。",
 "de": "Gehen Sie bei einem Brand durch den Notausgang nach draußen.",

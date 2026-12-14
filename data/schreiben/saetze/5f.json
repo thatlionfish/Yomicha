@@ -266,5 +266,15 @@
 "de": "Ich erforsche die Psyche von Kindern.",
 "r": "{子|こ}どもの[{心理|しんり}]を{研究|けんきゅう}している。",
 "bedeutung": "Psychologie, Gemütslage"
+},
+"忘れる|わすれる": {
+"s": "友達との約束を[忘れて]しまった。",
+"de": "Ich habe die Verabredung mit jemandem aus meinem Freundeskreis vergessen.",
+"r": "{友達|ともだち}との{約束|やくそく}を[{忘|わす}れて]しまった。"
+},
+"忘れ物|わすれもの": {
+"s": "電車の中に[忘れ物]をした。",
+"de": "Ich habe im Zug etwas liegen lassen.",
+"r": "{電車|でんしゃ}の{中|なか}に[{忘|わす}れ{物|もの}]をした。"
 }
 }

@@ -231,6 +231,16 @@
 "de": "Diesen Film habe ich schon dreimal gesehen.",
 "r": "この{映画|えいが}は{三|さん}[{度|ど}]も{見|み}た。"
 },
+"座る|すわる": {
+"s": "窓の近くの席に[座り]ませんか。",
+"de": "Wollen wir uns nicht auf einen Platz am Fenster setzen?",
+"r": "{窓|まど}の{近|ちか}くの{席|せき}に[{座|すわ}り]ませんか。"
+},
+"座席|ざせき": {
+"s": "[座席]の番号を確かめてください。",
+"de": "Bitte prüfen Sie die Nummer Ihres Sitzplatzes.",
+"r": "[{座席|ざせき}]の{番号|ばんごう}を{確|たし}かめてください。"
+},
 "建つ|たつ": {
 "s": "駅前に高いビルが[建った]。",
 "de": "Vor dem Bahnhof ist ein Hochhaus entstanden.",

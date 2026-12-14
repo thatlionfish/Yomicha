@@ -1,0 +1,374 @@
+{
+  "id": "2026-12-14-kanji-2",
+  "date": "2026-12-14",
+  "topic": "welt",
+  "type": "nachricht",
+  "stufe": 2,
+  "feinstufe": 2.3,
+  "titleDe": "Nachricht: Welches ist das Kanji des Jahres?",
+  "title": [
+    {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+    {"t": "の"},
+    {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5},
+    {"t": "は"},
+    {"t": "何", "r": "なん", "g": "was", "j": 5},
+    {"t": "でしょう", "b": "です"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今日", "r": "きょう", "g": "heute", "j": 5},
+        {"t": "の"},
+        {"t": "午後", "r": "ごご", "g": "Nachmittag", "j": 5},
+        {"t": "、"},
+        {"t": "京都", "r": "きょうと", "g": "Kyōto (Stadt)"},
+        {"t": "の"},
+        {"t": "清水寺", "r": "きよみずでら", "say": "きよみずでら","g": "Kiyomizu-dera (berühmter Tempel in Kyōto)"},
+        {"t": "で"},
+        {"t": "「"},
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5},
+        {"t": "」"},
+        {"t": "が"},
+        {"t": "発表", "r": "はっぴょう", "g": "Bekanntgabe", "j": 3, "gr": "g1"},
+        {"t": "されます", "b": "する", "g": "machen, tun", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Heute Nachmittag wird im Kiyomizu-Tempel in Kyōto das „Kanji des Jahres“ bekannt gegeben."
+    },
+    {
+      "tokens": [
+        {"t": "これ", "g": "das, dies", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "その", "g": "jener, der betreffende", "j": 5},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
+        {"t": "を"},
+        {"t": "いちばん", "g": "am meisten, am besten", "j": 5},
+        {"t": "よく", "g": "gut", "j": 5},
+        {"t": "表す", "r": "あらわす", "ruby": [["表", "あらわ"], ["す", ""]], "g": "ausdrücken, darstellen", "j": 3},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5},
+        {"t": "を"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "eins, ein einziges", "j": 5},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen, auswählen", "j": 4},
+        {"t": "もの", "g": "Sache; hier: eine Aktion, ein Brauch", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Dabei wird ein einziges Kanji gewählt, das Japan in diesem Jahr am besten beschreibt."
+    },
+    {
+      "tokens": [
+        {"t": "だれ", "g": "wer", "j": 5},
+        {"t": "でも", "g": "auch; だれでも = jeder", "j": 5},
+        {"t": "、"},
+        {"t": "はがき", "g": "Postkarte", "j": 5},
+        {"t": "や"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "Lieblings-, das man mag", "bg": "gern mögen", "j": 5},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5},
+        {"t": "を"},
+        {"t": "送る", "r": "おくる", "ruby": [["送", "おく"], ["る", ""]], "g": "schicken, einsenden", "j": 4},
+        {"t": "こと", "g": "Sache, das (Tun)", "j": 4},
+        {"t": "が"},
+        {"t": "できます", "b": "できる", "g": "können", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Jeder kann per Postkarte oder Internet ein Kanji seiner Wahl einsenden."
+    },
+    {
+      "tokens": [
+        {"t": "いちばん", "g": "am meisten, am besten", "j": 5},
+        {"t": "多く", "r": "おおく", "ruby": [["多", "おお"], ["く", ""]], "g": "viel, häufig"},
+        {"t": "送られた", "r": "おくられた", "ruby": [["送", "おく"], ["られた", ""]], "b": "送る", "g": "schicken, einsenden", "j": 4, "gr": "g1"},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5},
+        {"t": "が"},
+        {"t": "選ばれます", "r": "えらばれます", "ruby": [["選", "えら"], ["ばれます", ""]], "b": "選ぶ", "g": "wählen, auswählen", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Gewählt wird das Kanji, das am häufigsten eingesandt wurde."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "発表", "r": "はっぴょう", "g": "Bekanntgabe", "j": 3},
+        {"t": "の"},
+        {"t": "時", "r": "とき", "g": "Zeit, Zeitpunkt", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "お寺", "r": "おてら", "ruby": [["お", ""], ["寺", "てら"]], "g": "Tempel", "j": 4},
+        {"t": "の"},
+        {"t": "お坊さん", "r": "おぼうさん", "ruby": [["お", ""], ["坊", "ぼう"], ["さん", ""]], "g": "buddhistischer Priester, Mönch"},
+        {"t": "が"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
+        {"t": "に"},
+        {"t": "太い", "r": "ふとい", "ruby": [["太", "ふと"], ["い", ""]], "g": "dick", "j": 5},
+        {"t": "筆", "r": "ふで", "g": "Pinsel", "j": 3},
+        {"t": "で"},
+        {"t": "その", "g": "jener, der betreffende", "j": 5},
+        {"t": "字", "r": "じ", "g": "Schriftzeichen", "j": 4},
+        {"t": "を"},
+        {"t": "書きます", "r": "かきます", "ruby": [["書", "か"], ["きます", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bei der Bekanntgabe schreibt ein Priester des Tempels das Zeichen mit einem dicken Pinsel auf ein großes Blatt Papier."
+    },
+    {
+      "tokens": [
+        {"t": "毎年", "r": "まいとし", "g": "jedes Jahr", "j": 5},
+        {"t": "テレビ", "g": "Fernsehen", "j": 5},
+        {"t": "の"},
+        {"t": "ニュース", "g": "Nachrichten", "j": 5},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "なります", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Jedes Jahr kommt das auch in den Fernsehnachrichten."
+    },
+    {
+      "tokens": [
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5},
+        {"t": "は"},
+        {"t": "「"},
+        {"t": "熊", "r": "くま", "g": "Bär"},
+        {"t": "」"},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Das Kanji des letzten Jahres war „Bär“."
+    },
+    {
+      "tokens": [
+        {"t": "町", "r": "まち", "g": "Stadt, Ort", "j": 5},
+        {"t": "に"},
+        {"t": "熊", "r": "くま", "g": "Bär"},
+        {"t": "が"},
+        {"t": "たくさん", "g": "viele", "j": 5},
+        {"t": "出て", "r": "でて", "ruby": [["出", "で"], ["て", ""]], "b": "出る", "g": "herauskommen, auftauchen", "j": 5},
+        {"t": "、"},
+        {"t": "心配", "r": "しんぱい", "g": "Sorge", "j": 4},
+        {"t": "した", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch", "j": 5},
+        {"t": "が"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel", "j": 5},
+        {"t": "から"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Denn in den Orten tauchten viele Bären auf, und viele Menschen machten sich Sorgen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は"},
+        {"t": "どの", "g": "welcher", "j": 5, "gr": "g2"},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5, "gr": "g2"},
+        {"t": "に", "gr": "g2"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "か", "gr": "g2"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "分かりません", "r": "わかりません", "ruby": [["分", "わ"], ["かりません", ""]], "b": "分かる", "g": "verstehen, wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Welches Kanji es dieses Jahr wird, weiß man noch nicht."
+    },
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "Sie alle (höfliche Anrede)", "j": 5},
+        {"t": "なら", "b": "だ", "g": "wenn es um … geht; an … Stelle"},
+        {"t": "、"},
+        {"t": "どんな", "g": "was für ein", "j": 5},
+        {"t": "漢字", "r": "かんじ", "g": "Kanji, chinesisches Schriftzeichen", "j": 5},
+        {"t": "を"},
+        {"t": "選ぶ", "r": "えらぶ", "ruby": [["選", "えら"], ["ぶ", ""]], "g": "wählen, auswählen", "j": 4, "gr": "g3"},
+        {"t": "でしょう", "b": "です", "gr": "g3"},
+        {"t": "か", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Welches Kanji würden Sie wählen?"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "受身（〜れる・〜られる）",
+      "j": 4,
+      "de": "Passiv: Die Sache steht im Mittelpunkt, nicht wer handelt. 送る → 送られる, 選ぶ → 選ばれる, 発表する → 発表される. いちばん多く送られた漢字 = das am häufigsten eingesandte Kanji.",
+      "ex": "この{歌|うた}は{世界中|せかいじゅう}で{歌|うた}われています。",
+      "exDe": "Dieses Lied wird auf der ganzen Welt gesungen."
+    },
+    {
+      "id": "g2",
+      "pattern": "どの〜か、分かりません",
+      "j": 4,
+      "de": "Frage im Satz: Fragewort + einfache Form + か, danach z. B. 分かりません oder 知っていますか. どの漢字になるか = welches Kanji es wird.",
+      "ex": "パーティーに{何人|なんにん}{来|く}るか、まだ{分|わ}かりません。",
+      "exDe": "Ich weiß noch nicht, wie viele zur Party kommen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜でしょうか",
+      "j": 4,
+      "de": "Sanfte, höfliche Frage: „… wohl?“. Klingt zurückhaltender als ますか und lädt zum Nachdenken ein.",
+      "ex": "{明日|あした}は{晴|は}れるでしょうか。",
+      "exDe": "Ob es morgen wohl schön wird?"
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「今年の漢字」は、どのように{決|き}まりますか。",
+      "qDe": "Wie wird das Kanji des Jahres bestimmt?",
+      "options": ["お{寺|てら}のお{坊|ぼう}さんが、{好|す}きな字を{自分|じぶん}で{選|えら}んで{決|き}める", "テレビのニュースで、いちばん多く使われた字になる", "みんなから集まった中で、{数|すう}がいちばん大きい字になる", "{京都|きょうと}の人がはがきを送り、その中からくじで{決|き}める"],
+      "answer": 2,
+      "explain": "Satz 3 und 4: Jeder kann ein Kanji einsenden, und das am häufigsten eingesandte wird gewählt. 数がいちばん大きい umschreibt いちばん多く送られた.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Der Priester schreibt das Zeichen nur auf. Ausgewählt wird es durch die Einsendungen.",
+          "ja": "お{坊|ぼう}さんは字を書く人です。字を{選|えら}ぶ人ではありません。",
+          "stellen": [[4, "その字を書きます"]]
+        },
+        {
+          "de": "Die Fernsehnachrichten berichten nur darüber. Wie oft ein Zeichen dort vorkommt, spielt keine Rolle.",
+          "ja": "テレビは、{発表|はっぴょう}を{伝|つた}えるだけです。",
+          "stellen": [[5, "テレビのニュースにもなります"]]
+        },
+        {
+          "de": "Richtig: みんなから集まった umschreibt 送られた, und 数がいちばん大きい sagt dasselbe wie いちばん多く.",
+          "ja": "いちばん多く送られた漢字が{選|えら}ばれます。",
+          "stellen": [[3, "いちばん多く送られた"]]
+        },
+        {
+          "de": "Nicht nur Leute aus Kyōto dürfen mitmachen, und gelost wird nicht.",
+          "ja": "だれでも送ることができます。くじはありません。",
+          "stellen": [[2, "だれでも"], [3, "いちばん多く"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「{心配|しんぱい}した人が多かった」とあるが、それはなぜですか。",
+      "qDe": "Es heißt „viele Menschen machten sich Sorgen“ – warum?",
+      "options": ["人が住んでいる{所|ところ}に、{熊|くま}が何度も{現|あらわ}れたから", "{清水|きよみず}{寺|てら}に{熊|くま}が出て、{発表|はっぴょう}ができなくなったから", "{熊|くま}という字を、大きな紙に書くのが{難|むずか}しかったから", "町で{熊|くま}を見られることが、少なくなったから"],
+      "answer": 0,
+      "explain": "Satz 7 und 8 zusammen: Letztes Jahr war das Kanji „Bär“, weil viele Bären in den Orten auftauchten. 人が住んでいる所 umschreibt 町, 何度も現れた umschreibt たくさん出て.",
+      "evidence": [6, 7],
+      "why": [
+        {
+          "de": "Richtig: 人が住んでいる所 umschreibt 町, und 何度も現れた sagt dasselbe wie たくさん出て.",
+          "ja": "町に{熊|くま}がたくさん出たので、みんな{心配|しんぱい}しました。",
+          "stellen": [[7, "町に熊がたくさん出て"]]
+        },
+        {
+          "de": "Der Tempel ist nur der Ort der Bekanntgabe. Dass dort ein Bär war, steht nicht im Text.",
+          "ja": "{清水|きよみず}{寺|てら}に{熊|くま}が出たとは書いてありません。",
+          "stellen": [[7, "町に熊が"]]
+        },
+        {
+          "de": "Wie schwer das Zeichen zu schreiben ist, kommt im Text nicht vor.",
+          "ja": "字を書くのが{難|むずか}しいとは書いてありません。",
+          "stellen": [[4, "その字を書きます"]]
+        },
+        {
+          "de": "Das Gegenteil: Es tauchten viele Bären auf.",
+          "ja": "{熊|くま}は少なくなったのではなく、たくさん出ました。",
+          "stellen": [[7, "熊がたくさん出て"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この{文章|ぶんしょう}の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["今年の漢字は、きのうの午後にもう{発表|はっぴょう}された", "漢字を送ることができるのは、お{寺|てら}の人だけだ", "お{坊|ぼう}さんは、はがきに小さい字を書いて見せる", "今年の一字は、この文が書かれた時にはまだ知られていない"],
+      "answer": 3,
+      "explain": "Satz 1 und 9: Die Bekanntgabe ist erst heute Nachmittag, und man weiß noch nicht, welches Kanji es wird.",
+      "evidence": [0, 8],
+      "why": [
+        {
+          "de": "Falsche Zeit: Die Bekanntgabe ist heute Nachmittag, nicht gestern.",
+          "ja": "{発表|はっぴょう}は、きのうではなく、今日の午後です。",
+          "stellen": [[0, "今日の午後"]]
+        },
+        {
+          "de": "Einsenden darf jeder, nicht nur die Leute vom Tempel.",
+          "ja": "だれでも漢字を送ることができます。",
+          "stellen": [[2, "だれでも"]]
+        },
+        {
+          "de": "Der Priester schreibt mit einem dicken Pinsel auf großes Papier, nicht klein auf eine Postkarte.",
+          "ja": "お{坊|ぼう}さんは、大きな紙に字を書きます。",
+          "stellen": [[4, "大きな紙に太い筆で"]]
+        },
+        {
+          "de": "Richtig: まだ知られていない umschreibt どの漢字になるか、まだ分かりません.",
+          "ja": "どの漢字になるか、まだ{分|わ}かりません。",
+          "stellen": [[8, "まだ分かりません"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{表|あらわ}す」の読み方として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 表す?",
+      "options": ["ひょうす", "あらわす", "あらす", "おもてす"],
+      "answer": 1,
+      "explain": "表す liest man あらわす (ausdrücken, darstellen).",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "ひょう ist die On-Lesung, etwa in 発表. Als Verb liest man あらわす.",
+          "ja": "「ひょう」は「発表」などの読み方です。",
+          "stellen": [[1, "表す"]]
+        },
+        {
+          "de": "Richtig: 表す = あらわす.",
+          "ja": "「表す」は「あらわす」と読みます。",
+          "stellen": [[1, "表す"]]
+        },
+        {
+          "de": "Hier fehlt das わ: あらわす.",
+          "ja": "「あらす」ではなく、「あらわす」です。",
+          "stellen": [[1, "表す"]]
+        },
+        {
+          "de": "おもて ist die Lesung von 表 als Nomen (Vorderseite), nicht die des Verbs.",
+          "ja": "「おもて」は、名詞の「表」の読み方です。",
+          "stellen": [[1, "表す"]]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "日本漢字能力検定協会「今年の漢字」",
+      "url": "https://www.kanken.or.jp/kotoshinokanji/"
+    },
+    {
+      "name": "共同通信PRワイヤー: 今年の漢字の発表について (25.11.2026)",
+      "url": "https://kyodonewsprwire.jp/release/202611250924"
+    }
+  ]
+}

@@ -13,5 +13,10 @@
 "s": "道に迷って、[警官]に駅の場所を聞いた。",
 "de": "Ich hatte mich verlaufen und einen Polizisten nach dem Weg zum Bahnhof gefragt.",
 "r": "{道|みち}に{迷|まよ}って、[{警官|けいかん}]に{駅|えき}の{場所|ばしょ}を{聞|き}いた。"
+},
+"警察|けいさつ": {
+"s": "拾ったお金を[警察]に届けた。",
+"de": "Ich habe das gefundene Geld zur Polizei gebracht.",
+"r": "{拾|ひろ}ったお{金|かね}を[{警察|けいさつ}]に{届|とど}けた。"
 }
 }

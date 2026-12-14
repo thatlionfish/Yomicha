@@ -290,6 +290,15 @@
 "de": "Einzelheiten teile ich nächste Woche mit.",
 "r": "くわしいことは[{来週|らいしゅう}]お{知|し}らせします。"
 },
+"杯|はい": {
+"s": "暑くて、水を[五杯]も飲んだ。",
+"de": "Es war so heiß, dass ich ganze fünf Gläser Wasser getrunken habe.",
+"r": "{暑|あつ}くて、{水|みず}を[{五杯|ごはい}]も{飲|の}んだ。",
+"lesungen": {
+"杯": "はい",
+"五杯": "ごはい"
+}
+},
 "東|ひがし": {
 "s": "太陽は[東]から出る。",
 "de": "Die Sonne geht im Osten auf.",

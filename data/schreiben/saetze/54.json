@@ -47,6 +47,11 @@
 "r": "{二|ふた}つは[{同一|どういつ}]の{人物|じんぶつ}だと{分|わ}かった。",
 "bedeutung": "identisch, derselbe"
 },
+"同士|どうし": {
+"s": "学生[同士]で意見を交換した。",
+"de": "Die Studierenden haben untereinander Meinungen ausgetauscht.",
+"r": "{学生|がくせい}[{同士|どうし}]で{意見|いけん}を{交換|こうかん}した。"
+},
 "同意|どうい": {
 "s": "ほとんどの人が私の案に[同意]した。",
 "de": "Fast alle stimmten meinem Vorschlag zu.",

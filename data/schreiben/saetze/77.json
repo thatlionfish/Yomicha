@@ -11,6 +11,11 @@
 "r": "{火事|かじ}の{時|とき}は[{真|ま}っ{先|さき}]ににげてください。",
 "bedeutung": "allererst"
 },
+"真っ暗|まっくら": {
+"s": "停電で部屋が[真っ暗]になった。",
+"de": "Durch den Stromausfall wurde das Zimmer stockdunkel.",
+"r": "{停電|ていでん}で{部屋|へや}が[{真|ま}っ{暗|くら}]になった。"
+},
 "真っ白|まっしろ": {
 "s": "朝起きると外は[真っ白]だった。",
 "de": "Morgens war draußen alles schneeweiß.",
