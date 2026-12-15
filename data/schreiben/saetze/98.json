@@ -1,4 +1,9 @@
 {
+"お願いします|おねがいします": {
+"s": "明日の会議の準備を、[お願いします]。",
+"de": "Bitte bereiten Sie die Besprechung von morgen vor.",
+"r": "{明日|あした}の{会議|かいぎ}の{準備|じゅんび}を、[お{願|ねが}いします]。"
+},
 "頭痛|ずつう": {
 "s": "[頭痛]がひどいので、今日は早く寝る。",
 "de": "Ich habe starke Kopfschmerzen und gehe heute früh schlafen.",
@@ -36,6 +41,16 @@
 "de": "Der Titel des Buches fällt mir nicht ein.",
 "r": "{本|ほん}の[{題名|だいめい}]が{思|おも}い{出|だ}せない。",
 "bedeutung": "Titel"
+},
+"願い|ねがい": {
+"s": "星に[願い]をかけて、目をとじた。",
+"de": "Ich habe mir bei den Sternen etwas gewünscht und die Augen geschlossen.",
+"r": "{星|ほし}に[{願|ねが}い]をかけて、{目|め}をとじた。"
+},
+"願う|ねがう": {
+"s": "みんなの健康を心から[願って]いる。",
+"de": "Ich wünsche allen von Herzen Gesundheit.",
+"r": "みんなの{健康|けんこう}を{心|こころ}から[{願|ねが}って]いる。"
 },
 "風|かぜ": {
 "s": "冷たい[風]がふいている。",

@@ -181,6 +181,16 @@
 "r": "[{夜間|やかん}]は{裏|うら}の{入口|いりぐち}を{使|つか}ってください。",
 "bedeutung": "nachts"
 },
+"夢|ゆめ": {
+"s": "昨夜、おもしろい[夢]を見た。",
+"de": "Letzte Nacht hatte ich einen interessanten Traum.",
+"r": "{昨夜|さくや}、おもしろい[{夢|ゆめ}]を{見|み}た。"
+},
+"夢中|むちゅう": {
+"s": "弟はゲームに[夢中]で、食事も忘れる。",
+"de": "Mein Bruder ist so ins Spiel vertieft, dass er das Essen vergisst.",
+"r": "{弟|おとうと}はゲームに[{夢中|むちゅう}]で、{食事|しょくじ}も{忘|わす}れる。"
+},
 "大|だい": {
 "s": "私は甘いものが[大好き]だ。",
 "de": "Ich liebe Süßes.",
@@ -386,6 +396,11 @@
 "r": "{望遠鏡|ぼうえんきょう}で[{天体|てんたい}]を{観察|かんさつ}した。",
 "bedeutung": "Himmelskörper"
 },
+"天候|てんこう": {
+"s": "[天候]が悪いため、船は出なかった。",
+"de": "Wegen des schlechten Wetters ist das Schiff nicht ausgelaufen.",
+"r": "[{天候|てんこう}]が{悪|わる}いため、{船|ふね}は{出|で}なかった。"
+},
 "天国|てんごく": {
 "s": "温泉に入ると[天国]のようだ。",
 "de": "Im Thermalbad fühlt man sich wie im Himmel.",
@@ -407,6 +422,11 @@
 "s": "[天気予報]によると、明日は雪らしい。",
 "de": "Laut Wettervorhersage soll es morgen schneien.",
 "r": "[{天気予報|てんきよほう}]によると、{明日|あした}は{雪|ゆき}らしい。"
+},
+"太陽|たいよう": {
+"s": "朝、[太陽]が昇ると、鳥が鳴き始める。",
+"de": "Wenn morgens die Sonne aufgeht, fangen die Vögel an zu singen.",
+"r": "{朝|あさ}、[{太陽|たいよう}]が{昇|のぼ}ると、{鳥|とり}が{鳴|な}き{始|はじ}める。"
 },
 "夫婦|ふうふ": {
 "s": "隣の[夫婦]はいつも仲がいい。",

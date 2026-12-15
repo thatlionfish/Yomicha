@@ -152,5 +152,15 @@
 "s": "毎朝、[犬]を散歩に連れて行く。",
 "de": "Jeden Morgen führe ich den Hund aus.",
 "r": "{毎朝|まいあさ}、[{犬|いぬ}]を{散歩|さんぽ}に{連|つ}れて{行|い}く。"
+},
+"犯人|はんにん": {
+"s": "警察は、事件の[犯人]を探している。",
+"de": "Die Polizei sucht den Täter des Vorfalls.",
+"r": "{警察|けいさつ}は、{事件|じけん}の[{犯人|はんにん}]を{探|さが}している。"
+},
+"犯罪|はんざい": {
+"s": "夜の町は、[犯罪]に気をつけたほうがいい。",
+"de": "In der Stadt bei Nacht sollte man sich vor Verbrechen in Acht nehmen.",
+"r": "{夜|よる}の{町|まち}は、[{犯罪|はんざい}]に{気|き}をつけたほうがいい。"
 }
 }

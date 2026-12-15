@@ -263,6 +263,11 @@
 "r": "{台風|たいふう}で{多|おお}くの[{家屋|かおく}]がこわれた。",
 "bedeutung": "Wohngebäude"
 },
+"家庭|かてい": {
+"s": "仕事と[家庭]を両立させるのは大変だ。",
+"de": "Beruf und Familie unter einen Hut zu bringen ist anstrengend.",
+"r": "{仕事|しごと}と[{家庭|かてい}]を{両立|りょうりつ}させるのは{大変|たいへん}だ。"
+},
 "家族|かぞく": {
 "s": "夏には[家族]で旅行する。",
 "de": "Im Sommer verreisen wir als Familie.",
@@ -314,6 +319,21 @@
 "s": "古い本を学校に[寄付]した。",
 "de": "Ich habe der Schule alte Bücher gespendet.",
 "r": "{古|ふる}い{本|ほん}を{学校|がっこう}に[{寄付|きふ}]した。"
+},
+"寝る|ねる": {
+"s": "昨日は十一時に[寝た]。",
+"de": "Gestern bin ich um elf Uhr ins Bett gegangen.",
+"r": "{昨日|きのう}は{十一時|じゅういちじ}に[{寝|ね}た]。"
+},
+"寝台|しんだい": {
+"s": "夜行列車の[寝台]で、ぐっすり眠れた。",
+"de": "In der Liege des Nachtzugs konnte ich tief schlafen.",
+"r": "{夜行|やこう}{列車|れっしゃ}の[{寝台|しんだい}]で、ぐっすり{眠|ねむ}れた。"
+},
+"寝間着|ねまき": {
+"s": "寒いので、あたたかい[寝間着]を着て寝る。",
+"de": "Weil es kalt ist, schlafe ich in warmer Nachtkleidung.",
+"r": "{寒|さむ}いので、あたたかい[{寝間着|ねまき}]を{着|き}て{寝|ね}る。"
 },
 "寸法|すんぽう": {
 "s": "棚を買う前に、部屋の[寸法]を測った。",

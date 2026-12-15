@@ -1,0 +1,346 @@
+{
+  "id": "2026-12-16-kamakura-2",
+  "date": "2026-12-16",
+  "topic": "jlpt",
+  "type": "email",
+  "stufe": 2,
+  "feinstufe": 2.3,
+  "titleDe": "E-Mail: Eine Tagesreise nach Kamakura",
+  "title": [
+    {"t": "日帰り旅行", "r": "ひがえりりょこう", "ruby": [["日帰", "ひがえ"], ["り", ""], ["旅行", "りょこう"]], "g": "Tagesreise, Ausflug mit Rückkehr am selben Tag"},
+    {"t": "の"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung, Bekanntgabe"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "日本語", "r": "にほんご", "g": "Japanisch (Sprache)"},
+        {"t": "クラブ", "g": "Club, Verein"},
+        {"t": "の"},
+        {"t": "みなさん", "g": "Sie alle (höfliche Anrede)", "j": 5},
+        {"t": "へ"},
+        {"t": "、"},
+        {"t": "日帰り旅行", "r": "ひがえりりょこう", "ruby": [["日帰", "ひがえ"], ["り", ""], ["旅行", "りょこう"]], "g": "Tagesreise, Ausflug mit Rückkehr am selben Tag"},
+        {"t": "の"},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung, Bekanntgabe"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An alle im Japanisch-Club: eine Mitteilung zur Tagesreise."
+    },
+    {
+      "tokens": [
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "の"},
+        {"t": "最初", "r": "さいしょ", "g": "der/die/das erste", "j": 4},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "鎌倉", "r": "かまくら", "say": "かまくら", "g": "Kamakura (Stadt am Meer südlich von Tokio, bekannt für ihre Tempel)"},
+        {"t": "へ"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5, "gr": "g1"},
+        {"t": "こと", "g": "Sache; 〜ことになる = es wird so entschieden", "j": 4, "gr": "g1"},
+        {"t": "に", "gr": "g1"},
+        {"t": "なりました", "b": "なる", "g": "werden; 〜ことになる = es wird so entschieden", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Am ersten Samstag im Januar fahren wir nach Kamakura (so wurde es entschieden)."
+    },
+    {
+      "tokens": [
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "八時", "r": "はちじ", "g": "acht Uhr", "j": 5},
+        {"t": "に"},
+        {"t": "東京駅", "r": "とうきょうえき", "say": "とうきょうえき", "g": "Bahnhof Tōkyō"},
+        {"t": "で"},
+        {"t": "会って", "r": "あって", "ruby": [["会", "あ"], ["って", ""]], "b": "会う", "g": "treffen, sich treffen", "j": 5},
+        {"t": "、"},
+        {"t": "電車", "r": "でんしゃ", "g": "Bahn, elektrischer Zug", "j": 5},
+        {"t": "で"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Wir treffen uns um acht Uhr morgens am Bahnhof Tōkyō und fahren mit der Bahn."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "鎌倉", "r": "かまくら", "say": "かまくら", "g": "Kamakura (Stadt am Meer südlich von Tokio, bekannt für ihre Tempel)"},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
+        {"t": "お寺", "r": "おてら", "ruby": [["お", ""], ["寺", "てら"]], "g": "Tempel", "j": 4},
+        {"t": "を"},
+        {"t": "見", "r": "み", "b": "見る", "g": "sehen, anschauen", "j": 5, "gr": "g2"},
+        {"t": "たり", "gr": "g2"},
+        {"t": "、", "gr": "g2"},
+        {"t": "海", "r": "うみ", "g": "Meer", "j": 5, "gr": "g2"},
+        {"t": "の", "gr": "g2"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5, "gr": "g2"},
+        {"t": "を", "gr": "g2"},
+        {"t": "歩い", "r": "あるい", "ruby": [["歩", "ある"], ["い", ""]], "b": "歩く", "g": "zu Fuß gehen, spazieren", "j": 5, "gr": "g2"},
+        {"t": "たり", "gr": "g2"},
+        {"t": "する", "g": "machen, tun", "j": 5, "gr": "g2"},
+        {"t": "予定", "r": "よてい", "g": "Plan, Vorhaben", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "昼ごはん", "r": "ひるごはん", "ruby": [["昼", "ひる"], ["ごはん", ""]], "g": "Mittagessen", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Laden, Restaurant", "j": 5},
+        {"t": "で"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "で"},
+        {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "は"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "寒い", "r": "さむい", "ruby": [["寒", "さむ"], ["い", ""]], "g": "kalt", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "あたたかい", "g": "warm", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "を"},
+        {"t": "着て", "r": "きて", "ruby": [["着", "き"], ["て", ""]], "b": "着る", "g": "(Kleidung) anziehen, tragen", "j": 5},
+        {"t": "きて", "b": "くる", "g": "kommen; 〜てくる = hingehen und wiederkommen / kommen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "geben (ehrerbietig); 〜てください = bitte …", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3"
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "参加", "r": "さんか", "g": "Teilnahme", "j": 3},
+        {"t": "したい", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
+        {"t": "二十日", "r": "はつか", "g": "der zwanzigste Tag des Monats", "j": 5},
+        {"t": "まで"},
+        {"t": "に"},
+        {"t": "メール", "g": "E-Mail"},
+        {"t": "で"},
+        {"t": "連絡", "r": "れんらく", "g": "Kontakt, Bescheid geben", "j": 4},
+        {"t": "して", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "geben (ehrerbietig); 〜てください = bitte …", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wer teilnehmen möchte, meldet sich bitte bis zum 20. Dezember per E-Mail."
+    },
+    {
+      "tokens": [
+        {"t": "雨", "r": "あめ", "g": "Regen", "j": 5, "gr": "g3"},
+        {"t": "が", "gr": "g3"},
+        {"t": "降ったら", "r": "ふったら", "ruby": [["降", "ふ"], ["ったら", ""]], "b": "降る", "g": "fallen (Regen), regnen", "j": 5, "gr": "g3"},
+        {"t": "、"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "は"},
+        {"t": "次", "r": "つぎ", "g": "nächster", "j": 5},
+        {"t": "の"},
+        {"t": "週", "r": "しゅう", "g": "Woche", "j": 3},
+        {"t": "の"},
+        {"t": "土曜日", "r": "どようび", "g": "Samstag", "j": 5},
+        {"t": "に"},
+        {"t": "変わります", "r": "かわります", "ruby": [["変", "か"], ["わります", ""]], "b": "変わる", "g": "sich ändern, wechseln", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn es regnet, wird die Reise auf den Samstag der nächsten Woche verlegt."
+    },
+    {
+      "tokens": [
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "am Tag davor"},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "天気予報", "r": "てんきよほう", "g": "Wettervorhersage", "j": 4},
+        {"t": "を"},
+        {"t": "見て", "r": "みて", "ruby": [["見", "み"], ["て", ""]], "b": "見る", "g": "sehen, anschauen", "j": 5, "gr": "g4"},
+        {"t": "おいて", "b": "おく", "g": "(im Voraus) tun, bereit machen; 〜ておく = vorher erledigen", "j": 5, "gr": "g4"},
+        {"t": "ください", "b": "くださる", "g": "geben (ehrerbietig); 〜てください = bitte …", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことになりました",
+      "j": 4,
+      "de": "Verb in der Grundform + ことになる: Es wurde (von anderen oder gemeinsam) so entschieden. Klingt höflich und sachlich. 行くことになりました = Es wurde entschieden, dass wir fahren.",
+      "ex": "{来月|らいげつ}、{大阪|おおさか}へ{行|い}くことになりました。",
+      "exDe": "Es ist beschlossen, dass ich nächsten Monat nach Ōsaka fahre."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たり〜たりする",
+      "j": 4,
+      "de": "Mehrere Tätigkeiten als Beispiele nennen: „mal …, mal … und so weiter“. Beide Verben stehen in der ta-Form + り, am Ende steht する.",
+      "ex": "{休|やす}みの{日|ひ}は、{本|ほん}を{読|よ}んだり、{散歩|さんぽ}したりします。",
+      "exDe": "An freien Tagen lese ich zum Beispiel und gehe spazieren."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜たら",
+      "j": 4,
+      "de": "Verb in der ta-Form + ら: „wenn …, falls …“. Danach steht, was dann geschieht oder gilt.",
+      "ex": "{時間|じかん}があったら、{手伝|てつだ}ってください。",
+      "exDe": "Wenn du Zeit hast, hilf bitte mit."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜ておく",
+      "j": 4,
+      "de": "て-Form + おく: etwas im Voraus erledigen oder so lassen. 見ておいてください = Bitte schauen Sie vorher nach.",
+      "ex": "パーティーの{前|まえ}に、{部屋|へや}を{掃除|そうじ}しておきます。",
+      "exDe": "Vor der Party räume ich das Zimmer schon auf."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この{旅行|りょこう}について、{本文|ほんぶん}の{内容|ないよう}と合っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["十二月二十日に、東京駅に集まって、電車で{鎌倉|かまくら}へ行く", "一月の{最後|さいご}の土曜日に、{鎌倉|かまくら}の駅で会って、電車で行く", "一月の{初|はじ}めの土曜日に、東京から電車で出かけて、その日のうちに帰る", "一月の{最初|さいしょ}の土曜日に、{鎌倉|かまくら}で二日間、お{寺|てら}を見る"],
+      "answer": 2,
+      "explain": "Satz 1 bis 3: Es ist eine Tagesreise (日帰り) am ersten Samstag im Januar, Treffpunkt ist der Bahnhof Tōkyō. その日のうちに帰る umschreibt 日帰り, 初めの umschreibt 最初の.",
+      "evidence": [0, 1, 2],
+      "why": [
+        {
+          "de": "Der 20. Dezember ist nur die Frist für die Rückmeldung. Gefahren wird im Januar.",
+          "ja": "十二月二十日は、メールで{連絡|れんらく}する日です。",
+          "stellen": [[6, "十二月二十日までに"]]
+        },
+        {
+          "de": "Nicht der letzte, sondern der erste Samstag im Januar. Auch der Treffpunkt ist der Bahnhof in Tōkyō, nicht ein Bahnhof in Kamakura.",
+          "ja": "旅行は一月の{最初|さいしょ}の土曜日です。会う{所|ところ}は東京駅です。",
+          "stellen": [[1, "最初の土曜日"], [2, "東京駅で会って"]]
+        },
+        {
+          "de": "Richtig: 初めの土曜日 umschreibt 最初の土曜日, und その日のうちに帰る sagt dasselbe wie 日帰り.",
+          "ja": "一月の{最初|さいしょ}の土曜日に行って、同じ日に帰ります。",
+          "stellen": [[0, "日帰り旅行"], [1, "最初の土曜日"]]
+        },
+        {
+          "de": "Es ist eine Reise an einem Tag, nicht über zwei Tage.",
+          "ja": "日帰り旅行です。二日間ではありません。",
+          "stellen": [[0, "日帰り旅行"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{参加|さんか}したい人は、何をしなければなりませんか。",
+      "qDe": "Was müssen Leute tun, die teilnehmen möchten?",
+      "options": ["十二月二十日までに、メールで知らせる", "十二月二十日までに、電話で{連絡|れんらく}する", "十二月二十日に、東京駅へ来て名前を書く", "雨が{降|ふ}ったら、前の日までにメールで{連絡|れんらく}する"],
+      "answer": 0,
+      "explain": "Satz 7: Wer mitfahren will, soll bis zum 20. Dezember per E-Mail Bescheid geben. 知らせる umschreibt 連絡する.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Richtig: 知らせる umschreibt 連絡する. Die Frist ist der 20. Dezember, der Weg ist die E-Mail.",
+          "ja": "十二月二十日までに、メールで{連絡|れんらく}します。",
+          "stellen": [[6, "十二月二十日までにメールで連絡"]]
+        },
+        {
+          "de": "Die Frist stimmt, aber es wird nicht angerufen, sondern gemailt.",
+          "ja": "電話ではなく、メールです。",
+          "stellen": [[6, "メールで連絡"]]
+        },
+        {
+          "de": "Am 20. Dezember muss man sich melden, nicht zum Bahnhof kommen. Der Bahnhof ist erst am Reisetag der Treffpunkt, und von einer Namensliste steht nichts im Text.",
+          "ja": "二十日までにメールをします。東京駅へ行くのは、旅行の日です。",
+          "stellen": [[6, "十二月二十日まで"], [2, "東京駅で会って"]]
+        },
+        {
+          "de": "Der Regen betrifft nur den Termin. Dass man sich bei Regen noch einmal melden muss, verlangt der Text nicht.",
+          "ja": "雨の時の{連絡|れんらく}については、書いてありません。",
+          "stellen": [[7, "雨が降ったら"]]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「{雨|あめ}が降ったら、旅行は次の週の土曜日に変わります」とあるが、それはいつですか。",
+      "qDe": "Es heißt „bei Regen wird die Reise auf den Samstag der nächsten Woche verlegt“ – wann ist das?",
+      "options": ["その日の{次|つぎ}の{日|ひ}の日曜日", "一月の{最初|さいしょ}の土曜日より前の週の土曜日", "十二月二十日の{次|つぎ}の週の土曜日", "{最初|さいしょ}に{決|き}めた日の、一週間あとの土曜日"],
+      "answer": 3,
+      "explain": "Satz 2 und 8 zusammen: Die Reise ist am ersten Samstag im Januar. Bei Regen wird sie auf den Samstag der nächsten Woche verlegt, also eine Woche später. 一週間あとの土曜日 umschreibt 次の週の土曜日.",
+      "evidence": [1, 7],
+      "why": [
+        {
+          "de": "Die Reise wird nicht auf den Sonntag, sondern auf einen Samstag verlegt.",
+          "ja": "{次|つぎ}の{日|ひ}ではなく、{次|つぎ}の週の土曜日です。",
+          "stellen": [[7, "次の週の土曜日"]]
+        },
+        {
+          "de": "Das Gegenteil: Der neue Termin liegt später, nicht früher.",
+          "ja": "前の週ではなく、{次|つぎ}の週です。",
+          "stellen": [[7, "次の週"]]
+        },
+        {
+          "de": "Der 20. Dezember ist nur die Frist für die Rückmeldung. Der Ersatztermin hängt am ersten Reisetermin im Januar.",
+          "ja": "十二月二十日は、{連絡|れんらく}する日です。旅行の日ではありません。",
+          "stellen": [[6, "十二月二十日まで"], [7, "次の週"]]
+        },
+        {
+          "de": "Richtig: 最初に決めた日 ist der erste Samstag im Januar, und 一週間あとの土曜日 umschreibt 次の週の土曜日.",
+          "ja": "{最初|さいしょ}の土曜日の、{次|つぎ}の週の土曜日です。",
+          "stellen": [[1, "最初の土曜日"], [7, "次の週の土曜日"]]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「参加」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 参加?",
+      "options": ["さんが", "さんか", "ざんか", "さか"],
+      "answer": 1,
+      "explain": "参加 liest man さんか (Teilnahme): 参 = さん, 加 = か.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "加 liest man in diesem Wort か, nicht が.",
+          "ja": "「さんが」ではなく、「さんか」です。",
+          "stellen": [[6, "参加"]]
+        },
+        {
+          "de": "Richtig: 参加 = さんか (さん + か).",
+          "ja": "「参加」は「さんか」と読みます。",
+          "stellen": [[6, "参加"]]
+        },
+        {
+          "de": "参 beginnt mit さ, nicht mit ざ.",
+          "ja": "「ざんか」ではなく、「さんか」です。",
+          "stellen": [[6, "参加"]]
+        },
+        {
+          "de": "Hier fehlt das ん: 参 wird さん gelesen.",
+          "ja": "「さか」ではなく、「さんか」です。",
+          "stellen": [[6, "参加"]]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

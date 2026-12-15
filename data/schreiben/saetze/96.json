@@ -38,6 +38,19 @@
 "r": "もう{体力|たいりょく}の[{限界|げんかい}]だと{感|かん}じた。",
 "bedeutung": "Grenze (des Möglichen)"
 },
+"除く|のぞく": {
+"s": "日曜日を[除いて]、毎日店は開いている。",
+"de": "Außer sonntags ist der Laden jeden Tag geöffnet.",
+"r": "{日曜日|にちようび}を[{除|のぞ}いて]、{毎日|まいにち}{店|みせ}は{開|ひら}いている。",
+"lesungen": {
+"店": "みせ"
+}
+},
+"陽気|ようき": {
+"s": "春らしい[陽気]の中、みんなで花見をした。",
+"de": "Bei frühlingshaftem Wetter haben wir alle zusammen Blüten betrachtet.",
+"r": "{春|はる}らしい[{陽気|ようき}]の{中|なか}、みんなで{花見|はなみ}をした。"
+},
 "集|しゅう": {
 "s": "好きな画家の作品[集]を買った。",
 "de": "Ich habe einen Bildband meines Lieblingsmalers gekauft.",

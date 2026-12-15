@@ -74,6 +74,21 @@
 "de": "Die Fläche dieses Parks ist sehr groß.",
 "r": "この{公園|こうえん}の[{面積|めんせき}]はとても{広|ひろ}い。"
 },
+"革|かわ": {
+"s": "父は[革]のかばんを大切に使っている。",
+"de": "Mein Vater benutzt seine Ledertasche mit Sorgfalt.",
+"r": "{父|ちち}は[{革|かわ}]のかばんを{大切|たいせつ}に{使|つか}っている。"
+},
+"靴|くつ": {
+"s": "新しい[靴]を買ったので、歩きやすい。",
+"de": "Ich habe neue Schuhe gekauft, deshalb laufe ich bequem.",
+"r": "{新|あたら}しい[{靴|くつ}]を{買|か}ったので、{歩|ある}きやすい。"
+},
+"靴下|くつした": {
+"s": "冬は寒いので、あつい[靴下]をはく。",
+"de": "Im Winter ist es kalt, deshalb ziehe ich dicke Socken an.",
+"r": "{冬|ふゆ}は{寒|さむ}いので、あつい[{靴下|くつした}]をはく。"
+},
 "音|おと": {
 "s": "台所から水の[音]がする。",
 "de": "Aus der Küche hört man Wasser.",

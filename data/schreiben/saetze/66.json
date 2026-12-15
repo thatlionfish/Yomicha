@@ -151,6 +151,11 @@
 "de": "In der Mittagspause war ich bei der Bank.",
 "r": "[{昼休|ひるやす}み]に{銀行|ぎんこう}へ{行|い}ってきた。"
 },
+"昼寝|ひるね": {
+"s": "休みの日は、ソファで[昼寝]をする。",
+"de": "An freien Tagen mache ich auf dem Sofa einen Mittagsschlaf.",
+"r": "{休|やす}みの{日|ひ}は、ソファで[{昼寝|ひるね}]をする。"
+},
 "昼御飯|ひるごはん": {
 "s": "公園で[昼御飯]を食べませんか。",
 "de": "Wollen wir im Park zu Mittag essen?",
@@ -251,6 +256,11 @@
 "s": "明日の天気は[晴れ]だそうです。",
 "de": "Morgen soll das Wetter heiter sein.",
 "r": "{明日|あした}の{天気|てんき}は[{晴|は}れ]だそうです。"
+},
+"晴れる|はれる": {
+"s": "明日は朝から[晴れる]そうだ。",
+"de": "Morgen soll es schon ab dem Morgen aufklaren.",
+"r": "{明日|あした}は{朝|あさ}から[{晴|は}れる]そうだ。"
 },
 "暑い|あつい": {
 "s": "今年の夏は本当に[暑い]ね。",

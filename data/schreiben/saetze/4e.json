@@ -747,6 +747,11 @@
 "r": "{審判|しんぱん}は[{中立|ちゅうりつ}]でなければならない。",
 "bedeutung": "Neutralität"
 },
+"中途|ちゅうと": {
+"s": "仕事を[中途]でやめるのはよくない。",
+"de": "Es ist nicht gut, die Arbeit mittendrin aufzugeben.",
+"r": "{仕事|しごと}を[{中途|ちゅうと}]でやめるのはよくない。"
+},
 "中間|ちゅうかん": {
 "s": "来週は[中間]試験がある。",
 "de": "Nächste Woche sind Zwischenprüfungen.",

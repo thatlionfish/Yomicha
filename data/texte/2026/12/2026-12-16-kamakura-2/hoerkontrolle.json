@@ -1,0 +1,41 @@
+{
+ "s01.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "クラブ"
+  ],
+  "gehoert": "にほんごクラブのみなさんへ。ひがえりりょのこうのおしらせです。"
+ },
+ "s02.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "うび"
+  ],
+  "gehoert": "いちがつのさいしょのどようびににかまくらへいくことになりました。"
+ },
+ "s03.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "あさはちじ"
+  ],
+  "gehoert": "あさはちじにとうきょうえきであって、でんしゃでいきます。"
+ },
+ "s04.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "い"
+  ],
+  "gehoert": "かまくらでは、おおきなおてらをみたり、うみのちかくをあるいたりするよてです。"
+ },
+ "s05.mp3": "ok",
+ "s06.mp3": "ok",
+ "s07.mp3": {
+  "status": "abweichung",
+  "woerter": [
+   "とう"
+  ],
+  "gehoert": "さんかしたいひとはじゅうにがつにはとうかまでにメールでれんらくしてください。"
+ },
+ "s08.mp3": "ok",
+ "s09.mp3": "ok"
+}

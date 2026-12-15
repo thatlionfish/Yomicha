@@ -55,6 +55,11 @@
 "r": "{国|くに}の{家族|かぞく}に{毎月|まいつき}[{送金|そうきん}]している。",
 "bedeutung": "Geldüberweisung"
 },
+"途中|とちゅう": {
+"s": "駅へ行く[途中]で、友だちに会った。",
+"de": "Auf dem Weg zum Bahnhof habe ich eine Freundin getroffen.",
+"r": "{駅|えき}へ{行|い}く[{途中|とちゅう}]で、{友|とも}だちに{会|あ}った。"
+},
 "通|つう": {
 "s": "手紙を三[通]書いた。",
 "de": "Ich habe drei Briefe geschrieben.",
@@ -199,6 +204,21 @@
 "s": "寝坊して、会社に[遅刻]してしまった。",
 "de": "Ich habe verschlafen und bin zu spät zur Arbeit gekommen.",
 "r": "{寝坊|ねぼう}して、{会社|かいしゃ}に[{遅刻|ちこく}]してしまった。"
+},
+"遊び|あそび": {
+"s": "この[遊び]は、昔から子どもに人気がある。",
+"de": "Dieses Spiel ist seit jeher bei Kindern beliebt.",
+"r": "この[{遊|あそ}び]は、{昔|むかし}から{子|こ}どもに{人気|にんき}がある。"
+},
+"遊ぶ|あそぶ": {
+"s": "子どもたちは公園で[遊んで]いる。",
+"de": "Die Kinder spielen im Park.",
+"r": "{子|こ}どもたちは{公園|こうえん}で[{遊|あそ}んで]いる。"
+},
+"遊園地|ゆうえんち": {
+"s": "日曜日に家族で[遊園地]へ行った。",
+"de": "Am Sonntag sind wir mit der Familie in den Vergnügungspark gegangen.",
+"r": "{日曜日|にちようび}に{家族|かぞく}で[{遊園地|ゆうえんち}]へ{行|い}った。"
 },
 "運|うん": {
 "s": "[運]よく最後の席が取れた。",

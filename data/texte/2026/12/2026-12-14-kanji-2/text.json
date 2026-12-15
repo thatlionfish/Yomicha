@@ -23,7 +23,7 @@
         {"t": "、"},
         {"t": "京都", "r": "きょうと", "g": "Kyōto (Stadt)"},
         {"t": "の"},
-        {"t": "清水寺", "r": "きよみずでら", "say": "きよみずでら","g": "Kiyomizu-dera (berühmter Tempel in Kyōto)"},
+        {"t": "清水寺", "r": "きよみずでら", "say": "きよみずでら", "g": "Kiyomizu-dera (berühmter Tempel in Kyōto)"},
         {"t": "で"},
         {"t": "「"},
         {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},

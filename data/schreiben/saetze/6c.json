@@ -22,6 +22,11 @@
 "r": "{水|みず}は{熱|ねっ}すると[{気体|きたい}]になる。",
 "bedeutung": "Gas"
 },
+"気候|きこう": {
+"s": "この町は[気候]がおだやかで、住みやすい。",
+"de": "Diese Stadt hat ein mildes Klima und ist angenehm zum Wohnen.",
+"r": "この{町|まち}は[{気候|きこう}]がおだやかで、{住|す}みやすい。"
+},
 "気分|きぶん": {
 "s": "散歩をしたら[気分]がよくなった。",
 "de": "Nach dem Spaziergang ging es mir besser.",

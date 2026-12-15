@@ -1,4 +1,14 @@
 {
+"精々|せいぜい": {
+"s": "ここから駅まで、[精々]十五分だ。",
+"de": "Von hier bis zum Bahnhof sind es höchstens fünfzehn Minuten.",
+"r": "ここから{駅|えき}まで、[{精々|せいぜい}]{十五分|じゅうごふん}だ。"
+},
+"精神|せいしん": {
+"s": "長く休んで、[精神]も体も元気になった。",
+"de": "Nach einer langen Pause waren Geist und Körper wieder fit.",
+"r": "{長|なが}く{休|やす}んで、[{精神|せいしん}]も{体|からだ}も{元気|げんき}になった。"
+},
 "糸|いと": {
 "s": "針に[糸]を通すのは、意外に難しい。",
 "de": "Einen Faden durch die Nadel zu fädeln ist überraschend schwierig.",

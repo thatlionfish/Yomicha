@@ -43,6 +43,11 @@
 "de": "An Feiertagen haben die Banken geschlossen.",
 "r": "[{祭日|さいじつ}]は{銀行|ぎんこう}が{休|やす}みになる。"
 },
+"福|ふく": {
+"s": "新年には、[福]を呼ぶ飾りを玄関に置く。",
+"de": "Zum neuen Jahr stellt man Glücksschmuck an den Eingang.",
+"r": "{新年|しんねん}には、[{福|ふく}]を{呼|よ}ぶ{飾|かざ}りを{玄関|げんかん}に{置|お}く。"
+},
 "私|わたくし": {
 "s": "[私]、山田と申します。",
 "de": "Mein Name ist Yamada.",

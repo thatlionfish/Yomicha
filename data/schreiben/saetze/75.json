@@ -194,6 +194,11 @@
 "r": "{授業|じゅぎょう}の{前|まえ}に[{用語|ようご}]の{意味|いみ}を{調|しら}べた。",
 "bedeutung": "Fachausdruck"
 },
+"用途|ようと": {
+"s": "この箱は、[用途]に合わせて大きさを選べる。",
+"de": "Bei dieser Box kann man die Größe je nach Verwendungszweck wählen.",
+"r": "この{箱|ばこ}は、[{用途|ようと}]に{合|あ}わせて{大|おお}きさを{選|えら}べる。"
+},
 "田|た": {
 "s": "[田]に水が入る季節になった。",
 "de": "Es ist die Zeit, in der Wasser auf die Reisfelder kommt.",
@@ -345,6 +350,16 @@
 "s": "説明を聞いても、[疑問]が一つ残った。",
 "de": "Auch nach der Erklärung blieb eine Frage offen.",
 "r": "{説明|せつめい}を{聞|き}いても、[{疑問|ぎもん}]が{一|ひと}つ{残|のこ}った。"
+},
+"疲れ|つかれ": {
+"s": "温かいお風呂に入ると、[疲れ]がとれる。",
+"de": "Ein warmes Bad nimmt die Müdigkeit weg.",
+"r": "{温|あたた}かいお{風呂|ふろ}に{入|はい}ると、[{疲|つか}れ]がとれる。"
+},
+"疲れる|つかれる": {
+"s": "一日歩いたので、すっかり[疲れた]。",
+"de": "Ich bin den ganzen Tag gelaufen und völlig erschöpft.",
+"r": "{一日|いちにち}{歩|ある}いたので、すっかり[{疲|つか}れた]。"
 },
 "病|びょう": {
 "s": "祖父は胃[病]の薬を飲んでいる。",

@@ -8,6 +8,11 @@
 "校": "こう"
 }
 },
+"校庭|こうてい": {
+"s": "休み時間に、みんな[校庭]で走り回る。",
+"de": "In der Pause rennen alle auf dem Schulhof herum.",
+"r": "{休|やす}み{時間|じかん}に、みんな[{校庭|こうてい}]で{走|はし}り{回|まわ}る。"
+},
 "校長|こうちょう": {
 "s": "朝の会で[校長]先生が話した。",
 "de": "Beim Morgenappell sprach der Schulleiter.",

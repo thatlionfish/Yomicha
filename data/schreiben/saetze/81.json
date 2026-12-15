@@ -1,4 +1,14 @@
 {
+"お腹|おなか": {
+"s": "朝ごはんを食べなかったので、[お腹]がすいた。",
+"de": "Ich habe nicht gefrühstückt und bin deshalb hungrig.",
+"r": "{朝|あさ}ごはんを{食|た}べなかったので、[お{腹|なか}]がすいた。"
+},
+"腹|はら": {
+"s": "あまりに悔しくて、[腹]が立った。",
+"de": "Es war so ärgerlich, dass ich wütend wurde.",
+"r": "あまりに{悔|くや}しくて、[{腹|はら}]が{立|た}った。"
+},
 "自ずから|おのずから": {
 "s": "読んでいれば意味は[自ずから]分かる。",
 "de": "Liest man weiter, erschließt sich der Sinn von selbst.",
