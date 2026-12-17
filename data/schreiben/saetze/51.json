@@ -90,6 +90,11 @@
 "de": "Ich bin das jüngste von drei Geschwistern.",
 "r": "{私|わたし}は{三人|さんにん}[{兄弟|きょうだい}]の{一番|いちばん}{下|した}だ。"
 },
+"兆|ちょう": {
+"s": "国の予算は百[兆円]を超えた。",
+"de": "Der Staatshaushalt hat 100 Billionen Yen überschritten.",
+"r": "{国|くに}の{予算|よさん}は{百|ひゃく}[{兆|ちょう}{円|えん}]を{超|こ}えた。"
+},
 "先|さき": {
 "s": "どうぞお[先]に帰ってください。",
 "de": "Gehen Sie bitte schon vor nach Hause.",
@@ -149,6 +154,11 @@
 "de": "Die ersten hundert erhalten ein Andenken.",
 "r": "[{先着|せんちゃく}]{百名|ひゃくめい}に{記念品|きねんひん}を{差|さ}し{上|あ}げます。",
 "bedeutung": "Reihenfolge des Eintreffens"
+},
+"先祖|せんぞ": {
+"s": "お盆には[先祖]の墓にまいる。",
+"de": "Zum Obon-Fest besucht man die Gräber der Vorfahren.",
+"r": "お{盆|ぼん}には[{先祖|せんぞ}]の{墓|はか}にまいる。"
 },
 "先程|さきほど": {
 "s": "[先程]お電話した田中です。",

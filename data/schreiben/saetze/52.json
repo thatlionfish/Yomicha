@@ -345,6 +345,16 @@
 "r": "ボールは[{加速度|かそくど}]をつけて{坂|さか}を{落|お}ちていった。",
 "bedeutung": "Beschleunigung"
 },
+"努める|つとめる": {
+"s": "会社はサービスの改善に[努めて]いる。",
+"de": "Die Firma bemüht sich, den Service zu verbessern.",
+"r": "{会社|かいしゃ}はサービスの{改善|かいぜん}に[{努|つと}めて]いる。"
+},
+"努力|どりょく": {
+"s": "毎日の[努力]が結果につながった。",
+"de": "Die tägliche Anstrengung hat zum Ergebnis geführt.",
+"r": "{毎日|まいにち}の[{努力|どりょく}]が{結果|けっか}につながった。"
+},
 "労働|ろうどう": {
 "s": "長時間の[労働]は体によくない。",
 "de": "Langes Arbeiten ist nicht gut für den Körper.",

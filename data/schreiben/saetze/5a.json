@@ -1,4 +1,9 @@
 {
+"婚約|こんやく": {
+"s": "姉は先月、[婚約]しました。",
+"de": "Meine ältere Schwester hat sich letzten Monat verlobt.",
+"r": "{姉|あね}は{先月|せんげつ}、[{婚約|こんやく}]しました。"
+},
 "婦人|ふじん": {
 "s": "デパートの三階は[婦人]服の売り場です。",
 "de": "Im dritten Stock des Kaufhauses ist die Damenbekleidung.",

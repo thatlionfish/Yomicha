@@ -9,6 +9,24 @@
 "de": "Als ich zum ersten Mal auf der Bühne stand, war ich sehr nervös.",
 "r": "{初|はじ}めて[{舞台|ぶたい}]に{立|た}って、とても{緊張|きんちょう}した。"
 },
+"舟|ふね": {
+"s": "小さな[舟]で川を渡った。",
+"de": "Wir haben den Fluss in einem kleinen Boot überquert.",
+"r": "{小|ちい}さな[{舟|ふね}]で{川|かわ}を{渡|わた}った。"
+},
+"船|せん": {
+"s": "港を[三船]の船が出ていった。",
+"de": "Drei Schiffe sind aus dem Hafen ausgelaufen.",
+"r": "{港|みなと}を[{三船|さんせん}]の{船|ふね}が{出|で}ていった。",
+"lesungen": {
+"三船": "さんせん"
+}
+},
+"船便|ふなびん": {
+"s": "荷物は[船便]で送ると安い。",
+"de": "Pakete per Seepost zu schicken ist billig.",
+"r": "{荷物|にもつ}は[{船便|ふなびん}]で{送|おく}ると{安|やす}い。"
+},
 "良い|よい": {
 "s": "天気が[良い]日は、散歩に出かける。",
 "de": "An Tagen mit gutem Wetter gehe ich spazieren.",

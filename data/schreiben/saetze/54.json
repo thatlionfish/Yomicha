@@ -156,6 +156,11 @@
 "de": "Dieses Handtuch saugt Wasser gut auf.",
 "r": "このタオルは{水|みず}をよく[{吸収|きゅうしゅう}]する。"
 },
+"吹く|ふく": {
+"s": "今日は冷たい風が[吹いて]いる。",
+"de": "Heute weht ein kalter Wind.",
+"r": "{今日|きょう}は{冷|つめ}たい{風|かぜ}が[{吹|ふ}いて]いる。"
+},
 "告げる|つげる": {
 "s": "彼は何も[告げず]に出ていった。",
 "de": "Er ging, ohne etwas zu sagen.",

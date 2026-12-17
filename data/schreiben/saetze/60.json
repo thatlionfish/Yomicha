@@ -1,4 +1,19 @@
 {
+"怒り|いかり": {
+"s": "彼は[怒り]で声がふるえていた。",
+"de": "Seine Stimme zitterte vor Zorn.",
+"r": "{彼|かれ}は[{怒|いか}り]で{声|こえ}がふるえていた。"
+},
+"怒る|おこる": {
+"s": "うそをついて、母に[怒られた]。",
+"de": "Ich habe gelogen und wurde von meiner Mutter geschimpft.",
+"r": "うそをついて、{母|はは}に[{怒|おこ}られた]。"
+},
+"怒鳴る|どなる": {
+"s": "男の人が駅で大声で[怒鳴って]いた。",
+"de": "Ein Mann brüllte am Bahnhof laut herum.",
+"r": "{男|おとこ}の{人|ひと}が{駅|えき}で{大声|おおごえ}で[{怒鳴|どな}って]いた。"
+},
 "怖い|こわい": {
 "s": "夜の暗い道は一人だと[怖い]。",
 "de": "Eine dunkle Straße bei Nacht macht mir allein Angst.",

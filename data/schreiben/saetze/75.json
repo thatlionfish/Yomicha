@@ -107,6 +107,11 @@
 "r": "ここに[{生年月日|せいねんがっぴ}]を{書|か}いてください。",
 "bedeutung": "Geburtsdatum"
 },
+"生徒|せいと": {
+"s": "この学校の[生徒]は三百人ぐらいだ。",
+"de": "Diese Schule hat etwa 300 Schüler.",
+"r": "この{学校|がっこう}の[{生徒|せいと}]は{三百人|さんひゃくにん}ぐらいだ。"
+},
 "生意気|なまいき": {
 "s": "弟はこのごろ[生意気]になった。",
 "de": "Mein Bruder ist neuerdings vorlaut geworden.",

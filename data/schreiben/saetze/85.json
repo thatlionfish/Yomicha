@@ -1,0 +1,22 @@
+{
+"薬|くすり": {
+"s": "食事の後でこの[薬]を飲んでください。",
+"de": "Bitte nehmen Sie dieses Medikament nach dem Essen.",
+"r": "{食事|しょくじ}の{後|あと}でこの[{薬|くすり}]を{飲|の}んでください。"
+},
+"薬品|やくひん": {
+"s": "この[薬品]は注意して使ってください。",
+"de": "Bitte verwenden Sie diese Chemikalie mit Vorsicht.",
+"r": "この[{薬品|やくひん}]は{注意|ちゅうい}して{使|つか}ってください。"
+},
+"薬局|やっきょく": {
+"s": "駅前の[薬局]でマスクを買った。",
+"de": "Ich habe in der Apotheke vor dem Bahnhof Masken gekauft.",
+"r": "{駅前|えきまえ}の[{薬局|やっきょく}]でマスクを{買|か}った。"
+},
+"薬指|くすりゆび": {
+"s": "[薬指]に指輪をはめている。",
+"de": "Sie trägt einen Ring am Ringfinger.",
+"r": "[{薬指|くすりゆび}]に{指輪|ゆびわ}をはめている。"
+}
+}

@@ -159,6 +159,11 @@
 "r": "{姉|あね}は[{語学|ごがく}]の{才能|さいのう}がある。",
 "bedeutung": "Sprachenlernen"
 },
+"誤り|あやまり": {
+"s": "書類に[誤り]が見つかった。",
+"de": "Im Dokument wurde ein Fehler gefunden.",
+"r": "{書類|しょるい}に[{誤|あやま}り]が{見|み}つかった。"
+},
 "読み|よみ": {
 "s": "漢字の[読み]を調べる。",
 "de": "Ich schlage die Lesung des Kanji nach.",

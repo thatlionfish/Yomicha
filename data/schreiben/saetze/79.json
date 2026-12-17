@@ -28,6 +28,21 @@
 "de": "Der neue Firmenchef hat sich vorgestellt.",
 "r": "{新|あたら}しい[{社長|しゃちょう}]があいさつをした。"
 },
+"祖先|そせん": {
+"s": "人類の[祖先]はアフリカで生まれた。",
+"de": "Die Vorfahren der Menschheit sind in Afrika entstanden.",
+"r": "{人類|じんるい}の[{祖先|そせん}]はアフリカで{生|う}まれた。"
+},
+"祖母|そぼ": {
+"s": "[祖母]から料理を習いました。",
+"de": "Ich habe das Kochen von meiner Großmutter gelernt.",
+"r": "[{祖母|そぼ}]から{料理|りょうり}を{習|なら}いました。"
+},
+"祖父|そふ": {
+"s": "[祖父]は毎朝散歩をしている。",
+"de": "Mein Großvater geht jeden Morgen spazieren.",
+"r": "[{祖父|そふ}]は{毎朝|まいあさ}{散歩|さんぽ}をしている。"
+},
 "祭|まつり": {
 "s": "来週、大学で[祭]が行われる。",
 "de": "Nächste Woche findet an der Universität ein Fest statt.",

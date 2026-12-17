@@ -5,6 +5,21 @@
 "r": "{子供|こども}には[{無限|むげん}]の{可能性|かのうせい}がある。",
 "bedeutung": "unendlich, grenzenlos"
 },
+"煙|けむり": {
+"s": "火事の現場から黒い[煙]が上がった。",
+"de": "Vom Brandort stieg schwarzer Rauch auf.",
+"r": "{火事|かじ}の{現場|げんば}から{黒|くろ}い[{煙|けむり}]が{上|あ}がった。"
+},
+"煙い|けむい": {
+"s": "部屋が[煙い]ので、窓を開けた。",
+"de": "Weil das Zimmer verraucht war, habe ich das Fenster geöffnet.",
+"r": "{部屋|へや}が[{煙|けむ}い]ので、{窓|まど}を{開|あ}けた。"
+},
+"煙突|えんとつ": {
+"s": "古い工場の[煙突]が見える。",
+"de": "Man sieht den Schornstein der alten Fabrik.",
+"r": "{古|ふる}い{工場|こうじょう}の[{煙突|えんとつ}]が{見|み}える。"
+},
 "熱|ねつ": {
 "s": "昨日から[熱]があるので、今日は休みます。",
 "de": "Ich habe seit gestern Fieber, deshalb nehme ich heute frei.",

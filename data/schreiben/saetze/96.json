@@ -46,6 +46,11 @@
 "店": "みせ"
 }
 },
+"険しい|けわしい": {
+"s": "山の上まで[険しい]道が続く。",
+"de": "Ein steiler Weg führt bis auf den Berg.",
+"r": "{山|やま}の{上|うえ}まで[{険|けわ}しい]{道|みち}が{続|つづ}く。"
+},
 "陽気|ようき": {
 "s": "春らしい[陽気]の中、みんなで花見をした。",
 "de": "Bei frühlingshaftem Wetter haben wir alle zusammen Blüten betrachtet.",

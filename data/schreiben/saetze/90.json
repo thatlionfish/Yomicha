@@ -55,6 +55,16 @@
 "r": "{国|くに}の{家族|かぞく}に{毎月|まいつき}[{送金|そうきん}]している。",
 "bedeutung": "Geldüberweisung"
 },
+"逃がす|にがす": {
+"s": "つった魚を川に[逃がした]。",
+"de": "Ich habe den geangelten Fisch in den Fluss zurückgesetzt.",
+"r": "つった{魚|さかな}を{川|かわ}に[{逃|に}がした]。"
+},
+"逃げる|にげる": {
+"s": "犬が庭から[逃げて]しまった。",
+"de": "Der Hund ist aus dem Garten weggelaufen.",
+"r": "{犬|いぬ}が{庭|にわ}から[{逃|に}げて]しまった。"
+},
 "途中|とちゅう": {
 "s": "駅へ行く[途中]で、友だちに会った。",
 "de": "Auf dem Weg zum Bahnhof habe ich eine Freundin getroffen.",
@@ -145,6 +155,11 @@
 "de": "Wegen Bauarbeiten ist die Straße gesperrt.",
 "r": "{工事|こうじ}のため、この{道|みち}は[{通行|つうこう}]できない。",
 "bedeutung": "Durchfahrt, Passage"
+},
+"通路|つうろ": {
+"s": "[通路]に荷物を置かないでください。",
+"de": "Bitte stellen Sie kein Gepäck in den Gang.",
+"r": "[{通路|つうろ}]に{荷物|にもつ}を{置|お}かないでください。"
 },
 "速い|はやい": {
 "s": "兄は走るのがとても[速い]です。",
@@ -293,6 +308,11 @@
 "de": "Zweimal die Woche übe ich in der Übungshalle.",
 "r": "{週|しゅう}に{二回|にかい}、[{道場|どうじょう}]でけいこをする。",
 "bedeutung": "Übungshalle (Kampfkunst)"
+},
+"道路|どうろ": {
+"s": "雪で[道路]がすべりやすい。",
+"de": "Wegen des Schnees ist die Straße rutschig.",
+"r": "{雪|ゆき}で[{道路|どうろ}]がすべりやすい。"
 },
 "達する|たっする": {
 "s": "気温は昼ごろに三十度に[達する]だろう。",

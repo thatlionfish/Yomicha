@@ -29,6 +29,11 @@
 "de": "Meine Schwester studiert Medizin.",
 "r": "{姉|あね}は{大学|だいがく}で[{医学|いがく}]を{学|まな}んでいる。"
 },
+"医師|いし": {
+"s": "[医師]の指示に従ってください。",
+"de": "Bitte befolgen Sie die Anweisungen des Arztes.",
+"r": "[{医師|いし}]の{指示|しじ}に{従|したが}ってください。"
+},
 "医者|いしゃ": {
 "s": "[医者]にしばらく休むように言われた。",
 "de": "Der Arzt riet mir, eine Weile zu pausieren.",
@@ -130,6 +135,21 @@
 "十": "じゅっ",
 "十個": "じゅっこ"
 }
+},
+"危うい|あやうい": {
+"s": "このままでは会社の将来が[危うい]。",
+"de": "Wenn es so weitergeht, ist die Zukunft der Firma in Gefahr.",
+"r": "このままでは{会社|かいしゃ}の{将来|しょうらい}が[{危|あや}うい]。"
+},
+"危ない|あぶない": {
+"s": "夜の一人歩きは[危ない]ですよ。",
+"de": "Nachts allein unterwegs zu sein, ist gefährlich.",
+"r": "{夜|よる}の{一人歩|ひとりある}きは[{危|あぶ}ない]ですよ。"
+},
+"危険|きけん": {
+"s": "この川で泳ぐのは[危険]です。",
+"de": "In diesem Fluss zu schwimmen ist gefährlich.",
+"r": "この{川|かわ}で{泳|およ}ぐのは[{危険|きけん}]です。"
 },
 "卸す|おろす": {
 "s": "この会社は野菜を店に[卸して]いる。",

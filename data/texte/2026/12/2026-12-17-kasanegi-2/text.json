@@ -1,0 +1,497 @@
+{
+  "id": "2026-12-17-kasanegi-2",
+  "date": "2026-12-17",
+  "topic": "mode",
+  "type": "essay",
+  "stufe": 2,
+  "feinstufe": 2.6,
+  "titleDe": "Essay: Warm durch den Zwiebellook",
+  "title": [
+    {"t": "重ね着", "r": "かさねぎ", "ruby": [["重", "かさ"], ["ね", ""], ["着", "ぎ"]], "g": "Kleidung in Schichten, Zwiebellook"},
+    {"t": "で"},
+    {"t": "暖かく", "r": "あたたかく", "ruby": [["暖", "あたた"], ["かく", ""]], "b": "暖かい", "g": "warm", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "に"},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "の"},
+        {"t": "着方", "r": "きかた", "g": "Art, sich anzuziehen"},
+        {"t": "を"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "beibringen, erklären", "j": 5},
+        {"t": "もらいました", "b": "もらう", "g": "bekommen; 〜てもらう = jemand tut etwas für mich", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Diesen Winter hat mir jemand aus meinem Freundeskreis gezeigt, wie man sich anzieht."
+    },
+    {
+      "tokens": [
+        {"t": "前", "r": "まえ", "g": "früher", "j": 5},
+        {"t": "の"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "厚い", "r": "あつい", "ruby": [["厚", "あつ"], ["い", ""]], "g": "dick", "j": 5},
+        {"t": "セーター", "g": "Pullover", "j": 5},
+        {"t": "を"},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Kleidungsstück)", "j": 5},
+        {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "anziehen, tragen", "j": 5},
+        {"t": "だけ", "g": "nur"},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Früher habe ich nur einen dicken Pullover angezogen."
+    },
+    {
+      "tokens": [
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "薄い", "r": "うすい", "ruby": [["薄", "うす"], ["い", ""]], "g": "dünn", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "を"},
+        {"t": "何枚", "r": "なんまい", "g": "wie viele Stück; 何枚か = ein paar Stück"},
+        {"t": "か"},
+        {"t": "重ねて", "r": "かさねて", "ruby": [["重", "かさ"], ["ねて", ""]], "b": "重ねる", "g": "übereinanderlegen, übereinander anziehen", "j": 3},
+        {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "anziehen, tragen", "j": 5},
+        {"t": "ほう", "g": "die Seite; 〜ほうが = … ist (im Vergleich) …er", "j": 3},
+        {"t": "が"},
+        {"t": "暖かい", "r": "あたたかい", "ruby": [["暖", "あたた"], ["かい", ""]], "g": "warm", "j": 5},
+        {"t": "と"},
+        {"t": "言います", "r": "いいます", "ruby": [["言", "い"], ["います", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Mein Gegenüber sagt, mehrere dünne Sachen übereinander seien wärmer."
+    },
+    {
+      "tokens": [
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "の"},
+        {"t": "間", "r": "あいだ", "g": "Zwischenraum, dazwischen", "j": 4},
+        {"t": "の"},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の"},
+        {"t": "熱", "r": "ねつ", "g": "Wärme, Hitze", "j": 4},
+        {"t": "が"},
+        {"t": "外", "r": "そと", "g": "draußen, nach außen", "j": 5},
+        {"t": "へ"},
+        {"t": "出にくく", "r": "でにくく", "ruby": [["出", "で"], ["にくく", ""]], "b": "出にくい", "g": "schwer hinauskommen"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "そう", "g": "出にくくなるそうです = es heißt, … (Hörensagen)", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Die Luft zwischen den Kleidungsstücken soll die Körperwärme nicht nach außen lassen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "首", "r": "くび", "g": "Hals", "j": 4},
+        {"t": "と"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "と"},
+        {"t": "足", "r": "あし", "g": "Fuß, Bein", "j": 5},
+        {"t": "を"},
+        {"t": "冷やさない", "r": "ひやさない", "ruby": [["冷", "ひ"], ["やさない", ""]], "b": "冷やす", "g": "kühlen, auskühlen lassen", "j": 3},
+        {"t": "こと", "g": "Sache; (macht den Satz zum Nomen) dass …", "j": 4},
+        {"t": "も"},
+        {"t": "大切", "r": "たいせつ", "g": "wichtig", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Ebenfalls wichtig ist, Hals, Hände und Füße nicht auskühlen zu lassen."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "そこで = deshalb, daraufhin", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "マフラー", "g": "Schal", "j": 2},
+        {"t": "を"},
+        {"t": "して", "b": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
+        {"t": "、"},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "靴下", "r": "くつした", "g": "Socken, Strümpfe", "j": 5},
+        {"t": "を"},
+        {"t": "はいて", "b": "はく", "g": "(Hosen, Schuhe, Socken) anziehen", "j": 5},
+        {"t": "みました", "b": "みる", "g": "〜てみる = etwas ausprobieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Also habe ich einen Schal und lange Socken ausprobiert."
+    },
+    {
+      "tokens": [
+        {"t": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "暖房", "r": "だんぼう", "g": "Heizung", "j": 4},
+        {"t": "が"},
+        {"t": "弱い", "r": "よわい", "ruby": [["弱", "よわ"], ["い", ""]], "g": "schwach", "j": 5},
+        {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
+        {"t": "でも", "g": "auch, sogar", "j": 5},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "が"},
+        {"t": "ぽかぽか", "g": "wohlig warm"},
+        {"t": "して", "b": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
+        {"t": "きました", "b": "くる", "g": "〜てくる = allmählich werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Daraufhin wurde mir selbst im schwach geheizten Zimmer wohlig warm."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ただ", "g": "allerdings", "j": 3},
+        {"t": "、"},
+        {"t": "着れば", "r": "きれば", "ruby": [["着", "き"], ["れば", ""]], "b": "着る", "g": "anziehen, tragen", "j": 5, "gr": "g1"},
+        {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "anziehen, tragen", "j": 5, "gr": "g1"},
+        {"t": "ほど", "g": "je …, desto", "gr": "g1"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "わけ", "g": "〜わけではない = es ist nicht so, dass …", "j": 4, "gr": "g3"},
+        {"t": "で", "gr": "g3"},
+        {"t": "は", "gr": "g3"},
+        {"t": "ないよう", "b": "ない", "g": "わけではないようです = es scheint nicht so zu sein, dass …", "bg": "nicht", "j": 5, "gr": "g3"},
+        {"t": "です", "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Allerdings ist es wohl nicht so, dass mehr immer besser ist."
+    },
+    {
+      "tokens": [
+        {"t": "重ね", "r": "かさね", "ruby": [["重", "かさ"], ["ね", ""]], "b": "重ねる", "g": "übereinanderlegen, übereinander anziehen", "j": 3},
+        {"t": "すぎる", "g": "zu viel …", "j": 4},
+        {"t": "と"},
+        {"t": "動きにくい", "r": "うごきにくい", "ruby": [["動", "うご"], ["きにくい", ""]], "g": "man kann sich schlecht bewegen", "j": 4},
+        {"t": "し"},
+        {"t": "、"},
+        {"t": "もこもこ", "g": "dick eingepackt, bauschig"},
+        {"t": "して", "b": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
+        {"t": "重そうに", "r": "おもそうに", "ruby": [["重", "おも"], ["そうに", ""]], "b": "重い", "g": "schwer", "j": 5, "gr": "g2"},
+        {"t": "見えます", "r": "みえます", "ruby": [["見", "み"], ["えます", ""]], "b": "見える", "g": "aussehen, sichtbar sein", "j": 4, "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Bei zu vielen Schichten kann man sich schlecht bewegen, und man sieht dick eingepackt und schwerfällig aus."
+    },
+    {
+      "tokens": [
+        {"t": "これから", "g": "von jetzt an", "j": 4},
+        {"t": "は"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "気", "r": "き", "g": "気をつける = achten auf", "j": 4},
+        {"t": "を"},
+        {"t": "つけて", "b": "つける", "g": "気をつける = achten auf", "j": 5},
+        {"t": "、"},
+        {"t": "重ね着", "r": "かさねぎ", "ruby": [["重", "かさ"], ["ね", ""], ["着", "ぎ"]], "g": "Kleidung in Schichten, Zwiebellook"},
+        {"t": "を"},
+        {"t": "楽しみたい", "r": "たのしみたい", "ruby": [["楽", "たの"], ["しみたい", ""]], "b": "楽しむ", "g": "genießen, Spaß haben an"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Von nun an möchte ich auch auf die Farben achten und den Zwiebellook genießen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ば〜ほど",
+      "j": 3,
+      "de": "Verb in der ば-Form + dasselbe Verb in der Wörterbuchform + ほど: „je mehr …, desto …“. 着れば着るほど = je mehr man anzieht.",
+      "ex": "この{本|ほん}は{読|よ}めば{読|よ}むほど{面白|おもしろ}いです。",
+      "exDe": "Je mehr man dieses Buch liest, desto interessanter wird es."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜そうに見える",
+      "j": 4,
+      "de": "Stamm des Adjektivs + そう: „sieht … aus“. 重そうに見えます = es sieht schwer aus. Nicht verwechseln mit dem そうです des Hörensagens, das an die Grundform tritt (出にくくなるそうです).",
+      "ex": "そのケーキはおいしそうに{見|み}えます。",
+      "exDe": "Der Kuchen sieht lecker aus."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜わけではないようです",
+      "j": 3,
+      "de": "わけではない: „es ist nicht (unbedingt) so, dass …“. Mit ようです („es scheint“) wird die Aussage vorsichtig.",
+      "ex": "{高|たか}い{服|ふく}がいつもいいわけではないようです。",
+      "exDe": "Teure Kleidung ist anscheinend nicht immer gut."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「{薄|うす}い服を{何枚|なんまい}か重ねて着るほうが{暖|あたた}かい」とあるが、それはなぜですか。",
+      "qDe": "Warum sind mehrere dünne Schichten wärmer?",
+      "options": ["{薄|うす}い服は、{厚|あつ}いセーターよりたくさん{熱|ねつ}を作るから", "服の中にある空気のおかげで、あたたかさが{逃|に}げにくくなるから", "服の間に外の{冷|つめ}たい空気が入って、体の{熱|ねつ}を下げるから", "{何枚|なんまい}も着ると、{部屋|へや}の空気まであたたかくなるから"],
+      "answer": 1,
+      "explain": "Satz 3 und 4: Die Luft zwischen den Kleidungsstücken lässt die Körperwärme nicht nach außen. あたたかさが逃げにくい umschreibt 熱が外へ出にくくなる.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Dass dünne Kleidung selbst mehr Wärme erzeugt, steht nicht im Text. Sie hält die Wärme nur fest.",
+          "ja": "{服|ふく}が{熱|ねつ}を{作|つく}るとは、{書|か}いてありません。",
+          "stellen": [[3, "体の熱が外へ出にくくなる"]],
+          "w": [
+            ["薄い", "{薄|うす}い", "dünn"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["厚い", "{厚|あつ}い", "dick"],
+            ["熱", "{熱|ねつ}", "Wärme, Hitze"],
+            ["作る", "{作|つく}る"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Richtig: 服の中にある空気 meint 服の間の空気, und あたたかさが逃げにくい umschreibt 熱が外へ出にくくなる.",
+          "ja": "{服|ふく}の{間|あいだ}の{空気|くうき}が、{体|からだ}の{熱|ねつ}を{守|まも}ります。",
+          "stellen": [[3, "服の間の空気で、体の熱が外へ出にくくなる"]],
+          "w": [
+            ["服", "{服|ふく}", "Kleidung"],
+            ["中", "{中|なか}"],
+            ["空気", "{空気|くうき}", "Luft"],
+            ["逃げにくい", "{逃|に}げにくい"],
+            ["間", "{間|あいだ}", "Zwischenraum, dazwischen"],
+            ["体", "{体|からだ}", "Körper"],
+            ["熱", "{熱|ねつ}", "Wärme, Hitze"],
+            ["守る", "{守|まも}る"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil: Die Luft dazwischen hält warm, sie kühlt nicht.",
+          "ja": "{服|ふく}の{間|あいだ}の{空気|くうき}は、{体|からだ}を{冷|ひ}やしません。",
+          "stellen": [[3, "出にくくなるそうです"]],
+          "w": [
+            ["服", "{服|ふく}", "Kleidung"],
+            ["間", "{間|あいだ}", "Zwischenraum, dazwischen"],
+            ["外", "{外|そと}", "draußen, nach außen"],
+            ["冷たい", "{冷|つめ}たい"],
+            ["空気", "{空気|くうき}", "Luft"],
+            ["入る", "{入|はい}る"],
+            ["体", "{体|からだ}", "Körper"],
+            ["熱", "{熱|ねつ}", "Wärme, Hitze"],
+            ["下げる", "{下|さ}げる"],
+            ["冷やす", "{冷|ひ}やす", "kühlen, auskühlen lassen"]
+          ]
+        },
+        {
+          "de": "Von der Zimmerluft ist hier keine Rede, nur von der Luft zwischen den Kleidern.",
+          "ja": "{部屋|へや}の{空気|くうき}の{話|はなし}ではありません。",
+          "stellen": [[3, "服の間の空気"]],
+          "w": [
+            ["何枚", "{何枚|なんまい}", "wie viele Stück; 何枚か = ein paar Stück"],
+            ["着る", "{着|き}る", "anziehen, tragen"],
+            ["部屋", "{部屋|へや}", "Zimmer"],
+            ["空気", "{空気|くうき}", "Luft"],
+            ["話", "{話|はなし}"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["この人は、前の冬から{薄|うす}い服を{何枚|なんまい}も着ていた", "この人は、友だちにマフラーと長い{靴下|くつした}をもらった", "{暖房|だんぼう}を強くしたので、体がぽかぽかしてきた", "{首|くび}や足を{寒|さむ}くないようにしたら、体が{温|あたた}かく{感|かん}じられた"],
+      "answer": 3,
+      "explain": "Satz 5 bis 7: Mit Schal und langen Socken wurde dem Verfasser selbst im schwach geheizten Zimmer wohlig warm. 寒くないようにする umschreibt 冷やさない.",
+      "evidence": [4, 5, 6],
+      "why": [
+        {
+          "de": "Früher trug der Verfasser nur einen dicken Pullover.",
+          "ja": "{前|まえ}は、{厚|あつ}いセーターを{一枚|いちまい}だけ{着|き}ていました。",
+          "stellen": [[1, "厚いセーターを一枚着るだけ"]],
+          "w": [
+            ["人", "{人|ひと}"],
+            ["前", "{前|まえ}", "früher"],
+            ["冬", "{冬|ふゆ}", "Winter"],
+            ["薄い", "{薄|うす}い", "dünn"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["何枚", "{何枚|なんまい}", "wie viele Stück; 何枚か = ein paar Stück"],
+            ["着る", "{着|き}る", "anziehen, tragen"],
+            ["厚い", "{厚|あつ}い", "dick"]
+          ]
+        },
+        {
+          "de": "Die Freundin oder der Freund hat erklärt, wie man sich anzieht, aber nichts verschenkt.",
+          "ja": "{友|とも}だちは、{着方|きかた}を{教|おし}えました。",
+          "stellen": [[0, "服の着方を教えてもらいました"]],
+          "w": [
+            ["人", "{人|ひと}"],
+            ["友だち", "{友|とも}だち", "Freund, Freundin"],
+            ["長い", "{長|なが}い", "lang"],
+            ["靴下", "{靴下|くつした}", "Socken, Strümpfe"],
+            ["着方", "{着方|きかた}", "Art, sich anzuziehen"],
+            ["教える", "{教|おし}える", "beibringen, erklären"]
+          ]
+        },
+        {
+          "de": "Die Heizung war schwach und wurde nicht höher gestellt.",
+          "ja": "{部屋|へや}の{暖房|だんぼう}は{弱|よわ}かったです。",
+          "stellen": [[6, "暖房が弱い部屋でも"]],
+          "w": [
+            ["暖房", "{暖房|だんぼう}", "Heizung"],
+            ["強い", "{強|つよ}い"],
+            ["体", "{体|からだ}", "Körper"],
+            ["部屋", "{部屋|へや}", "Zimmer"],
+            ["弱い", "{弱|よわ}い", "schwach"]
+          ]
+        },
+        {
+          "de": "Richtig: Schal und lange Socken halten Hals und Füße warm, danach wurde es ぽかぽか.",
+          "ja": "{首|くび}と{足|あし}を{冷|ひ}やさないで、{体|からだ}が{温|あたた}かくなりました。",
+          "stellen": [[5, "マフラーをして、長い靴下をはいて"], [6, "体がぽかぽかしてきました"]],
+          "w": [
+            ["首", "{首|くび}", "Hals"],
+            ["足", "{足|あし}", "Fuß, Bein"],
+            ["寒い", "{寒|さむ}い", "kalt"],
+            ["体", "{体|からだ}", "Körper"],
+            ["温かい", "{温|あたた}かい"],
+            ["感ずる", "{感|かん}ずる"],
+            ["冷やす", "{冷|ひ}やす", "kühlen, auskühlen lassen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "この人の考えに{合|あ}うものはどれですか。",
+      "qDe": "Was entspricht der Meinung des Verfassers?",
+      "options": ["動きやすさや{格好|かっこう}のよさも{忘|わす}れずに、ちょうどいい{数|かず}を着るのがいい", "服は多ければ多いほど、{暖|あたた}かくておしゃれに見える", "動きにくくても、{暖|あたた}かければそれで{十分|じゅうぶん}だ", "色を考えるのは{大変|たいへん}なので、{厚|あつ}い服を{一枚|いちまい}着るのがいい"],
+      "answer": 0,
+      "explain": "Satz 8 bis 10: Mehr ist nicht immer besser, weil man sich sonst schlecht bewegt und schwer aussieht. Außerdem will der Verfasser auf die Farben achten.",
+      "evidence": [7, 8, 9],
+      "why": [
+        {
+          "de": "Richtig: 見た目 umschreibt 色にも気をつける und 重そうに見える, ちょうどいい数 das 着るほどいいわけではない.",
+          "ja": "{着|き}すぎないで、{色|いろ}も{考|かんが}えて{着|き}たいと{思|おも}っています。",
+          "stellen": [[7, "着れば着るほどいいわけではない"], [9, "色にも気をつけて"]],
+          "w": [
+            ["動きやすさ", "{動|うご}きやすさ"],
+            ["格好", "{格好|かっこう}"],
+            ["忘れる", "{忘|わす}れる"],
+            ["数", "{数|かず}"],
+            ["着る", "{着|き}る", "anziehen, tragen"],
+            ["色", "{色|いろ}", "Farbe"],
+            ["考える", "{考|かんが}える"],
+            ["思う", "{思|おも}う"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil: Zu viele Schichten sehen schwer aus.",
+          "ja": "{着|き}すぎると、{重|おも}そうに{見|み}えます。",
+          "stellen": [[7, "いいわけではない"], [8, "重そうに見えます"]],
+          "w": [
+            ["服", "{服|ふく}", "Kleidung"],
+            ["多い", "{多|おお}い"],
+            ["暖かい", "{暖|あたた}かい", "warm"],
+            ["見える", "{見|み}える", "aussehen, sichtbar sein"],
+            ["着る", "{着|き}る", "anziehen, tragen"],
+            ["重い", "{重|おも}い", "schwer"]
+          ]
+        },
+        {
+          "de": "Dass man sich schlecht bewegen kann, nennt der Verfasser als Nachteil.",
+          "ja": "{動|うご}きにくいのは、よくないことです。",
+          "stellen": [[8, "重ねすぎると動きにくい"]],
+          "w": [
+            ["動きにくい", "{動|うご}きにくい", "man kann sich schlecht bewegen"],
+            ["暖かい", "{暖|あたた}かい", "warm"],
+            ["十分", "{十分|じゅうふん}"]
+          ]
+        },
+        {
+          "de": "Er oder sie will die Farben gern mitbedenken und beim Zwiebellook bleiben.",
+          "ja": "これからも{重|かさ}ね{着|ぎ}を{楽|たの}しみたいと{言|い}っています。",
+          "stellen": [[9, "重ね着を楽しみたい"]],
+          "w": [
+            ["色", "{色|いろ}", "Farbe"],
+            ["考える", "{考|かんが}える"],
+            ["大変", "{大変|たいへん}"],
+            ["厚い", "{厚|あつ}い", "dick"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["着る", "{着|き}る", "anziehen, tragen"],
+            ["重ね着", "{重|かさ}ね{着|ぎ}", "Kleidung in Schichten, Zwiebellook"],
+            ["楽しむ", "{楽|たの}しむ", "genießen, Spaß haben an"],
+            ["言う", "{言|ゆ}う", "sagen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「体がぽかぽかしてきました」の「ぽかぽか」は、どんな{様子|ようす}ですか。",
+      "qDe": "Was für ein Zustand ist ぽかぽか?",
+      "options": ["{寒|さむ}くて、ふるえている{様子|ようす}", "{汗|あせ}がたくさん出て、気持ちが悪い{様子|ようす}", "{温|あたた}かくて、気持ちがいい{様子|ようす}", "服が重くて、動けない{様子|ようす}"],
+      "answer": 2,
+      "explain": "ぽかぽか beschreibt angenehme Wärme: wohlig warm.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Vor Kälte zittern heißt ぶるぶる.",
+          "ja": "寒くてふるえる様子（ようす）は「ぶるぶる」です。",
+          "stellen": [[6, "ぽかぽか"]],
+          "w": [["寒い", "{寒|さむ}い", "kalt"], ["様子", "{様子|ようす}"]]
+        },
+        {
+          "de": "ぽかぽか ist angenehm. Klebriger Schweiß wäre べたべた.",
+          "ja": "「ぽかぽか」は、いやな感（かん）じではありません。",
+          "stellen": [[6, "ぽかぽか"]],
+          "w": [
+            ["汗", "{汗|あせ}"],
+            ["出る", "{出|で}る", "hinausgehen, entweichen"],
+            ["気持ち", "{気持|きも}ち"],
+            ["悪い", "{悪|わる}い"],
+            ["様子", "{様子|ようす}"],
+            ["感じ", "{感|かん}じ"]
+          ]
+        },
+        {
+          "de": "Richtig: ぽかぽか heißt angenehm warm.",
+          "ja": "体（からだ）が温（あたた）かくて、いい気持（きも）ちです。",
+          "stellen": [[6, "体がぽかぽか"]],
+          "w": [
+            ["温かい", "{温|あたた}かい"],
+            ["気持ち", "{気持|きも}ち"],
+            ["様子", "{様子|ようす}"],
+            ["体", "{体|からだ}", "Körper"]
+          ]
+        },
+        {
+          "de": "Dick eingepackt heißt もこもこ; ぽかぽか sagt nur etwas über Wärme.",
+          "ja": "服（ふく）の重（おも）さの話（はなし）ではありません。",
+          "stellen": [[6, "ぽかぽか"]],
+          "w": [
+            ["服", "{服|ふく}", "Kleidung"],
+            ["重い", "{重|おも}い", "schwer"],
+            ["動ける", "{動|うご}ける", "sich bewegen können", "can move"],
+            ["様子", "{様子|ようす}"],
+            ["重さ", "{重|おも}さ", "Gewicht", "weight"],
+            ["話", "{話|はなし}"]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

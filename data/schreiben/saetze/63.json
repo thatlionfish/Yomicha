@@ -49,5 +49,15 @@
 "s": "コートは、入り口の横に[掛けて]ください。",
 "de": "Hängen Sie Ihren Mantel bitte neben dem Eingang auf.",
 "r": "コートは、{入|い}り{口|ぐち}の{横|よこ}に[{掛|か}けて]ください。"
+},
+"探す|さがす": {
+"s": "新しいアパートを[探して]います。",
+"de": "Ich suche eine neue Wohnung.",
+"r": "{新|あたら}しいアパートを[{探|さが}して]います。"
+},
+"探る|さぐる": {
+"s": "かばんの中を手で[探って]かぎを出した。",
+"de": "Ich habe in der Tasche getastet und den Schlüssel herausgeholt.",
+"r": "かばんの{中|なか}を{手|て}で[{探|さぐ}って]かぎを{出|だ}した。"
 }
 }

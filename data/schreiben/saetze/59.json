@@ -428,6 +428,11 @@
 "de": "Wenn morgens die Sonne aufgeht, fangen die Vögel an zu singen.",
 "r": "{朝|あさ}、[{太陽|たいよう}]が{昇|のぼ}ると、{鳥|とり}が{鳴|な}き{始|はじ}める。"
 },
+"夫妻|ふさい": {
+"s": "田中[夫妻]を食事に招いた。",
+"de": "Wir haben das Ehepaar Tanaka zum Essen eingeladen.",
+"r": "{田中|たなか}[{夫妻|ふさい}]を{食事|しょくじ}に{招|まね}いた。"
+},
 "夫婦|ふうふ": {
 "s": "隣の[夫婦]はいつも仲がいい。",
 "de": "Das Ehepaar nebenan versteht sich immer gut.",
@@ -500,6 +505,11 @@
 "s": "[妹]は今年、中学生になった。",
 "de": "Meine jüngere Schwester ist dieses Jahr auf die Mittelschule gekommen.",
 "r": "[{妹|いもうと}]は{今年|ことし}、{中学生|ちゅうがくせい}になった。"
+},
+"妻|つま": {
+"s": "[妻]は料理がとても上手だ。",
+"de": "Meine Frau kann sehr gut kochen.",
+"r": "[{妻|つま}]は{料理|りょうり}がとても{上手|じょうず}だ。"
 },
 "姉|あね": {
 "s": "[姉]は結婚して大阪に住んでいる。",
