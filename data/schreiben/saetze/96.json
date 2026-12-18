@@ -105,6 +105,16 @@
 "r": "{新聞|しんぶん}の[{集金|しゅうきん}]に{人|ひと}が{来|き}た。",
 "bedeutung": "Geldeinzug"
 },
+"雑巾|ぞうきん": {
+"s": "[雑巾]で、机の上をふいた。",
+"de": "Ich wischte den Tisch mit einem Putzlappen ab.",
+"r": "[{雑巾|ぞうきん}]で、{机|つくえ}の{上|うえ}をふいた。"
+},
+"雑音|ざつおん": {
+"s": "電話に[雑音]が入って、よく聞こえない。",
+"de": "Im Telefon rauscht es, ich kann kaum etwas hören.",
+"r": "{電話|でんわ}に[{雑音|ざつおん}]が{入|はい}って、よく{聞|き}こえない。"
+},
 "難|なん": {
 "s": "このかばんは、少し重いのが[難]だ。",
 "de": "Der Nachteil dieser Tasche ist, dass sie etwas schwer ist.",
@@ -135,6 +145,11 @@
 "s": "台風が来る前に[雨戸]を閉めた。",
 "de": "Bevor der Taifun kam, habe ich die Regenläden geschlossen.",
 "r": "{台風|たいふう}が{来|く}る{前|まえ}に[{雨戸|あまど}]を{閉|し}めた。"
+},
+"雪|ゆき": {
+"s": "朝起きたら、外は[雪]だった。",
+"de": "Als ich morgens aufwachte, schneite es draußen.",
+"r": "{朝|あさ}{起|お}きたら、{外|そと}は[{雪|ゆき}]だった。"
 },
 "電力|でんりょく": {
 "s": "夏は[電力]の使用がふえる。",

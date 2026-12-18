@@ -321,6 +321,11 @@
 "de": "Im Matheunterricht haben wir Gleichungen gelernt.",
 "r": "{数学|すうがく}の{授業|じゅぎょう}で[{方程式|ほうていしき}]を{習|なら}った。"
 },
+"方角|ほうがく": {
+"s": "山の中で、[方角]がわからなくなった。",
+"de": "In den Bergen habe ich die Himmelsrichtung verloren.",
+"r": "{山|やま}の{中|なか}で、[{方角|ほうがく}]がわからなくなった。"
+},
 "方言|ほうげん": {
 "s": "祖父の話す[方言]は分かりにくい。",
 "de": "Den Dialekt meines Großvaters versteht man schwer.",

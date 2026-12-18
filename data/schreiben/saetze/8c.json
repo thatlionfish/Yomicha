@@ -48,6 +48,11 @@
 "de": "Gesundheit ist ein Vermögen, das wichtiger ist als alles andere.",
 "r": "{健康|けんこう}は{何|なん}より{大切|たいせつ}な[{財産|ざいさん}]だ。"
 },
+"貧しい|まずしい": {
+"s": "彼は[貧しい]家に生まれたが、努力して医者になった。",
+"de": "Er wurde in eine arme Familie geboren, wurde aber durch Anstrengung Arzt.",
+"r": "{彼|かれ}は[{貧|まず}しい]{家|いえ}に{生|う}まれたが、{努力|どりょく}して{医者|いしゃ}になった。"
+},
 "責める|せめる": {
 "s": "失敗した友達を[責めて]はいけない。",
 "de": "Man darf einem Freund, dem etwas misslungen ist, keine Vorwürfe machen.",
@@ -133,6 +138,11 @@
 "de": "Für das neue Geschäft fehlen die Geldmittel.",
 "r": "{新|あたら}しい{事業|じぎょう}の[{資金|しきん}]が{足|た}りない。",
 "bedeutung": "Geldmittel, Finanzierung"
+},
+"賛成|さんせい": {
+"s": "私はその計画に[賛成]だ。",
+"de": "Ich bin für diesen Plan.",
+"r": "{私|わたし}はその{計画|けいかく}に[{賛成|さんせい}]だ。"
 },
 "質|しつ": {
 "s": "量より[質]を大切にしたい。",

@@ -161,6 +161,11 @@
 "de": "Heute weht ein kalter Wind.",
 "r": "{今日|きょう}は{冷|つめ}たい{風|かぜ}が[{吹|ふ}いて]いる。"
 },
+"吹雪|ふぶき": {
+"s": "[吹雪]のため、電車が止まっている。",
+"de": "Wegen des Schneesturms stehen die Züge still.",
+"r": "[{吹雪|ふぶき}]のため、{電車|でんしゃ}が{止|と}まっている。"
+},
 "告げる|つげる": {
 "s": "彼は何も[告げず]に出ていった。",
 "de": "Er ging, ohne etwas zu sagen.",

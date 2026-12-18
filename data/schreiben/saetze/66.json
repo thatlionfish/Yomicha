@@ -84,6 +84,11 @@
 "de": "Ich habe ein leichtes Buch für Kinder gelesen.",
 "r": "{子|こ}ども{向|む}けの[{易|やさ}しい]{本|ほん}を{読|よ}んだ。"
 },
+"昔|むかし": {
+"s": "この町は、[昔]はとても静かだった。",
+"de": "Diese Stadt war früher sehr ruhig.",
+"r": "この{町|まち}は、[{昔|むかし}]はとても{静|しず}かだった。"
+},
 "映える|はえる": {
 "s": "白い花は緑の中でよく[映える]。",
 "de": "Weiße Blüten kommen im Grün gut zur Geltung.",

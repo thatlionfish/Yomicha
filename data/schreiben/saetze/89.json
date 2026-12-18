@@ -261,6 +261,21 @@
 "de": "Diese Person scheint kein Zeitgefühl zu haben.",
 "r": "あの{人|ひと}は{時間|じかん}の[{観念|かんねん}]がないようだ。"
 },
+"角|かく": {
+"s": "二つの線の間の[角]の大きさを測る。",
+"de": "Man misst die Größe des Winkels zwischen zwei Linien.",
+"r": "{二|ふた}つの{線|せん}の{間|あいだ}の[{角|かく}]の{大|おお}きさを{測|はか}る。"
+},
+"角|かど": {
+"s": "次の[角]を右に曲がると、駅が見える。",
+"de": "Wenn Sie an der nächsten Ecke rechts abbiegen, sehen Sie den Bahnhof.",
+"r": "{次|つぎ}の[{角|かど}]を{右|みぎ}に{曲|ま}がると、{駅|えき}が{見|み}える。"
+},
+"角度|かくど": {
+"s": "写真は、[角度]を変えると、ずいぶん違って見える。",
+"de": "Wenn man den Winkel ändert, sehen Fotos ganz anders aus.",
+"r": "{写真|しゃしん}は、[{角度|かくど}]を{変|か}えると、ずいぶん{違|ちが}って{見|み}える。"
+},
 "解散|かいさん": {
 "s": "練習のあと、駅の前で[解散]した。",
 "de": "Nach dem Training haben wir uns vor dem Bahnhof getrennt.",

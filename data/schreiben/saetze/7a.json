@@ -143,6 +143,16 @@
 "de": "Plötzlich wurde der Himmel dunkel und es begann zu regnen.",
 "r": "[{突然|とつぜん}]、{空|そら}が{暗|くら}くなって{雨|あめ}が{降|ふ}り{出|だ}した。"
 },
+"窓|まど": {
+"s": "寒いので、[窓]を閉めてください。",
+"de": "Es ist kalt, bitte schließen Sie das Fenster.",
+"r": "{寒|さむ}いので、[{窓|まど}]を{閉|し}めてください。"
+},
+"窓口|まどぐち": {
+"s": "書類は三番の[窓口]に出してください。",
+"de": "Bitte reichen Sie die Unterlagen am Schalter Nummer drei ein.",
+"r": "{書類|しょるい}は{三番|さんばん}の[{窓口|まどぐち}]に{出|だ}してください。"
+},
 "立ち上がる|たちあがる": {
 "s": "名前を呼ばれて[立ち上がった]。",
 "de": "Als mein Name fiel, stand ich auf.",

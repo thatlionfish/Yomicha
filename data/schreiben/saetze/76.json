@@ -121,6 +121,11 @@
 "de": "Mein weißes Hemd ist schmutzig geworden.",
 "r": "[{白|しろ}い]シャツがよごれてしまった。"
 },
+"白髪|しらが": {
+"s": "父は最近、[白髪]が増えてきた。",
+"de": "Mein Vater hat in letzter Zeit mehr graue Haare bekommen.",
+"r": "{父|ちち}は{最近|さいきん}、[{白髪|しらが}]が{増|ふ}えてきた。"
+},
 "百|ひゃく": {
 "s": "この寺は[百]年以上前に建てられた。",
 "de": "Dieser Tempel wurde vor mehr als hundert Jahren gebaut.",
@@ -215,6 +220,11 @@
 "de": "Ich habe den Wecker auf sechs Uhr gestellt und bin schlafen gegangen.",
 "r": "[{目覚|めざ}まし]を{六時|ろくじ}に{合|あ}わせて{寝|ね}た。",
 "bedeutung": "Wecker"
+},
+"直角|ちょっかく": {
+"s": "この二つの壁は、[直角]になっている。",
+"de": "Diese beiden Wände stehen im rechten Winkel zueinander.",
+"r": "この{二|ふた}つの{壁|かべ}は、[{直角|ちょっかく}]になっている。"
 },
 "相互|そうご": {
 "s": "国同士の[相互]理解を深めたい。",

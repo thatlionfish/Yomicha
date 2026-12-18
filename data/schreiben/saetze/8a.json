@@ -164,6 +164,11 @@
 "de": "Im Dokument wurde ein Fehler gefunden.",
 "r": "{書類|しょるい}に[{誤|あやま}り]が{見|み}つかった。"
 },
+"誤解|ごかい": {
+"s": "私の言い方で、友達に[誤解]されてしまった。",
+"de": "Wegen meiner Ausdrucksweise wurde ich von meiner Freundin missverstanden.",
+"r": "{私|わたし}の{言|い}い{方|かた}で、{友達|ともだち}に[{誤解|ごかい}]されてしまった。"
+},
 "読み|よみ": {
 "s": "漢字の[読み]を調べる。",
 "de": "Ich schlage die Lesung des Kanji nach.",

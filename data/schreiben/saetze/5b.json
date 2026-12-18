@@ -320,6 +320,11 @@
 "de": "Ich habe der Schule alte Bücher gespendet.",
 "r": "{古|ふる}い{本|ほん}を{学校|がっこう}に[{寄付|きふ}]した。"
 },
+"寒い|さむい": {
+"s": "今朝は、とても[寒い]。",
+"de": "Heute Morgen ist es sehr kalt.",
+"r": "{今朝|けさ}は、とても[{寒|さむ}い]。"
+},
 "寝る|ねる": {
 "s": "昨日は十一時に[寝た]。",
 "de": "Gestern bin ich um elf Uhr ins Bett gegangen.",

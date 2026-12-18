@@ -41,6 +41,16 @@
 "de": "Die Gemüsepreise sind seit letztem Monat gestiegen.",
 "r": "{野菜|やさい}の[{値段|ねだん}]が、{先月|せんげつ}より{上|あ}がった。"
 },
+"偉い|えらい": {
+"s": "毎日ボランティアに行くなんて、[偉い]ですね。",
+"de": "Jeden Tag ehrenamtlich zu arbeiten – das ist wirklich bewundernswert.",
+"r": "{毎日|まいにち}ボランティアに{行|い}くなんて、[{偉|えら}い]ですね。"
+},
+"偉大|いだい": {
+"s": "彼は[偉大]な科学者として知られている。",
+"de": "Er ist als bedeutender Wissenschaftler bekannt.",
+"r": "{彼|かれ}は[{偉大|いだい}]な{科学者|かがくしゃ}として{知|し}られている。"
+},
 "側|がわ": {
 "s": "道の[右側]を歩いてください。",
 "de": "Bitte gehen Sie auf der rechten Straßenseite.",

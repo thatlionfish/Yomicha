@@ -151,6 +151,16 @@
 "r": "[{幸運|こううん}]にも、{最後|さいご}の{一枚|いちまい}が{買|か}えた。",
 "bedeutung": "Glück, Glücksfall"
 },
+"幾|いく": {
+"s": "この町には、[幾]つもの古いお寺がある。",
+"de": "In dieser Stadt gibt es etliche alte Tempel.",
+"r": "この{町|まち}には、[{幾|いく}]つもの{古|ふる}いお{寺|てら}がある。"
+},
+"幾分|いくぶん": {
+"s": "薬を飲んだら、[幾分]楽になった。",
+"de": "Nachdem ich die Medizin genommen hatte, ging es mir etwas besser.",
+"r": "{薬|くすり}を{飲|の}んだら、[{幾分|いくぶん}]{楽|らく}になった。"
+},
 "広々|ひろびろ": {
 "s": "[広々]とした公園で昼寝をした。",
 "de": "Ich habe im weitläufigen Park ein Nickerchen gemacht.",

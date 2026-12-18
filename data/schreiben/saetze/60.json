@@ -134,6 +134,11 @@
 "de": "Die Angst vor dem Erdbeben kann ich bis heute nicht vergessen.",
 "r": "{地震|じしん}の[{恐怖|きょうふ}]は{今|いま}も{忘|わす}れられない。"
 },
+"恥ずかしい|はずかしい": {
+"s": "みんなの前で話すのは、[恥ずかしい]。",
+"de": "Vor allen zu sprechen ist mir peinlich.",
+"r": "みんなの{前|まえ}で{話|はな}すのは、[{恥|は}ずかしい]。"
+},
 "息|いき": {
 "s": "寒い朝は[息]が白くなる。",
 "de": "An kalten Morgen wird der Atem weiß.",

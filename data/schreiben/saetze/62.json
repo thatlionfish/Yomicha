@@ -226,6 +226,11 @@
 "de": "Durch den starken Wind ist ein Ast abgebrochen.",
 "r": "{強|つよ}い{風|かぜ}で、{木|き}の{枝|えだ}が[{折|お}れて]しまった。"
 },
+"折角|せっかく": {
+"s": "[折角]来たのに、店は休みだった。",
+"de": "Ich bin extra gekommen, aber das Geschäft hatte zu.",
+"r": "[{折角|せっかく}]{来|き}たのに、{店|みせ}は{休|やす}みだった。"
+},
 "抜く|ぬく": {
 "s": "忙しくて、つい昼ご飯を[抜いて]しまった。",
 "de": "Ich war so beschäftigt, dass ich das Mittagessen ausgelassen habe.",

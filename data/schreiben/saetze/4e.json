@@ -188,6 +188,11 @@
 "r": "{抹茶|まっちゃ}は{緑茶|りょくちゃ}の[{一種|いっしゅ}]です。",
 "bedeutung": "eine Art, eine Sorte"
 },
+"一緒|いっしょ": {
+"s": "今日は友達と[一緒]に昼ごはんを食べた。",
+"de": "Heute habe ich mit einer Freundin zusammen zu Mittag gegessen.",
+"r": "{今日|きょう}は{友達|ともだち}と[{一緒|いっしょ}]に{昼|ひる}ごはんを{食|た}べた。"
+},
 "一見|いっけん": {
 "s": "それは[一見]やさしそうに見える。",
 "de": "Auf den ersten Blick sieht es leicht aus.",
@@ -269,6 +274,11 @@
 "s": "西の空に[三日月]が出ている。",
 "de": "Am Westhimmel steht eine Mondsichel.",
 "r": "{西|にし}の{空|そら}に[{三日月|みかづき}]が{出|で}ている。"
+},
+"三角|さんかく": {
+"s": "おにぎりを[三角]の形に作った。",
+"de": "Ich formte den Reisball dreieckig.",
+"r": "おにぎりを[{三角|さんかく}]の{形|かたち}に{作|つく}った。"
 },
 "上|うえ": {
 "s": "ねこがたなの[上]で寝ている。",

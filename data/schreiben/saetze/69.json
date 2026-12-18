@@ -35,6 +35,11 @@
 "de": "An freien Tagen koche ich mit Vergnügen.",
 "r": "{休|やす}みの{日|ひ}は{料理|りょうり}を[{楽|たの}しんで]いる。"
 },
+"楽器|がっき": {
+"s": "兄はいろいろな[楽器]が弾ける。",
+"de": "Mein älterer Bruder kann viele verschiedene Instrumente spielen.",
+"r": "{兄|あに}はいろいろな[{楽器|がっき}]が{弾|ひ}ける。"
+},
 "構いません|かまいません": {
 "s": "窓を開けても[構いません]か。",
 "de": "Macht es Ihnen etwas aus, wenn ich das Fenster öffne?",

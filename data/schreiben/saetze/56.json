@@ -1,4 +1,9 @@
 {
+"器用|きよう": {
+"s": "彼女は手先が[器用]で、料理も上手だ。",
+"de": "Sie ist geschickt mit den Händen und kocht auch gut.",
+"r": "{彼女|かのじょ}は{手先|てさき}が[{器用|きよう}]で、{料理|りょうり}も{上手|じょうず}だ。"
+},
 "四|し": {
 "s": "ゼロから[四]まで数えてください。",
 "de": "Zählen Sie bitte von null bis vier.",
@@ -15,10 +20,25 @@
 "de": "Stellen Sie bitte vier Gläser hin.",
 "r": "コップを[{四|よっ}つ]{出|だ}してください。"
 },
+"四つ角|よつかど": {
+"s": "[四つ角]に、小さな花屋がある。",
+"de": "An der Kreuzung gibt es einen kleinen Blumenladen.",
+"r": "[{四|よ}つ{角|かど}]に、{小|ちい}さな{花屋|はなや}がある。"
+},
 "四日|よっか": {
 "s": "旅行から帰るのは[四日]だ。",
 "de": "Ich komme am Vierten von der Reise zurück.",
 "r": "{旅行|りょこう}から{帰|かえ}るのは[{四日|よっか}]だ。"
+},
+"四角|しかく": {
+"s": "このテーブルは、丸ではなくて[四角]だ。",
+"de": "Dieser Tisch ist nicht rund, sondern viereckig.",
+"r": "このテーブルは、{丸|まる}ではなくて[{四角|しかく}]だ。"
+},
+"四角い|しかくい": {
+"s": "彼は[四角い]顔の、背の高い人だ。",
+"de": "Er ist ein großer Mann mit einem eckigen Gesicht.",
+"r": "{彼|かれ}は[{四角|しかく}い]{顔|かお}の、{背|せ}の{高|たか}い{人|ひと}だ。"
 },
 "因る|よる": {
 "s": "この遅れは、大雪に[因る]ものだ。",

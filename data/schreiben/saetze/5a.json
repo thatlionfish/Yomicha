@@ -1,4 +1,9 @@
 {
+"娘|むすめ": {
+"s": "私の[娘]は、今年から小学生になる。",
+"de": "Meine Tochter kommt dieses Jahr in die Grundschule.",
+"r": "{私|わたし}の[{娘|むすめ}]は、{今年|ことし}から{小学生|しょうがくせい}になる。"
+},
 "婚約|こんやく": {
 "s": "姉は先月、[婚約]しました。",
 "de": "Meine ältere Schwester hat sich letzten Monat verlobt.",

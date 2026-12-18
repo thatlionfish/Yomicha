@@ -1,0 +1,436 @@
+{
+  "id": "2026-12-18-petbottle-2",
+  "date": "2026-12-18",
+  "topic": "jlpt",
+  "type": "aushang",
+  "stufe": 2,
+  "feinstufe": 2.5,
+  "titleDe": "Aushang: Neue Regeln für Plastikflaschen",
+  "title": [
+    {"t": "ペットボトル", "g": "Plastikflasche (PET-Flasche)"},
+    {"t": "の"},
+    {"t": "出し方", "r": "だしかた", "ruby": [["出", "だ"], ["し", ""], ["方", "かた"]], "g": "Art und Weise, etwas hinauszustellen (Müll)"},
+    {"t": "が"},
+    {"t": "変わります", "r": "かわります", "ruby": [["変", "か"], ["わります", ""]], "b": "変わる", "g": "sich ändern", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "マンション", "g": "Wohnanlage, Apartmenthaus", "j": 2},
+        {"t": "の"},
+        {"t": "みなさん", "g": "Sie alle (höfliche Anrede)", "j": 5},
+        {"t": "へ"},
+        {"t": "、"},
+        {"t": "ペットボトル", "g": "Plastikflasche (PET-Flasche)"},
+        {"t": "の"},
+        {"t": "出し方", "r": "だしかた", "ruby": [["出", "だ"], ["し", ""], ["方", "かた"]], "g": "Art und Weise, etwas hinauszustellen (Müll)"},
+        {"t": "に"},
+        {"t": "ついて", "b": "つく", "g": "〜について = in Bezug auf, über", "bg": "haften, dazukommen; 〜について = in Bezug auf, über", "j": 5},
+        {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung, Bekanntgabe"},
+        {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "An alle im Haus: eine Mitteilung zum Einsammeln der Plastikflaschen."
+    },
+    {
+      "tokens": [
+        {"t": "来月", "r": "らいげつ", "g": "nächster Monat", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "ペットボトル", "g": "Plastikflasche (PET-Flasche)"},
+        {"t": "を"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "herausgeben; hier: (Müll) hinausstellen", "j": 5},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "が"},
+        {"t": "月曜日", "r": "げつようび", "g": "Montag", "j": 5},
+        {"t": "と"},
+        {"t": "木曜日", "r": "もくようび", "g": "Donnerstag", "j": 5},
+        {"t": "の"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "に"},
+        {"t": "変わります", "r": "かわります", "ruby": [["変", "か"], ["わります", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ab nächstem Monat ändert sich der Tag für Plastikflaschen auf Montag und Donnerstag morgens."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "herausgeben; hier: (Müll) hinausstellen", "j": 5},
+        {"t": "前", "r": "まえ", "g": "vorher, davor; Vorderseite", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "キャップ", "g": "Verschluss, Deckel (Flaschen)"},
+        {"t": "と"},
+        {"t": "ラベル", "g": "Etikett", "j": 3},
+        {"t": "を"},
+        {"t": "とって", "b": "とる", "g": "abnehmen, entfernen", "j": 5},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "Inneres, das Innere", "j": 5},
+        {"t": "を"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "で"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber", "j": 5},
+        {"t": "洗って", "r": "あらって", "ruby": [["洗", "あら"], ["って", ""]], "b": "洗う", "g": "waschen, spülen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "geben (ehrerbietig); 〜てください = bitte …", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Nehmen Sie vor dem Hinausstellen Deckel und Etikett ab und spülen Sie das Innere sauber mit Wasser."
+    },
+    {
+      "tokens": [
+        {"t": "キャップ", "g": "Verschluss, Deckel (Flaschen)"},
+        {"t": "と"},
+        {"t": "ラベル", "g": "Etikett", "j": 3},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "ふつう", "g": "gewöhnlich, normal", "j": 4},
+        {"t": "の"},
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "出します", "r": "だします", "ruby": [["出", "だ"], ["します", ""]], "b": "出す", "g": "herausgeben; hier: (Müll) hinausstellen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Deckel und Etikett kommen an den gewöhnlichen Müll-Tagen hinaus."
+    },
+    {
+      "tokens": [
+        {"t": "洗わないで", "r": "あらわないで", "ruby": [["洗", "あら"], ["わないで", ""]], "b": "洗う", "g": "waschen, spülen", "j": 5, "gr": "g1"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "herausgeben; hier: (Müll) hinausstellen", "j": 5, "gr": "g2"},
+        {"t": "と", "gr": "g2"},
+        {"t": "、"},
+        {"t": "におい", "g": "Geruch", "j": 4},
+        {"t": "が"},
+        {"t": "して", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "、"},
+        {"t": "虫", "r": "むし", "g": "Insekt, Ungeziefer", "j": 4},
+        {"t": "が"},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5, "gr": "g3"},
+        {"t": "こと", "g": "Sache; 〜ことがある = es kommt vor, dass …", "j": 4, "gr": "g3"},
+        {"t": "が", "gr": "g3"},
+        {"t": "あります", "b": "ある", "g": "es gibt, vorhanden sein", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Wer sie ungewaschen hinausstellt, riecht den Geruch, und manchmal kommen Insekten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ごみ", "g": "Müll", "j": 4},
+        {"t": "置き場", "r": "おきば", "ruby": [["置", "お"], ["き", ""], ["場", "ば"]], "g": "Ablageplatz, Stellplatz"},
+        {"t": "の"},
+        {"t": "前", "r": "まえ", "g": "vorher, davor; Vorderseite", "j": 5},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "自転車", "r": "じてんしゃ", "g": "Fahrrad", "j": 5},
+        {"t": "を"},
+        {"t": "とめないように", "b": "とめる", "g": "anhalten, abstellen (Fahrzeug)", "j": 4, "gr": "g4"},
+        {"t": "して", "b": "する", "g": "machen, tun", "j": 5, "gr": "g4"},
+        {"t": "ください", "b": "くださる", "g": "geben (ehrerbietig); 〜てください = bitte …", "j": 4, "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bitte stellen Sie vor dem Müllplatz keine Fahrräder ab."
+    },
+    {
+      "tokens": [
+        {"t": "ペットボトル", "g": "Plastikflasche (PET-Flasche)"},
+        {"t": "は"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber", "j": 5, "gr": "g5"},
+        {"t": "すれば", "b": "する", "g": "machen, tun", "j": 5, "gr": "g5"},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "や"},
+        {"t": "かばん", "g": "Tasche", "j": 5},
+        {"t": "に"},
+        {"t": "生まれ変わります", "r": "うまれかわります", "ruby": [["生", "う"], ["まれ", ""], ["変", "か"], ["わります", ""]], "b": "生まれ変わる", "g": "wiedergeboren werden; hier: zu etwas Neuem werden"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "みなさん", "g": "Sie alle (höfliche Anrede)", "j": 5},
+        {"t": "の"},
+        {"t": "ご協力", "r": "ごきょうりょく", "ruby": [["ご", ""], ["協力", "きょうりょく"]], "g": "Mithilfe, Zusammenarbeit", "j": 3},
+        {"t": "を"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte", "j": 3},
+        {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ないで",
+      "j": 4,
+      "de": "Verb in der nai-Form + で: „ohne etwas zu tun“. 洗わないで出す = ungewaschen hinausstellen, ohne zu waschen.",
+      "ex": "{朝|あさ}ごはんを{食|た}べないで、{会社|かいしゃ}へ{行|い}きました。",
+      "exDe": "Ich bin ohne Frühstück zur Arbeit gegangen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜と",
+      "j": 4,
+      "de": "Verb in der Grundform + と: Wenn A geschieht, folgt immer oder meist B. Hier: Wenn man ungewaschen hinausstellt, dann …",
+      "ex": "{春|はる}になると、{花|はな}がさきます。",
+      "exDe": "Wenn es Frühling wird, blühen die Blumen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことがある",
+      "j": 4,
+      "de": "Verb in der Grundform + ことがある: Es kommt manchmal vor, dass … 来ることがある = manchmal kommen (z. B. Insekten).",
+      "ex": "{夜|よる}、ここは{静|しず}かすぎることがあります。",
+      "exDe": "Nachts ist es hier manchmal zu still."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜ないようにする",
+      "j": 3,
+      "de": "Verb in der nai-Form + ようにする: sich bemühen, etwas nicht zu tun. 〜ないようにしてください = Bitte achten Sie darauf, nicht …",
+      "ex": "{夜遅|よるおそ}くまで{起|お}きないようにしています。",
+      "exDe": "Ich achte darauf, nicht bis spät in die Nacht wach zu bleiben."
+    },
+    {
+      "id": "g5",
+      "pattern": "〜ば",
+      "j": 3,
+      "de": "Bedingungsform (ba-Form): „wenn …, dann …“. きれいにすれば = wenn man es sauber macht, dann …",
+      "ex": "{毎日|まいにち}{練習|れんしゅう}すれば、{上手|じょうず}になります。",
+      "exDe": "Wenn man jeden Tag übt, wird man besser."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの{内容|ないよう}と合っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt der Mitteilung überein?",
+      "options": ["キャップとラベルは、ペットボトルといっしょに月曜日と木曜日に出す", "キャップとラベルを{取|と}り{外|はず}し、{内側|うちがわ}を{洗|あら}い{流|なが}してから、{決|き}まった日に出す", "中は{洗|あら}わなくてもよいが、キャップとラベルはとってから出す", "ペットボトルを{洗|あら}ってから、ごみ{置|お}き{場|ば}の前の自転車のそばに{置|お}く"],
+      "answer": 1,
+      "explain": "Satz 2 bis 4: Deckel und Etikett werden abgenommen, die Flasche innen gespült, und dann wird sie am festgelegten Tag (Montag und Donnerstag) hinausgestellt. 取り外す umschreibt とる, 洗い流す umschreibt 洗う.",
+      "evidence": [1, 2, 3],
+      "why": [
+        {
+          "de": "Deckel und Etikett kommen nicht mit der Flasche hinaus, sondern an den normalen Müll-Tagen.",
+          "ja": "キャップとラベルは、ほかのごみの{日|ひ}に{出|だ}します。",
+          "stellen": [[3, "ふつうのごみの日に出します"]],
+          "w": [
+            ["月曜日", "{月曜日|げつようび}", "Montag"],
+            ["木曜日", "{木曜日|もくようび}", "Donnerstag"],
+            ["出す", "{出|だ}す", "herausgeben; hier: (Müll) hinausstellen"],
+            ["日", "{日|ひ}", "Tag"]
+          ]
+        },
+        {
+          "de": "Richtig: 取り外す umschreibt とる, 洗い流す umschreibt 洗う, und 決まった日 meint Montag und Donnerstag.",
+          "ja": "キャップとラベルをとって、{中|なか}を{洗|あら}って、{月曜日|げつようび}か{木曜日|もくようび}に{出|だ}します。",
+          "stellen": [[2, "キャップとラベルをとって、中を水できれいに洗って"], [1, "月曜日と木曜日"]],
+          "w": [
+            ["取り外す", "{取|と}り{外|はず}す"],
+            ["内側", "{内側|うちがわ}"],
+            ["洗い流す", "{洗|あら}い{流|なが}す"],
+            ["決まる", "{決|き}まる"],
+            ["日", "{日|ひ}", "Tag"],
+            ["出す", "{出|だ}す", "herausgeben; hier: (Müll) hinausstellen"],
+            ["中", "{中|なか}", "Inneres, das Innere"],
+            ["洗う", "{洗|あら}う", "waschen, spülen"],
+            ["月曜日", "{月曜日|げつようび}", "Montag"],
+            ["木曜日", "{木曜日|もくようび}", "Donnerstag"]
+          ]
+        },
+        {
+          "de": "Nur halb richtig: Das Innere muss ausdrücklich gespült werden.",
+          "ja": "{中|なか}も{水|みず}で{洗|あら}わなければなりません。",
+          "stellen": [[2, "中を水できれいに洗って"]],
+          "w": [
+            ["中", "{中|なか}", "Inneres, das Innere"],
+            ["洗う", "{洗|あら}う", "waschen, spülen"],
+            ["出す", "{出|だ}す", "herausgeben; hier: (Müll) hinausstellen"],
+            ["水", "{水|みず}", "Wasser"]
+          ]
+        },
+        {
+          "de": "Vor dem Müllplatz soll man kein Fahrrad abstellen. Die Flasche wird nicht neben ein Fahrrad gelegt.",
+          "ja": "ごみ{置|お}き{場|ば}の{前|まえ}に{自転車|じてんしゃ}をとめてはいけません。",
+          "stellen": [[5, "自転車をとめないように"]],
+          "w": [
+            ["洗う", "{洗|あら}う", "waschen, spülen"],
+            ["置き場", "{置|お}き{場|ば}", "Ablageplatz, Stellplatz"],
+            ["前", "{前|まえ}", "vorher, davor; Vorderseite"],
+            ["自転車", "{自転車|じてんしゃ}", "Fahrrad"],
+            ["置く", "{置|お}く"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{洗|あら}わないで出すと、どうなることがありますか。",
+      "qDe": "Was kann passieren, wenn man die Flasche ungewaschen hinausstellt?",
+      "options": ["水でよく{洗|あら}ったのに、中のにおいがなかなか{消|き}えない", "{管理人室|かんりにんしつ}の人が、ごみを出した人の{部屋|へや}に来る", "いやなにおいがして、小さな生き物が集まってくる", "ごみ{置|お}き{場|ば}の前に、自転車が{増|ふ}えてしまう"],
+      "answer": 2,
+      "explain": "Satz 5: Wenn man nicht wäscht, riecht es, und Ungeziefer kommt. 小さな生き物が集まる umschreibt 虫が来る, いやなにおい nimmt においがする auf.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Hier geht es um Flaschen, die gar nicht gewaschen wurden. Dass der Geruch trotz Waschens bleibt, steht nicht im Text.",
+          "ja": "この{文|ぶん}は、{洗|あら}わなかった{時|とき}の{話|はなし}です。",
+          "stellen": [[4, "洗わないで出すと"]],
+          "w": [
+            ["水", "{水|みず}", "Wasser"],
+            ["洗う", "{洗|あら}う", "waschen, spülen"],
+            ["中", "{中|なか}", "Inneres, das Innere"],
+            ["消える", "{消|き}える"],
+            ["文", "{文|ぶん}"],
+            ["時", "{時|とき}"],
+            ["話", "{話|はなし}"]
+          ]
+        },
+        {
+          "de": "Von einem Besuch der Verwaltung bei den Bewohnern steht nichts im Text.",
+          "ja": "{管理人室|かんりにんしつ}の{人|ひと}が{来|く}るとは、{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["管理人室", "{管理人室|かんりにんしつ}"],
+            ["人", "{人|ひと}"],
+            ["出す", "{出|だ}す", "herausgeben; hier: (Müll) hinausstellen"],
+            ["部屋", "{部屋|へや}"],
+            ["来る", "{来|く}る", "kommen"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Richtig: いやなにおい nimmt においがして auf, 小さな生き物が集まる umschreibt 虫が来る.",
+          "ja": "においがして、{虫|むし}が{来|く}ることがあります。",
+          "stellen": [[4, "においがして、虫が来る"]],
+          "w": [
+            ["小さな", "{小|ちい}さな"],
+            ["生き物", "{生|い}き{物|もの}"],
+            ["集まる", "{集|あつ}まる"],
+            ["虫", "{虫|むし}", "Insekt, Ungeziefer"],
+            ["来る", "{来|く}る", "kommen"]
+          ]
+        },
+        {
+          "de": "Die Fahrräder sind ein eigener Hinweis und haben mit dem Waschen nichts zu tun.",
+          "ja": "{自転車|じてんしゃ}の{話|はなし}は、{洗|あら}うことと{関係|かんけい}がありません。",
+          "stellen": [[5, "自転車をとめない"]],
+          "w": [
+            ["置き場", "{置|お}き{場|ば}", "Ablageplatz, Stellplatz"],
+            ["前", "{前|まえ}", "vorher, davor; Vorderseite"],
+            ["自転車", "{自転車|じてんしゃ}", "Fahrrad"],
+            ["増える", "{増|ふ}える"],
+            ["話", "{話|はなし}"],
+            ["洗う", "{洗|あら}う", "waschen, spülen"],
+            ["関係", "{関係|かんけい}"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "キャップとラベルは、いつ出しますか。",
+      "qDe": "Wann werden Deckel und Etikett hinausgestellt?",
+      "options": ["ペットボトルの日とは別で、{一般|いっぱん}のごみと同じ日に出す", "ペットボトルと同じ月曜日と木曜日の朝に、いっしょに出す", "来月から出さなくてもよくなるので、家に{置|お}いておく", "{管理人室|かんりにんしつ}へ持って行って、ラベルといっしょにわたす"],
+      "answer": 0,
+      "explain": "Satz 2 und 4 zusammen: Flaschen kommen künftig montags und donnerstags, Deckel und Etikett dagegen an den gewöhnlichen Müll-Tagen. 一般のごみと同じ日 umschreibt ふつうのごみの日.",
+      "evidence": [1, 3],
+      "why": [
+        {
+          "de": "Richtig: ふつうのごみの日 umschreibt 一般のごみと同じ日, und das sind nicht die Flaschentage am Montag und Donnerstag.",
+          "ja": "キャップとラベルは、ペットボトルの{日|ひ}ではありません。",
+          "stellen": [[3, "ふつうのごみの日"], [1, "月曜日と木曜日"]],
+          "w": [
+            ["日", "{日|ひ}", "Tag"],
+            ["別", "{別|べつ}"],
+            ["一般", "{一般|いっぱん}"],
+            ["同じ", "{同|おな}じ"],
+            ["出す", "{出|だ}す", "herausgeben; hier: (Müll) hinausstellen"]
+          ]
+        },
+        {
+          "de": "Das wäre die Regel für die Flaschen selbst, aber nicht für Deckel und Etikett.",
+          "ja": "{月曜日|げつようび}と{木曜日|もくようび}は、ペットボトルの{日|ひ}です。",
+          "stellen": [[1, "月曜日と木曜日の朝"]],
+          "w": [
+            ["同じ", "{同|おな}じ"],
+            ["月曜日", "{月曜日|げつようび}", "Montag"],
+            ["木曜日", "{木曜日|もくようび}", "Donnerstag"],
+            ["朝", "{朝|あさ}", "Morgen"],
+            ["出す", "{出|だ}す", "herausgeben; hier: (Müll) hinausstellen"],
+            ["日", "{日|ひ}", "Tag"]
+          ]
+        },
+        {
+          "de": "Deckel und Etikett werden weiter hinausgestellt, nur an einem anderen Tag. Dass man sie zu Hause behält, steht nicht im Text.",
+          "ja": "キャップとラベルも{出|だ}します。",
+          "stellen": [[3, "ふつうのごみの日に出します"]],
+          "w": [
+            ["来月", "{来月|らいげつ}", "nächster Monat"],
+            ["出す", "{出|だ}す", "herausgeben; hier: (Müll) hinausstellen"],
+            ["家", "{家|いえ}"],
+            ["置く", "{置|お}く"]
+          ]
+        },
+        {
+          "de": "Von einer Abgabe bei der Verwaltung steht nichts im Text.",
+          "ja": "{管理人室|かんりにんしつ}へ{持|も}って{行|い}くとは、{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["管理人室", "{管理人室|かんりにんしつ}"],
+            ["持つ", "{持|も}つ"],
+            ["行く", "{行|い}く"],
+            ["書く", "{書|か}く"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{木曜日|もくようび}」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 木曜日?",
+      "options": ["もくよび", "ぼくようび", "もくようび", "もくようひ"],
+      "answer": 2,
+      "explain": "木曜日 liest man もくようび (Donnerstag): 木 = もく, 曜日 = ようび.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "Es fehlt das う: 曜 liest man よう.",
+          "ja": "「もくよび」ではなく、「もくようび」です。",
+          "stellen": [[1, "木曜日"]],
+          "w": []
+        },
+        {
+          "de": "木 beginnt hier mit も, nicht mit ぼ.",
+          "ja": "「ぼくようび」ではなく、「もくようび」です。",
+          "stellen": [[1, "木曜日"]],
+          "w": []
+        },
+        {
+          "de": "Richtig: 木曜日 = もくようび (もく + よう + び).",
+          "ja": "「木曜日」は「もくようび」と読みます。",
+          "stellen": [[1, "木曜日"]],
+          "w": [["木曜日", "{木曜日|もくようび}", "Donnerstag"], ["読む", "{読|よ}む"]]
+        },
+        {
+          "de": "日 wird hier び gelesen, nicht ひ.",
+          "ja": "「もくようひ」ではなく、「もくようび」です。",
+          "stellen": [[1, "木曜日"]],
+          "w": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}
