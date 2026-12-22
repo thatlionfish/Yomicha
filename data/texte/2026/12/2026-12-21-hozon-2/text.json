@@ -1,0 +1,466 @@
+{
+  "id": "2026-12-21-hozon-2",
+  "date": "2026-12-21",
+  "topic": "tee",
+  "type": "infoblatt",
+  "stufe": 2,
+  "feinstufe": 2.4,
+  "titleDe": "Infoblatt: So bewahren Sie Teeblätter auf",
+  "title": [
+    {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+    {"t": "の"},
+    {"t": "葉", "r": "は", "g": "Blatt, Teeblatt", "j": 4},
+    {"t": "の"},
+    {"t": "保存", "r": "ほぞん", "g": "Aufbewahrung, Lagerung", "j": 3},
+    {"t": "の"},
+    {"t": "しかた", "g": "Art und Weise, Methode", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "の"},
+        {"t": "葉", "r": "は", "g": "Blatt, Teeblatt", "j": 4},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
+        {"t": "や"},
+        {"t": "しめりけ", "g": "Feuchtigkeit"},
+        {"t": "が"},
+        {"t": "苦手", "r": "にがて", "g": "nicht gut vertragen / nicht mögen; Schwachstelle", "j": 3},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Teeblätter vertragen Luft und Feuchtigkeit schlecht."
+    },
+    {
+      "tokens": [
+        {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "次", "r": "つぎ", "g": "folgend, nächste", "j": 5},
+        {"t": "の"},
+        {"t": "ように", "b": "よう", "g": "wie; 次のように = folgendermaßen", "j": 4},
+        {"t": "保存", "r": "ほぞん", "g": "Aufbewahrung, Lagerung", "j": 3},
+        {"t": "しましょう", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Bewahren Sie gekauften Tee bitte folgendermaßen auf."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "、"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "の"},
+        {"t": "葉", "r": "は", "g": "Blatt, Teeblatt", "j": 4},
+        {"t": "を"},
+        {"t": "ふくろ", "g": "Beutel, Tüte", "j": 3, "gr": "g1"},
+        {"t": "の", "gr": "g1"},
+        {"t": "まま", "g": "so wie es ist; ふくろのまま = in der Tüte", "j": 4, "gr": "g1"},
+        {"t": "、"},
+        {"t": "缶", "r": "かん", "g": "Dose", "j": 3},
+        {"t": "に"},
+        {"t": "入れます", "r": "いれます", "ruby": [["入", "い"], ["れます", ""]], "b": "入れる", "g": "hineintun, einfüllen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Geben Sie die Teeblätter zuerst in der Tüte in eine Dose mit Deckel."
+    },
+    {
+      "tokens": [
+        {"t": "光", "r": "ひかり", "g": "Licht", "j": 4},
+        {"t": "が"},
+        {"t": "あたる", "g": "treffen; 光があたる = vom Licht getroffen werden", "j": 3},
+        {"t": "と", "g": "wenn (Bedingung)"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "の"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "や"},
+        {"t": "香り", "r": "かおり", "ruby": [["香", "かお"], ["り", ""]], "g": "Duft, Aroma", "j": 3},
+        {"t": "が"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht; 悪くなる = schlechter werden", "bg": "schlecht", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "暗い", "r": "くらい", "ruby": [["暗", "くら"], ["い", ""]], "g": "dunkel", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort, Platz", "j": 4},
+        {"t": "に"},
+        {"t": "置いて", "r": "おいて", "ruby": [["置", "お"], ["いて", ""]], "b": "置く", "g": "stellen, legen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Wenn Licht auf den Tee fällt, werden Farbe und Duft schlechter; stellen Sie ihn daher bitte an einen dunklen Ort."
+    },
+    {
+      "tokens": [
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "の"},
+        {"t": "コンロ", "g": "Herd"},
+        {"t": "の"},
+        {"t": "近く", "r": "ちかく", "ruby": [["近", "ちか"], ["く", ""]], "g": "Nähe", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "熱く", "r": "あつく", "ruby": [["熱", "あつ"], ["く", ""]], "b": "熱い", "g": "heiß; 熱くなる = heiß werden", "bg": "heiß", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "さけた", "b": "さける", "g": "meiden, vermeiden", "j": 3, "gr": "g2"},
+        {"t": "ほう", "g": "Seite; 〜たほうがいい = es ist besser, zu …", "j": 3, "gr": "g2"},
+        {"t": "が", "gr": "g2"},
+        {"t": "いい", "g": "gut", "j": 5, "gr": "g2"},
+        {"t": "です", "gr": "g2"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "In der Nähe des Küchenherds wird es sehr heiß, deshalb sollte man ihn dort meiden."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "開けた", "r": "あけた", "ruby": [["開", "あ"], ["けた", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "一か月", "r": "いちかげつ", "ruby": [["一", "いち"], ["か", ""], ["月", "げつ"]], "g": "ein Monat", "j": 5},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "で"},
+        {"t": "全部", "r": "ぜんぶ", "g": "alles, ganz", "j": 5, "gr": "g3"},
+        {"t": "飲むように", "r": "のむように", "ruby": [["飲", "の"], ["むように", ""]], "b": "飲む", "g": "trinken", "j": 5, "gr": "g3"},
+        {"t": "しましょう", "b": "する", "g": "machen, tun", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Geöffneten Tee sollten Sie in etwa einem Monat ganz trinken."
+    },
+    {
+      "tokens": [
+        {"t": "冷蔵庫", "r": "れいぞうこ", "g": "Kühlschrank", "j": 5},
+        {"t": "に"},
+        {"t": "入れた", "r": "いれた", "ruby": [["入", "い"], ["れた", ""]], "b": "入れる", "g": "hineintun, einfüllen", "j": 5},
+        {"t": "とき", "g": "Zeit, Moment; 〜たとき = wenn / als", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "出して", "r": "だして", "ruby": [["出", "だ"], ["して", ""]], "b": "出す", "g": "herausnehmen", "j": 5},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "ふくろ", "g": "Beutel, Tüte", "j": 3},
+        {"t": "を"},
+        {"t": "開けないで", "r": "あけないで", "ruby": [["開", "あ"], ["けないで", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Wenn Sie ihn im Kühlschrank aufbewahrt haben, öffnen Sie die Tüte bitte nicht sofort nach dem Herausnehmen."
+    },
+    {
+      "tokens": [
+        {"t": "冷たい", "r": "つめたい", "ruby": [["冷", "つめ"], ["たい", ""]], "g": "kalt", "j": 5},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "の"},
+        {"t": "葉", "r": "は", "g": "Blatt, Teeblatt", "j": 4},
+        {"t": "に"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が"},
+        {"t": "つく", "g": "haften, kommen an; 水がつく = Wasser kommt dran", "j": 5},
+        {"t": "と", "g": "wenn (Bedingung)"},
+        {"t": "、"},
+        {"t": "味", "r": "あじ", "g": "Geschmack", "j": 4},
+        {"t": "が"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht; 悪くなる = schlechter werden", "bg": "schlecht", "j": 5, "gr": "g4"},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g4"},
+        {"t": "こと", "g": "Sache; 〜ことがある = es kommt vor, dass …", "j": 4, "gr": "g4"},
+        {"t": "が", "gr": "g4"},
+        {"t": "ある", "g": "geben, vorkommen", "j": 5, "gr": "g4"},
+        {"t": "から", "g": "weil; 〜からです = der Grund ist, dass …"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Denn wenn Wasser an die kalten Teeblätter kommt, kann der Tee schlechter schmecken."
+    },
+    {
+      "tokens": [
+        {"t": "部屋", "r": "へや", "g": "Zimmer, Raum", "j": 5},
+        {"t": "の"},
+        {"t": "温度", "r": "おんど", "g": "Temperatur", "j": 3},
+        {"t": "に"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "から", "g": "weil; 〜からです = der Grund ist, dass …"},
+        {"t": "開ける", "r": "あける", "ruby": [["開", "あ"], ["ける", ""]], "g": "öffnen", "j": 5},
+        {"t": "と", "g": "wenn (Bedingung)"},
+        {"t": "安心", "r": "あんしん", "g": "Beruhigung; 安心です = man ist auf der sicheren Seite", "j": 4},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn Sie erst öffnen, wenn der Tee Zimmertemperatur hat, sind Sie auf der sicheren Seite."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜のまま",
+      "j": 3,
+      "de": "Nomen + のまま: im selben Zustand bleiben, „so wie es ist“.",
+      "ex": "{窓|まど}を{開|あ}けたまま{寝|ね}ました。",
+      "exDe": "Ich habe mit offenem Fenster geschlafen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たほうがいい",
+      "j": 4,
+      "de": "Verb (Vergangenheitsform) + ほうがいい: Ein Rat, „es ist besser, zu …“. Mit ない-Form: 〜ないほうがいい (besser nicht).",
+      "ex": "{風邪|かぜ}のときは、{早|はや}く{寝|ね}たほうがいいです。",
+      "exDe": "Bei einer Erkältung ist es besser, früh zu schlafen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ようにする",
+      "j": 4,
+      "de": "Wörterbuchform + ようにする: sich bemühen, etwas zu tun oder darauf zu achten.",
+      "ex": "{毎日|まいにち}{水|みず}をたくさん{飲|の}むようにしています。",
+      "exDe": "Ich achte darauf, jeden Tag viel Wasser zu trinken."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜ことがある",
+      "j": 4,
+      "de": "Wörterbuchform + ことがある: „es kommt vor, dass …“, manchmal passiert es.",
+      "ex": "{夜|よる}、{電車|でんしゃ}が{遅|おく}れることがあります。",
+      "exDe": "Abends hat der Zug manchmal Verspätung."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「{暗|くら}い{場所|ばしょ}に{置|お}いてください」とあるが、それはなぜか。",
+      "qDe": "Es heißt „an einen dunklen Ort stellen“. Warum?",
+      "options": ["{台所|だいどころ}のコンロの近くはとても{熱|あつ}くなるから", "{光|ひかり}にさらすと、お茶の質が{落|お}ちてしまうから", "しめった空気がお茶の{葉|は}に入ってしまうから", "{暗|くら}い{場所|ばしょ}のほうが、ふくろを開けやすいから"],
+      "answer": 1,
+      "explain": "Satz 4: Wenn Licht auf den Tee fällt, werden Farbe und Duft schlechter. Das heißt: Die Qualität des Tees lässt nach.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das ist der Grund für Satz 5 (nicht beim Herd lagern), nicht für den dunklen Ort.",
+          "ja": "これは{台所|だいどころ}のコンロの{近|ちか}くをさける{理由|りゆう}です。",
+          "stellen": [[4, "とても熱くなるので"]],
+          "w": [
+            ["台所", "{台所|だいどころ}", "Küche"],
+            ["近く", "{近|ちか}く", "Nähe"],
+            ["熱い", "{熱|あつ}い", "heiß"],
+            ["理由", "{理由|りゆう}"]
+          ]
+        },
+        {
+          "de": "Richtig: „Farbe und Duft werden schlechter“ (色や香りが悪くなる) wird mit „die Qualität des Tees lässt nach“ (お茶の質が落ちる) umschrieben.",
+          "ja": "{光|ひかり}があたると、お{茶|ちゃ}の{色|いろ}や{香|かお}りが{悪|わる}くなります。",
+          "stellen": [[3, "光があたるとお茶の色や香りが悪くなる"]],
+          "w": [
+            ["光", "{光|ひかり}", "Licht"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["質", "{質|しつ}"],
+            ["落ちる", "{落|お}ちる", "fallen", "to fall"],
+            ["色", "{色|いろ}", "Farbe"],
+            ["香り", "{香|かお}り", "Duft, Aroma"],
+            ["悪い", "{悪|わる}い", "schlecht"]
+          ]
+        },
+        {
+          "de": "Feuchte Luft ist ein anderes Problem (Satz 1); als Grund für den dunklen Ort wird sie nicht genannt.",
+          "ja": "しめりけは{苦手|にがて}ですが、{暗|くら}い{場所|ばしょ}の{理由|りゆう}ではありません。",
+          "stellen": [[0, "空気やしめりけが苦手"]],
+          "w": [
+            ["空気", "{空気|くうき}", "Luft"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["葉", "{葉|は}", "Blatt, Teeblatt"],
+            ["入る", "{入|はい}る"],
+            ["苦手", "{苦手|にがて}", "nicht gut vertragen / nicht mögen; Schwachstelle"],
+            ["暗い", "{暗|くら}い", "dunkel"],
+            ["場所", "{場所|ばしょ}", "Ort, Platz"],
+            ["理由", "{理由|りゆう}"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Vom Öffnen der Tüte im Dunkeln ist keine Rede.",
+          "ja": "ふくろを{開|あ}けやすいとは{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["暗い", "{暗|くら}い", "dunkel"],
+            ["場所", "{場所|ばしょ}", "Ort, Platz"],
+            ["開けやすい", "{開|あ}けやすい"],
+            ["書く", "{書|か}く"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{冷蔵庫|れいぞうこ}から出してすぐにふくろを開けないほうがいいのは、なぜか。",
+      "qDe": "Warum sollte man die Tüte nicht sofort öffnen, wenn man sie aus dem Kühlschrank genommen hat?",
+      "options": ["お茶の{香|かお}りが空気にとんでしまうから", "{冷|つめ}たいと、お茶の味がわからなくなるから", "{冷|つめ}たい{葉|は}に{水分|すいぶん}がついて、お茶が{傷|いた}みやすくなるから", "{冷蔵庫|れいぞうこ}に入れたお茶は、一か月で古くなるから"],
+      "answer": 2,
+      "explain": "Satz 7 und 8 zusammen: Kommt Wasser an die kalten Teeblätter, kann der Geschmack leiden. Die kalte Tüte beschlägt an der Luft, deshalb erst auf Zimmertemperatur kommen lassen.",
+      "evidence": [6, 7, 8],
+      "why": [
+        {
+          "de": "Vom Duft, der in die Luft entweicht, steht nichts im Text; der Grund ist Feuchtigkeit.",
+          "ja": "{香|かお}りのことは{書|か}いてありません。{理由|りゆう}は{水|みず}がつくことです。",
+          "stellen": [[7, "味が悪くなる"]],
+          "w": [
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["香り", "{香|かお}り", "Duft, Aroma"],
+            ["空気", "{空気|くうき}", "Luft"],
+            ["書く", "{書|か}く"],
+            ["理由", "{理由|りゆう}"],
+            ["水", "{水|みず}", "Wasser"]
+          ]
+        },
+        {
+          "de": "Vom Geschmack ist in diesem Zusammenhang keine Rede; Grund ist die Feuchtigkeit.",
+          "ja": "{味|あじ}のことは{書|か}いてありません。",
+          "stellen": [[7, "冷たいお茶の葉に水がつくと"]],
+          "w": [
+            ["冷たい", "{冷|つめ}たい", "kalt"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["味", "{味|あじ}", "Geschmack"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Richtig: „Wasser an kalte Teeblätter → schlechterer Geschmack“ (水がつくと味が悪くなる) wird mit „nimmt Feuchtigkeit auf → verdirbt leichter“ umschrieben.",
+          "ja": "{冷|つめ}たい{葉|は}に{水|みず}がつくと、{味|あじ}が{悪|わる}くなることがあります。",
+          "stellen": [[7, "冷たいお茶の葉に水がつくと、味が悪くなる"]],
+          "w": [
+            ["冷たい", "{冷|つめ}たい", "kalt"],
+            ["葉", "{葉|は}", "Blatt, Teeblatt"],
+            ["水分", "{水分|すいぶん}"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["傷みやすい", "{傷|いた}みやすい"],
+            ["水", "{水|みず}", "Wasser"],
+            ["味", "{味|あじ}", "Geschmack"],
+            ["悪い", "{悪|わる}い", "schlecht"]
+          ]
+        },
+        {
+          "de": "Die Monatsfrist (Satz 6) gilt für alle geöffneten Tees und hat mit dem Kühlschrank nichts zu tun.",
+          "ja": "{一|いち}か{月|げつ}は、{開|あ}けたお{茶|ちゃ}{全部|ぜんぶ}の{話|はなし}です。{冷蔵庫|れいぞうこ}の{話|はなし}ではありません。",
+          "stellen": [[5, "一か月ぐらいで全部飲む"]],
+          "w": [
+            ["冷蔵庫", "{冷蔵庫|れいぞうこ}", "Kühlschrank"],
+            ["入れる", "{入|い}れる", "hineintun, einfüllen"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["古い", "{古|ふる}い"],
+            ["開ける", "{開|あ}ける", "öffnen"],
+            ["全部", "{全部|ぜんぶ}", "alles, ganz"],
+            ["話", "{話|はなし}"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["開けたお茶は、およそ一か月{以内|いない}に飲み終えたほうがいい", "開けたお茶の{葉|は}は、ふくろから出して{缶|かん}に入れる", "お茶は、{台所|だいどころ}のコンロの近くに{置|お}くと長もちする", "{冷蔵庫|れいぞうこ}から出したお茶は、すぐにふくろを開けるほうがいい"],
+      "answer": 0,
+      "explain": "Satz 6: Geöffneten Tee sollte man in etwa einem Monat ganz trinken.",
+      "evidence": [2, 4, 5, 6],
+      "why": [
+        {
+          "de": "Richtig: „in etwa einem Monat ganz trinken“ (一か月ぐらいで全部飲む) wird mit „innerhalb von ungefähr einem Monat austrinken“ umschrieben.",
+          "ja": "{開|あ}けたお{茶|ちゃ}は、{一|いち}か{月|げつ}ぐらいで{全部|ぜんぶ}{飲|の}むようにします。",
+          "stellen": [[5, "一か月ぐらいで全部飲む"]],
+          "w": [
+            ["開ける", "{開|あ}ける", "öffnen"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["以内", "{以内|いない}"],
+            ["飲む", "{飲|の}む", "trinken"],
+            ["終える", "{終|お}える"],
+            ["全部", "{全部|ぜんぶ}", "alles, ganz"]
+          ]
+        },
+        {
+          "de": "Gegenteil: Die Blätter bleiben in der Tüte und kommen mit der Tüte in die Dose.",
+          "ja": "お{茶|ちゃ}の{葉|は}はふくろのまま{缶|かん}に{入|い}れます。",
+          "stellen": [[2, "ふくろのまま、缶に入れます"]],
+          "w": [
+            ["開ける", "{開|あ}ける", "öffnen"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["葉", "{葉|は}", "Blatt, Teeblatt"],
+            ["出す", "{出|だ}す", "herausnehmen"],
+            ["缶", "{缶|かん}", "Dose"],
+            ["入れる", "{入|い}れる", "hineintun, einfüllen"]
+          ]
+        },
+        {
+          "de": "Gegenteil: Beim Herd wird es sehr heiß, deshalb soll man diesen Platz meiden.",
+          "ja": "コンロの{近|ちか}くは、さけたほうがいいです。",
+          "stellen": [[4, "コンロの近くは、とても熱くなるのでさけたほうがいい"]],
+          "w": [
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["台所", "{台所|だいどころ}", "Küche"],
+            ["近く", "{近|ちか}く", "Nähe"],
+            ["置く", "{置|お}く", "stellen, legen"],
+            ["長もち", "{長|なが}もち"]
+          ]
+        },
+        {
+          "de": "Gegenteil: Nach dem Kühlschrank soll man die Tüte nicht sofort öffnen.",
+          "ja": "{出|だ}してすぐには{開|あ}けません。",
+          "stellen": [[6, "出してすぐにふくろを開けないでください"]],
+          "w": [
+            ["冷蔵庫", "{冷蔵庫|れいぞうこ}", "Kühlschrank"],
+            ["出す", "{出|だ}す", "herausnehmen"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["開ける", "{開|あ}ける", "öffnen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「苦手」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれか。",
+      "qDe": "Welche Lesung von 苦手 ist am besten?",
+      "options": ["くしゅ", "にがで", "くて", "にがて"],
+      "answer": 3,
+      "explain": "苦手 liest man にがて (nicht gut können / nicht mögen).",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "くしゅ gibt es als Lesung von 苦手 nicht.",
+          "ja": "「くしゅ」という読み方はありません。",
+          "stellen": [[0, "苦手"]],
+          "w": [["読み方", "{読|よ}み{方|かた}", "Lesart", "way of reading"]]
+        },
+        {
+          "de": "Die zweite Hälfte ist falsch: 手 liest man hier て, nicht で.",
+          "ja": "「手」は「て」と読みます。「で」ではありません。",
+          "stellen": [[0, "苦手"]],
+          "w": [["手", "{手|て}"], ["読む", "{読|よ}む"]]
+        },
+        {
+          "de": "くて gibt es als Lesung von 苦手 nicht; 苦 liest man hier にが.",
+          "ja": "苦は「にが」と読みます。",
+          "stellen": [[0, "苦手"]],
+          "w": [["苦", "{苦|く}"], ["読む", "{読|よ}む"]]
+        },
+        {
+          "de": "Richtig: 苦手 = にがて.",
+          "ja": "苦手は「にがて」と読みます。",
+          "stellen": [[0, "苦手"]],
+          "w": [
+            ["苦手", "{苦手|にがて}", "nicht gut vertragen / nicht mögen; Schwachstelle"],
+            ["読む", "{読|よ}む"]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

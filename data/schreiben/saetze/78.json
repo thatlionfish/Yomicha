@@ -30,6 +30,11 @@
 "de": "Die alte Papiertüte riss und die Bücher fielen heraus.",
 "r": "{古|ふる}い{紙袋|かみぶくろ}が[{破|やぶ}れて]、{本|ほん}が{落|お}ちた。"
 },
+"破片|はへん": {
+"s": "割れたコップの[破片]で、手を切ってしまった。",
+"de": "Ich habe mir an den Scherben des zerbrochenen Glases die Hand geschnitten.",
+"r": "{割|わ}れたコップの[{破片|はへん}]で、{手|て}を{切|き}ってしまった。"
+},
 "破産|はさん": {
 "s": "不景気で、その会社は[破産]した。",
 "de": "Wegen der Wirtschaftsflaute ging die Firma bankrott.",

@@ -1,4 +1,25 @@
 {
+"防|ぼう": {
+"s": "この町は、火事の[防災]訓練を毎年行う。",
+"de": "Diese Stadt hält jedes Jahr eine Katastrophenschutzübung ab.",
+"r": "この{町|まち}は、{火事|かじ}の[{防災|ぼうさい}]{訓練|くんれん}を{毎年|まいとし}{行|おこな}う。",
+"bedeutung": "Schutz vor …, Verhütung (in Zusammensetzungen)"
+},
+"防ぐ|ふせぐ": {
+"s": "マスクをすると、病気を[防ぐ]ことができる。",
+"de": "Mit einer Maske kann man Krankheiten vorbeugen.",
+"r": "マスクをすると、{病気|びょうき}を[{防|ふせ}ぐ]ことができる。"
+},
+"防止|ぼうし": {
+"s": "事故の[防止]のため、道に看板を立てた。",
+"de": "Zur Unfallverhütung wurde ein Schild an der Straße aufgestellt.",
+"r": "{事故|じこ}の[{防止|ぼうし}]のため、{道|みち}に{看板|かんばん}を{立|た}てた。"
+},
+"防犯|ぼうはん": {
+"s": "町には[防犯]カメラが増えてきた。",
+"de": "In der Stadt gibt es immer mehr Überwachungskameras zur Verbrechensvorbeugung.",
+"r": "{町|まち}には[{防犯|ぼうはん}]カメラが{増|ふ}えてきた。"
+},
 "降りる|おりる": {
 "s": "次の駅で電車を[降りて]、バスに乗る。",
 "de": "An der nächsten Station steige ich aus der Bahn und nehme den Bus.",
@@ -92,6 +113,11 @@
 "de": "Heute Abend gibt es eine Anwohnerversammlung.",
 "r": "{今夜|こんや}、{住民|じゅうみん}の[{集会|しゅうかい}]がある。",
 "bedeutung": "Versammlung"
+},
+"集団|しゅうだん": {
+"s": "子どもたちは[集団]で遠足に行った。",
+"de": "Die Kinder haben einen Ausflug in der Gruppe gemacht.",
+"r": "{子|こ}どもたちは[{集団|しゅうだん}]で{遠足|えんそく}に{行|い}った。"
 },
 "集計|しゅうけい": {
 "s": "アンケートの結果を[集計]した。",

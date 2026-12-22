@@ -168,6 +168,11 @@
 "r": "{弟|おとうと}はスポーツを{始|はじ}めてから[{体格|たいかく}]がよくなった。",
 "bedeutung": "Körperbau, Statur"
 },
+"体温|たいおん": {
+"s": "朝起きたら、まず[体温]をはかる。",
+"de": "Nach dem Aufstehen messe ich zuerst meine Körpertemperatur.",
+"r": "{朝|あさ}{起|お}きたら、まず[{体温|たいおん}]をはかる。"
+},
 "体積|たいせき": {
 "s": "箱の[体積]を計算してください。",
 "de": "Berechnen Sie bitte das Volumen der Kiste.",

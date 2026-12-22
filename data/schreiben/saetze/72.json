@@ -27,6 +27,31 @@
 "r": "[{父親|ちちおや}]は{料理|りょうり}がとくいだ。",
 "bedeutung": "Vater"
 },
+"片付く|かたづく": {
+"s": "やっと部屋が[片付いて]、気持ちがいい。",
+"de": "Endlich ist das Zimmer aufgeräumt, das fühlt sich gut an.",
+"r": "やっと{部屋|へや}が[{片付|かたづ}いて]、{気持|きも}ちがいい。"
+},
+"片付け|かたづけ": {
+"s": "大そうじの[片付け]は、家族みんなで行った。",
+"de": "Das Aufräumen beim Großputz haben wir als ganze Familie gemacht.",
+"r": "{大|だい}そうじの[{片付|かたづ}け]は、{家族|かぞく}みんなで{行|おこな}った。"
+},
+"片付ける|かたづける": {
+"s": "食事が終わったら、テーブルの上を[片付けて]ください。",
+"de": "Räumen Sie bitte den Tisch auf, wenn das Essen vorbei ist.",
+"r": "{食事|しょくじ}が{終|お}わったら、テーブルの{上|うえ}を[{片付|かたづ}けて]ください。"
+},
+"片寄る|かたよる": {
+"s": "食事の内容が[片寄る]と、体によくない。",
+"de": "Wenn das Essen einseitig ist, ist es nicht gut für den Körper.",
+"r": "{食事|しょくじ}の{内容|ないよう}が[{片寄|かたよ}る]と、{体|からだ}によくない。"
+},
+"片道|かたみち": {
+"s": "会社までは、[片道]一時間かかる。",
+"de": "Bis zur Firma brauche ich einfach eine Stunde.",
+"r": "{会社|かいしゃ}までは、[{片道|かたみち}]{一時間|いちじかん}かかる。"
+},
 "牛|うし": {
 "s": "牧場で[牛]が草を食べている。",
 "de": "Auf der Weide fressen die Rinder Gras.",

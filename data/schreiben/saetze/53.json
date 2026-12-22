@@ -19,6 +19,11 @@
 "de": "Dieses Küchenmesser schneidet gut.",
 "r": "この[{包丁|ほうちょう}]はよく{切|き}れる。"
 },
+"包帯|ほうたい": {
+"s": "けがをした足に[包帯]を巻いた。",
+"de": "Ich habe einen Verband um den verletzten Fuß gewickelt.",
+"r": "けがをした{足|あし}に[{包帯|ほうたい}]を{巻|ま}いた。"
+},
 "北|きた": {
 "s": "台風は[北]へ進んでいる。",
 "de": "Der Taifun zieht nach Norden.",
@@ -241,6 +246,11 @@
 "s": "ホテルの予約を[取り消した]。",
 "de": "Ich habe die Hotelreservierung storniert.",
 "r": "ホテルの{予約|よやく}を[{取|と}り{消|け}した]。"
+},
+"受話器|じゅわき": {
+"s": "彼女は静かに[受話器]を置いた。",
+"de": "Sie legte leise den Hörer auf.",
+"r": "{彼女|かのじょ}は{静|しず}かに[{受話器|じゅわき}]を{置|お}いた。"
 },
 "口|くち": {
 "s": "歯医者で大きく[口]を開けた。",

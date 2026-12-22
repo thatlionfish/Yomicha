@@ -35,6 +35,11 @@
 "de": "Ich habe die Frage des Lehrers laut beantwortet.",
 "r": "{先生|せんせい}の{質問|しつもん}に{大|おお}きな{声|こえ}で[{答|こた}えた]。"
 },
+"算数|さんすう": {
+"s": "弟は[算数]の宿題をしている。",
+"de": "Mein jüngerer Bruder macht gerade seine Mathehausaufgaben.",
+"r": "{弟|おとうと}は[{算数|さんすう}]の{宿題|しゅくだい}をしている。"
+},
 "箱|はこ": {
 "s": "この[箱]の中に、古い写真が入っている。",
 "de": "In dieser Schachtel sind alte Fotos.",

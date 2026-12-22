@@ -131,6 +131,11 @@
 "r": "{電車|でんしゃ}は[{間|ま}もなく]{駅|えき}に{着|つ}きます。",
 "bedeutung": "in Kürze, bald"
 },
+"間接|かんせつ": {
+"s": "その話は友だちから[間接]的に聞いた。",
+"de": "Davon habe ich indirekt über einen Freund gehört.",
+"r": "その{話|はなし}は{友|とも}だちから[{間接|かんせつ}]{的|てき}に{聞|き}いた。"
+},
 "関与|かんよ": {
 "s": "彼はその計画に[関与]していない。",
 "de": "Er ist an diesem Plan nicht beteiligt.",

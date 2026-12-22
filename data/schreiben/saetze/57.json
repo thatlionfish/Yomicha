@@ -95,6 +95,16 @@
 "de": "Mit dem Stadtplan habe ich das Ziel gesucht.",
 "r": "[{地図|ちず}]を{見|み}ながら{目的地|もくてきち}をさがした。"
 },
+"地帯|ちたい": {
+"s": "この[地帯]は、雨がほとんど降らない。",
+"de": "In dieser Gegend regnet es fast nie.",
+"r": "この[{地帯|ちたい}]は、{雨|あめ}がほとんど{降|ふ}らない。"
+},
+"地平線|ちへいせん": {
+"s": "広い草原の向こうに、[地平線]が見えた。",
+"de": "Hinter der weiten Wiese sah man den Horizont.",
+"r": "{広|ひろ}い{草原|そうげん}の{向|む}こうに、[{地平線|ちへいせん}]が{見|み}えた。"
+},
 "地方|ちほう": {
 "s": "[地方]の町で暮らしてみたい。",
 "de": "Ich möchte in einer Kleinstadt in der Provinz leben.",

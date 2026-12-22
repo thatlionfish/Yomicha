@@ -42,6 +42,11 @@
 "r": "{弟|おとうと}は{新|あたら}しいゲームに[{熱中|ねっちゅう}]している。",
 "bedeutung": "Begeisterung, Vertieftsein"
 },
+"熱帯|ねったい": {
+"s": "[熱帯]の国では、一年中暑い日が続く。",
+"de": "In tropischen Ländern ist es das ganze Jahr über heiß.",
+"r": "[{熱帯|ねったい}]の{国|くに}では、{一年|いちねん}{中|ちゅう}{暑|あつ}い{日|ひ}が{続|つづ}く。"
+},
 "熱心|ねっしん": {
 "s": "学生たちは[熱心]に話を聞いていた。",
 "de": "Die Studierenden hörten eifrig zu.",

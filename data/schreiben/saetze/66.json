@@ -326,6 +326,11 @@
 "de": "Beugen Sie die Knie ein wenig und setzen Sie sich langsam hin.",
 "r": "ひざを{少|すこ}し[{曲|ま}げて]、ゆっくり{座|すわ}ってください。"
 },
+"曲線|きょくせん": {
+"s": "この道は、きれいな[曲線]をえがいている。",
+"de": "Diese Straße beschreibt eine schöne Kurve.",
+"r": "この{道|みち}は、きれいな[{曲線|きょくせん}]をえがいている。"
+},
 "更ける|ふける": {
 "s": "夜が[更ける]につれて、町は静かになる。",
 "de": "Je später die Nacht wird, desto stiller wird die Stadt.",

@@ -50,6 +50,11 @@
 "de": "Hängen Sie Ihren Mantel bitte neben dem Eingang auf.",
 "r": "コートは、{入|い}り{口|ぐち}の{横|よこ}に[{掛|か}けて]ください。"
 },
+"掛け算|かけざん": {
+"s": "九九は[掛け算]の基本だ。",
+"de": "Das kleine Einmaleins ist die Grundlage der Multiplikation.",
+"r": "{九九|くく}は[{掛|か}け{算|ざん}]の{基本|きほん}だ。"
+},
 "探す|さがす": {
 "s": "新しいアパートを[探して]います。",
 "de": "Ich suche eine neue Wohnung.",
@@ -59,5 +64,25 @@
 "s": "かばんの中を手で[探って]かぎを出した。",
 "de": "Ich habe in der Tasche getastet und den Schlüssel herausgeholt.",
 "r": "かばんの{中|なか}を{手|て}で[{探|さぐ}って]かぎを{出|だ}した。"
+},
+"接ぐ|つぐ": {
+"s": "切れた木の枝を[接ぐ]作業を見学した。",
+"de": "Ich habe zugesehen, wie ein abgetrennter Ast aufgepfropft wurde.",
+"r": "{切|き}れた{木|き}の{枝|えだ}を[{接|つ}ぐ]{作業|さぎょう}を{見学|けんがく}した。"
+},
+"接する|せっする": {
+"s": "店員は、どんなお客さんにも親切に[接する]ように言われている。",
+"de": "Den Angestellten wird gesagt, sie sollen mit jedem Kunden freundlich umgehen.",
+"r": "{店員|てんいん}は、どんなお{客|きゃく}さんにも{親切|しんせつ}に[{接|せっ}する]ように{言|い}われている。"
+},
+"接続|せつぞく": {
+"s": "駅の近くでは、インターネットの[接続]が悪い。",
+"de": "In der Nähe des Bahnhofs ist die Internetverbindung schlecht.",
+"r": "{駅|えき}の{近|ちか}くでは、インターネットの[{接続|せつぞく}]が{悪|わる}い。"
+},
+"接近|せっきん": {
+"s": "台風が日本に[接近]している。",
+"de": "Ein Taifun nähert sich Japan.",
+"r": "{台風|たいふう}が{日本|にほん}に[{接近|せっきん}]している。"
 }
 }

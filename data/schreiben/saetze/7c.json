@@ -9,6 +9,11 @@
 "de": "Nach einer langen Pause waren Geist und Körper wieder fit.",
 "r": "{長|なが}く{休|やす}んで、[{精神|せいしん}]も{体|からだ}も{元気|げんき}になった。"
 },
+"精算|せいさん": {
+"s": "出張のあと、費用を[精算]した。",
+"de": "Nach der Dienstreise habe ich die Kosten abgerechnet.",
+"r": "{出張|しゅっちょう}のあと、{費用|ひよう}を[{精算|せいさん}]した。"
+},
 "糸|いと": {
 "s": "針に[糸]を通すのは、意外に難しい。",
 "de": "Einen Faden durch die Nadel zu fädeln ist überraschend schwierig.",

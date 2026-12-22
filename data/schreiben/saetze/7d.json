@@ -56,6 +56,36 @@
 "de": "Ich recherchiere über die japanische Wirtschaft.",
 "r": "{日本|にほん}の[{経済|けいざい}]について{調|しら}べている。"
 },
+"結ぶ|むすぶ": {
+"s": "靴のひもを[結んで]から家を出た。",
+"de": "Ich band meine Schnürsenkel zu und verließ das Haus.",
+"r": "{靴|くつ}のひもを[{結|むす}んで]から{家|いえ}を{出|で}た。"
+},
+"結婚|けっこん": {
+"s": "姉は来年の春に[結婚]する予定だ。",
+"de": "Meine ältere Schwester will im Frühling nächsten Jahres heiraten.",
+"r": "{姉|あね}は{来年|らいねん}の{春|はる}に[{結婚|けっこん}]する{予定|よてい}だ。"
+},
+"結局|けっきょく": {
+"s": "迷ったが、[結局]何も買わなかった。",
+"de": "Ich habe lange überlegt, am Ende aber nichts gekauft.",
+"r": "{迷|まよ}ったが、[{結局|けっきょく}]{何|なに}も{買|か}わなかった。"
+},
+"結果|けっか": {
+"s": "試験の[結果]は来週発表される。",
+"de": "Das Ergebnis der Prüfung wird nächste Woche bekanntgegeben.",
+"r": "{試験|しけん}の[{結果|けっか}]は{来週|らいしゅう}{発表|はっぴょう}される。"
+},
+"結構|けっこう": {
+"s": "このラーメンは[結構]おいしかった。",
+"de": "Diese Ramen waren ziemlich lecker.",
+"r": "このラーメンは[{結構|けっこう}]おいしかった。"
+},
+"結論|けつろん": {
+"s": "会議では、なかなか[結論]が出なかった。",
+"de": "In der Besprechung kam man lange zu keiner Schlussfolgerung.",
+"r": "{会議|かいぎ}では、なかなか[{結論|けつろん}]が{出|で}なかった。"
+},
 "給与|きゅうよ": {
 "s": "来月から[給与]が少し上がる。",
 "de": "Ab nächstem Monat steigt das Gehalt ein wenig.",
@@ -90,5 +120,15 @@
 "s": "約束は[絶対]に忘れないでね。",
 "de": "Vergiss die Verabredung auf keinen Fall.",
 "r": "{約束|やくそく}は[{絶対|ぜったい}]に{忘|わす}れないでね。"
+},
+"線|せん": {
+"s": "白い[線]の内側に立ってお待ちください。",
+"de": "Bitte warten Sie innerhalb der weißen Linie.",
+"r": "{白|しろ}い[{線|せん}]の{内側|うちがわ}に{立|た}ってお{待|ま}ちください。"
+},
+"線路|せんろ": {
+"s": "子どもが[線路]に入らないように、注意している。",
+"de": "Wir achten darauf, dass Kinder nicht auf die Gleise gehen.",
+"r": "{子|こ}どもが[{線路|せんろ}]に{入|はい}らないように、{注意|ちゅうい}している。"
 }
 }

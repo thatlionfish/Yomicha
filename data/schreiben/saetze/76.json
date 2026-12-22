@@ -221,6 +221,16 @@
 "r": "[{目覚|めざ}まし]を{六時|ろくじ}に{合|あ}わせて{寝|ね}た。",
 "bedeutung": "Wecker"
 },
+"直接|ちょくせつ": {
+"s": "詳しいことは、本人に[直接]聞いてください。",
+"de": "Fragen Sie die Einzelheiten bitte direkt bei der Person selbst.",
+"r": "{詳|くわ}しいことは、{本人|ほんにん}に[{直接|ちょくせつ}]{聞|き}いてください。"
+},
+"直線|ちょくせん": {
+"s": "定規を使って、紙に[直線]を引いた。",
+"de": "Mit dem Lineal zog ich eine gerade Linie auf das Papier.",
+"r": "{定規|じょうぎ}を{使|つか}って、{紙|かみ}に[{直線|ちょくせん}]を{引|ひ}いた。"
+},
 "直角|ちょっかく": {
 "s": "この二つの壁は、[直角]になっている。",
 "de": "Diese beiden Wände stehen im rechten Winkel zueinander.",

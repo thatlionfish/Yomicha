@@ -30,6 +30,46 @@
 "de": "Überqueren wir die Straße erst, wenn die Ampel grün ist.",
 "r": "{信号|しんごう}が{青|あお}になってから、{道|みち}を[{渡|わた}り]ましょう。"
 },
+"温い|ぬるい": {
+"s": "お茶が[温い]ので、入れ直してください。",
+"de": "Der Tee ist lauwarm, bitte gießen Sie ihn neu auf.",
+"r": "お{茶|ちゃ}が[{温|ぬる}い]ので、{入|い}れ{直|なお}してください。"
+},
+"温かい|あたたかい": {
+"s": "寒い日は[温かい]スープが飲みたくなる。",
+"de": "An kalten Tagen möchte man eine warme Suppe trinken.",
+"r": "{寒|さむ}い{日|ひ}は[{温|あたた}かい]スープが{飲|の}みたくなる。"
+},
+"温まる|あたたまる": {
+"s": "お風呂に入ると、体が[温まる]。",
+"de": "Wenn man ein Bad nimmt, wird einem warm.",
+"r": "お{風呂|ふろ}に{入|はい}ると、{体|からだ}が[{温|あたた}まる]。"
+},
+"温める|あたためる": {
+"s": "冷めたごはんを電子レンジで[温めた]。",
+"de": "Ich habe den kalt gewordenen Reis in der Mikrowelle aufgewärmt.",
+"r": "{冷|さ}めたごはんを{電子|でんし}レンジで[{温|あたた}めた]。"
+},
+"温室|おんしつ": {
+"s": "冬でもこの[温室]では花が咲いている。",
+"de": "Auch im Winter blühen in diesem Gewächshaus Blumen.",
+"r": "{冬|ふゆ}でもこの[{温室|おんしつ}]では{花|はな}が{咲|さ}いている。"
+},
+"温帯|おんたい": {
+"s": "日本は[温帯]にあり、四季がはっきりしている。",
+"de": "Japan liegt in der gemäßigten Zone und hat deutliche vier Jahreszeiten.",
+"r": "{日本|にほん}は[{温帯|おんたい}]にあり、{四季|しき}がはっきりしている。"
+},
+"温度|おんど": {
+"s": "部屋の[温度]が高すぎると眠れない。",
+"de": "Wenn die Raumtemperatur zu hoch ist, kann ich nicht schlafen.",
+"r": "{部屋|へや}の[{温度|おんど}]が{高|たか}すぎると{眠|ねむ}れない。"
+},
+"温泉|おんせん": {
+"s": "週末は、家族で[温泉]に行く予定だ。",
+"de": "Am Wochenende wollen wir mit der Familie in die heißen Quellen fahren.",
+"r": "{週末|しゅうまつ}は、{家族|かぞく}で[{温泉|おんせん}]に{行|い}く{予定|よてい}だ。"
+},
 "港|こう": {
 "s": "この町には、有名な漁[港]がある。",
 "de": "In dieser Stadt gibt es einen bekannten Fischereihafen.",

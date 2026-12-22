@@ -304,6 +304,11 @@
 "de": "Wenn man den Studentenausweis zeigt, bekommt man einen Rabatt.",
 "r": "{学生証|がくせいしょう}を{見|み}せると[{割引|わりびき}]が{受|う}けられる。"
 },
+"割算|わりざん": {
+"s": "[割算]より掛け算のほうが得意だ。",
+"de": "Multiplikation liegt mir mehr als Division.",
+"r": "[{割算|わりざん}]より{掛|か}け{算|ざん}のほうが{得意|とくい}だ。"
+},
 "力|ちから": {
 "s": "このびんは[力]を入れないと開かない。",
 "de": "Diese Flasche geht nur mit Kraft auf.",

@@ -167,6 +167,11 @@
 "r": "[{食品|しょくひん}]の{売|う}り{場|ば}は{地下|ちか}にあります。",
 "bedeutung": "Lebensmittel"
 },
+"食器|しょっき": {
+"s": "食事のあと、[食器]を洗うのは私の仕事だ。",
+"de": "Nach dem Essen ist es meine Aufgabe, das Geschirr zu spülen.",
+"r": "{食事|しょくじ}のあと、[{食器|しょっき}]を{洗|あら}うのは{私|わたし}の{仕事|しごと}だ。"
+},
 "食堂|しょくどう": {
 "s": "昼は大学の[食堂]で食べる。",
 "de": "Mittags esse ich in der Mensa.",

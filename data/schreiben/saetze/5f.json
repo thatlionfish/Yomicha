@@ -22,6 +22,11 @@
 "r": "{結婚式|けっこんしき}の[{式場|しきじょう}]を{予約|よやく}した。",
 "bedeutung": "Saal für Zeremonien"
 },
+"引き算|ひきざん": {
+"s": "[引き算]の問題は足し算より難しい。",
+"de": "Subtraktionsaufgaben sind schwieriger als Additionsaufgaben.",
+"r": "[{引|ひ}き{算|ざん}]の{問題|もんだい}は{足|た}し{算|ざん}より{難|むずか}しい。"
+},
 "引っ掛かる|ひっかかる": {
 "s": "風で飛んだ帽子が、木の枝に[引っ掛かった]。",
 "de": "Der vom Wind weggewehte Hut blieb an einem Ast hängen.",
@@ -276,5 +281,33 @@
 "s": "電車の中に[忘れ物]をした。",
 "de": "Ich habe im Zug etwas liegen lassen.",
 "r": "{電車|でんしゃ}の{中|なか}に[{忘|わす}れ{物|もの}]をした。"
+},
+"応じる|おうじる": {
+"s": "会社は客の要望に[応じて]、時間を変えた。",
+"de": "Die Firma hat die Zeiten auf Wunsch der Kunden geändert.",
+"r": "{会社|かいしゃ}は{客|きゃく}の{要望|ようぼう}に[{応|おう}じて]、{時間|じかん}を{変|か}えた。"
+},
+"応ずる|おうずる": {
+"s": "市は住民の声に[応ずる]ことを約束した。",
+"de": "Die Stadt versprach, auf die Stimmen der Einwohner einzugehen.",
+"r": "{市|し}は{住民|じゅうみん}の{声|こえ}に[{応|おう}ずる]ことを{約束|やくそく}した。"
+},
+"応対|おうたい": {
+"s": "電話の[応対]がていねいな会社は、信用できる。",
+"de": "Einer Firma mit höflichem Telefonservice kann man vertrauen.",
+"r": "{電話|でんわ}の[{応対|おうたい}]がていねいな{会社|かいしゃ}は、{信用|しんよう}できる。"
+},
+"応接|おうせつ": {
+"s": "お客様は[応接]室でお待ちです。",
+"de": "Der Gast wartet im Empfangszimmer.",
+"r": "お{客様|きゃくさま}は[{応接|おうせつ}]{室|しつ}でお{待|ま}ちです。",
+"lesungen": {
+"室": "しつ"
+}
+},
+"応用|おうよう": {
+"s": "習った知識を、仕事に[応用]してみた。",
+"de": "Ich habe versucht, das gelernte Wissen bei der Arbeit anzuwenden.",
+"r": "{習|なら}った{知識|ちしき}を、{仕事|しごと}に[{応用|おうよう}]してみた。"
 }
 }

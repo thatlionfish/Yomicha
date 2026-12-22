@@ -87,6 +87,11 @@
 "r": "[{一家|いっか}]そろって{旅行|りょこう}に{出|で}かけた。",
 "bedeutung": "Familie, Haushalt"
 },
+"一帯|いったい": {
+"s": "この[一帯]は夜になるととても静かだ。",
+"de": "Diese ganze Gegend ist nachts sehr still.",
+"r": "この[{一帯|いったい}]は{夜|よる}になるととても{静|しず}かだ。"
+},
 "一度|いちど": {
 "s": "もう[一度]説明していただけますか。",
 "de": "Könnten Sie es noch einmal erklären?",
@@ -103,6 +108,11 @@
 "de": "Ich betete inständig für das Wohl meiner Mutter.",
 "r": "{母|はは}の{無事|ぶじ}を[{一心|いっしん}]にいのった。",
 "bedeutung": "von ganzem Herzen"
+},
+"一応|いちおう": {
+"s": "雨が降るかもしれないので、[一応]傘を持っていく。",
+"de": "Es könnte regnen, deshalb nehme ich vorsichtshalber einen Schirm mit.",
+"r": "{雨|あめ}が{降|ふ}るかもしれないので、[{一応|いちおう}]{傘|かさ}を{持|も}っていく。"
 },
 "一斉|いっせい": {
 "s": "ベルが鳴ると、生徒たちは[一斉]に立ち上がった。",
@@ -517,6 +527,11 @@
 "s": "旅行には[下着]を多めに持って行く。",
 "de": "Auf Reisen nehme ich reichlich Unterwäsche mit.",
 "r": "{旅行|りょこう}には[{下着|したぎ}]を{多|おお}めに{持|も}って{行|い}く。"
+},
+"下線|かせん": {
+"s": "[下線]の部分は、どういう意味ですか。",
+"de": "Was bedeutet die unterstrichene Stelle?",
+"r": "[{下線|かせん}]の{部分|ぶぶん}は、どういう{意味|いみ}ですか。"
 },
 "下車|げしゃ": {
 "s": "途中の駅で[下車]した。",
@@ -962,6 +977,11 @@
 "de": "Es ist ein unerwartetes Problem aufgetreten.",
 "r": "[{予期|よき}]しない{問題|もんだい}が{起|お}きた。"
 },
+"予算|よさん": {
+"s": "旅行の[予算]は一人五万円までだ。",
+"de": "Das Reisebudget beträgt höchstens 50.000 Yen pro Person.",
+"r": "{旅行|りょこう}の[{予算|よさん}]は{一人|ひとり}{五万円|ごまんえん}までだ。"
+},
 "予約|よやく": {
 "s": "レストランを七時に[予約]した。",
 "de": "Ich habe das Restaurant für sieben Uhr reserviert.",
@@ -977,6 +997,11 @@
 "de": "Die Prophezeiung der Wahrsagerin hat sich erfüllt.",
 "r": "{占|うらな}い{師|し}の[{予言|よげん}]が{当|あ}たった。",
 "bedeutung": "Prophezeiung, Vorhersage"
+},
+"予防|よぼう": {
+"s": "冬は、かぜの[予防]のために手を洗う。",
+"de": "Im Winter wasche ich mir zur Vorbeugung gegen Erkältungen die Hände.",
+"r": "{冬|ふゆ}は、かぜの[{予防|よぼう}]のために{手|て}を{洗|あら}う。"
 },
 "争い|あらそい": {
 "s": "兄弟の小さな[争い]はすぐに終わった。",

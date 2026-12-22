@@ -69,6 +69,11 @@
 "de": "Jeden Tag zu kochen ist lästig.",
 "r": "{毎日|まいにち}{料理|りょうり}をするのは[{面倒|めんどう}]だ。"
 },
+"面接|めんせつ": {
+"s": "明日は会社の[面接]があるので、緊張している。",
+"de": "Morgen habe ich ein Vorstellungsgespräch und bin nervös.",
+"r": "{明日|あした}は{会社|かいしゃ}の[{面接|めんせつ}]があるので、{緊張|きんちょう}している。"
+},
 "面積|めんせき": {
 "s": "この公園の[面積]はとても広い。",
 "de": "Die Fläche dieses Parks ist sehr groß.",

@@ -1,0 +1,430 @@
+{
+  "id": "2026-12-22-kakeibo-2",
+  "date": "2026-12-22",
+  "topic": "jlpt",
+  "type": "essay",
+  "stufe": 2,
+  "feinstufe": 2.4,
+  "titleDe": "Essay: Seit ich eine Haushaltsbuch-App benutze",
+  "title": [
+    {"t": "家計簿", "r": "かけいぼ", "g": "Haushaltsbuch (Aufzeichnung der Einnahmen und Ausgaben)"},
+    {"t": "アプリ", "g": "App"},
+    {"t": "を"},
+    {"t": "始めて", "r": "はじめて", "ruby": [["始", "はじ"], ["めて", ""]], "b": "始める", "g": "anfangen, beginnen", "j": 4}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzter Monat, vergangenen Monat", "j": 5},
+        {"t": "から"},
+        {"t": "、"},
+        {"t": "スマホ", "g": "Smartphone"},
+        {"t": "の"},
+        {"t": "家計簿", "r": "かけいぼ", "g": "Haushaltsbuch (Aufzeichnung der Einnahmen und Ausgaben)"},
+        {"t": "アプリ", "g": "App"},
+        {"t": "を"},
+        {"t": "使っています", "r": "つかっています", "ruby": [["使", "つか"], ["っています", ""]], "b": "使う", "g": "benutzen, verwenden; (Geld) ausgeben", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Seit letztem Monat benutze ich auf dem Smartphone eine Haushaltsbuch-App."
+    },
+    {
+      "tokens": [
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "を"},
+        {"t": "したら", "b": "する", "g": "tun, machen; 〜たら = wenn / nachdem; 〜ことにしました = beschlossen", "j": 5},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort, gleich"},
+        {"t": "に"},
+        {"t": "金額", "r": "きんがく", "g": "Geldbetrag, Summe", "j": 3},
+        {"t": "を"},
+        {"t": "入れます", "r": "いれます", "ruby": [["入", "い"], ["れます", ""]], "b": "入れる", "g": "eintragen, eingeben, hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Wenn ich etwas gekauft habe, trage ich den Betrag sofort ein."
+    },
+    {
+      "tokens": [
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "eintragen, eingeben, hineintun", "j": 5},
+        {"t": "ので", "g": "weil (Begründung)"},
+        {"t": "、"},
+        {"t": "あまり", "g": "nicht sehr (mit Verneinung)", "j": 5},
+        {"t": "大変で", "r": "たいへんで", "ruby": [["大変", "たいへん"], ["で", ""]], "b": "大変", "g": "anstrengend, mühsam", "j": 5},
+        {"t": "は"},
+        {"t": "ありません", "b": "ある", "g": "da sein, es gibt; ありません = nicht vorhanden / ist nicht", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Weil ich jeden Tag nur ein bisschen eintrage, ist es nicht sehr anstrengend."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "一か月", "r": "いっかげつ", "ruby": [["一", "いっ"], ["か", ""], ["月", "げつ"]], "g": "ein Monat", "j": 5},
+        {"t": "続ける", "r": "つづける", "ruby": [["続", "つづ"], ["ける", ""]], "g": "fortsetzen, weitermachen", "j": 4, "gr": "g1"},
+        {"t": "と", "gr": "g1"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "selbst, ich selbst", "j": 5},
+        {"t": "が"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "を"},
+        {"t": "どこ", "g": "wo", "j": 5},
+        {"t": "に"},
+        {"t": "使っている", "r": "つかっている", "ruby": [["使", "つか"], ["っている", ""]], "b": "使う", "g": "benutzen, verwenden; (Geld) ausgeben", "j": 5},
+        {"t": "か"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "よく", "g": "gut, genau", "j": 5},
+        {"t": "わかりました", "b": "わかる", "g": "verstehen, klar werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Nachdem ich einen Monat durchgehalten hatte, war mir gut klar geworden, wofür ich mein Geld ausgebe."
+    },
+    {
+      "tokens": [
+        {"t": "特に", "r": "とくに", "ruby": [["特", "とく"], ["に", ""]], "g": "besonders", "j": 4},
+        {"t": "、"},
+        {"t": "コンビニ", "g": "Konbini (Supermarkt, der rund um die Uhr geöffnet hat)"},
+        {"t": "で"},
+        {"t": "の"},
+        {"t": "買い物", "r": "かいもの", "ruby": [["買", "か"], ["い", ""], ["物", "もの"]], "g": "Einkauf", "j": 5},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "思った", "r": "おもった", "ruby": [["思", "おも"], ["った", ""]], "b": "思う", "g": "denken, meinen", "j": 4, "gr": "g2"},
+        {"t": "より", "gr": "g2"},
+        {"t": "多かった", "r": "おおかった", "ruby": [["多", "おお"], ["かった", ""]], "b": "多い", "g": "viel, zahlreich", "j": 5, "gr": "g2"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Besonders die Einkäufe im Konbini waren häufiger, als ich gedacht hatte."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb", "j": 5},
+        {"t": "で"},
+        {"t": "、"},
+        {"t": "今月", "r": "こんげつ", "g": "dieser Monat", "j": 5},
+        {"t": "は"},
+        {"t": "なるべく", "g": "möglichst, wenn es geht", "j": 4},
+        {"t": "家", "r": "いえ", "g": "Haus, Zuhause", "j": 5},
+        {"t": "で"},
+        {"t": "お弁当", "r": "おべんとう", "ruby": [["お", ""], ["弁当", "べんとう"]], "g": "Bentō, Lunchbox", "j": 5},
+        {"t": "を"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, zubereiten", "j": 5, "gr": "g3"},
+        {"t": "こと", "g": "Sache, Angelegenheit", "j": 4, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "しました", "b": "する", "g": "tun, machen; 〜たら = wenn / nachdem; 〜ことにしました = beschlossen", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Deshalb habe ich beschlossen, in diesem Monat möglichst zu Hause ein Bentō zu machen."
+    },
+    {
+      "tokens": [
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "の"},
+        {"t": "使い方", "r": "つかいかた", "ruby": [["使", "つか"], ["い", ""], ["方", "かた"]], "g": "Art der Verwendung (hier: wie man Geld ausgibt)"},
+        {"t": "が"},
+        {"t": "変わって", "r": "かわって", "ruby": [["変", "か"], ["わって", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
+        {"t": "、"},
+        {"t": "貯金", "r": "ちょきん", "g": "Ersparnisse, Sparen", "j": 3},
+        {"t": "も"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "ずつ"},
+        {"t": "増えています", "r": "ふえています", "ruby": [["増", "ふ"], ["えています", ""]], "b": "増える", "g": "zunehmen, mehr werden", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Meine Art, Geld auszugeben, hat sich geändert, und die Ersparnisse wachsen allmählich."
+    },
+    {
+      "tokens": [
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "こと", "g": "Sache, Angelegenheit", "j": 4},
+        {"t": "です"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "続けて", "r": "つづけて", "ruby": [["続", "つづ"], ["けて", ""]], "b": "続ける", "g": "fortsetzen, weitermachen", "j": 4, "gr": "g4"},
+        {"t": "よかった", "b": "よい", "g": "gut", "j": 5, "gr": "g4"},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, meinen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Es ist eine kleine Sache, aber ich finde, es war gut, dass ich weitergemacht habe."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と（続けると）",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + と: Auf eine Handlung folgt natürlich ein Ergebnis oder eine Entdeckung. 続けると = wenn man es (einen Monat) weitermacht, dann …",
+      "ex": "{毎日|まいにち}{歩|ある}くと、{体|からだ}が{軽|かる}くなります。",
+      "exDe": "Wenn man jeden Tag spazieren geht, fühlt sich der Körper leichter an."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜より",
+      "j": 4,
+      "de": "A は B より …: Vergleich, „als B“. 思ったより多かった = es war mehr, als ich gedacht hatte.",
+      "ex": "{今日|きょう}は、{思|おも}ったより{暑|あつ}いです。",
+      "exDe": "Heute ist es heißer, als ich dachte."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことにする",
+      "j": 3,
+      "de": "Verb (Wörterbuchform) + ことにする: Man entscheidet sich selbst, etwas zu tun. 作ることにしました = ich habe beschlossen, … zu machen.",
+      "ex": "{来月|らいげつ}から、{毎朝|まいあさ}{走|はし}ることにしました。",
+      "exDe": "Ich habe beschlossen, ab nächsten Monat jeden Morgen zu laufen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜てよかった",
+      "j": 4,
+      "de": "て-Form + よかった: Erleichterung oder Freude über etwas, das man getan hat. 続けてよかった = es war gut, dass ich weitergemacht habe.",
+      "ex": "この{本|ほん}を{読|よ}んで、よかったです。",
+      "exDe": "Ich bin froh, dass ich dieses Buch gelesen habe."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が{家計簿|かけいぼ}アプリを「あまり{大変|たいへん}ではない」と考えるのはなぜですか。",
+      "qDe": "Warum findet die Verfasserin/der Verfasser die Haushaltsbuch-App „nicht sehr anstrengend“?",
+      "options": ["お金を使うたびに、アプリが{金額|きんがく}を入れてくれるから", "{記録|きろく}をためずに、その日のうちにこまめに入力するから", "買い物の{回数|かいすう}が{減|へ}って、入れる{金額|きんがく}が少なくなったから", "一か月に{一回|いちかい}だけ、まとめて{金額|きんがく}を入れればいいから"],
+      "answer": 1,
+      "explain": "Satz 2 und 3 zusammen: Der Betrag wird gleich nach dem Einkauf eingetragen (Satz 2), und weil man jeden Tag nur wenig einträgt, ist es nicht anstrengend (Satz 3). その日のうちにこまめに入力する (regelmäßig, in kleinen Schritten) umschreibt すぐに金額を入れる / 毎日少しずつ入れる.",
+      "evidence": [1, 2],
+      "why": [
+        {
+          "de": "Falsch: Die Beträge trägt die Verfasserin selbst ein; von einer automatischen Eingabe steht nichts im Text.",
+          "ja": "{金額|きんがく}を{入|い}れるのは、{筆者|ひっしゃ}{自身|じしん}です。",
+          "stellen": [[1, "すぐに金額を入れます"]],
+          "w": [
+            ["お金", "お{金|かね}", "Geld"],
+            ["使う", "{使|つか}う", "benutzen, verwenden; (Geld) ausgeben"],
+            ["金額", "{金額|きんがく}", "Geldbetrag, Summe"],
+            ["入れる", "{入|い}れる", "eintragen, eingeben, hineintun"],
+            ["筆者", "{筆者|ひっしゃ}"],
+            ["自身", "{自身|じしん}"]
+          ]
+        },
+        {
+          "de": "Richtig: その日のうちに = すぐに / 毎日, 少しずつ入力する = 少しずつ入れる. Weil nichts liegen bleibt, ist es keine große Mühe.",
+          "ja": "{買|か}い{物|もの}のあと、{毎日|まいにち}{少|すこ}しずつ{入|い}れるので、{大変|たいへん}ではありません。",
+          "stellen": [[1, "すぐに金額を入れます"], [2, "毎日少しずつ入れるので"]],
+          "w": [
+            ["記録", "{記録|きろく}", "Aufzeichnung, Eintrag"],
+            ["日", "{日|ひ}"],
+            ["入力", "{入力|にゅうりょく}", "Eingabe, Eintragen"],
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["毎日", "{毎日|まいにち}", "jeden Tag"],
+            ["少し", "{少|すこ}し", "ein wenig"],
+            ["入れる", "{入|い}れる", "eintragen, eingeben, hineintun"],
+            ["大変", "{大変|たいへん}", "anstrengend, mühsam"]
+          ]
+        },
+        {
+          "de": "Davon, dass sie weniger einkauft, steht nichts im Text; im Gegenteil, die Einkäufe waren häufiger als gedacht.",
+          "ja": "{買|か}い{物|もの}の{回数|かいすう}が{減|へ}ったとは、{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["回数", "{回数|かいすう}"],
+            ["減る", "{減|へ}る"],
+            ["入れる", "{入|い}れる", "eintragen, eingeben, hineintun"],
+            ["金額", "{金額|きんがく}", "Geldbetrag, Summe"],
+            ["少ない", "{少|すく}ない"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil: Sie trägt jeden Tag ein, nicht einmal im Monat gesammelt.",
+          "ja": "{毎日|まいにち}{入|い}れています。{一|いち}か{月|げつ}に{一回|いちかい}ではありません。",
+          "stellen": [[2, "毎日少しずつ入れる"]],
+          "w": [
+            ["一回", "{一回|いっかい}", "einmal", "once"],
+            ["金額", "{金額|きんがく}", "Geldbetrag, Summe"],
+            ["入れる", "{入|い}れる", "eintragen, eingeben, hineintun"],
+            ["毎日", "{毎日|まいにち}", "jeden Tag"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「思ったより多かった」とあるが、何が多かったのですか。",
+      "qDe": "Es heißt „mehr als gedacht“. Was war mehr als gedacht?",
+      "options": ["家でお{弁当|べんとう}を作る{回数|かいすう}", "スマホで{家計簿|かけいぼ}アプリを使う時間", "コンビニで買い物をして使ったお金", "毎日、{金額|きんがく}を入れる手間"],
+      "answer": 2,
+      "explain": "Satz 5: コンビニでの買い物が思ったより多かった. Nach einem Monat Aufzeichnung (Satz 4) zeigt sich, dass beim Konbini viel Geld ausgegeben wurde. コンビニで使ったお金 umschreibt コンビニでの買い物.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Falsch: Das Bentō-Kochen beschließt sie erst als Folge (Satz 6); bisher war es nicht viel.",
+          "ja": "お{弁当|べんとう}を{作|つく}るのは、そのあとのことです。",
+          "stellen": [[5, "お弁当を作ることにしました"]],
+          "w": [
+            ["家", "{家|いえ}", "Haus, Zuhause"],
+            ["お弁当", "お{弁当|べんとう}", "Bentō, Lunchbox"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["回数", "{回数|かいすう}"]
+          ]
+        },
+        {
+          "de": "Von der Nutzungszeit der App steht nichts im Text.",
+          "ja": "アプリを{使|つか}う{時間|じかん}のことは、{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["家計簿", "{家計簿|かけいぼ}", "Haushaltsbuch (Aufzeichnung der Einnahmen und Ausgaben)"],
+            ["使う", "{使|つか}う", "benutzen, verwenden; (Geld) ausgeben"],
+            ["時間", "{時間|じかん}"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Richtig: コンビニでの買い物が多かった = コンビニで使ったお金が多かった. Das hat die Haushaltsbuch-App sichtbar gemacht.",
+          "ja": "コンビニで{買|か}い{物|もの}をして、お{金|かね}をたくさん{使|つか}っていました。",
+          "stellen": [[4, "コンビニでの買い物が、思ったより多かった"]],
+          "w": [
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["使う", "{使|つか}う", "benutzen, verwenden; (Geld) ausgeben"],
+            ["お金", "お{金|かね}", "Geld"]
+          ]
+        },
+        {
+          "de": "Die Mühe wird in Satz 3 ausdrücklich als gering beschrieben.",
+          "ja": "{入|い}れるのは{大変|たいへん}ではないと、{書|か}いてあります。",
+          "stellen": [[2, "あまり大変ではありません"]],
+          "w": [
+            ["毎日", "{毎日|まいにち}", "jeden Tag"],
+            ["金額", "{金額|きんがく}", "Geldbetrag, Summe"],
+            ["入れる", "{入|い}れる", "eintragen, eingeben, hineintun"],
+            ["手間", "{手間|てま}"],
+            ["大変", "{大変|たいへん}", "anstrengend, mühsam"],
+            ["書く", "{書|か}く"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}が今月、家でお{弁当|べんとう}を作ることにしたのはなぜですか。",
+      "qDe": "Warum hat die Verfasserin/der Verfasser beschlossen, in diesem Monat zu Hause Bentō zu machen?",
+      "options": ["コンビニでお金を使いすぎていることがわかったから", "{家計簿|かけいぼ}アプリにお{弁当|べんとう}の作り方が出ていたから", "{貯金|ちょきん}がたくさん{増|ふ}えて、時間に{余裕|よゆう}ができたから", "お{弁当|べんとう}を作るのが{好|す}きで、毎日{続|つづ}けたいから"],
+      "answer": 0,
+      "explain": "Satz 5 und 6 zusammen: Es zeigte sich, dass beim Konbini mehr Geld ausgegeben wurde als gedacht (Satz 5). そこで (deshalb) beschließt sie, selbst Bentō zu machen (Satz 6). お金を使いすぎている umschreibt 思ったより多かった.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Richtig: コンビニでお金を使いすぎている = コンビニでの買い物が思ったより多かった. そこで zeigt, dass das der Grund ist.",
+          "ja": "コンビニでお{金|かね}をたくさん{使|つか}っていたので、お{弁当|べんとう}を{作|つく}ることにしました。",
+          "stellen": [
+            [4, "コンビニでの買い物が、思ったより多かった"],
+            [5, "そこで、今月はなるべく家でお弁当を作ることにしました"]
+          ],
+          "w": [
+            ["お金", "お{金|かね}", "Geld"],
+            ["使う", "{使|つか}う", "benutzen, verwenden; (Geld) ausgeben"],
+            ["お弁当", "お{弁当|べんとう}", "Bentō, Lunchbox"],
+            ["作る", "{作|つく}る", "machen, zubereiten"]
+          ]
+        },
+        {
+          "de": "Davon, dass die App Rezepte zeigt, steht nichts im Text; sie dient nur zum Aufschreiben.",
+          "ja": "アプリは、お{金|かね}を{書|か}くために{使|つか}っています。",
+          "stellen": [[0, "家計簿アプリを使っています"]],
+          "w": [
+            ["家計簿", "{家計簿|かけいぼ}", "Haushaltsbuch (Aufzeichnung der Einnahmen und Ausgaben)"],
+            ["お弁当", "お{弁当|べんとう}", "Bentō, Lunchbox"],
+            ["作り方", "{作|つく}り{方|かた}", "Zubereitung; Machart", "how to make"],
+            ["出る", "{出|で}る"],
+            ["お金", "お{金|かね}", "Geld"],
+            ["書く", "{書|か}く"],
+            ["使う", "{使|つか}う", "benutzen, verwenden; (Geld) ausgeben"]
+          ]
+        },
+        {
+          "de": "Falsche Reihenfolge: Die Ersparnisse wachsen erst, nachdem sie das Verhalten geändert hat (Satz 7).",
+          "ja": "{貯金|ちょきん}が{増|ふ}えたのは、お{弁当|べんとう}を{作|つく}ったあとです。",
+          "stellen": [[6, "貯金も少しずつ増えています"]],
+          "w": [
+            ["貯金", "{貯金|ちょきん}", "Ersparnisse, Sparen"],
+            ["増える", "{増|ふ}える", "zunehmen, mehr werden"],
+            ["時間", "{時間|じかん}"],
+            ["余裕", "{余裕|よゆう}"],
+            ["お弁当", "お{弁当|べんとう}", "Bentō, Lunchbox"],
+            ["作る", "{作|つく}る", "machen, zubereiten"]
+          ]
+        },
+        {
+          "de": "Davon, dass sie gern kocht, steht nichts im Text.",
+          "ja": "{料理|りょうり}が{好|す}きだとは、{書|か}いてありません。",
+          "stellen": [],
+          "w": [
+            ["お弁当", "お{弁当|べんとう}", "Bentō, Lunchbox"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["好き", "{好|す}き"],
+            ["毎日", "{毎日|まいにち}", "jeden Tag"],
+            ["続ける", "{続|つづ}ける", "fortsetzen, weitermachen"],
+            ["料理", "{料理|りょうり}"],
+            ["書く", "{書|か}く"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「続けて」の{読|よ}み{方|かた}として{最|もっと}もよいものはどれですか。",
+      "qDe": "Was ist die beste Lesung für 続けて?",
+      "options": ["つかけて", "つづけて", "ぞくけて", "つつけて"],
+      "answer": 1,
+      "explain": "続ける liest man つづける (weitermachen); die て-Form ist つづけて. Das zweite つ wird stimmhaft: づ.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "つかけて gibt es als Wort nicht; 続ける hat zwei Silben つづ am Anfang.",
+          "ja": "「つかける」という言葉はありません。",
+          "stellen": [[7, "続けて"]],
+          "w": [["言葉", "{言葉|ことば}"]]
+        },
+        {
+          "de": "Richtig: 続ける = つづける, て-Form つづけて. 続 ist hier つづ(く) (Kun-Lesung).",
+          "ja": "「続けて」は「つづけて」と読みます。",
+          "stellen": [[7, "続けて"]],
+          "w": [
+            ["続ける", "{続|つづ}ける", "fortsetzen, weitermachen"],
+            ["読む", "{読|よ}む"]
+          ]
+        },
+        {
+          "de": "ぞくけて ist eine falsche Mischung aus On-Lesung ぞく und Endung; 続ける liest man auf Japanisch (Kun-Lesung).",
+          "ja": "「ぞく」は、ほかの言葉で使う読み方です。",
+          "stellen": [[7, "続けて"]],
+          "w": [
+            ["言葉", "{言葉|ことば}"],
+            ["使う", "{使|つか}う", "benutzen, verwenden; (Geld) ausgeben"],
+            ["読み方", "{読|よ}み{方|かた}", "Lesart", "way of reading"]
+          ]
+        },
+        {
+          "de": "つつけて wäre ohne Stimmhaftigkeit; richtig ist づ.",
+          "ja": "「つつけて」ではなく、「つづけて」です。",
+          "stellen": [[7, "続けて"]],
+          "w": []
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

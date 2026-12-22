@@ -92,6 +92,14 @@
 "de": "Im Winter steigt der Stromverbrauch.",
 "r": "{冬|ふゆ}は{電気|でんき}の[{消費|しょうひ}]が{多|おお}くなる。"
 },
+"消防|しょうぼう": {
+"s": "火事の知らせを聞いて、[消防]車がすぐに来た。",
+"de": "Nach der Meldung vom Brand kam sofort das Feuerwehrauto.",
+"r": "{火事|かじ}の{知|し}らせを{聞|き}いて、[{消防|しょうぼう}]{車|しゃ}がすぐに{来|き}た。",
+"lesungen": {
+"車": "しゃ"
+}
+},
 "深い|ふかい": {
 "s": "この川は思ったより[深い]。",
 "de": "Dieser Fluss ist tiefer, als ich dachte.",

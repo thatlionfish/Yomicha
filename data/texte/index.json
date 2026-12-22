@@ -1,6 +1,26 @@
 {
   "texts": [
     {
+      "id": "2026-12-22-kakeibo-2",
+      "folder": "texte/2026/12/2026-12-22-kakeibo-2",
+      "date": "2026-12-22",
+      "topic": "jlpt",
+      "stufe": 2,
+      "title": "家計簿アプリを始めて",
+      "titleDe": "Essay: Seit ich eine Haushaltsbuch-App benutze",
+      "minutes": 3
+    },
+    {
+      "id": "2026-12-21-hozon-2",
+      "folder": "texte/2026/12/2026-12-21-hozon-2",
+      "date": "2026-12-21",
+      "topic": "tee",
+      "stufe": 2,
+      "title": "お茶の葉の保存のしかた",
+      "titleDe": "Infoblatt: So bewahren Sie Teeblätter auf",
+      "minutes": 3
+    },
+    {
       "id": "2026-12-18-petbottle-2",
       "folder": "texte/2026/12/2026-12-18-petbottle-2",
       "date": "2026-12-18",

@@ -285,6 +285,11 @@
 "r": "{値上|ねあ}げは[{家計|かけい}]に{大|おお}きくひびく。",
 "bedeutung": "Haushaltsfinanzen"
 },
+"容器|ようき": {
+"s": "食べ物を[容器]に入れて冷蔵庫に保存した。",
+"de": "Ich habe das Essen in einen Behälter gefüllt und im Kühlschrank aufbewahrt.",
+"r": "{食|た}べ{物|もの}を[{容器|ようき}]に{入|い}れて{冷蔵庫|れいぞうこ}に{保存|ほぞん}した。"
+},
 "容易|ようい": {
 "s": "新しい言葉を覚えるのは[容易]ではない。",
 "de": "Neue Wörter zu lernen ist nicht leicht.",
@@ -324,6 +329,11 @@
 "s": "今朝は、とても[寒い]。",
 "de": "Heute Morgen ist es sehr kalt.",
 "r": "{今朝|けさ}は、とても[{寒|さむ}い]。"
+},
+"寒帯|かんたい": {
+"s": "[寒帯]では、木がほとんど育たない。",
+"de": "In der kalten Zone wachsen kaum Bäume.",
+"r": "[{寒帯|かんたい}]では、{木|き}がほとんど{育|そだ}たない。"
 },
 "寝る|ねる": {
 "s": "昨日は十一時に[寝た]。",

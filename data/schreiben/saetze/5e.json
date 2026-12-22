@@ -10,10 +10,20 @@
 "de": "Aus altem Stoff habe ich eine kleine Tasche gemacht.",
 "r": "{古|ふる}い[{布|ぬの}]で{小|ちい}さなかばんを{作|つく}った。"
 },
+"布団|ふとん": {
+"s": "寒い日は、[布団]の中からなかなか出られない。",
+"de": "An kalten Tagen kommt man kaum aus dem Futon heraus.",
+"r": "{寒|さむ}い{日|ひ}は、[{布団|ふとん}]の{中|なか}からなかなか{出|で}られない。"
+},
 "席|せき": {
 "s": "電車でお年寄りに[席]をゆずった。",
 "de": "Im Zug habe ich einem älteren Menschen meinen Platz angeboten.",
 "r": "{電車|でんしゃ}でお{年寄|としよ}りに[{席|せき}]をゆずった。"
+},
+"帯|おび": {
+"s": "着物に合う[帯]を店で選んだ。",
+"de": "Ich habe im Geschäft einen Obi ausgesucht, der zum Kimono passt.",
+"r": "{着物|きもの}に{合|あ}う[{帯|おび}]を{店|みせ}で{選|えら}んだ。"
 },
 "帰す|かえす": {
 "s": "熱のある子を早く家に[帰した]。",
@@ -250,6 +260,11 @@
 "s": "窓の近くの席に[座り]ませんか。",
 "de": "Wollen wir uns nicht auf einen Platz am Fenster setzen?",
 "r": "{窓|まど}の{近|ちか}くの{席|せき}に[{座|すわ}り]ませんか。"
+},
+"座布団|ざぶとん": {
+"s": "お客さんに[座布団]をすすめた。",
+"de": "Ich bot dem Gast ein Sitzkissen an.",
+"r": "お{客|きゃく}さんに[{座布団|ざぶとん}]をすすめた。"
 },
 "座席|ざせき": {
 "s": "[座席]の番号を確かめてください。",

@@ -1,4 +1,19 @@
 {
+"器|き": {
+"s": "彼は子どものころから[楽器]を習っている。",
+"de": "Er lernt seit seiner Kindheit ein Instrument.",
+"r": "{彼|かれ}は{子|こ}どものころから[{楽器|がっき}]を{習|なら}っている。"
+},
+"器具|きぐ": {
+"s": "運動のために新しい[器具]を買った。",
+"de": "Ich habe ein neues Gerät für das Training gekauft.",
+"r": "{運動|うんどう}のために{新|あたら}しい[{器具|きぐ}]を{買|か}った。"
+},
+"器官|きかん": {
+"s": "胃は食べ物を消化する[器官]だ。",
+"de": "Der Magen ist das Organ, das Nahrung verdaut.",
+"r": "{胃|い}は{食|た}べ{物|もの}を{消化|しょうか}する[{器官|きかん}]だ。"
+},
 "器用|きよう": {
 "s": "彼女は手先が[器用]で、料理も上手だ。",
 "de": "Sie ist geschickt mit den Händen und kocht auch gut.",
@@ -44,6 +59,22 @@
 "s": "この遅れは、大雪に[因る]ものだ。",
 "de": "Diese Verspätung kommt vom starken Schneefall.",
 "r": "この{遅|おく}れは、{大雪|おおゆき}に[{因|よ}る]ものだ。"
+},
+"団|だん": {
+"s": "町の[消防団]に入って、五年になる。",
+"de": "Ich bin seit fünf Jahren in der Freiwilligen Feuerwehr der Stadt.",
+"r": "{町|まち}の[{消防団|しょうぼうだん}]に{入|はい}って、{五年|ごねん}になる。",
+"bedeutung": "Gruppe, Verband (als Nachsilbe)"
+},
+"団体|だんたい": {
+"s": "この美術館は[団体]のお客さんは安くなる。",
+"de": "In diesem Museum ist es für Gruppen günstiger.",
+"r": "この{美術館|びじゅつかん}は[{団体|だんたい}]のお{客|きゃく}さんは{安|やす}くなる。"
+},
+"団地|だんち": {
+"s": "祖父は古い[団地]に、三十年住んでいる。",
+"de": "Mein Großvater wohnt seit dreißig Jahren in einer alten Wohnsiedlung.",
+"r": "{祖父|そふ}は{古|ふる}い[{団地|だんち}]に、{三十年|さんじゅうねん}{住|す}んでいる。"
 },
 "困る|こまる": {
 "s": "道が分からなくて[困って]いる。",
