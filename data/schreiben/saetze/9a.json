@@ -67,5 +67,10 @@
 "s": "昨日、[髪]を短く切った。",
 "de": "Gestern habe ich mir die Haare kurz schneiden lassen.",
 "r": "{昨日|きのう}、[{髪|かみ}]を{短|みじか}く{切|き}った。"
+},
+"髪の毛|かみのけ": {
+"s": "暑いので、[髪の毛]を短く切ってもらった。",
+"de": "Weil es heiß ist, habe ich mir die Haare kurz schneiden lassen.",
+"r": "{暑|あつ}いので、[{髪|かみ}の{毛|け}]を{短|みじか}く{切|き}ってもらった。"
 }
 }

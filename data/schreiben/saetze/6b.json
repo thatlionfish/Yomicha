@@ -318,5 +318,25 @@
 "s": "去年と[比べて]、今年の冬は暖かい。",
 "de": "Verglichen mit letztem Jahr ist dieser Winter warm.",
 "r": "{去年|きょねん}と[{比|くら}べて]、{今年|ことし}の{冬|ふゆ}は{暖|あたた}かい。"
+},
+"毛|け": {
+"s": "うちの犬の[毛]は長くて柔らかい。",
+"de": "Das Fell unseres Hundes ist lang und weich.",
+"r": "うちの{犬|いぬ}の[{毛|け}]は{長|なが}くて{柔|やわ}らかい。"
+},
+"毛布|もうふ": {
+"s": "寒い夜は[毛布]を二枚かけて寝る。",
+"de": "In kalten Nächten schlafe ich mit zwei Wolldecken.",
+"r": "{寒|さむ}い{夜|よる}は[{毛布|もうふ}]を{二枚|にまい}かけて{寝|ね}る。"
+},
+"毛皮|けがわ": {
+"s": "寒い地方の動物は厚い[毛皮]を持っている。",
+"de": "Tiere in kalten Regionen haben ein dickes Fell.",
+"r": "{寒|さむ}い{地方|ちほう}の{動物|どうぶつ}は{厚|あつ}い[{毛皮|けがわ}]を{持|も}っている。"
+},
+"毛糸|けいと": {
+"s": "祖母は赤い[毛糸]で手袋を作ってくれた。",
+"de": "Meine Großmutter hat mir aus roter Wolle Handschuhe gemacht.",
+"r": "{祖母|そぼ}は{赤|あか}い[{毛糸|けいと}]で{手袋|てぶくろ}を{作|つく}ってくれた。"
 }
 }

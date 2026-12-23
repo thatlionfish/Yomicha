@@ -156,6 +156,16 @@
 "r": "{来月|らいげつ}から{新|あたら}しい{仕事|しごと}に[{着手|ちゃくしゅ}]する。",
 "bedeutung": "Inangriffnahme"
 },
+"着替え|きがえ": {
+"s": "旅行のかばんに[着替え]を三日分入れた。",
+"de": "Ich habe Wechselkleidung für drei Tage in die Reisetasche gepackt.",
+"r": "{旅行|りょこう}のかばんに[{着替|きが}え]を{三日|みっか}{分|ぶん}{入|い}れた。"
+},
+"着替える|きがえる": {
+"s": "家に帰ると、すぐに楽な服に[着替える]。",
+"de": "Wenn ich nach Hause komme, ziehe ich mir gleich bequeme Kleidung an.",
+"r": "{家|いえ}に{帰|かえ}ると、すぐに{楽|らく}な{服|ふく}に[{着替|きが}える]。"
+},
 "着物|きもの": {
 "s": "成人式で[着物]を着た。",
 "de": "Zur Volljährigkeitsfeier habe ich Kimono getragen.",

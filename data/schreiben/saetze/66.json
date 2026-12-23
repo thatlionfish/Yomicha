@@ -375,5 +375,10 @@
 "s": "会議の前に[書類]をそろえておく。",
 "de": "Vor der Besprechung lege ich die Unterlagen bereit.",
 "r": "{会議|かいぎ}の{前|まえ}に[{書類|しょるい}]をそろえておく。"
+},
+"替える|かえる": {
+"s": "週に一度、シーツを[替える]ようにしている。",
+"de": "Ich achte darauf, einmal pro Woche die Bettlaken zu wechseln.",
+"r": "{週|しゅう}に{一度|いちど}、シーツを[{替|か}える]ようにしている。"
 }
 }

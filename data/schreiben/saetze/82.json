@@ -73,6 +73,16 @@
 "de": "Am Wochenende haben wir im Park die Blüten betrachtet.",
 "r": "{週末|しゅうまつ}は{公園|こうえん}で[{花見|はなみ}]をした。"
 },
+"芸能|げいのう": {
+"s": "この村には古い[芸能]が今も伝わっている。",
+"de": "In diesem Dorf werden alte Darbietungskünste bis heute weitergegeben.",
+"r": "この{村|むら}には{古|ふる}い[{芸能|げいのう}]が{今|いま}も{伝|つた}わっている。"
+},
+"芸術|げいじゅつ": {
+"s": "秋は[芸術]を楽しむのにいい季節だ。",
+"de": "Der Herbst ist eine gute Jahreszeit, um Kunst zu genießen.",
+"r": "{秋|あき}は[{芸術|げいじゅつ}]を{楽|たの}しむのにいい{季節|きせつ}だ。"
+},
 "若々しい|わかわかしい": {
 "s": "祖母は七十歳だが、とても[若々しい]。",
 "de": "Meine Großmutter ist siebzig, wirkt aber sehr jugendlich.",

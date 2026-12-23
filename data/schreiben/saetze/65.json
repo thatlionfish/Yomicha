@@ -202,6 +202,11 @@
 "r": "{大切|たいせつ}な[{文書|ぶんしょ}]は{金庫|きんこ}にしまう。",
 "bedeutung": "Schriftstück"
 },
+"文芸|ぶんげい": {
+"s": "高校では[文芸]部に入って、詩を書いていた。",
+"de": "In der Oberschule war ich im Literaturklub und habe Gedichte geschrieben.",
+"r": "{高校|こうこう}では[{文芸|ぶんげい}]{部|ぶ}に{入|はい}って、{詩|し}を{書|か}いていた。"
+},
 "文語|ぶんご": {
 "s": "古い[文語]で書かれた手紙だ。",
 "de": "Ein Brief in alter Schriftsprache.",

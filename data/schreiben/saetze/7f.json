@@ -4,6 +4,11 @@
 "de": "Auch Lügen ist meiner Meinung nach eine kleine Schuld.",
 "r": "うそをつくのも、{小|ちい}さな[{罪|つみ}]だと{思|おも}う。"
 },
+"羊毛|ようもう": {
+"s": "このセーターは[羊毛]で作られている。",
+"de": "Dieser Pullover ist aus Schafwolle gemacht.",
+"r": "このセーターは[{羊毛|ようもう}]で{作|つく}られている。"
+},
 "美容|びよう": {
 "s": "姉は[美容]のために毎朝野菜ジュースを飲む。",
 "de": "Meine Schwester trinkt jeden Morgen Gemüsesaft für ihre Schönheit.",

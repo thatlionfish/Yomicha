@@ -1,0 +1,484 @@
+{
+  "id": "2026-12-23-hitsuji-2",
+  "date": "2026-12-23",
+  "topic": "welt",
+  "type": "nachricht",
+  "stufe": 2,
+  "feinstufe": 2.4,
+  "titleDe": "Nachricht: Kinder putzen die steinernen Tiere",
+  "title": [
+    {"t": "石", "r": "いし", "g": "Stein", "j": 4},
+    {"t": "の"},
+    {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+    {"t": "を"},
+    {"t": "ぴかぴか", "g": "blitzblank, glänzend", "j": 2},
+    {"t": "に"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "二十二日", "r": "にじゅうににち", "g": "der 22. (Tag des Monats)"},
+        {"t": "、"},
+        {"t": "山梨県", "r": "やまなしけん", "say": "やまなしけん", "g": "Präfektur Yamanashi (westlich von Tokio)"},
+        {"t": "の"},
+        {"t": "神社", "r": "じんじゃ", "g": "Schrein (shintoistisch)", "j": 4},
+        {"t": "で"},
+        {"t": "子どもたち", "r": "こどもたち", "ruby": [["子", "こ"], ["どもたち", ""]], "g": "Kinder"},
+        {"t": "が"},
+        {"t": "石", "r": "いし", "g": "Stein", "j": 4},
+        {"t": "の"},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "を"},
+        {"t": "ぴかぴか", "g": "blitzblank, glänzend", "j": 2},
+        {"t": "に"},
+        {"t": "みがきました", "b": "みがく", "g": "putzen, polieren", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am 22. haben Kinder in einem Schrein in der Präfektur Yamanashi steinerne Tiere blitzblank geputzt."
+    },
+    {
+      "tokens": [
+        {"t": "神社", "r": "じんじゃ", "g": "Schrein (shintoistisch)", "j": 4},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "年", "r": "とし", "say": "とし", "g": "Jahr", "j": 5},
+        {"t": "を"},
+        {"t": "表す", "r": "あらわす", "ruby": [["表", "あらわ"], ["す", ""]], "g": "darstellen, stehen für", "j": 3},
+        {"t": "十二", "r": "じゅうに", "g": "zwölf"},
+        {"t": "の"},
+        {"t": "石", "r": "いし", "g": "Stein", "j": 4},
+        {"t": "の"},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "が"},
+        {"t": "並べて", "r": "ならべて", "ruby": [["並", "なら"], ["べて", ""]], "b": "並べる", "g": "aufreihen; 並べてある = steht aufgereiht da", "j": 5, "gr": "g1"},
+        {"t": "あります", "b": "ある", "g": "geben, vorhanden sein", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Im Schrein stehen zwölf steinerne Tiere aufgereiht, die für die Jahre stehen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "保育園", "r": "ほいくえん", "g": "Kindertagesstätte, Kita"},
+        {"t": "の"},
+        {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5},
+        {"t": "十二人", "r": "じゅうににん", "g": "zwölf Personen"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "馬", "r": "うま", "g": "Pferd", "j": 3},
+        {"t": "と"},
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "羊", "r": "ひつじ", "g": "Schaf"},
+        {"t": "を"},
+        {"t": "ふきました", "b": "ふく", "g": "abwischen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Zwölf Kinder einer Kita wischten das Pferd dieses Jahres und das Schaf des nächsten Jahres ab."
+    },
+    {
+      "tokens": [
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "が"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "に"},
+        {"t": "なるように", "b": "なる", "g": "werden", "j": 5, "gr": "g2"},
+        {"t": "願い", "r": "ねがい", "ruby": [["願", "ねが"], ["い", ""]], "b": "願う", "g": "wünschen, hoffen", "j": 3, "gr": "g3"},
+        {"t": "ながら", "gr": "g3"},
+        {"t": "、"},
+        {"t": "ていねいに", "b": "ていねい", "g": "sorgfältig", "j": 4},
+        {"t": "そうじ", "g": "Putzen, Reinigung", "j": 5},
+        {"t": "を"},
+        {"t": "しました", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Sie machten sorgfältig sauber und wünschten sich dabei, dass das nächste Jahr ein gutes wird."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "神社", "r": "じんじゃ", "g": "Schrein (shintoistisch)", "j": 4},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に"},
+        {"t": "よる", "g": "〜によると = laut …, nach Angaben von …", "j": 5},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "羊", "r": "ひつじ", "g": "Schaf"},
+        {"t": "は"},
+        {"t": "やさしくて", "b": "やさしい", "g": "sanft, freundlich", "j": 5},
+        {"t": "、"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "と"},
+        {"t": "仲", "r": "なか", "g": "Beziehung; 仲がいい = sich gut verstehen", "j": 3},
+        {"t": "が"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5, "gr": "g4"},
+        {"t": "だ", "gr": "g4"},
+        {"t": "そう", "g": "〜そうです = es heißt, dass …", "j": 5, "gr": "g4"},
+        {"t": "です", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Laut einem Mitarbeiter des Schreins heißt es, das Schaf sei ein sanftes Tier, das sich mit allen gut versteht."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "来年", "r": "らいねん", "g": "nächstes Jahr", "j": 5},
+        {"t": "は"},
+        {"t": "平和", "r": "へいわ", "g": "friedlich, Frieden", "j": 3},
+        {"t": "な", "b": "だ"},
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr", "j": 5},
+        {"t": "に"},
+        {"t": "なって", "b": "なる", "g": "werden", "j": 5},
+        {"t": "ほしい", "g": "〜てほしい = wünschen, dass jemand/etwas …", "j": 5},
+        {"t": "と"},
+        {"t": "話しています", "r": "はなしています", "ruby": [["話", "はな"], ["しています", ""]], "b": "話す", "g": "sagen, sprechen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Deshalb wünscht er sich, wie er sagt, ein friedliches nächstes Jahr."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "ここ", "g": "hier", "j": 5},
+        {"t": "で"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "その", "g": "dieser, jener; その年 = das jeweilige Jahr", "j": 5},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "と"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst", "j": 5},
+        {"t": "が"},
+        {"t": "生まれた", "r": "うまれた", "ruby": [["生", "う"], ["まれた", ""]], "b": "生まれる", "g": "geboren werden", "j": 5},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "動物", "r": "どうぶつ", "g": "Tier", "j": 5},
+        {"t": "に"},
+        {"t": "お願い", "r": "おねがい", "ruby": [["お", ""], ["願", "ねが"], ["い", ""]], "g": "Bitte, Wunsch"},
+        {"t": "を"},
+        {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Hier trägt man seine Wünsche dem Tier des jeweiligen Jahres und dem Tier des eigenen Geburtsjahres vor."
+    },
+    {
+      "tokens": [
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr", "j": 4},
+        {"t": "の"},
+        {"t": "三日間", "r": "みっかかん", "g": "drei Tage lang", "j": 5},
+        {"t": "は"},
+        {"t": "約四万人", "r": "やくよんまんにん", "g": "ungefähr 40.000 Menschen"},
+        {"t": "が"},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "別", "r": "べつ", "g": "ander-, verschieden", "j": 4},
+        {"t": "の"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "に"},
+        {"t": "も"},
+        {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5, "gr": "g4"},
+        {"t": "ほしい", "g": "〜てほしい = wünschen, dass jemand/etwas …", "j": 5, "gr": "g4"},
+        {"t": "そう", "g": "〜そうです = es heißt, dass …", "j": 5, "gr": "g4"},
+        {"t": "です", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Weil an den drei Neujahrstagen etwa 40.000 Menschen kommen, bittet der Schrein darum, auch an anderen Tagen zu kommen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てある",
+      "j": 4,
+      "de": "Verb (て-Form) + ある: Jemand hat etwas getan, und das Ergebnis ist noch da. 並べる → 並べてある = steht aufgereiht da.",
+      "ex": "{机|つくえ}の{上|うえ}に{花|はな}が{置|お}いてあります。",
+      "exDe": "Auf dem Tisch stehen Blumen (jemand hat sie hingestellt)."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ように願う",
+      "j": 3,
+      "de": "Verb + ように + 願う: wünschen, dass etwas so wird. Oft auch mit 祈る (beten).",
+      "ex": "{早|はや}く{元気|げんき}になるように{願|ねが}っています。",
+      "exDe": "Ich wünsche dir, dass du bald gesund wirst."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ながら",
+      "j": 4,
+      "de": "Verb (ます-Stamm) + ながら: zwei Dinge gleichzeitig tun. Die Haupthandlung steht am Ende.",
+      "ex": "{音楽|おんがく}を{聞|き}きながら{料理|りょうり}をします。",
+      "exDe": "Ich koche und höre dabei Musik."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜そうだ（伝聞）",
+      "j": 4,
+      "de": "Einfache Form + そうだ: „es heißt, dass …“, man gibt weiter, was man gehört oder gelesen hat. Bei Nomen und な-Adjektiven mit だ: 動物だそうです.",
+      "ex": "{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
+      "exDe": "Es heißt, dass es morgen schneit."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{神社|じんじゃ}の人が「来年は{平和|へいわ}な一年になってほしい」と話しているのは、なぜか。",
+      "qDe": "Warum sagt der Schreinmitarbeiter, er wünsche sich ein friedliches nächstes Jahr?",
+      "options": ["今年は{馬|うま}の年で、いいことが少なかったから", "子どもたちが、{羊|ひつじ}をきれいにふいてくれたから", "来年の動物は、おとなしくて、友だちも多いから", "生まれた年の動物に、みんながお{願|ねが}いをしたから"],
+      "answer": 2,
+      "explain": "Satz 3, 5 und 6 zusammen: Das Tier des nächsten Jahres ist das Schaf. Es gilt als sanft und verträgt sich mit allen – daher der Wunsch nach einem friedlichen Jahr.",
+      "evidence": [2, 4, 5],
+      "why": [
+        {
+          "de": "Steht nicht im Text: Dass dieses Jahr das Jahr des Pferdes ist, stimmt, aber über gute oder schlechte Ereignisse wird nichts gesagt.",
+          "ja": "{今年|ことし}は{馬|うま}の{年|とし}ですが、いいことが{少|すく}なかったとは{書|か}いてありません。",
+          "stellen": [[2, "今年の馬"]],
+          "w": [
+            ["今年", "{今年|ことし}", "dieses Jahr"],
+            ["馬", "{馬|うま}", "Pferd"],
+            ["年", "{年|とし}", "Jahr"],
+            ["少ない", "{少|すく}ない", "wenig"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Das haben die Kinder wirklich getan, aber der Wunsch kommt vom Wesen des Schafs, nicht vom Putzen.",
+          "ja": "ふいたのは{本当|ほんとう}ですが、{理由|りゆう}は{羊|ひつじ}がやさしいことです。",
+          "stellen": [[2, "来年の羊をふきました"]],
+          "w": [
+            ["子どもたち", "{子|こ}どもたち", "Kinder"],
+            ["羊", "{羊|ひつじ}", "Schaf"],
+            ["本当", "{本当|ほんとう}", "wahr, Wahrheit"],
+            ["理由", "{理由|りゆう}", "Grund"]
+          ]
+        },
+        {
+          "de": "Richtig: „sanft und mit allen gut befreundet“ (やさしくて、みんなと仲がいい) wird mit „ruhig und hat viele Freunde“ umschrieben. „Tier des nächsten Jahres“ ist das Schaf.",
+          "ja": "{来年|らいねん}の{動物|どうぶつ}は{羊|ひつじ}です。{羊|ひつじ}はやさしくて、みんなと{仲|なか}がいいです。",
+          "stellen": [[4, "やさしくて、みんなと仲がいい"], [2, "来年の羊"]],
+          "w": [
+            ["来年", "{来年|らいねん}", "nächstes Jahr"],
+            ["動物", "{動物|どうぶつ}", "Tier"],
+            ["友だち", "{友|とも}だち", "Freund"],
+            ["多い", "{多|おお}い", "viel, zahlreich"],
+            ["羊", "{羊|ひつじ}", "Schaf"],
+            ["仲", "{仲|なか}", "Beziehung; 仲がいい = sich gut verstehen"]
+          ]
+        },
+        {
+          "de": "Beim eigenen Geburtsjahr-Tier trägt man Wünsche vor, das erklärt aber nicht den Wunsch nach Frieden.",
+          "ja": "これはお{願|ねが}いのしかたの{話|はなし}で、{理由|りゆう}ではありません。",
+          "stellen": [[6, "自分が生まれた年の動物にお願いをします"]],
+          "w": [
+            ["生まれる", "{生|う}まれる", "geboren werden"],
+            ["年", "{年|とし}", "Jahr"],
+            ["動物", "{動物|どうぶつ}", "Tier"],
+            ["お願い", "お{願|ねが}い", "Bitte, Wunsch"],
+            ["話", "{話|はなし}", "Gespräch, Thema"],
+            ["理由", "{理由|りゆう}", "Grund"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「別の日にも来てほしい」とあるが、それはなぜか。",
+      "qDe": "Es heißt „man soll auch an anderen Tagen kommen“. Warum?",
+      "options": ["正月の{初|はじ}めは、{神社|じんじゃ}がとてもこむから", "正月の三日間は、{石|いし}の動物をみがくから", "正月は、{神社|じんじゃ}の人が三日間休むから", "別の日のほうが、いい年になるから"],
+      "answer": 0,
+      "explain": "Satz 8: An den drei Neujahrstagen kommen etwa 40.000 Menschen. Das heißt: Dann ist es sehr voll.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "Richtig: „an den drei Tagen kommen etwa 40.000 Menschen“ (三日間は約四万人が来る) wird mit „es ist sehr voll“ umschrieben.",
+          "ja": "{三日間|みっかかん}に{約四万人|やくよんまんにん}が{来|く}るので、とてもこみます。",
+          "stellen": [[7, "正月の三日間は約四万人が来る"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr"],
+            ["初め", "{初|はじ}め", "Anfang"],
+            ["神社", "{神社|じんじゃ}", "Schrein (shintoistisch)"],
+            ["来る", "{来|く}る", "kommen"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: Geputzt wurde schon am 22. Dezember, nicht an Neujahr.",
+          "ja": "みがいたのは{正月|しょうがつ}ではなく、{十二月|じゅうにがつ}です。",
+          "stellen": [[0, "石の動物をぴかぴかにみがきました"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr"],
+            ["石", "{石|いし}", "Stein"],
+            ["動物", "{動物|どうぶつ}", "Tier"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Der Schrein ist an diesen Tagen offen, es kommen ja sehr viele Menschen.",
+          "ja": "{休|やす}みだとは{書|か}いてありません。{人|ひと}がたくさん{来|き}ます。",
+          "stellen": [[7, "約四万人が来る"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr"],
+            ["神社", "{神社|じんじゃ}", "Schrein (shintoistisch)"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["休む", "{休|やす}む", "frei haben, sich ausruhen"],
+            ["休み", "{休|やす}み", "freier Tag, geschlossen"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["来る", "{来|く}る", "kommen"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Der Wunsch nach einem guten Jahr hat mit dem Besuchstag nichts zu tun.",
+          "ja": "{日|ひ}といい{年|とし}の{関係|かんけい}は{書|か}いてありません。",
+          "stellen": [[3, "来年がいい年になるように"]],
+          "w": [
+            ["別", "{別|べつ}", "ander-, verschieden"],
+            ["日", "{日|ひ}", "Tag"],
+            ["年", "{年|とし}", "Jahr"],
+            ["関係", "{関係|かんけい}", "Zusammenhang, Beziehung"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["{保育園|ほいくえん}の子どもたちが、{石|いし}の動物を作って{並|なら}べた", "子どもたちは、十二の動物を{全部|ぜんぶ}きれいにふいた", "この{神社|じんじゃ}では、来年の動物だけにお{願|ねが}いをする", "子どもたちがきれいにしたのは、二つの動物だ"],
+      "answer": 3,
+      "explain": "Satz 3: Die Kinder wischten das Pferd und das Schaf ab, also zwei der zwölf Tiere.",
+      "evidence": [1, 2, 6],
+      "why": [
+        {
+          "de": "Die Kinder haben die Tiere geputzt, nicht hergestellt. Die Figuren standen schon da.",
+          "ja": "{子|こ}どもたちは{作|つく}っていません。きれいにしました。",
+          "stellen": [[1, "十二の石の動物が並べてあります"]],
+          "w": [
+            ["保育園", "{保育園|ほいくえん}", "Kindertagesstätte, Kita"],
+            ["子どもたち", "{子|こ}どもたち", "Kinder"],
+            ["石", "{石|いし}", "Stein"],
+            ["動物", "{動物|どうぶつ}", "Tier"],
+            ["作る", "{作|つく}る", "herstellen, machen"],
+            ["並べる", "{並|なら}べる", "aufreihen; 並べてある = steht aufgereiht da"]
+          ]
+        },
+        {
+          "de": "Zahl vertauscht: Zwölf Tiere stehen dort und zwölf Kinder waren da, geputzt wurden aber nur Pferd und Schaf.",
+          "ja": "{十二|じゅうに}は{子|こ}どもの{数|かず}です。ふいたのは{馬|うま}と{羊|ひつじ}だけです。",
+          "stellen": [[2, "今年の馬と来年の羊"]],
+          "w": [
+            ["子どもたち", "{子|こ}どもたち", "Kinder"],
+            ["動物", "{動物|どうぶつ}", "Tier"],
+            ["全部", "{全部|ぜんぶ}", "alles, ganz"],
+            ["子ども", "{子|こ}ども", "Kind"],
+            ["数", "{数|かず}", "Zahl, Anzahl"],
+            ["馬", "{馬|うま}", "Pferd"],
+            ["羊", "{羊|ひつじ}", "Schaf"]
+          ]
+        },
+        {
+          "de": "Nur halb richtig: Man wendet sich auch an das Tier des eigenen Geburtsjahres.",
+          "ja": "{自分|じぶん}が{生|う}まれた{年|とし}の{動物|どうぶつ}にもお{願|ねが}いをします。",
+          "stellen": [[6, "自分が生まれた年の動物"]],
+          "w": [
+            ["神社", "{神社|じんじゃ}", "Schrein (shintoistisch)"],
+            ["来年", "{来年|らいねん}", "nächstes Jahr"],
+            ["動物", "{動物|どうぶつ}", "Tier"],
+            ["お願い", "お{願|ねが}い", "Bitte, Wunsch"],
+            ["自分", "{自分|じぶん}", "man selbst"],
+            ["生まれる", "{生|う}まれる", "geboren werden"],
+            ["年", "{年|とし}", "Jahr"]
+          ]
+        },
+        {
+          "de": "Richtig: „das Pferd dieses Jahres und das Schaf des nächsten“ (今年の馬と来年の羊) sind zusammen zwei Tiere; „abwischen“ wird mit „sauber machen“ umschrieben.",
+          "ja": "{馬|うま}と{羊|ひつじ}で、{二|ふた}つです。",
+          "stellen": [[2, "今年の馬と来年の羊をふきました"]],
+          "w": [
+            ["子どもたち", "{子|こ}どもたち", "Kinder"],
+            ["動物", "{動物|どうぶつ}", "Tier"],
+            ["馬", "{馬|うま}", "Pferd"],
+            ["羊", "{羊|ひつじ}", "Schaf"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「ぴかぴかにみがきました」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれか。",
+      "qDe": "Was kommt der Bedeutung von „ぴかぴかにみがきました“ am nächsten?",
+      "options": ["{新|あたら}しい{石|いし}にかえました", "{水|みず}の{中|なか}に{入|い}れました", "{白|しろ}い{色|いろ}をつけました", "{光|ひか}るくらいきれいにしました"],
+      "answer": 3,
+      "explain": "ぴかぴか beschreibt etwas, das vor Sauberkeit glänzt; みがく heißt „putzen, polieren“.",
+      "evidence": [0],
+      "why": [
+        {
+          "de": "Ausgetauscht wurde nichts; die Tiere sind dieselben, nur sauberer.",
+          "ja": "かえたのではありません。{同|おな}じ{石|いし}です。",
+          "stellen": [[0, "みがきました"]],
+          "w": [
+            ["新しい", "{新|あたら}しい"],
+            ["石", "{石|いし}", "Stein"],
+            ["同じ", "{同|おな}じ"]
+          ]
+        },
+        {
+          "de": "Die Kinder haben gewischt; ins Wasser gelegt wurde nichts.",
+          "ja": "{水|みず}に{入|い}れたとは{書|か}いてありません。",
+          "stellen": [[2, "ふきました"]],
+          "w": [
+            ["水", "{水|みず}"],
+            ["中", "{中|なか}"],
+            ["入れる", "{入|い}れる"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "ぴかぴか heißt „glänzend“, nicht „weiß“. Gefärbt wurde nichts.",
+          "ja": "「ぴかぴか」は{色|いろ}の{言葉|ことば}ではありません。",
+          "stellen": [[0, "ぴかぴか"]],
+          "w": [
+            ["白い", "{白|しろ}い"],
+            ["色", "{色|いろ}", "Farbe"],
+            ["言葉", "{言葉|ことば}"]
+          ]
+        },
+        {
+          "de": "Richtig: ぴかぴか = so sauber, dass es glänzt; みがく = putzen, also sauber machen.",
+          "ja": "「ぴかぴか」は、きれいで{光|ひか}っているようすです。",
+          "stellen": [[0, "ぴかぴかにみがきました"]],
+          "w": [["光る", "{光|ひか}る", "glänzen"]]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "UTYテレビ山梨 (22.12.2026)",
+      "url": "https://news.yahoo.co.jp/articles/49939eee18ededf2935bd94ee69962f8edd95038"
+    },
+    {
+      "name": "NHK (22.12.2026)",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95639"
+    },
+    {
+      "name": "富士の国やまなし観光ネット",
+      "url": "https://www.yamanashi-kankou.jp/kankou/spot/p1_4978.html"
+    }
+  ]
+}

@@ -5,6 +5,11 @@
 "r": "{妹|いもうと}は{毎朝|まいあさ}バスで[{幼稚園|ようちえん}]に{通|かよ}っている。",
 "bedeutung": "-garten"
 },
+"園芸|えんげい": {
+"s": "父は退職してから[園芸]を始めた。",
+"de": "Mein Vater hat nach der Pensionierung mit dem Gärtnern angefangen.",
+"r": "{父|ちち}は{退職|たいしょく}してから[{園芸|えんげい}]を{始|はじ}めた。"
+},
 "土|つち": {
 "s": "雨のあとは[土]のにおいがする。",
 "de": "Nach dem Regen riecht es nach Erde.",
@@ -77,6 +82,11 @@
 "de": "Ein Gericht mit Gemüse aus der Gegend.",
 "r": "[{地元|じもと}]の{野菜|やさい}を{使|つか}った{料理|りょうり}だ。",
 "bedeutung": "die Gegend hier, örtlich"
+},
+"地区|ちく": {
+"s": "この[地区]には古い家が多く残っている。",
+"de": "In diesem Viertel sind viele alte Häuser erhalten.",
+"r": "この[{地区|ちく}]には{古|ふる}い{家|いえ}が{多|おお}く{残|のこ}っている。"
 },
 "地名|ちめい": {
 "s": "古い[地名]には意味がある。",

@@ -350,6 +350,11 @@
 "r": "ボールは[{加速度|かそくど}]をつけて{坂|さか}を{落|お}ちていった。",
 "bedeutung": "Beschleunigung"
 },
+"助詞|じょし": {
+"s": "[助詞]を間違えると、文の意味が変わってしまう。",
+"de": "Wenn man die Partikel falsch wählt, ändert sich der Sinn des Satzes.",
+"r": "[{助詞|じょし}]を{間違|まちが}えると、{文|ぶん}の{意味|いみ}が{変|か}わってしまう。"
+},
 "努める|つとめる": {
 "s": "会社はサービスの改善に[努めて]いる。",
 "de": "Die Firma bemüht sich, den Service zu verbessern.",
@@ -415,6 +420,11 @@
 "s": "昨日、家族で[動物園]へ行った。",
 "de": "Gestern waren wir mit der Familie im Zoo.",
 "r": "{昨日|きのう}、{家族|かぞく}で[{動物園|どうぶつえん}]へ{行|い}った。"
+},
+"動詞|どうし": {
+"s": "日本語では、[動詞]は文の最後に来ることが多い。",
+"de": "Im Japanischen steht das Verb meistens am Ende des Satzes.",
+"r": "{日本語|にほんご}では、[{動詞|どうし}]は{文|ぶん}の{最後|さいご}に{来|く}ることが{多|おお}い。"
 },
 "勝敗|しょうはい": {
 "s": "最後の一点で[勝敗]が決まった。",

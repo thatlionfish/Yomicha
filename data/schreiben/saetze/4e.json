@@ -365,6 +365,11 @@
 "r": "この{店|みせ}は{人気|にんき}ランキングで[{上位|じょうい}]に{入|はい}っている。",
 "bedeutung": "höherer Rang, Spitzenplatz"
 },
+"上司|じょうし": {
+"s": "休みを取りたいときは、まず[上司]に相談する。",
+"de": "Wenn ich Urlaub nehmen möchte, spreche ich zuerst mit meinem Vorgesetzten.",
+"r": "{休|やす}みを{取|と}りたいときは、まず[{上司|じょうし}]に{相談|そうだん}する。"
+},
 "上品|じょうひん": {
 "s": "祖母は[上品]な話し方をする。",
 "de": "Meine Großmutter spricht vornehm.",
@@ -686,6 +691,11 @@
 "de": "Ich mag beides, Kaffee und Schwarztee.",
 "r": "コーヒーと{紅茶|こうちゃ}、[{両方|りょうほう}]{好|す}きです。"
 },
+"両替|りょうがえ": {
+"s": "空港でユーロを円に[両替]した。",
+"de": "Ich habe am Flughafen Euro in Yen gewechselt.",
+"r": "{空港|くうこう}でユーロを{円|えん}に[{両替|りょうがえ}]した。"
+},
 "両立|りょうりつ": {
 "s": "仕事と勉強を[両立]させるのは大変だ。",
 "de": "Arbeit und Studium unter einen Hut zu bringen, ist anstrengend.",
@@ -696,6 +706,31 @@
 "s": "年末は[両親]の家で過ごす予定だ。",
 "de": "Zum Jahresende will ich bei meinen Eltern sein.",
 "r": "{年末|ねんまつ}は[{両親|りょうしん}]の{家|いえ}で{過|す}ごす{予定|よてい}だ。"
+},
+"並|なみ": {
+"s": "昼は牛丼の[並]を一つ注文した。",
+"de": "Mittags habe ich eine normale Portion Gyūdon bestellt.",
+"r": "{昼|ひる}は{牛丼|ぎゅうどん}の[{並|なみ}]を{一|ひと}つ{注文|ちゅうもん}した。"
+},
+"並ぶ|ならぶ": {
+"s": "人気のパン屋の前に、客が大勢[並んで]いる。",
+"de": "Vor der beliebten Bäckerei stehen viele Kunden an.",
+"r": "{人気|にんき}のパン{屋|や}の{前|まえ}に、{客|きゃく}が{大勢|おおぜい}[{並|なら}んで]いる。"
+},
+"並べる|ならべる": {
+"s": "食事の前に、テーブルに皿を[並べた]。",
+"de": "Vor dem Essen habe ich die Teller auf den Tisch gestellt.",
+"r": "{食事|しょくじ}の{前|まえ}に、テーブルに{皿|さら}を[{並|なら}べた]。"
+},
+"並木|なみき": {
+"s": "駅から大学まで桜の[並木]が続いている。",
+"de": "Vom Bahnhof bis zur Universität zieht sich eine Kirschbaumallee.",
+"r": "{駅|えき}から{大学|だいがく}まで{桜|さくら}の[{並木|なみき}]が{続|つづ}いている。"
+},
+"並行|へいこう": {
+"s": "彼女は二つの仕事を[並行]して進めている。",
+"de": "Sie arbeitet parallel an zwei Aufgaben.",
+"r": "{彼女|かのじょ}は{二|ふた}つの{仕事|しごと}を[{並行|へいこう}]して{進|すす}めている。"
 },
 "中|じゅう": {
 "s": "昨日は[一日中]雨が降っていた。",
@@ -1096,6 +1131,11 @@
 "de": "Bitte biegen Sie an der nächsten Kreuzung rechts ab.",
 "r": "{次|つぎ}の[{交差点|こうさてん}]を{右|みぎ}に{曲|ま}がってください。"
 },
+"交替|こうたい": {
+"s": "夜の八時に次の人と[交替]する予定だ。",
+"de": "Um acht Uhr abends werde ich planmäßig von der nächsten Person abgelöst.",
+"r": "{夜|よる}の{八時|はちじ}に{次|つぎ}の{人|ひと}と[{交替|こうたい}]する{予定|よてい}だ。"
+},
 "人|じん": {
 "s": "私の友達は[ドイツ人]です。",
 "de": "Mein Freund ist Deutscher.",
@@ -1406,6 +1446,11 @@
 "s": "父の[代わり]に私が出席した。",
 "de": "Ich habe anstelle meines Vaters teilgenommen.",
 "r": "{父|ちち}の[{代|か}わり]に{私|わたし}が{出席|しゅっせき}した。"
+},
+"代名詞|だいめいし": {
+"s": "「これ」や「私」は[代名詞]の例だ。",
+"de": "„Dies“ und „ich“ sind Beispiele für Pronomen.",
+"r": "「これ」や「{私|わたし}」は[{代名詞|だいめいし}]の{例|れい}だ。"
 },
 "代理|だいり": {
 "s": "部長の[代理]で会議に出た。",

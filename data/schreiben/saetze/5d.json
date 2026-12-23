@@ -47,6 +47,11 @@
 "de": "In dieser Region ist die Industrie stark.",
 "r": "この{地方|ちほう}は[{工業|こうぎょう}]がさかんだ。"
 },
+"工芸|こうげい": {
+"s": "この町は竹を使った[工芸]で有名だ。",
+"de": "Diese Stadt ist für ihr Kunsthandwerk aus Bambus bekannt.",
+"r": "この{町|まち}は{竹|たけ}を{使|つか}った[{工芸|こうげい}]で{有名|ゆうめい}だ。"
+},
 "左|ひだり": {
 "s": "日本では車は[左]側を走る。",
 "de": "In Japan fahren die Autos links.",

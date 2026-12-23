@@ -126,6 +126,16 @@
 "r": "{雨|あめ}の{中|なか}で{試合|しあい}を[{強行|きょうこう}]した。",
 "bedeutung": "Durchsetzen mit Gewalt"
 },
+"形容動詞|けいようどうし": {
+"s": "「静かだ」のような言葉を[形容動詞]と呼ぶ。",
+"de": "Wörter wie „静かだ“ (ruhig) nennt man Na-Adjektive.",
+"r": "「{静|しず}かだ」のような{言葉|ことば}を[{形容動詞|けいようどうし}]と{呼|よ}ぶ。"
+},
+"形容詞|けいようし": {
+"s": "「高い」や「美しい」は[形容詞]だ。",
+"de": "„Hoch“ und „schön“ sind Adjektive.",
+"r": "「{高|たか}い」や「{美|うつく}しい」は[{形容詞|けいようし}]だ。"
+},
 "形式|けいしき": {
 "s": "レポートは決められた[形式]で書くこと。",
 "de": "Der Bericht ist in der vorgegebenen Form zu schreiben.",

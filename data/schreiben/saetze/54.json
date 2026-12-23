@@ -116,6 +116,11 @@
 "r": "この{町|まち}の[{名物|めいぶつ}]はうなぎだ。",
 "bedeutung": "Spezialität"
 },
+"名詞|めいし": {
+"s": "「机」や「花」のような言葉を[名詞]という。",
+"de": "Wörter wie „Tisch“ oder „Blume“ nennt man Substantive.",
+"r": "「{机|つくえ}」や「{花|はな}」のような{言葉|ことば}を[{名詞|めいし}]という。"
+},
 "名高い|なだかい": {
 "s": "ここは桜で[名高い]寺だ。",
 "de": "Dieser Tempel ist für seine Kirschblüte berühmt.",

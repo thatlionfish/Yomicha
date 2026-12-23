@@ -31,6 +31,14 @@
 "de": "Der Schnee der letzten Nacht liegt im Garten.",
 "r": "{昨夜|さくや}の{雪|ゆき}が{庭|にわ}に[{積|つ}もって]いる。"
 },
+"積極的|せっきょくてき": {
+"s": "彼女は授業でいつも[積極的]に意見を言う。",
+"de": "Sie äußert im Unterricht immer aktiv ihre Meinung.",
+"r": "{彼女|かのじょ}は{授業|じゅぎょう}でいつも[{積極的|せっきょくてき}]に{意見|いけん}を{言|い}う。",
+"lesungen": {
+"言う": "いう"
+}
+},
 "穴|あな": {
 "s": "くつ下に小さな[穴]があいた。",
 "de": "In meiner Socke ist ein kleines Loch.",

@@ -421,10 +421,20 @@
 "円": "まる"
 }
 },
+"再|さい": {
+"s": "古い紙を[再利用]して、ノートを作った。",
+"de": "Ich habe altes Papier wiederverwendet und ein Heft daraus gemacht.",
+"r": "{古|ふる}い{紙|かみ}を[{再利用|さいりよう}]して、ノートを{作|つく}った。"
+},
 "再び|ふたたび": {
 "s": "[再び]この町に来られて、うれしい。",
 "de": "Ich freue mich, wieder in diese Stadt gekommen zu sein.",
 "r": "[{再|ふたた}び]この{町|まち}に{来|こ}られて、うれしい。"
+},
+"再三|さいさん": {
+"s": "[再三]注意したのに、彼はまた遅刻した。",
+"de": "Obwohl ich ihn immer wieder ermahnt habe, kam er wieder zu spät.",
+"r": "[{再三|さいさん}]{注意|ちゅうい}したのに、{彼|かれ}はまた{遅刻|ちこく}した。"
 },
 "再来月|さらいげつ": {
 "s": "友だちの結婚式は、[再来月]の十日だ。",

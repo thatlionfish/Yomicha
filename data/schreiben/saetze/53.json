@@ -29,6 +29,26 @@
 "de": "Der Taifun zieht nach Norden.",
 "r": "{台風|たいふう}は[{北|きた}]へ{進|すす}んでいる。"
 },
+"区|く": {
+"s": "姉は東京の静かな[区]に住んでいる。",
+"de": "Meine ältere Schwester wohnt in einem ruhigen Bezirk von Tokio.",
+"r": "{姉|あね}は{東京|とうきょう}の{静|しず}かな[{区|く}]に{住|す}んでいる。"
+},
+"区分|くぶん": {
+"s": "料金は年齢によって三つに[区分]されている。",
+"de": "Die Preise sind nach Alter in drei Gruppen eingeteilt.",
+"r": "{料金|りょうきん}は{年齢|ねんれい}によって{三|みっ}つに[{区分|くぶん}]されている。"
+},
+"区切る|くぎる": {
+"s": "大きな部屋をカーテンで二つに[区切った]。",
+"de": "Wir haben das große Zimmer mit einem Vorhang in zwei Teile geteilt.",
+"r": "{大|おお}きな{部屋|へや}をカーテンで{二|ふた}つに[{区切|くぎ}った]。"
+},
+"区別|くべつ": {
+"s": "この二つの漢字は[区別]するのが難しい。",
+"de": "Diese zwei Kanji sind schwer zu unterscheiden.",
+"r": "この{二|ふた}つの{漢字|かんじ}は[{区別|くべつ}]するのが{難|むずか}しい。"
+},
 "医学|いがく": {
 "s": "姉は大学で[医学]を学んでいる。",
 "de": "Meine Schwester studiert Medizin.",
@@ -242,6 +262,11 @@
 "de": "Die vierköpfige Familie lebt vom Einkommen des Vaters.",
 "r": "{父|ちち}の[{収入|しゅうにゅう}]で{家族|かぞく}{四人|よんにん}が{生活|せいかつ}している。"
 },
+"取り替える|とりかえる": {
+"s": "台所の古い電球を新しいのに[取り替えた]。",
+"de": "Ich habe die alte Glühbirne in der Küche gegen eine neue ausgetauscht.",
+"r": "{台所|だいどころ}の{古|ふる}い{電球|でんきゅう}を{新|あたら}しいのに[{取|と}り{替|か}えた]。"
+},
 "取り消す|とりけす": {
 "s": "ホテルの予約を[取り消した]。",
 "de": "Ich habe die Hotelreservierung storniert.",
@@ -305,6 +330,11 @@
 "r": "{役者|やくしゃ}が[{台本|だいほん}]を{覚|おぼ}えている。",
 "bedeutung": "Drehbuch, Textbuch"
 },
+"台詞|せりふ": {
+"s": "劇の[台詞]を一週間で全部覚えた。",
+"de": "Ich habe den ganzen Text für das Theaterstück in einer Woche gelernt.",
+"r": "{劇|げき}の[{台詞|せりふ}]を{一週間|いちしゅうかん}で{全部|ぜんぶ}{覚|おぼ}えた。"
+},
 "台風|たいふう": {
 "s": "[台風]で電車が止まった。",
 "de": "Wegen des Taifuns standen die Züge.",
@@ -319,5 +349,10 @@
 "s": "雑誌の来月[号]は旅行の特集だ。",
 "de": "Die Ausgabe der Zeitschrift vom nächsten Monat hat Reisen als Schwerpunkt.",
 "r": "{雑誌|ざっし}の{来月|らいげつ}[{号|ごう}]は{旅行|りょこう}の{特集|とくしゅう}だ。"
+},
+"司会|しかい": {
+"s": "友人の結婚式で[司会]を頼まれた。",
+"de": "Ich wurde gebeten, die Hochzeit eines Freundes zu moderieren.",
+"r": "{友人|ゆうじん}の{結婚式|けっこんしき}で[{司会|しかい}]を{頼|たの}まれた。"
 }
 }
