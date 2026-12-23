@@ -1,0 +1,2536 @@
+{
+ "silben": [
+  {
+   "s": "再",
+   "r": "さい",
+   "art": "vor",
+   "de": "wieder, noch einmal",
+   "en": "again, re-",
+   "id": "kembali, lagi",
+   "ne": "फेरि, पुनः",
+   "woerter": [
+    {
+     "w": "利用",
+     "r": "りよう",
+     "de": "Wiederverwendung",
+     "en": "reuse",
+     "id": "pemakaian ulang",
+     "ne": "पुनः प्रयोग",
+     "falsch": [
+      "副",
+      "最",
+      "準"
+     ],
+     "satz": "{空|あ}きびんを＿して、{花|はな}を{飾|かざ}った。",
+     "s": {
+      "de": "Ich habe eine leere Flasche wiederverwendet und Blumen hineingestellt.",
+      "en": "I reused an empty bottle to hold flowers.",
+      "id": "Aku memakai ulang botol kosong untuk menaruh bunga.",
+      "ne": "खाली बोतल फेरि प्रयोग गरेर फूल सजाएँ।"
+     }
+    },
+    {
+     "w": "確認",
+     "r": "かくにん",
+     "de": "nochmalige Überprüfung",
+     "en": "double-checking",
+     "id": "pengecekan ulang",
+     "ne": "पुनः जाँच",
+     "falsch": [
+      "高",
+      "副",
+      "好"
+     ],
+     "satz": "{出発|しゅっぱつ}の{前|まえ}に、{集|あつ}まる{時間|じかん}を＿した。",
+     "s": {
+      "de": "Vor der Abfahrt habe ich die Treffzeit noch einmal überprüft.",
+      "en": "Before leaving, I double-checked the meeting time.",
+      "id": "Sebelum berangkat, aku mengecek ulang waktu berkumpul.",
+      "ne": "निस्कनुअघि भेला हुने समय फेरि जाँचेँ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "未",
+   "r": "み",
+   "art": "vor",
+   "de": "noch nicht",
+   "en": "not yet",
+   "id": "belum",
+   "ne": "अझै नभएको",
+   "woerter": [
+    {
+     "w": "完成",
+     "r": "かんせい",
+     "de": "unfertig",
+     "en": "unfinished",
+     "id": "belum selesai",
+     "ne": "अधुरो",
+     "falsch": [
+      "不",
+      "非",
+      "無"
+     ],
+     "satz": "この{絵|え}は{色|いろ}を{塗|ぬ}っていないので、まだ＿だ。",
+     "s": {
+      "de": "Das Bild ist nicht ausgemalt, also noch unfertig.",
+      "en": "This picture has not been coloured, so it is still unfinished.",
+      "id": "Gambar ini belum diwarnai, jadi masih belum selesai.",
+      "ne": "यो चित्रमा रङ भरेको छैन, त्यसैले अझै अधुरो छ।"
+     }
+    },
+    {
+     "w": "経験",
+     "r": "けいけん",
+     "de": "ohne Erfahrung",
+     "en": "inexperienced",
+     "id": "belum berpengalaman",
+     "ne": "अनुभव नभएको",
+     "falsch": [
+      "低",
+      "旧",
+      "副"
+     ],
+     "satz": "この{仕事|しごと}は＿の{人|ひと}でも{応募|おうぼ}できる。",
+     "s": {
+      "de": "Auf diese Stelle kann man sich auch ohne Erfahrung bewerben.",
+      "en": "Even people without experience can apply for this job.",
+      "id": "Orang yang belum berpengalaman pun bisa melamar pekerjaan ini.",
+      "ne": "अनुभव नभएका मानिसले पनि यो कामका लागि आवेदन दिन सक्छन्।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Es kann sich noch ändern.",
+    "en": "This can still change.",
+    "id": "Masih bisa berubah.",
+    "ne": "पछि बदलिन सक्छ।"
+   }
+  },
+  {
+   "s": "無",
+   "r": "む",
+   "art": "vor",
+   "de": "ohne, es gibt kein …",
+   "en": "without, -less",
+   "id": "tanpa",
+   "ne": "विना, नभएको",
+   "woerter": [
+    {
+     "w": "関係",
+     "r": "かんけい",
+     "de": "ohne Zusammenhang",
+     "en": "unrelated",
+     "id": "tidak ada hubungannya",
+     "ne": "सम्बन्ध नभएको",
+     "falsch": [
+      "不",
+      "非",
+      "未"
+     ],
+     "satz": "その{話|はなし}は、{私|わたし}とは＿だ。",
+     "s": {
+      "de": "Diese Sache hat mit mir nichts zu tun.",
+      "en": "That matter has nothing to do with me.",
+      "id": "Hal itu tidak ada hubungannya denganku.",
+      "ne": "त्यो कुरासँग मेरो कुनै सम्बन्ध छैन।"
+     }
+    },
+    {
+     "w": "責任",
+     "r": "せきにん",
+     "de": "verantwortungslos",
+     "en": "irresponsible",
+     "id": "tidak bertanggung jawab",
+     "ne": "गैरजिम्मेवार",
+     "falsch": [
+      "不",
+      "非",
+      "未"
+     ],
+     "satz": "{約束|やくそく}を{何度|なんど}も{忘|わす}れるのは＿だ。",
+     "s": {
+      "de": "Verabredungen immer wieder zu vergessen, ist verantwortungslos.",
+      "en": "Forgetting promises again and again is irresponsible.",
+      "id": "Berkali-kali lupa janji itu tidak bertanggung jawab.",
+      "ne": "पटकपटक वाचा बिर्सनु गैरजिम्मेवारी हो।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Etwas fehlt ganz.",
+    "en": "Something is completely missing.",
+    "id": "Sesuatu sama sekali tidak ada.",
+    "ne": "कुनै कुरा पूरै छैन।"
+   }
+  },
+  {
+   "s": "不",
+   "r": "ふ",
+   "art": "vor",
+   "de": "nicht, un-",
+   "en": "not, un-",
+   "id": "tidak",
+   "ne": "नभएको, अ-",
+   "woerter": [
+    {
+     "w": "規則",
+     "r": "きそく",
+     "de": "unregelmäßig",
+     "en": "irregular",
+     "id": "tidak teratur",
+     "ne": "अनियमित",
+     "falsch": [
+      "非",
+      "未",
+      "低"
+     ],
+     "satz": "{忙|いそが}しくて、＿な{生活|せいかつ}をしている。",
+     "s": {
+      "de": "Ich habe viel zu tun und lebe unregelmäßig.",
+      "en": "I am busy and live an irregular life.",
+      "id": "Aku sibuk dan hidupku tidak teratur.",
+      "ne": "व्यस्त भएर अनियमित जीवन बिताइरहेको छु।"
+     }
+    },
+    {
+     "w": "公平",
+     "r": "こうへい",
+     "de": "ungerecht",
+     "en": "unfair",
+     "id": "tidak adil",
+     "ne": "अन्यायपूर्ण",
+     "falsch": [
+      "無",
+      "非",
+      "未"
+     ],
+     "satz": "{兄|あに}だけがお{菓子|かし}をもらうのは＿だ。",
+     "s": {
+      "de": "Dass nur mein großer Bruder Süßigkeiten bekommt, ist ungerecht.",
+      "en": "It is unfair that only my big brother gets sweets.",
+      "id": "Tidak adil kalau hanya kakakku yang dapat permen.",
+      "ne": "दाजुले मात्र मिठाई पाउनु अन्याय हो।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Eine Eigenschaft oder ein Zustand trifft nicht zu.",
+    "en": "A quality or state does not apply.",
+    "id": "Suatu sifat atau keadaan tidak berlaku.",
+    "ne": "कुनै गुण वा अवस्था लागू हुँदैन।"
+   }
+  },
+  {
+   "s": "非",
+   "r": "ひ",
+   "art": "vor",
+   "de": "kein …, gegen …",
+   "en": "non-, not",
+   "id": "bukan, tidak",
+   "ne": "गैर-, विपरीत",
+   "woerter": [
+    {
+     "w": "常識",
+     "r": "じょうしき",
+     "de": "rücksichtslos, gegen jede Gepflogenheit",
+     "en": "lacking common sense",
+     "id": "tidak tahu aturan",
+     "ne": "सामान्य समझविपरीत",
+     "falsch": [
+      "不",
+      "未",
+      "低"
+     ],
+     "satz": "{夜中|よなか}に{電話|でんわ}をかけるのは＿だ。",
+     "s": {
+      "de": "Mitten in der Nacht anzurufen, gehört sich nicht.",
+      "en": "Phoning in the middle of the night shows no common sense.",
+      "id": "Menelepon tengah malam itu tidak tahu aturan.",
+      "ne": "मध्यरातमा फोन गर्नु सामान्य समझविपरीत हो।"
+     }
+    },
+    {
+     "w": "公開",
+     "r": "こうかい",
+     "de": "nicht öffentlich",
+     "en": "not public",
+     "id": "tertutup untuk umum",
+     "ne": "सार्वजनिक नभएको",
+     "falsch": [
+      "無",
+      "最",
+      "低"
+     ],
+     "satz": "{会議|かいぎ}の{内容|ないよう}は＿なので、{話|はな}せない。",
+     "s": {
+      "de": "Der Inhalt der Sitzung ist nicht öffentlich, ich darf nicht darüber sprechen.",
+      "en": "The content of the meeting is not public, so I cannot talk about it.",
+      "id": "Isi rapat itu tertutup, jadi aku tidak bisa menceritakannya.",
+      "ne": "बैठकको कुरा सार्वजनिक होइन, त्यसैले भन्न सक्दिनँ।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Es gehört nicht dazu oder widerspricht.",
+    "en": "It is not part of this or goes against it.",
+    "id": "Bukan bagiannya atau bertentangan.",
+    "ne": "त्यसमा पर्दैन वा विपरीत छ।"
+   }
+  },
+  {
+   "s": "最",
+   "r": "さい",
+   "art": "vor",
+   "de": "am meisten, aller-",
+   "en": "the most, -est",
+   "id": "paling",
+   "ne": "सबैभन्दा",
+   "woerter": [
+    {
+     "w": "優先",
+     "r": "ゆうせん",
+     "de": "oberste Priorität",
+     "en": "top priority",
+     "id": "prioritas utama",
+     "ne": "सर्वोच्च प्राथमिकता",
+     "falsch": [
+      "新",
+      "好",
+      "総"
+     ],
+     "satz": "{今|いま}は{体|からだ}を{治|なお}すことを＿にしよう。",
+     "s": {
+      "de": "Jetzt soll das Gesundwerden an erster Stelle stehen.",
+      "en": "For now, let's make getting well the top priority.",
+      "id": "Sekarang utamakan dulu kesembuhanmu.",
+      "ne": "अहिले निको हुने कुरालाई सर्वोच्च प्राथमिकता दिऔँ।"
+     }
+    },
+    {
+     "w": "年少",
+     "r": "ねんしょう",
+     "de": "am jüngsten",
+     "en": "the youngest",
+     "id": "paling muda",
+     "ne": "सबैभन्दा कान्छो",
+     "falsch": [
+      "低",
+      "新",
+      "準"
+     ],
+     "satz": "{彼女|かのじょ}はチームで＿の{選手|せんしゅ}だ。",
+     "s": {
+      "de": "Sie ist die jüngste Spielerin im Team.",
+      "en": "She is the youngest player on the team.",
+      "id": "Dia pemain paling muda di tim.",
+      "ne": "उनी टोलीकी सबैभन्दा कान्छी खेलाडी हुन्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "高",
+   "r": "こう",
+   "art": "vor",
+   "de": "hoch, viel",
+   "en": "high",
+   "id": "tinggi",
+   "ne": "उच्च",
+   "woerter": [
+    {
+     "w": "収入",
+     "r": "しゅうにゅう",
+     "de": "hohes Einkommen",
+     "en": "high income",
+     "id": "penghasilan tinggi",
+     "ne": "उच्च आम्दानी",
+     "falsch": [
+      "最",
+      "名",
+      "諸"
+     ],
+     "satz": "＿の{仕事|しごと}が{楽|たの}しいとは{限|かぎ}らない。",
+     "s": {
+      "de": "Eine gut bezahlte Arbeit macht nicht unbedingt Spaß.",
+      "en": "A job with a high income is not always fun.",
+      "id": "Pekerjaan berpenghasilan tinggi belum tentu menyenangkan.",
+      "ne": "उच्च आम्दानी भएको काम सधैँ रमाइलो हुँदैन।"
+     }
+    },
+    {
+     "w": "性能",
+     "r": "せいのう",
+     "de": "leistungsstark",
+     "en": "high-performance",
+     "id": "berkinerja tinggi",
+     "ne": "उच्च क्षमताको",
+     "falsch": [
+      "最",
+      "名",
+      "総"
+     ],
+     "satz": "{旅行|りょこう}のために＿なカメラを{買|か}った。",
+     "s": {
+      "de": "Für die Reise habe ich eine leistungsstarke Kamera gekauft.",
+      "en": "I bought a high-performance camera for the trip.",
+      "id": "Aku membeli kamera berkinerja tinggi untuk perjalanan.",
+      "ne": "यात्राका लागि उच्च क्षमताको क्यामेरा किनेँ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "低",
+   "r": "てい",
+   "art": "vor",
+   "de": "niedrig, wenig",
+   "en": "low",
+   "id": "rendah",
+   "ne": "न्यून, कम",
+   "woerter": [
+    {
+     "w": "価格",
+     "r": "かかく",
+     "de": "niedriger Preis",
+     "en": "low price",
+     "id": "harga murah",
+     "ne": "कम मूल्य",
+     "falsch": [
+      "不",
+      "悪",
+      "無"
+     ],
+     "satz": "この{店|みせ}の{服|ふく}は＿で、{質|しつ}もいい。",
+     "s": {
+      "de": "Die Kleidung in diesem Laden ist günstig und trotzdem gut.",
+      "en": "The clothes in this shop are low-priced and good quality.",
+      "id": "Pakaian di toko ini murah dan kualitasnya bagus.",
+      "ne": "यो पसलका लुगा सस्ता र राम्रो गुणस्तरका छन्।"
+     }
+    },
+    {
+     "w": "カロリー",
+     "r": "カロリー",
+     "de": "kalorienarm",
+     "en": "low-calorie",
+     "id": "rendah kalori",
+     "ne": "कम क्यालोरीको",
+     "falsch": [
+      "不",
+      "非",
+      "悪"
+     ],
+     "satz": "{今日|きょう}は＿の{昼|ひる}ご{飯|はん}を{作|つく}った。",
+     "s": {
+      "de": "Heute habe ich ein kalorienarmes Mittagessen gekocht.",
+      "en": "Today I made a low-calorie lunch.",
+      "id": "Hari ini aku memasak makan siang rendah kalori.",
+      "ne": "आज कम क्यालोरीको दिउँसोको खाना बनाएँ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "新",
+   "r": "しん",
+   "art": "vor",
+   "de": "neu",
+   "en": "new",
+   "id": "baru",
+   "ne": "नयाँ",
+   "woerter": [
+    {
+     "w": "製品",
+     "r": "せいひん",
+     "de": "neues Produkt",
+     "en": "new product",
+     "id": "produk baru",
+     "ne": "नयाँ उत्पादन",
+     "falsch": [
+      "元",
+      "再",
+      "未"
+     ],
+     "satz": "{来月|らいげつ}、＿が{発売|はつばい}される。",
+     "s": {
+      "de": "Nächsten Monat kommt ein neues Produkt heraus.",
+      "en": "A new product goes on sale next month.",
+      "id": "Bulan depan produk baru mulai dijual.",
+      "ne": "अर्को महिना नयाँ उत्पादन बजारमा आउँछ।"
+     }
+    },
+    {
+     "w": "学期",
+     "r": "がっき",
+     "de": "neues Schulhalbjahr",
+     "en": "new school term",
+     "id": "semester baru",
+     "ne": "नयाँ शैक्षिक सत्र",
+     "falsch": [
+      "再",
+      "元",
+      "最"
+     ],
+     "satz": "{四月|しがつ}から＿が{始|はじ}まる。",
+     "s": {
+      "de": "Im April beginnt das neue Schulhalbjahr.",
+      "en": "The new term starts in April.",
+      "id": "Semester baru mulai bulan April.",
+      "ne": "अप्रिलदेखि नयाँ सत्र सुरु हुन्छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "旧",
+   "r": "きゅう",
+   "art": "vor",
+   "de": "alt, früher",
+   "en": "old, former",
+   "id": "lama, dulu",
+   "ne": "पुरानो",
+   "woerter": [
+    {
+     "w": "市街",
+     "r": "しがい",
+     "de": "Altstadt",
+     "en": "old town",
+     "id": "kota tua",
+     "ne": "पुरानो सहर",
+     "falsch": [
+      "再",
+      "副",
+      "準"
+     ],
+     "satz": "{駅|えき}の{北|きた}には＿が{広|ひろ}がっている。",
+     "s": {
+      "de": "Nördlich vom Bahnhof liegt die Altstadt.",
+      "en": "The old town lies north of the station.",
+      "id": "Di sebelah utara stasiun terbentang kota tua.",
+      "ne": "स्टेसनको उत्तरमा पुरानो सहर फैलिएको छ।"
+     }
+    },
+    {
+     "w": "制度",
+     "r": "せいど",
+     "de": "altes System",
+     "en": "old system",
+     "id": "sistem lama",
+     "ne": "पुरानो प्रणाली",
+     "falsch": [
+      "再",
+      "未",
+      "最"
+     ],
+     "satz": "＿は{去年|きょねん}で{終|お}わった。",
+     "s": {
+      "de": "Das alte System endete letztes Jahr.",
+      "en": "The old system ended last year.",
+      "id": "Sistem lama berakhir tahun lalu.",
+      "ne": "पुरानो प्रणाली गत वर्ष सकियो।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Bei Dingen und Systemen. Bei Personen steht 元.",
+    "en": "For things and systems. For people, use 元.",
+    "id": "Untuk benda dan sistem. Untuk orang dipakai 元.",
+    "ne": "वस्तु र प्रणालीका लागि। मानिसका लागि 元।"
+   }
+  },
+  {
+   "s": "元",
+   "r": "もと",
+   "art": "vor",
+   "de": "ehemalig",
+   "en": "former",
+   "id": "mantan",
+   "ne": "पूर्व-",
+   "woerter": [
+    {
+     "w": "選手",
+     "r": "せんしゅ",
+     "de": "ehemaliger Sportler",
+     "en": "former player",
+     "id": "mantan pemain",
+     "ne": "पूर्व खेलाडी",
+     "falsch": [
+      "旧",
+      "再",
+      "未"
+     ],
+     "satz": "{父|ちち}はサッカーの＿で、{今|いま}は{子|こ}どもに{教|おし}えている。",
+     "s": {
+      "de": "Mein Vater war früher Fußballspieler und trainiert jetzt Kinder.",
+      "en": "My father is a former football player and now coaches children.",
+      "id": "Ayahku mantan pemain sepak bola dan sekarang melatih anak-anak.",
+      "ne": "मेरो बुबा पूर्व फुटबल खेलाडी हुनुहुन्छ र अहिले बालबालिकालाई सिकाउनुहुन्छ।"
+     }
+    },
+    {
+     "w": "首相",
+     "r": "しゅしょう",
+     "de": "früherer Premierminister",
+     "en": "former prime minister",
+     "id": "mantan perdana menteri",
+     "ne": "पूर्व प्रधानमन्त्री",
+     "falsch": [
+      "旧",
+      "再",
+      "最"
+     ],
+     "satz": "{新聞|しんぶん}に＿の{写真|しゃしん}が{載|の}っていた。",
+     "s": {
+      "de": "In der Zeitung war ein Foto des früheren Premierministers.",
+      "en": "There was a photo of the former prime minister in the newspaper.",
+      "id": "Di koran ada foto mantan perdana menteri.",
+      "ne": "पत्रिकामा पूर्व प्रधानमन्त्रीको फोटो थियो।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Bei Personen. Bei Dingen und Systemen steht 旧.",
+    "en": "For people. For things and systems, use 旧.",
+    "id": "Untuk orang. Untuk benda dan sistem dipakai 旧.",
+    "ne": "मानिसका लागि। वस्तु र प्रणालीका लागि 旧।"
+   }
+  },
+  {
+   "s": "副",
+   "r": "ふく",
+   "art": "vor",
+   "de": "Vize-, Neben-",
+   "en": "vice-, side",
+   "id": "wakil, sampingan",
+   "ne": "उप-, सह-",
+   "woerter": [
+    {
+     "w": "社長",
+     "r": "しゃちょう",
+     "de": "Vizepräsident einer Firma",
+     "en": "company vice president",
+     "id": "wakil presiden direktur",
+     "ne": "कम्पनीको उपाध्यक्ष",
+     "falsch": [
+      "準",
+      "半",
+      "総"
+     ],
+     "satz": "{社長|しゃちょう}の{代|か}わりに＿が{会議|かいぎ}に{出|で}た。",
+     "s": {
+      "de": "Statt des Präsidenten kam der Vizepräsident zur Sitzung.",
+      "en": "The vice president attended the meeting in place of the president.",
+      "id": "Wakil presiden direktur menghadiri rapat menggantikan presiden direktur.",
+      "ne": "अध्यक्षको सट्टा उपाध्यक्ष बैठकमा गए।"
+     }
+    },
+    {
+     "w": "作用",
+     "r": "さよう",
+     "de": "Nebenwirkung",
+     "en": "side effect",
+     "id": "efek samping",
+     "ne": "साइड इफेक्ट",
+     "falsch": [
+      "準",
+      "半",
+      "低"
+     ],
+     "satz": "この{薬|くすり}は＿が{少|すく}ない。",
+     "s": {
+      "de": "Dieses Medikament hat wenig Nebenwirkungen.",
+      "en": "This medicine has few side effects.",
+      "id": "Obat ini sedikit efek sampingnya.",
+      "ne": "यो औषधिको साइड इफेक्ट कम छ।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Neben dem Haupt-: Stellvertretung oder Begleiterscheinung.",
+    "en": "Beside the main one: a deputy or a side effect.",
+    "id": "Di samping yang utama: wakil atau efek samping.",
+    "ne": "मुख्यको साथमा: सहायक वा सँगै आउने कुरा।"
+   }
+  },
+  {
+   "s": "準",
+   "r": "じゅん",
+   "art": "vor",
+   "de": "eine Stufe darunter, Halb-",
+   "en": "semi-, second to",
+   "id": "semi, di bawah",
+   "ne": "उप-, एक तह तल",
+   "woerter": [
+    {
+     "w": "優勝",
+     "r": "ゆうしょう",
+     "de": "zweiter Platz",
+     "en": "second place",
+     "id": "juara kedua",
+     "ne": "दोस्रो स्थान",
+     "falsch": [
+      "副",
+      "半",
+      "低"
+     ],
+     "satz": "{最後|さいご}の{試合|しあい}で{負|ま}けて、＿だった。",
+     "s": {
+      "de": "Wir haben das letzte Spiel verloren und wurden Zweite.",
+      "en": "We lost the last match and came second.",
+      "id": "Kami kalah di pertandingan terakhir dan jadi juara kedua.",
+      "ne": "अन्तिम खेलमा हारेर दोस्रो स्थानमा भयौँ।"
+     }
+    },
+    {
+     "w": "決勝",
+     "r": "けっしょう",
+     "de": "Halbfinale",
+     "en": "semi-final",
+     "id": "semifinal",
+     "ne": "सेमिफाइनल",
+     "falsch": [
+      "副",
+      "半",
+      "低"
+     ],
+     "satz": "＿に{勝|か}てば、{次|つぎ}は{決勝|けっしょう}だ。",
+     "s": {
+      "de": "Wenn wir das Halbfinale gewinnen, kommt das Finale.",
+      "en": "If we win the semi-final, the final is next.",
+      "id": "Kalau menang di semifinal, berikutnya final.",
+      "ne": "सेमिफाइनल जिते अर्को फाइनल हो।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Eine Stufe unter dem Eigentlichen.",
+    "en": "One step below the real thing.",
+    "id": "Satu tingkat di bawah yang sebenarnya.",
+    "ne": "मुख्यभन्दा एक तह तल।"
+   }
+  },
+  {
+   "s": "諸",
+   "r": "しょ",
+   "art": "vor",
+   "de": "verschiedene, mehrere",
+   "en": "various",
+   "id": "berbagai",
+   "ne": "विभिन्न",
+   "woerter": [
+    {
+     "w": "問題",
+     "r": "もんだい",
+     "de": "verschiedene Probleme",
+     "en": "various problems",
+     "id": "berbagai masalah",
+     "ne": "विभिन्न समस्या",
+     "falsch": [
+      "総",
+      "最",
+      "副"
+     ],
+     "satz": "{町|まち}の＿について{話|はな}し{合|あ}った。",
+     "s": {
+      "de": "Wir haben über verschiedene Probleme der Stadt gesprochen.",
+      "en": "We discussed various problems of the town.",
+      "id": "Kami membahas berbagai masalah kota.",
+      "ne": "हामीले सहरका विभिन्न समस्याबारे छलफल गर्‍यौँ।"
+     }
+    },
+    {
+     "w": "外国",
+     "r": "がいこく",
+     "de": "andere Länder",
+     "en": "foreign countries",
+     "id": "negara-negara asing",
+     "ne": "विभिन्न विदेशी मुलुक",
+     "falsch": [
+      "総",
+      "最",
+      "副"
+     ],
+     "satz": "{日本|にほん}と＿との{関係|かんけい}を{学|まな}ぶ。",
+     "s": {
+      "de": "Ich lerne etwas über die Beziehungen Japans zu anderen Ländern.",
+      "en": "I study Japan's relations with foreign countries.",
+      "id": "Aku belajar tentang hubungan Jepang dengan negara-negara asing.",
+      "ne": "म जापान र विदेशी मुलुकहरूको सम्बन्ध पढ्छु।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Mehrere zusammen genannt.",
+    "en": "Several, mentioned together.",
+    "id": "Beberapa disebut bersama.",
+    "ne": "धेरै कुरा एकैसाथ।"
+   }
+  },
+  {
+   "s": "各",
+   "r": "かく",
+   "art": "vor",
+   "de": "jede(r) einzelne",
+   "en": "each",
+   "id": "setiap",
+   "ne": "प्रत्येक",
+   "woerter": [
+    {
+     "w": "家庭",
+     "r": "かてい",
+     "de": "jeder Haushalt",
+     "en": "each household",
+     "id": "setiap rumah tangga",
+     "ne": "प्रत्येक घर",
+     "falsch": [
+      "総",
+      "最",
+      "副"
+     ],
+     "satz": "＿で{地震|じしん}に{備|そな}えてください。",
+     "s": {
+      "de": "Bitte bereiten Sie sich in jedem Haushalt auf Erdbeben vor.",
+      "en": "Please prepare for earthquakes in each household.",
+      "id": "Setiap rumah tangga harap bersiap menghadapi gempa.",
+      "ne": "प्रत्येक घरले भूकम्पको तयारी गर्नुहोस्।"
+     }
+    },
+    {
+     "w": "地域",
+     "r": "ちいき",
+     "de": "jede Region",
+     "en": "each region",
+     "id": "setiap daerah",
+     "ne": "प्रत्येक क्षेत्र",
+     "falsch": [
+      "総",
+      "再",
+      "準"
+     ],
+     "satz": "＿に{有名|ゆうめい}な{料理|りょうり}がある。",
+     "s": {
+      "de": "Jede Region hat ihre berühmten Gerichte.",
+      "en": "Each region has its famous dishes.",
+      "id": "Setiap daerah punya masakan terkenal.",
+      "ne": "प्रत्येक क्षेत्रमा प्रसिद्ध खाना हुन्छ।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Jedes für sich.",
+    "en": "Each one separately.",
+    "id": "Masing-masing sendiri.",
+    "ne": "एकएक गरी।"
+   }
+  },
+  {
+   "s": "全",
+   "r": "ぜん",
+   "art": "vor",
+   "de": "alle, ganz",
+   "en": "all, whole",
+   "id": "seluruh",
+   "ne": "सम्पूर्ण",
+   "woerter": [
+    {
+     "w": "世界",
+     "r": "せかい",
+     "de": "die ganze Welt",
+     "en": "the whole world",
+     "id": "seluruh dunia",
+     "ne": "सारा संसार",
+     "falsch": [
+      "総",
+      "各",
+      "最"
+     ],
+     "satz": "この{歌|うた}は＿で{知|し}られている。",
+     "s": {
+      "de": "Dieses Lied kennt man auf der ganzen Welt.",
+      "en": "This song is known all over the world.",
+      "id": "Lagu ini dikenal di seluruh dunia.",
+      "ne": "यो गीत संसारभरि चिनिन्छ।"
+     }
+    },
+    {
+     "w": "社員",
+     "r": "しゃいん",
+     "de": "alle Mitarbeiter",
+     "en": "all employees",
+     "id": "seluruh karyawan",
+     "ne": "सबै कर्मचारी",
+     "falsch": [
+      "最",
+      "半",
+      "好"
+     ],
+     "satz": "＿が{一|ひと}つの{部屋|へや}に{集|あつ}まった。",
+     "s": {
+      "de": "Alle Mitarbeiter kamen in einem Raum zusammen.",
+      "en": "All the employees gathered in one room.",
+      "id": "Seluruh karyawan berkumpul di satu ruangan.",
+      "ne": "सबै कर्मचारी एउटै कोठामा भेला भए।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "総",
+   "r": "そう",
+   "art": "vor",
+   "de": "gesamt",
+   "en": "total",
+   "id": "total, keseluruhan",
+   "ne": "कुल",
+   "woerter": [
+    {
+     "w": "人口",
+     "r": "じんこう",
+     "de": "Gesamtbevölkerung",
+     "en": "total population",
+     "id": "jumlah penduduk",
+     "ne": "कुल जनसङ्ख्या",
+     "falsch": [
+      "各",
+      "諸",
+      "最"
+     ],
+     "satz": "この{国|くに}の＿は{減|へ}り{続|つづ}けている。",
+     "s": {
+      "de": "Die Gesamtbevölkerung dieses Landes nimmt immer weiter ab.",
+      "en": "The total population of this country keeps falling.",
+      "id": "Jumlah penduduk negara ini terus berkurang.",
+      "ne": "यो देशको कुल जनसङ्ख्या घट्दै गइरहेको छ।"
+     }
+    },
+    {
+     "w": "売上",
+     "r": "うりあげ",
+     "de": "Gesamtumsatz",
+     "en": "total sales",
+     "id": "total penjualan",
+     "ne": "कुल बिक्री",
+     "falsch": [
+      "諸",
+      "最",
+      "準"
+     ],
+     "satz": "{今年|ことし}の＿は{去年|きょねん}より{多|おお}い。",
+     "s": {
+      "de": "Der Gesamtumsatz ist dieses Jahr höher als letztes Jahr.",
+      "en": "Total sales this year are higher than last year.",
+      "id": "Total penjualan tahun ini lebih banyak daripada tahun lalu.",
+      "ne": "यस वर्षको कुल बिक्री गत वर्षभन्दा बढी छ।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Alles zusammengezählt.",
+    "en": "Everything added up.",
+    "id": "Semuanya dijumlahkan.",
+    "ne": "सबै जोडेर।"
+   }
+  },
+  {
+   "s": "半",
+   "r": "はん",
+   "art": "vor",
+   "de": "halb",
+   "en": "half, semi-",
+   "id": "setengah",
+   "ne": "आधा, अर्ध-",
+   "woerter": [
+    {
+     "w": "透明",
+     "r": "とうめい",
+     "de": "halb durchsichtig",
+     "en": "translucent",
+     "id": "setengah transparan",
+     "ne": "अर्धपारदर्शी",
+     "falsch": [
+      "準",
+      "副",
+      "低"
+     ],
+     "satz": "＿の{袋|ふくろ}にごみを{入|い}れる。",
+     "s": {
+      "de": "Der Müll kommt in halb durchsichtige Beutel.",
+      "en": "Put the rubbish in a translucent bag.",
+      "id": "Sampah dimasukkan ke kantong setengah transparan.",
+      "ne": "फोहोर अर्धपारदर्शी झोलामा हाल्ने।"
+     }
+    },
+    {
+     "w": "世紀",
+     "r": "せいき",
+     "de": "halbes Jahrhundert",
+     "en": "half a century",
+     "id": "setengah abad",
+     "ne": "आधा शताब्दी",
+     "falsch": [
+      "準",
+      "副",
+      "低"
+     ],
+     "satz": "この{店|みせ}は＿も{続|つづ}いている。",
+     "s": {
+      "de": "Diesen Laden gibt es schon ein halbes Jahrhundert.",
+      "en": "This shop has been going for half a century.",
+      "id": "Toko ini sudah bertahan setengah abad.",
+      "ne": "यो पसल आधा शताब्दीदेखि चलिरहेको छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "名",
+   "r": "めい",
+   "art": "vor",
+   "de": "berühmt, hervorragend",
+   "en": "famous, great",
+   "id": "terkenal, hebat",
+   "ne": "प्रसिद्ध, उत्कृष्ट",
+   "woerter": [
+    {
+     "w": "場面",
+     "r": "ばめん",
+     "de": "berühmte Szene",
+     "en": "famous scene",
+     "id": "adegan terkenal",
+     "ne": "प्रसिद्ध दृश्य",
+     "falsch": [
+      "高",
+      "最",
+      "総"
+     ],
+     "satz": "この{映画|えいが}には＿が{多|おお}い。",
+     "s": {
+      "de": "In diesem Film gibt es viele berühmte Szenen.",
+      "en": "This film has many famous scenes.",
+      "id": "Film ini punya banyak adegan terkenal.",
+      "ne": "यो चलचित्रमा धेरै प्रसिद्ध दृश्य छन्।"
+     }
+    },
+    {
+     "w": "監督",
+     "r": "かんとく",
+     "de": "großer Regisseur",
+     "en": "great director",
+     "id": "sutradara hebat",
+     "ne": "उत्कृष्ट निर्देशक",
+     "falsch": [
+      "高",
+      "最",
+      "好"
+     ],
+     "satz": "{彼|かれ}は＿として{知|し}られている。",
+     "s": {
+      "de": "Er ist als großer Regisseur bekannt.",
+      "en": "He is known as a great director.",
+      "id": "Dia dikenal sebagai sutradara hebat.",
+      "ne": "उनी उत्कृष्ट निर्देशकका रूपमा चिनिन्छन्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "好",
+   "r": "こう",
+   "art": "vor",
+   "de": "gut, günstig",
+   "en": "good, favourable",
+   "id": "baik, bagus",
+   "ne": "राम्रो, अनुकूल",
+   "woerter": [
+    {
+     "w": "条件",
+     "r": "じょうけん",
+     "de": "gute Bedingungen",
+     "en": "good conditions",
+     "id": "syarat yang bagus",
+     "ne": "राम्रो सर्त",
+     "falsch": [
+      "最",
+      "名",
+      "総"
+     ],
+     "satz": "＿の{仕事|しごと}を{見|み}つけた。",
+     "s": {
+      "de": "Ich habe eine Arbeit mit guten Bedingungen gefunden.",
+      "en": "I found a job with good conditions.",
+      "id": "Aku menemukan pekerjaan dengan syarat yang bagus.",
+      "ne": "राम्रो सर्त भएको काम भेट्टाएँ।"
+     }
+    },
+    {
+     "w": "成績",
+     "r": "せいせき",
+     "de": "gute Leistung",
+     "en": "good results",
+     "id": "hasil yang bagus",
+     "ne": "राम्रो नतिजा",
+     "falsch": [
+      "最",
+      "名",
+      "準"
+     ],
+     "satz": "{姉|あね}はこの{大会|たいかい}で＿を{残|のこ}した。",
+     "s": {
+      "de": "Meine große Schwester hat bei diesem Turnier gut abgeschnitten.",
+      "en": "My big sister achieved good results at this tournament.",
+      "id": "Kakak perempuanku meraih hasil bagus di turnamen ini.",
+      "ne": "दिदीले यो प्रतियोगितामा राम्रो नतिजा ल्याउनुभयो।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "悪",
+   "r": "あく",
+   "art": "vor",
+   "de": "schlecht, schädlich",
+   "en": "bad",
+   "id": "buruk",
+   "ne": "खराब, हानिकारक",
+   "woerter": [
+    {
+     "w": "影響",
+     "r": "えいきょう",
+     "de": "schlechter Einfluss",
+     "en": "bad effect",
+     "id": "pengaruh buruk",
+     "ne": "नराम्रो असर",
+     "falsch": [
+      "低",
+      "不",
+      "非"
+     ],
+     "satz": "たばこは{体|からだ}に＿を{与|あた}える。",
+     "s": {
+      "de": "Rauchen hat einen schlechten Einfluss auf den Körper.",
+      "en": "Smoking has a bad effect on the body.",
+      "id": "Rokok berpengaruh buruk pada tubuh.",
+      "ne": "चुरोटले शरीरमा नराम्रो असर पार्छ।"
+     }
+    },
+    {
+     "w": "天候",
+     "r": "てんこう",
+     "de": "schlechtes Wetter",
+     "en": "bad weather",
+     "id": "cuaca buruk",
+     "ne": "खराब मौसम",
+     "falsch": [
+      "低",
+      "不",
+      "未"
+     ],
+     "satz": "＿のため、{飛行機|ひこうき}が{遅|おく}れた。",
+     "s": {
+      "de": "Wegen des schlechten Wetters hatte das Flugzeug Verspätung.",
+      "en": "The plane was late because of bad weather.",
+      "id": "Pesawat terlambat karena cuaca buruk.",
+      "ne": "खराब मौसमका कारण विमान ढिलो भयो।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "現",
+   "r": "げん",
+   "art": "vor",
+   "de": "jetzig, derzeitig",
+   "en": "present, current",
+   "id": "saat ini",
+   "ne": "हालको",
+   "woerter": [
+    {
+     "w": "段階",
+     "r": "だんかい",
+     "de": "jetziger Stand",
+     "en": "present stage",
+     "id": "tahap saat ini",
+     "ne": "हालको चरण",
+     "falsch": [
+      "最",
+      "再",
+      "元"
+     ],
+     "satz": "＿では、まだ{何|なに}も{決|き}まっていない。",
+     "s": {
+      "de": "Zum jetzigen Stand ist noch nichts entschieden.",
+      "en": "At the present stage, nothing has been decided yet.",
+      "id": "Pada tahap saat ini belum ada yang diputuskan.",
+      "ne": "हालको चरणमा अझै केही तय भएको छैन।"
+     }
+    },
+    {
+     "w": "時点",
+     "r": "じてん",
+     "de": "jetziger Zeitpunkt",
+     "en": "this point in time",
+     "id": "saat ini",
+     "ne": "अहिलेको समय",
+     "falsch": [
+      "最",
+      "再",
+      "元"
+     ],
+     "satz": "＿で{三十人|さんじゅうにん}が{申|もう}し{込|こ}んでいる。",
+     "s": {
+      "de": "Bis jetzt haben sich dreißig Leute angemeldet.",
+      "en": "At this point, thirty people have applied.",
+      "id": "Sampai saat ini sudah tiga puluh orang mendaftar.",
+      "ne": "अहिलेसम्म तीस जनाले आवेदन दिएका छन्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "仮",
+   "r": "かり",
+   "art": "vor",
+   "de": "vorläufig",
+   "en": "provisional",
+   "id": "sementara",
+   "ne": "अस्थायी",
+   "woerter": [
+    {
+     "w": "採用",
+     "r": "さいよう",
+     "de": "Einstellung auf Probe",
+     "en": "trial employment",
+     "id": "diterima masa percobaan",
+     "ne": "परीक्षणकालीन नियुक्ति",
+     "falsch": [
+      "未",
+      "半",
+      "副"
+     ],
+     "satz": "{最初|さいしょ}の{半年|はんとし}は＿だ。",
+     "s": {
+      "de": "Das erste halbe Jahr ist man auf Probe eingestellt.",
+      "en": "The first half year is trial employment.",
+      "id": "Setengah tahun pertama adalah masa percobaan.",
+      "ne": "सुरुको आधा वर्ष परीक्षणकालीन नियुक्ति हो।"
+     }
+    },
+    {
+     "w": "登録",
+     "r": "とうろく",
+     "de": "vorläufige Anmeldung",
+     "en": "provisional registration",
+     "id": "pendaftaran sementara",
+     "ne": "अस्थायी दर्ता",
+     "falsch": [
+      "半",
+      "最",
+      "副"
+     ],
+     "satz": "まずメールで＿をしてください。",
+     "s": {
+      "de": "Bitte melden Sie sich zuerst per Mail vorläufig an.",
+      "en": "Please register provisionally by email first.",
+      "id": "Silakan daftar sementara lewat email dulu.",
+      "ne": "पहिले इमेलबाट अस्थायी दर्ता गर्नुहोस्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "真",
+   "r": "ま",
+   "art": "vor",
+   "de": "genau, mitten",
+   "en": "right, the very",
+   "id": "tepat, persis",
+   "ne": "ठीक, बीचमै",
+   "woerter": [
+    {
+     "w": "夜中",
+     "r": "よなか",
+     "de": "mitten in der Nacht",
+     "en": "the middle of the night",
+     "id": "tengah malam",
+     "ne": "मध्यरात",
+     "falsch": [
+      "全",
+      "最",
+      "半"
+     ],
+     "satz": "{大|おお}きな{音|おと}で、＿に{目|め}が{覚|さ}めた。",
+     "s": {
+      "de": "Von einem lauten Geräusch bin ich mitten in der Nacht aufgewacht.",
+      "en": "A loud noise woke me in the middle of the night.",
+      "id": "Aku terbangun tengah malam karena suara keras.",
+      "ne": "ठूलो आवाजले मध्यरातमा ब्युँझिएँ।"
+     }
+    },
+    {
+     "w": "後ろ",
+     "r": "うしろ",
+     "de": "direkt hinter",
+     "en": "right behind",
+     "id": "tepat di belakang",
+     "ne": "ठीक पछाडि",
+     "falsch": [
+      "全",
+      "高",
+      "準"
+     ],
+     "satz": "{私|わたし}の＿に{犬|いぬ}がいた。",
+     "s": {
+      "de": "Direkt hinter mir war ein Hund.",
+      "en": "There was a dog right behind me.",
+      "id": "Ada anjing tepat di belakangku.",
+      "ne": "मेरो ठीक पछाडि कुकुर थियो।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "率",
+   "r": "りつ",
+   "art": "nach",
+   "de": "Rate, Anteil",
+   "en": "rate",
+   "id": "tingkat, angka",
+   "ne": "दर",
+   "woerter": [
+    {
+     "w": "就職",
+     "r": "しゅうしょく",
+     "de": "Beschäftigungsquote",
+     "en": "employment rate",
+     "id": "tingkat penyerapan kerja",
+     "ne": "रोजगारी दर",
+     "falsch": [
+      "性",
+      "化",
+      "感"
+     ],
+     "satz": "この{大学|だいがく}は＿が{高|たか}い。",
+     "s": {
+      "de": "An dieser Uni finden viele danach eine Stelle.",
+      "en": "This university has a high graduate employment rate.",
+      "id": "Universitas ini punya tingkat penyerapan kerja yang tinggi.",
+      "ne": "यो विश्वविद्यालयको रोजगारी दर उच्च छ।"
+     }
+    },
+    {
+     "w": "成功",
+     "r": "せいこう",
+     "de": "Erfolgsquote",
+     "en": "success rate",
+     "id": "tingkat keberhasilan",
+     "ne": "सफलता दर",
+     "falsch": [
+      "費",
+      "化",
+      "状"
+     ],
+     "satz": "{新|あたら}しい{方法|ほうほう}で＿が{上|あ}がった。",
+     "s": {
+      "de": "Mit der neuen Methode ist die Erfolgsquote gestiegen.",
+      "en": "The success rate went up with the new method.",
+      "id": "Dengan cara baru, tingkat keberhasilan naik.",
+      "ne": "नयाँ तरिकाले सफलता दर बढ्यो।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "性",
+   "r": "せい",
+   "art": "nach",
+   "de": "-heit, -keit",
+   "en": "-ness, -ity",
+   "id": "sifat, ke-…-an",
+   "ne": "-ता, गुण",
+   "woerter": [
+    {
+     "w": "安全",
+     "r": "あんぜん",
+     "de": "Sicherheit",
+     "en": "safety",
+     "id": "keamanan",
+     "ne": "सुरक्षितता",
+     "falsch": [
+      "化",
+      "感",
+      "状"
+     ],
+     "satz": "この{車|くるま}は＿が{高|たか}い。",
+     "s": {
+      "de": "Dieses Auto ist sehr sicher.",
+      "en": "This car is very safe.",
+      "id": "Mobil ini tingkat keamanannya tinggi.",
+      "ne": "यो गाडी धेरै सुरक्षित छ।"
+     }
+    },
+    {
+     "w": "可能",
+     "r": "かのう",
+     "de": "Möglichkeit",
+     "en": "possibility",
+     "id": "kemungkinan",
+     "ne": "सम्भावना",
+     "falsch": [
+      "感",
+      "化",
+      "状"
+     ],
+     "satz": "{午後|ごご}から{雨|あめ}が{降|ふ}る＿がある。",
+     "s": {
+      "de": "Ab dem Nachmittag könnte es regnen.",
+      "en": "It may rain in the afternoon.",
+      "id": "Ada kemungkinan hujan mulai siang.",
+      "ne": "दिउँसोदेखि पानी पर्ने सम्भावना छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "化",
+   "r": "か",
+   "art": "nach",
+   "de": "Wandel zu …, -isierung",
+   "en": "becoming …, -ization",
+   "id": "menjadi, -isasi",
+   "ne": "-करण",
+   "woerter": [
+    {
+     "w": "機械",
+     "r": "きかい",
+     "de": "Umstellung auf Maschinen",
+     "en": "mechanization",
+     "id": "mekanisasi",
+     "ne": "यान्त्रिकीकरण",
+     "falsch": [
+      "性",
+      "風",
+      "流"
+     ],
+     "satz": "{工場|こうじょう}の＿が{進|すす}んでいる。",
+     "s": {
+      "de": "In der Fabrik übernehmen immer mehr Maschinen die Arbeit.",
+      "en": "The factory is becoming more and more mechanized.",
+      "id": "Mekanisasi pabrik terus berjalan.",
+      "ne": "कारखानाको यान्त्रिकीकरण बढ्दै छ।"
+     }
+    },
+    {
+     "w": "高齢",
+     "r": "こうれい",
+     "de": "Alterung (der Gesellschaft)",
+     "en": "ageing (of society)",
+     "id": "penuaan penduduk",
+     "ne": "जनसङ्ख्याको वृद्धता",
+     "falsch": [
+      "性",
+      "感",
+      "順"
+     ],
+     "satz": "{日本|にほん}では＿が{進|すす}んでいる。",
+     "s": {
+      "de": "In Japan wird die Gesellschaft immer älter.",
+      "en": "Japan's population is ageing.",
+      "id": "Di Jepang penuaan penduduk terus berlanjut.",
+      "ne": "जापानमा वृद्ध जनसङ्ख्या बढ्दै छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "感",
+   "r": "かん",
+   "art": "nach",
+   "de": "Gefühl",
+   "en": "sense, feeling",
+   "id": "rasa, perasaan",
+   "ne": "भावना, बोध",
+   "woerter": [
+    {
+     "w": "責任",
+     "r": "せきにん",
+     "de": "Verantwortungsgefühl",
+     "en": "sense of responsibility",
+     "id": "rasa tanggung jawab",
+     "ne": "जिम्मेवारीबोध",
+     "falsch": [
+      "化",
+      "風",
+      "状"
+     ],
+     "satz": "{彼女|かのじょ}は＿が{強|つよ}い。",
+     "s": {
+      "de": "Sie hat ein starkes Verantwortungsgefühl.",
+      "en": "She has a strong sense of responsibility.",
+      "id": "Dia punya rasa tanggung jawab yang kuat.",
+      "ne": "उनमा बलियो जिम्मेवारीबोध छ।"
+     }
+    },
+    {
+     "w": "季節",
+     "r": "きせつ",
+     "de": "Gefühl für die Jahreszeit",
+     "en": "feel of the season",
+     "id": "nuansa musim",
+     "ne": "ऋतुको अनुभूति",
+     "falsch": [
+      "化",
+      "力",
+      "界"
+     ],
+     "satz": "{和菓子|わがし}には＿がある。",
+     "s": {
+      "de": "Japanische Süßigkeiten bringen die Jahreszeit zum Ausdruck.",
+      "en": "Japanese sweets have a feel of the season.",
+      "id": "Kue Jepang punya nuansa musim.",
+      "ne": "जापानी मिठाईमा ऋतुको अनुभूति हुन्छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "力",
+   "r": "りょく",
+   "art": "nach",
+   "de": "Kraft, Fähigkeit",
+   "en": "power, ability",
+   "id": "daya, kemampuan",
+   "ne": "शक्ति, क्षमता",
+   "woerter": [
+    {
+     "w": "集中",
+     "r": "しゅうちゅう",
+     "de": "Konzentration",
+     "en": "concentration",
+     "id": "daya konsentrasi",
+     "ne": "एकाग्रता",
+     "falsch": [
+      "別",
+      "状",
+      "界"
+     ],
+     "satz": "{静|しず}かな{部屋|へや}では＿が{続|つづ}く。",
+     "s": {
+      "de": "In einem ruhigen Zimmer hält die Konzentration länger an.",
+      "en": "In a quiet room, my concentration lasts.",
+      "id": "Di kamar yang tenang, daya konsentrasi bertahan lama.",
+      "ne": "शान्त कोठामा एकाग्रता रहिरहन्छ।"
+     }
+    },
+    {
+     "w": "想像",
+     "r": "そうぞう",
+     "de": "Vorstellungskraft",
+     "en": "imagination",
+     "id": "daya khayal",
+     "ne": "कल्पनाशक्ति",
+     "falsch": [
+      "化",
+      "状",
+      "別"
+     ],
+     "satz": "{本|ほん}を{読|よ}むと＿が{豊|ゆた}かになる。",
+     "s": {
+      "de": "Lesen macht die Vorstellungskraft reicher.",
+      "en": "Reading makes your imagination richer.",
+      "id": "Membaca memperkaya daya khayal.",
+      "ne": "किताब पढ्दा कल्पनाशक्ति बढ्छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "費",
+   "r": "ひ",
+   "art": "nach",
+   "de": "Kosten, Ausgaben",
+   "en": "expenses",
+   "id": "biaya",
+   "ne": "खर्च",
+   "woerter": [
+    {
+     "w": "交通",
+     "r": "こうつう",
+     "de": "Fahrtkosten",
+     "en": "travel expenses",
+     "id": "biaya transportasi",
+     "ne": "यातायात खर्च",
+     "falsch": [
+      "料",
+      "証",
+      "界"
+     ],
+     "satz": "{会社|かいしゃ}が＿を{払|はら}ってくれる。",
+     "s": {
+      "de": "Die Firma zahlt mir die Fahrtkosten.",
+      "en": "The company pays my travel expenses.",
+      "id": "Perusahaan membayar biaya transportasiku.",
+      "ne": "कम्पनीले यातायात खर्च तिरिदिन्छ।"
+     }
+    },
+    {
+     "w": "生活",
+     "r": "せいかつ",
+     "de": "Lebenshaltungskosten",
+     "en": "living expenses",
+     "id": "biaya hidup",
+     "ne": "जीवन निर्वाह खर्च",
+     "falsch": [
+      "料",
+      "証",
+      "率"
+     ],
+     "satz": "{東京|とうきょう}は＿が{高|たか}い。",
+     "s": {
+      "de": "In Tokio ist das Leben teuer.",
+      "en": "Living expenses are high in Tokyo.",
+      "id": "Biaya hidup di Tokyo tinggi.",
+      "ne": "टोकियोमा जीवन निर्वाह खर्च महँगो छ।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Ausgaben für einen ganzen Bereich.",
+    "en": "Spending on a whole area.",
+    "id": "Pengeluaran untuk satu bidang.",
+    "ne": "एउटा क्षेत्रको सम्पूर्ण खर्च।"
+   }
+  },
+  {
+   "s": "代",
+   "r": "だい",
+   "art": "nach",
+   "de": "Geld für …",
+   "en": "cost of, bill",
+   "id": "uang untuk",
+   "ne": "-को पैसा",
+   "woerter": [
+    {
+     "w": "電気",
+     "r": "でんき",
+     "de": "Stromkosten",
+     "en": "electricity bill",
+     "id": "tagihan listrik",
+     "ne": "बिजुलीको पैसा",
+     "falsch": [
+      "証",
+      "界",
+      "率"
+     ],
+     "satz": "{冬|ふゆ}は＿が{高|たか}くなる。",
+     "s": {
+      "de": "Im Winter steigen die Stromkosten.",
+      "en": "Electricity bills go up in winter.",
+      "id": "Tagihan listrik naik di musim dingin.",
+      "ne": "जाडोमा बिजुलीको पैसा बढ्छ।"
+     }
+    },
+    {
+     "w": "バス",
+     "r": "バス",
+     "de": "Fahrgeld für den Bus",
+     "en": "bus fare",
+     "id": "ongkos bus",
+     "ne": "बस भाडा",
+     "falsch": [
+      "費",
+      "料",
+      "状"
+     ],
+     "satz": "{駅|えき}までの＿は{二百円|にひゃくえん}だ。",
+     "s": {
+      "de": "Der Bus bis zum Bahnhof kostet zweihundert Yen.",
+      "en": "The bus fare to the station is two hundred yen.",
+      "id": "Ongkos bus sampai stasiun dua ratus yen.",
+      "ne": "स्टेसनसम्मको बस भाडा दुई सय येन हो।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Was man im Alltag für eine Sache bezahlt.",
+    "en": "What you pay for something in daily life.",
+    "id": "Yang dibayar untuk sesuatu sehari-hari.",
+    "ne": "दैनिक जीवनमा कुनै कुराका लागि तिरिने पैसा।"
+   }
+  },
+  {
+   "s": "料",
+   "r": "りょう",
+   "art": "nach",
+   "de": "Gebühr",
+   "en": "fee, charge",
+   "id": "biaya, tarif",
+   "ne": "शुल्क",
+   "woerter": [
+    {
+     "w": "入場",
+     "r": "にゅうじょう",
+     "de": "Eintritt, Eintrittsgeld",
+     "en": "admission fee",
+     "id": "biaya masuk",
+     "ne": "प्रवेश शुल्क",
+     "falsch": [
+      "費",
+      "力",
+      "状"
+     ],
+     "satz": "この{美術館|びじゅつかん}の＿は{千円|せんえん}だ。",
+     "s": {
+      "de": "Der Eintritt in dieses Museum kostet tausend Yen.",
+      "en": "Admission to this museum is one thousand yen.",
+      "id": "Biaya masuk museum ini seribu yen.",
+      "ne": "यो सङ्ग्रहालयको प्रवेश शुल्क एक हजार येन हो।"
+     }
+    },
+    {
+     "w": "授業",
+     "r": "じゅぎょう",
+     "de": "Studiengebühren",
+     "en": "tuition fees",
+     "id": "uang kuliah",
+     "ne": "पढाइ शुल्क",
+     "falsch": [
+      "証",
+      "率",
+      "状"
+     ],
+     "satz": "{大学|だいがく}の＿を{払|はら}うために{働|はたら}いている。",
+     "s": {
+      "de": "Ich arbeite, um die Studiengebühren zu bezahlen.",
+      "en": "I work to pay my university tuition.",
+      "id": "Aku bekerja untuk membayar uang kuliah.",
+      "ne": "विश्वविद्यालयको शुल्क तिर्न काम गर्दै छु।"
+     }
+    }
+   ],
+   "hinweis": {
+    "de": "Was man für eine Leistung oder Nutzung bezahlt.",
+    "en": "What you pay for a service or for using something.",
+    "id": "Yang dibayar untuk jasa atau pemakaian.",
+    "ne": "सेवा वा प्रयोगका लागि तिरिने पैसा।"
+   }
+  },
+  {
+   "s": "状",
+   "r": "じょう",
+   "art": "nach",
+   "de": "Schreiben, Karte",
+   "en": "letter, card",
+   "id": "surat, kartu",
+   "ne": "पत्र",
+   "woerter": [
+    {
+     "w": "招待",
+     "r": "しょうたい",
+     "de": "Einladungskarte",
+     "en": "invitation (card)",
+     "id": "surat undangan",
+     "ne": "निमन्त्रणा पत्र",
+     "falsch": [
+      "証",
+      "料",
+      "界"
+     ],
+     "satz": "{友|とも}だちから{結婚式|けっこんしき}の＿が{届|とど}いた。",
+     "s": {
+      "de": "Von einer Freundin kam eine Einladung zur Hochzeit.",
+      "en": "A wedding invitation arrived from a friend.",
+      "id": "Undangan pernikahan datang dari teman.",
+      "ne": "साथीबाट विवाहको निमन्त्रणा पत्र आयो।"
+     }
+    },
+    {
+     "w": "年賀",
+     "r": "ねんが",
+     "de": "Neujahrskarte",
+     "en": "New Year's card",
+     "id": "kartu tahun baru",
+     "ne": "नयाँ वर्षको कार्ड",
+     "falsch": [
+      "証",
+      "書",
+      "料"
+     ],
+     "satz": "{祖母|そぼ}は{毎年|まいとし}＿を{書|か}く。",
+     "s": {
+      "de": "Meine Großmutter schreibt jedes Jahr Neujahrskarten.",
+      "en": "My grandmother writes New Year's cards every year.",
+      "id": "Nenekku menulis kartu tahun baru setiap tahun.",
+      "ne": "हजुरआमा हरेक वर्ष नयाँ वर्षको कार्ड लेख्नुहुन्छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "証",
+   "r": "しょう",
+   "art": "nach",
+   "de": "Ausweis, Nachweis",
+   "en": "card, certificate",
+   "id": "kartu, tanda bukti",
+   "ne": "परिचयपत्र, प्रमाण",
+   "woerter": [
+    {
+     "w": "学生",
+     "r": "がくせい",
+     "de": "Studentenausweis",
+     "en": "student ID",
+     "id": "kartu mahasiswa",
+     "ne": "विद्यार्थी परिचयपत्र",
+     "falsch": [
+      "状",
+      "書",
+      "料"
+     ],
+     "satz": "＿を{見|み}せると、{安|やす}くなる。",
+     "s": {
+      "de": "Mit Studentenausweis wird es günstiger.",
+      "en": "It is cheaper if you show your student ID.",
+      "id": "Kalau menunjukkan kartu mahasiswa, jadi lebih murah.",
+      "ne": "विद्यार्थी परिचयपत्र देखाए सस्तो हुन्छ।"
+     }
+    },
+    {
+     "w": "免許",
+     "r": "めんきょ",
+     "de": "Führerschein",
+     "en": "driving licence",
+     "id": "SIM",
+     "ne": "सवारी चालक अनुमतिपत्र",
+     "falsch": [
+      "率",
+      "力",
+      "界"
+     ],
+     "satz": "{運転|うんてん}するときは＿が{必要|ひつよう}だ。",
+     "s": {
+      "de": "Zum Autofahren braucht man den Führerschein.",
+      "en": "You need your licence when you drive.",
+      "id": "Saat menyetir perlu membawa SIM.",
+      "ne": "गाडी चलाउँदा अनुमतिपत्र चाहिन्छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "書",
+   "r": "しょ",
+   "art": "nach",
+   "de": "Schriftstück",
+   "en": "document",
+   "id": "dokumen, buku",
+   "ne": "लिखित कागज",
+   "woerter": [
+    {
+     "w": "説明",
+     "r": "せつめい",
+     "de": "Gebrauchsanweisung",
+     "en": "instruction manual",
+     "id": "buku petunjuk",
+     "ne": "निर्देशन पुस्तिका",
+     "falsch": [
+      "状",
+      "証",
+      "界"
+     ],
+     "satz": "＿を{読|よ}んでから{使|つか}ってください。",
+     "s": {
+      "de": "Bitte lesen Sie vor dem Benutzen die Gebrauchsanweisung.",
+      "en": "Please read the manual before using it.",
+      "id": "Baca buku petunjuk dulu sebelum memakainya.",
+      "ne": "निर्देशन पुस्तिका पढेर मात्र प्रयोग गर्नुहोस्।"
+     }
+    },
+    {
+     "w": "申込",
+     "r": "もうしこみ",
+     "de": "Anmeldeformular",
+     "en": "application form",
+     "id": "formulir pendaftaran",
+     "ne": "आवेदन फारम",
+     "falsch": [
+      "状",
+      "率",
+      "界"
+     ],
+     "satz": "＿に{名前|なまえ}と{住所|じゅうしょ}を{書|か}く。",
+     "s": {
+      "de": "Man schreibt Namen und Adresse auf das Anmeldeformular.",
+      "en": "Write your name and address on the application form.",
+      "id": "Tulis nama dan alamat di formulir pendaftaran.",
+      "ne": "आवेदन फारममा नाम र ठेगाना लेख्ने।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "界",
+   "r": "かい",
+   "art": "nach",
+   "de": "Welt, Kreise",
+   "en": "world of …",
+   "id": "dunia",
+   "ne": "जगत्",
+   "woerter": [
+    {
+     "w": "芸能",
+     "r": "げいのう",
+     "de": "Showgeschäft",
+     "en": "show business",
+     "id": "dunia hiburan",
+     "ne": "मनोरञ्जन जगत्",
+     "falsch": [
+      "派",
+      "順",
+      "状"
+     ],
+     "satz": "{彼女|かのじょ}は{若|わか}いとき＿に{入|はい}った。",
+     "s": {
+      "de": "Sie ging jung ins Showgeschäft.",
+      "en": "She entered show business when she was young.",
+      "id": "Dia masuk dunia hiburan saat masih muda.",
+      "ne": "उनी सानै उमेरमा मनोरञ्जन जगत्मा प्रवेश गरिन्।"
+     }
+    },
+    {
+     "w": "医学",
+     "r": "いがく",
+     "de": "medizinische Fachwelt",
+     "en": "the medical world",
+     "id": "dunia kedokteran",
+     "ne": "चिकित्सा जगत्",
+     "falsch": [
+      "風",
+      "順",
+      "状"
+     ],
+     "satz": "その{発見|はっけん}は＿を{驚|おどろ}かせた。",
+     "s": {
+      "de": "Diese Entdeckung hat die medizinische Fachwelt überrascht.",
+      "en": "The discovery surprised the medical world.",
+      "id": "Penemuan itu mengejutkan dunia kedokteran.",
+      "ne": "त्यो खोजले चिकित्सा जगत्लाई चकित पार्‍यो।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "風",
+   "r": "ふう",
+   "art": "nach",
+   "de": "im Stil von",
+   "en": "-style",
+   "id": "bergaya",
+   "ne": "शैलीको",
+   "woerter": [
+    {
+     "w": "和",
+     "r": "わ",
+     "de": "japanischer Stil",
+     "en": "Japanese style",
+     "id": "gaya Jepang",
+     "ne": "जापानी शैली",
+     "falsch": [
+      "界",
+      "率",
+      "状"
+     ],
+     "satz": "＿の{部屋|へや}でお{茶|ちゃ}を{飲|の}んだ。",
+     "s": {
+      "de": "Wir haben in einem Zimmer im japanischen Stil Tee getrunken.",
+      "en": "We drank tea in a Japanese-style room.",
+      "id": "Kami minum teh di ruangan bergaya Jepang.",
+      "ne": "हामीले जापानी शैलीको कोठामा चिया पियौँ।"
+     }
+    },
+    {
+     "w": "ヨーロッパ",
+     "r": "ヨーロッパ",
+     "de": "europäischer Stil",
+     "en": "European style",
+     "id": "gaya Eropa",
+     "ne": "युरोपेली शैली",
+     "falsch": [
+      "界",
+      "順",
+      "性"
+     ],
+     "satz": "この{町|まち}には＿の{建物|たてもの}が{多|おお}い。",
+     "s": {
+      "de": "In dieser Stadt gibt es viele Gebäude im europäischen Stil.",
+      "en": "This town has many European-style buildings.",
+      "id": "Di kota ini banyak bangunan bergaya Eropa.",
+      "ne": "यो सहरमा युरोपेली शैलीका भवन धेरै छन्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "流",
+   "r": "りゅう",
+   "art": "nach",
+   "de": "nach Art von",
+   "en": "way of, style",
+   "id": "cara, ala",
+   "ne": "तरिका",
+   "woerter": [
+    {
+     "w": "日本",
+     "r": "にほん",
+     "de": "japanische Art",
+     "en": "the Japanese way",
+     "id": "cara Jepang",
+     "ne": "जापानी तरिका",
+     "falsch": [
+      "別",
+      "率",
+      "順"
+     ],
+     "satz": "＿のあいさつを{教|おし}えてもらった。",
+     "s": {
+      "de": "Man hat mir gezeigt, wie man auf japanische Art grüßt.",
+      "en": "I was taught the Japanese way of greeting.",
+      "id": "Aku diajari cara memberi salam ala Jepang.",
+      "ne": "मलाई जापानी तरिकाको अभिवादन सिकाइयो।"
+     }
+    },
+    {
+     "w": "自分",
+     "r": "じぶん",
+     "de": "auf eigene Art",
+     "en": "one's own way",
+     "id": "cara sendiri",
+     "ne": "आफ्नै तरिका",
+     "falsch": [
+      "化",
+      "界",
+      "率"
+     ],
+     "satz": "{料理|りょうり}はいつも＿で{作|つく}っている。",
+     "s": {
+      "de": "Ich koche immer auf meine eigene Art.",
+      "en": "I always cook in my own way.",
+      "id": "Aku selalu memasak dengan cara sendiri.",
+      "ne": "म सधैँ आफ्नै तरिकाले खाना बनाउँछु।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "先",
+   "r": "さき",
+   "art": "nach",
+   "de": "Ort, zu dem etwas führt",
+   "en": "place, destination",
+   "id": "tempat tujuan",
+   "ne": "गन्तव्य, ठाउँ",
+   "woerter": [
+    {
+     "w": "旅行",
+     "r": "りょこう",
+     "de": "Reiseziel",
+     "en": "travel destination",
+     "id": "tempat tujuan wisata",
+     "ne": "घुम्न गएको ठाउँ",
+     "falsch": [
+      "際",
+      "界",
+      "別"
+     ],
+     "satz": "＿で{友|とも}だちにはがきを{書|か}いた。",
+     "s": {
+      "de": "Am Reiseziel habe ich Freunden eine Postkarte geschrieben.",
+      "en": "At my travel destination I wrote a postcard to a friend.",
+      "id": "Di tempat wisata aku menulis kartu pos untuk teman.",
+      "ne": "घुम्न गएको ठाउँबाट साथीलाई पोस्टकार्ड लेखेँ।"
+     }
+    },
+    {
+     "w": "連絡",
+     "r": "れんらく",
+     "de": "Kontaktdaten",
+     "en": "contact details",
+     "id": "kontak",
+     "ne": "सम्पर्क विवरण",
+     "falsch": [
+      "際",
+      "化",
+      "界"
+     ],
+     "satz": "ここに{名前|なまえ}と＿を{書|か}いてください。",
+     "s": {
+      "de": "Bitte schreiben Sie hier Ihren Namen und Ihre Kontaktdaten auf.",
+      "en": "Please write your name and contact details here.",
+      "id": "Tolong tulis nama dan kontak Anda di sini.",
+      "ne": "कृपया यहाँ नाम र सम्पर्क विवरण लेख्नुहोस्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "際",
+   "r": "ぎわ",
+   "art": "nach",
+   "de": "dicht an, kurz vor",
+   "en": "edge, moment of",
+   "id": "tepi, saat",
+   "ne": "छेउ, बेला",
+   "woerter": [
+    {
+     "w": "窓",
+     "r": "まど",
+     "de": "Platz am Fenster",
+     "en": "by the window",
+     "id": "dekat jendela",
+     "ne": "झ्यालको छेउ",
+     "falsch": [
+      "別",
+      "連れ",
+      "順"
+     ],
+     "satz": "＿に{花|はな}が{置|お}いてある。",
+     "s": {
+      "de": "Am Fenster stehen Blumen.",
+      "en": "There are flowers by the window.",
+      "id": "Ada bunga di dekat jendela.",
+      "ne": "झ्यालको छेउमा फूल राखिएको छ।"
+     }
+    },
+    {
+     "w": "別れ",
+     "r": "わかれ",
+     "de": "beim Abschied",
+     "en": "when parting",
+     "id": "saat berpisah",
+     "ne": "छुट्टिने बेला",
+     "falsch": [
+      "先",
+      "順",
+      "沿い"
+     ],
+     "satz": "＿に、{友|とも}だちが{手紙|てがみ}をくれた。",
+     "s": {
+      "de": "Beim Abschied gab mir meine Freundin einen Brief.",
+      "en": "When we parted, my friend gave me a letter.",
+      "id": "Saat berpisah, temanku memberiku surat.",
+      "ne": "छुट्टिने बेला साथीले चिठी दिइन्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "沿い",
+   "r": "ぞい",
+   "art": "nach",
+   "de": "entlang",
+   "en": "along",
+   "id": "sepanjang",
+   "ne": "किनारै किनार",
+   "woerter": [
+    {
+     "w": "川",
+     "r": "かわ",
+     "de": "am Fluss entlang",
+     "en": "along the river",
+     "id": "sepanjang sungai",
+     "ne": "नदी किनार",
+     "falsch": [
+      "付き",
+      "連れ",
+      "順"
+     ],
+     "satz": "{毎朝|まいあさ}、＿の{道|みち}を{散歩|さんぽ}する。",
+     "s": {
+      "de": "Jeden Morgen gehe ich am Fluss entlang spazieren.",
+      "en": "Every morning I walk along the river.",
+      "id": "Setiap pagi aku berjalan-jalan di sepanjang sungai.",
+      "ne": "म हरेक बिहान नदी किनारको बाटोमा हिँड्छु।"
+     }
+    },
+    {
+     "w": "海",
+     "r": "うみ",
+     "de": "am Meer",
+     "en": "along the coast",
+     "id": "tepi laut",
+     "ne": "समुद्र किनार",
+     "falsch": [
+      "付き",
+      "連れ",
+      "順"
+     ],
+     "satz": "＿のホテルに{泊|と}まりたい。",
+     "s": {
+      "de": "Ich möchte in einem Hotel am Meer übernachten.",
+      "en": "I want to stay at a hotel along the coast.",
+      "id": "Aku ingin menginap di hotel tepi laut.",
+      "ne": "म समुद्र किनारको होटलमा बस्न चाहन्छु।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "連れ",
+   "r": "づれ",
+   "art": "nach",
+   "de": "in Begleitung von",
+   "en": "accompanied by",
+   "id": "bersama",
+   "ne": "साथमा लिएर",
+   "woerter": [
+    {
+     "w": "家族",
+     "r": "かぞく",
+     "de": "mit der Familie",
+     "en": "with one's family",
+     "id": "bersama keluarga",
+     "ne": "परिवारसहित",
+     "falsch": [
+      "別",
+      "順",
+      "際"
+     ],
+     "satz": "{日曜日|にちようび}の{公園|こうえん}は＿が{多|おお}い。",
+     "s": {
+      "de": "Sonntags sind im Park viele mit ihrer Familie unterwegs.",
+      "en": "On Sundays there are many families in the park.",
+      "id": "Hari Minggu banyak orang datang ke taman bersama keluarga.",
+      "ne": "आइतबार पार्कमा परिवारसहित आउनेहरू धेरै हुन्छन्।"
+     }
+    },
+    {
+     "w": "子ども",
+     "r": "こども",
+     "de": "mit Kindern",
+     "en": "with children",
+     "id": "bersama anak",
+     "ne": "बच्चासहित",
+     "falsch": [
+      "別",
+      "順",
+      "沿い"
+     ],
+     "satz": "この{店|みせ}は＿でも{入|はい}りやすい。",
+     "s": {
+      "de": "In dieses Lokal kann man auch gut mit Kindern gehen.",
+      "en": "This restaurant is easy to visit even with children.",
+      "id": "Tempat makan ini nyaman juga untuk yang membawa anak.",
+      "ne": "यो पसलमा बच्चासहित पनि सजिलै जान सकिन्छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "別",
+   "r": "べつ",
+   "art": "nach",
+   "de": "nach … getrennt",
+   "en": "by, according to",
+   "id": "menurut",
+   "ne": "अनुसार",
+   "woerter": [
+    {
+     "w": "年齢",
+     "r": "ねんれい",
+     "de": "nach Alter",
+     "en": "by age",
+     "id": "menurut usia",
+     "ne": "उमेर अनुसार",
+     "falsch": [
+      "率",
+      "感",
+      "界"
+     ],
+     "satz": "＿にクラスを{分|わ}ける。",
+     "s": {
+      "de": "Die Klassen werden nach Alter eingeteilt.",
+      "en": "Classes are divided by age.",
+      "id": "Kelas dibagi menurut usia.",
+      "ne": "कक्षा उमेर अनुसार छुट्याइन्छ।"
+     }
+    },
+    {
+     "w": "種類",
+     "r": "しゅるい",
+     "de": "nach Sorten",
+     "en": "by type",
+     "id": "menurut jenis",
+     "ne": "प्रकार अनुसार",
+     "falsch": [
+      "率",
+      "感",
+      "界"
+     ],
+     "satz": "ごみを＿に{集|あつ}める。",
+     "s": {
+      "de": "Der Müll wird nach Sorten gesammelt.",
+      "en": "Rubbish is collected by type.",
+      "id": "Sampah dikumpulkan menurut jenis.",
+      "ne": "फोहोर प्रकार अनुसार सङ्कलन गरिन्छ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "順",
+   "r": "じゅん",
+   "art": "nach",
+   "de": "Reihenfolge",
+   "en": "order",
+   "id": "urutan",
+   "ne": "क्रम",
+   "woerter": [
+    {
+     "w": "番号",
+     "r": "ばんごう",
+     "de": "der Nummer nach",
+     "en": "in numerical order",
+     "id": "sesuai urutan nomor",
+     "ne": "नम्बरको क्रम",
+     "falsch": [
+      "率",
+      "化",
+      "界"
+     ],
+     "satz": "カードを＿に{並|なら}べてください。",
+     "s": {
+      "de": "Bitte legen Sie die Karten der Nummer nach hin.",
+      "en": "Please put the cards in numerical order.",
+      "id": "Tolong susun kartu sesuai urutan nomor.",
+      "ne": "कृपया कार्ड नम्बरको क्रममा राख्नुहोस्।"
+     }
+    },
+    {
+     "w": "年代",
+     "r": "ねんだい",
+     "de": "zeitliche Reihenfolge",
+     "en": "chronological order",
+     "id": "urutan waktu",
+     "ne": "समयको क्रम",
+     "falsch": [
+      "化",
+      "感",
+      "力"
+     ],
+     "satz": "{古|ふる}い{写真|しゃしん}を＿に{並|なら}べた。",
+     "s": {
+      "de": "Ich habe die alten Fotos zeitlich geordnet.",
+      "en": "I put the old photos in chronological order.",
+      "id": "Aku menyusun foto lama sesuai urutan waktu.",
+      "ne": "पुराना फोटो समयको क्रममा राखेँ।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "派",
+   "r": "は",
+   "art": "nach",
+   "de": "Gruppe, Anhänger",
+   "en": "group, faction",
+   "id": "kelompok, golongan",
+   "ne": "समूह, पक्ष",
+   "woerter": [
+    {
+     "w": "少数",
+     "r": "しょうすう",
+     "de": "Minderheit",
+     "en": "minority",
+     "id": "kelompok minoritas",
+     "ne": "अल्पमत",
+     "falsch": [
+      "界",
+      "率",
+      "流"
+     ],
+     "satz": "その{意見|いけん}に{反対|はんたい}の{人|ひと}は＿だった。",
+     "s": {
+      "de": "Die Gegner dieser Meinung waren in der Minderheit.",
+      "en": "Those against that opinion were in the minority.",
+      "id": "Orang yang menentang pendapat itu minoritas.",
+      "ne": "त्यो विचारको विरोध गर्नेहरू अल्पमतमा थिए।"
+     }
+    },
+    {
+     "w": "反対",
+     "r": "はんたい",
+     "de": "Gegner (Seite)",
+     "en": "those against",
+     "id": "pihak yang menentang",
+     "ne": "विरोधी पक्ष",
+     "falsch": [
+      "界",
+      "順",
+      "流"
+     ],
+     "satz": "{会議|かいぎ}では＿のほうが{多|おお}かった。",
+     "s": {
+      "de": "In der Sitzung waren die Gegner in der Mehrheit.",
+      "en": "At the meeting, those against were in the majority.",
+      "id": "Dalam rapat, pihak yang menentang lebih banyak.",
+      "ne": "बैठकमा विरोधी पक्ष बढी थियो।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "済み",
+   "r": "ずみ",
+   "art": "nach",
+   "de": "schon erledigt",
+   "en": "already done",
+   "id": "sudah",
+   "ne": "भइसकेको",
+   "woerter": [
+    {
+     "w": "予約",
+     "r": "よやく",
+     "de": "schon reserviert",
+     "en": "already booked",
+     "id": "sudah dipesan",
+     "ne": "बुक भइसकेको",
+     "falsch": [
+      "沿い",
+      "付き",
+      "連れ"
+     ],
+     "satz": "ホテルはもう＿だ。",
+     "s": {
+      "de": "Das Hotel ist schon reserviert.",
+      "en": "The hotel is already booked.",
+      "id": "Hotelnya sudah dipesan.",
+      "ne": "होटल बुक भइसकेको छ।"
+     }
+    },
+    {
+     "w": "確認",
+     "r": "かくにん",
+     "de": "schon geprüft",
+     "en": "already checked",
+     "id": "sudah dicek",
+     "ne": "जाँचिसकेको",
+     "falsch": [
+      "切れ",
+      "別",
+      "際"
+     ],
+     "satz": "この{書類|しょるい}は＿です。",
+     "s": {
+      "de": "Diese Unterlagen sind schon geprüft.",
+      "en": "These documents have already been checked.",
+      "id": "Dokumen ini sudah dicek.",
+      "ne": "यी कागजात जाँचिसकिएका छन्।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "切れ",
+   "r": "ぎれ",
+   "art": "nach",
+   "de": "abgelaufen, aufgebraucht",
+   "en": "expired, run out",
+   "id": "habis, kedaluwarsa",
+   "ne": "सकिएको",
+   "woerter": [
+    {
+     "w": "期限",
+     "r": "きげん",
+     "de": "abgelaufen",
+     "en": "expired",
+     "id": "kedaluwarsa",
+     "ne": "म्याद सकिएको",
+     "falsch": [
+      "順",
+      "際",
+      "別"
+     ],
+     "satz": "この{牛乳|ぎゅうにゅう}は＿だ。",
+     "s": {
+      "de": "Diese Milch ist abgelaufen.",
+      "en": "This milk has expired.",
+      "id": "Susu ini kedaluwarsa.",
+      "ne": "यो दूधको म्याद सकिएको छ।"
+     }
+    },
+    {
+     "w": "電池",
+     "r": "でんち",
+     "de": "leere Batterie",
+     "en": "dead battery",
+     "id": "baterai habis",
+     "ne": "ब्याट्री सकिएको",
+     "falsch": [
+      "際",
+      "沿い",
+      "連れ"
+     ],
+     "satz": "{時計|とけい}が＿で{止|と}まった。",
+     "s": {
+      "de": "Die Uhr ist stehen geblieben, weil die Batterie leer ist.",
+      "en": "The clock stopped because the battery ran out.",
+      "id": "Jam berhenti karena baterainya habis.",
+      "ne": "ब्याट्री सकिएर घडी रोकियो।"
+     }
+    }
+   ]
+  },
+  {
+   "s": "付き",
+   "r": "つき",
+   "art": "nach",
+   "de": "mit, inklusive",
+   "en": "with, included",
+   "id": "dengan, termasuk",
+   "ne": "सहित",
+   "woerter": [
+    {
+     "w": "家具",
+     "r": "かぐ",
+     "de": "möbliert",
+     "en": "furnished",
+     "id": "dengan perabot",
+     "ne": "फर्निचरसहित",
+     "falsch": [
+      "沿い",
+      "連れ",
+      "切れ"
+     ],
+     "satz": "＿の{部屋|へや}を{借|か}りた。",
+     "s": {
+      "de": "Ich habe ein möbliertes Zimmer gemietet.",
+      "en": "I rented a furnished room.",
+      "id": "Aku menyewa kamar dengan perabot.",
+      "ne": "फर्निचरसहितको कोठा भाडामा लिएँ।"
+     }
+    },
+    {
+     "w": "朝食",
+     "r": "ちょうしょく",
+     "de": "mit Frühstück",
+     "en": "breakfast included",
+     "id": "termasuk sarapan",
+     "ne": "बिहानको खानासहित",
+     "falsch": [
+      "連れ",
+      "切れ",
+      "際"
+     ],
+     "satz": "＿のホテルを{選|えら}んだ。",
+     "s": {
+      "de": "Ich habe ein Hotel mit Frühstück gewählt.",
+      "en": "I chose a hotel with breakfast included.",
+      "id": "Aku memilih hotel yang termasuk sarapan.",
+      "ne": "बिहानको खानासहितको होटल छानेँ।"
+     }
+    }
+   ]
+  }
+ ]
+}
