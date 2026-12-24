@@ -20,6 +20,11 @@
 "r": "ほめられて{顔|かお}が[{赤|あか}らんだ]。",
 "bedeutung": "erröten"
 },
+"赤ん坊|あかんぼう": {
+"s": "[赤ん坊]が気持ちよさそうに眠っている。",
+"de": "Das Baby schläft ganz zufrieden.",
+"r": "[{赤|あか}ん{坊|ぼう}]が{気持|きも}ちよさそうに{眠|ねむ}っている。"
+},
 "赤字|あかじ": {
 "s": "会社は三年続けて[赤字]だ。",
 "de": "Die Firma macht seit drei Jahren Verlust.",

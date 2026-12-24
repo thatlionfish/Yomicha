@@ -43,6 +43,11 @@
 "r": "[{長男|ちょうなん}]は{銀行|ぎんこう}に{勤|つと}めている。",
 "bedeutung": "ältester Sohn"
 },
+"長短|ちょうたん": {
+"s": "どんな方法にも[長短]がある。",
+"de": "Jede Methode hat ihre Vor- und Nachteile.",
+"r": "どんな{方法|ほうほう}にも[{長短|ちょうたん}]がある。"
+},
 "閉じる|とじる": {
 "s": "目を[閉じて]、静かな音楽を聞いた。",
 "de": "Ich schloss die Augen und hörte ruhige Musik.",

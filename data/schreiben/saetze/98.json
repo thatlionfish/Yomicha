@@ -14,6 +14,26 @@
 "de": "Die Beliebtheit dieser Sängerin erreichte letztes Jahr ihren Höhepunkt.",
 "r": "その{歌手|かしゅ}の{人気|にんき}は、{去年|きょねん}[{頂点|ちょうてん}]に{達|たっ}した。"
 },
+"順|じゅん": {
+"s": "名前を呼ばれた[順]に部屋に入ってください。",
+"de": "Bitte betreten Sie den Raum in der Reihenfolge, in der Sie aufgerufen werden.",
+"r": "{名前|なまえ}を{呼|よ}ばれた[{順|じゅん}]に{部屋|へや}に{入|はい}ってください。"
+},
+"順々|じゅんじゅん": {
+"s": "子どもたちは[順々]にバスに乗った。",
+"de": "Die Kinder stiegen der Reihe nach in den Bus.",
+"r": "{子|こ}どもたちは[{順々|じゅんじゅん}]にバスに{乗|の}った。"
+},
+"順番|じゅんばん": {
+"s": "病院で自分の[順番]を待っている。",
+"de": "Ich warte im Krankenhaus, bis ich an der Reihe bin.",
+"r": "{病院|びょういん}で{自分|じぶん}の[{順番|じゅんばん}]を{待|ま}っている。"
+},
+"順調|じゅんちょう": {
+"s": "新しい仕事は[順調]に進んでいる。",
+"de": "Die neue Arbeit geht reibungslos voran.",
+"r": "{新|あたら}しい{仕事|しごと}は[{順調|じゅんちょう}]に{進|すす}んでいる。"
+},
 "頭痛|ずつう": {
 "s": "[頭痛]がひどいので、今日は早く寝る。",
 "de": "Ich habe starke Kopfschmerzen und gehe heute früh schlafen.",

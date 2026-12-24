@@ -1,0 +1,472 @@
+{
+  "id": "2026-12-24-nengajou-2",
+  "date": "2026-12-24",
+  "topic": "jlpt",
+  "type": "meinung",
+  "stufe": 2,
+  "feinstufe": 2.5,
+  "titleDe": "Meinung: Eine einzige Neujahrskarte",
+  "title": [
+    {"t": "一枚", "r": "いちまい", "g": "ein Stück (Karte, Blatt)", "j": 5},
+    {"t": "の"},
+    {"t": "年賀状", "r": "ねんがじょう", "g": "Neujahrskarte"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "in letzter Zeit", "j": 4},
+        {"t": "、"},
+        {"t": "年賀状", "r": "ねんがじょう", "g": "Neujahrskarte"},
+        {"t": "を"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が"},
+        {"t": "だんだん", "g": "allmählich, nach und nach", "j": 5},
+        {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig; 少なくなる = weniger werden", "bg": "wenig", "j": 5},
+        {"t": "なっています", "b": "なる", "g": "werden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In letzter Zeit schreiben allmählich immer weniger Menschen Neujahrskarten."
+    },
+    {
+      "tokens": [
+        {"t": "スマートフォン", "g": "Smartphone"},
+        {"t": "なら", "b": "だ"},
+        {"t": "、"},
+        {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
+        {"t": "も"},
+        {"t": "かからない", "b": "かかる", "g": "kostet nicht, braucht nicht", "bg": "kosten, (Geld/Zeit) brauchen", "j": 5, "gr": "g1"},
+        {"t": "し", "gr": "g1"},
+        {"t": "、"},
+        {"t": "すぐ", "g": "sofort"},
+        {"t": "に"},
+        {"t": "送る", "r": "おくる", "ruby": [["送", "おく"], ["る", ""]], "g": "schicken, senden", "j": 4},
+        {"t": "こと", "g": "Sache; 〜ことができる = können", "j": 4},
+        {"t": "が"},
+        {"t": "できる", "g": "können", "j": 5},
+        {"t": "から"},
+        {"t": "でしょう", "b": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das liegt wohl daran, dass es mit dem Smartphone nichts kostet und man sofort etwas schicken kann."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "も"},
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "全部", "r": "ぜんぶ", "g": "alles, alle", "j": 5},
+        {"t": "メール", "g": "E-Mail, Nachricht"},
+        {"t": "に"},
+        {"t": "して", "b": "する", "g": "machen; メールにする = sich für E-Mail entscheiden", "j": 5},
+        {"t": "しまいました", "b": "しまう", "g": "〜てしまう = (leider) ganz und gar tun", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Auch ich habe letztes Jahr alles per E-Mail erledigt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "しかし", "g": "aber, jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr", "j": 4},
+        {"t": "に"},
+        {"t": "祖父", "r": "そふ", "g": "(mein) Großvater", "j": 4},
+        {"t": "から"},
+        {"t": "届いた", "r": "とどいた", "ruby": [["届", "とど"], ["いた", ""]], "b": "届く", "g": "ankommen (Post)", "j": 3},
+        {"t": "年賀状", "r": "ねんがじょう", "g": "Neujahrskarte"},
+        {"t": "を"},
+        {"t": "読んで", "r": "よんで", "ruby": [["読", "よ"], ["んで", ""]], "b": "読む", "g": "lesen", "j": 5},
+        {"t": "、"},
+        {"t": "考え", "r": "かんがえ", "ruby": [["考", "かんが"], ["え", ""]], "g": "Gedanke, Meinung", "j": 3},
+        {"t": "が"},
+        {"t": "変わりました", "r": "かわりました", "ruby": [["変", "か"], ["わりました", ""]], "b": "変わる", "g": "sich ändern", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Doch als ich an Neujahr dieses Jahres die Karte las, die von meinem Großvater gekommen war, änderte sich meine Meinung."
+    },
+    {
+      "tokens": [
+        {"t": "祖父", "r": "そふ", "g": "(mein) Großvater", "j": 4},
+        {"t": "は"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "が"},
+        {"t": "痛い", "r": "いたい", "ruby": [["痛", "いた"], ["い", ""]], "g": "schmerzhaft, wehtun", "j": 5},
+        {"t": "のに", "g": "obwohl"},
+        {"t": "、"},
+        {"t": "一", "r": "いち", "g": "ein; 一字 = ein Zeichen", "j": 5},
+        {"t": "字", "r": "じ", "g": "Schriftzeichen", "j": 4},
+        {"t": "ずつ", "gr": "g2"},
+        {"t": "ていねいに", "b": "ていねい", "g": "sorgfältig", "j": 4},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "くれた", "b": "くれる", "g": "〜てくれる = (für mich) tun", "j": 4},
+        {"t": "のです", "g": "nämlich (erklärt oder betont)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Obwohl ihm die Hand wehtut, hatte mein Großvater mir Zeichen für Zeichen sorgfältig geschrieben."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "メール", "g": "E-Mail, Nachricht"},
+        {"t": "が"},
+        {"t": "悪い", "r": "わるい", "ruby": [["悪", "わる"], ["い", ""]], "g": "schlecht", "j": 5},
+        {"t": "とは", "g": "dass (betont, oft mit Verneinung)"},
+        {"t": "思いません", "r": "おもいません", "ruby": [["思", "おも"], ["いません", ""]], "b": "思う", "g": "denken, meinen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Ich finde nicht, dass E-Mails schlecht sind."
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "nur, allerdings", "j": 3},
+        {"t": "、"},
+        {"t": "大切な", "r": "たいせつな", "ruby": [["大切", "たいせつ"], ["な", ""]], "b": "大切", "g": "wichtig, wertvoll", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "短くて", "r": "みじかくて", "ruby": [["短", "みじか"], ["くて", ""]], "b": "短い", "g": "kurz", "j": 5},
+        {"t": "も"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst", "j": 5},
+        {"t": "の"},
+        {"t": "手", "r": "て", "g": "Hand", "j": 5},
+        {"t": "で"},
+        {"t": "書いた", "r": "かいた", "ruby": [["書", "か"], ["いた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "言葉", "r": "ことば", "g": "Wort, Worte", "j": 5},
+        {"t": "を"},
+        {"t": "送りたい", "r": "おくりたい", "ruby": [["送", "おく"], ["りたい", ""]], "b": "送る", "g": "schicken, senden", "j": 4},
+        {"t": "と"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, meinen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nur möchte ich wichtigen Menschen Worte schicken, die ich mit eigener Hand geschrieben habe, auch wenn sie kurz sind."
+    },
+    {
+      "tokens": [
+        {"t": "全員", "r": "ぜんいん", "g": "alle (Personen)", "j": 3},
+        {"t": "に"},
+        {"t": "出さなくて", "r": "ださなくて", "ruby": [["出", "だ"], ["さなくて", ""]], "b": "出す", "g": "abschicken, einwerfen", "j": 5, "gr": "g3"},
+        {"t": "も", "gr": "g3"},
+        {"t": "いい", "g": "gut; 〜なくてもいい = nicht müssen", "j": 5, "gr": "g3"},
+        {"t": "のです", "g": "nämlich (erklärt oder betont)"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Man muss nicht allen eine Karte schicken."
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "祖父", "r": "そふ", "g": "(mein) Großvater", "j": 4},
+        {"t": "に"},
+        {"t": "一枚", "r": "いちまい", "g": "ein Stück (Karte, Blatt)", "j": 5},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5, "gr": "g4"},
+        {"t": "つもり", "g": "Absicht, Vorhaben", "j": 4, "gr": "g4"},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Dieses Jahr habe ich vor, zuerst meinem Großvater eine Karte zu schreiben."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜し",
+      "j": 4,
+      "de": "Einfache Form + し: zählt Gründe oder Eigenschaften auf („und außerdem“). Der Satz nennt hier zwei Vorteile: kostet nichts, und es geht sofort.",
+      "ex": "この{店|みせ}は{安|やす}いし、{駅|えき}からも{近|ちか}いです。",
+      "exDe": "Dieses Geschäft ist günstig und außerdem nah am Bahnhof."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ずつ",
+      "j": 4,
+      "de": "Menge + ずつ: jeweils so viel, in gleichen kleinen Schritten. 一字ずつ = Zeichen für Zeichen.",
+      "ex": "{毎日|まいにち}、{漢字|かんじ}を{五|いつ}つずつ{覚|おぼ}えます。",
+      "exDe": "Ich lerne jeden Tag fünf Kanji."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜なくてもいい",
+      "j": 4,
+      "de": "Verb (ない-Form ohne い) + くてもいい: etwas nicht tun müssen, es ist auch ohne in Ordnung. 出す → 出さなくてもいい.",
+      "ex": "{明日|あした}は{早|はや}く{起|お}きなくてもいいです。",
+      "exDe": "Morgen muss ich nicht früh aufstehen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜つもりだ",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + つもり: etwas vorhaben, die feste Absicht haben.",
+      "ex": "{来年|らいねん}、{日本|にほん}へ{行|い}くつもりです。",
+      "exDe": "Ich habe vor, nächstes Jahr nach Japan zu reisen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「考えが{変|か}わりました」とあるが、どういうことか。",
+      "qDe": "Es heißt „meine Meinung hat sich geändert“. Was ist damit gemeint?",
+      "options": ["{年賀状|ねんがじょう}は、もう{全部|ぜんぶ}やめてもいいと思うようになった", "メールのほうが、お金がかからなくていいと{分|わ}かった", "紙にペンで気持ちを{伝|つた}えるのも、いいと思うようになった", "{祖父|そふ}にも、スマートフォンを使ってほしいと思った"],
+      "answer": 2,
+      "explain": "Satz 3, 4 und 7 zusammen: Letztes Jahr schrieb die Person nur Mails. Nach der Karte des Großvaters möchte sie wichtigen Menschen wieder von Hand schreiben.",
+      "evidence": [2, 3, 6],
+      "why": [
+        {
+          "de": "Genau umgekehrt: Ganz ohne Karten war es letztes Jahr. Nach der Karte des Großvaters will die Person wieder schreiben.",
+          "ja": "{反対|はんたい}です。{去年|きょねん}は{全部|ぜんぶ}メールでしたが、{今年|ことし}は{年賀状|ねんがじょう}を{書|か}きます。",
+          "stellen": [[2, "全部メールにしてしまいました"]],
+          "w": [
+            ["年賀状", "{年賀状|ねんがじょう}", "Neujahrskarte"],
+            ["全部", "{全部|ぜんぶ}", "alles, alle"],
+            ["思う", "{思|おも}う", "denken, meinen"],
+            ["反対", "{反対|はんたい}", "Gegenteil"],
+            ["去年", "{去年|きょねん}", "letztes Jahr"],
+            ["今年", "{今年|ことし}", "dieses Jahr"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: Dass Nachrichten nichts kosten, ist der Grund für früher, nicht die neue Meinung.",
+          "ja": "これは、{前|まえ}にメールを{使|つか}った{理由|りゆう}です。{新|あたら}しい{考|かんが}えではありません。",
+          "stellen": [[1, "お金もかからない"]],
+          "w": [
+            ["お金", "お{金|かね}", "Geld"],
+            ["分かる", "{分|わ}かる", "verstehen, wissen"],
+            ["前", "{前|まえ}", "früher, vorher"],
+            ["使う", "{使|つか}う", "benutzen"],
+            ["理由", "{理由|りゆう}", "Grund"],
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["考え", "{考|かんが}え", "Gedanke, Meinung"]
+          ]
+        },
+        {
+          "de": "Richtig: „mit der eigenen Hand geschriebene Worte schicken“ (自分の手で書いた言葉を送りたい) wird mit „mit dem Stift auf Papier Gefühle mitteilen“ umschrieben.",
+          "ja": "{前|まえ}は{全部|ぜんぶ}メールでしたが、{今|いま}は{手|て}で{書|か}いた{言葉|ことば}を{送|おく}りたいと{思|おも}っています。",
+          "stellen": [[6, "自分の手で書いた言葉を送りたい"], [2, "全部メールにしてしまいました"]],
+          "w": [
+            ["紙", "{紙|かみ}", "Papier"],
+            ["気持ち", "{気持|きも}ち", "Gefühl"],
+            ["伝える", "{伝|つた}える", "mitteilen, übermitteln"],
+            ["思う", "{思|おも}う", "denken, meinen"],
+            ["前", "{前|まえ}", "früher, vorher"],
+            ["全部", "{全部|ぜんぶ}", "alles, alle"],
+            ["今", "{今|いま}", "jetzt"],
+            ["手", "{手|て}", "Hand"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["言葉", "{言葉|ことば}", "Wort, Worte"],
+            ["送る", "{送|おく}る", "schicken, senden"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Der Großvater hat eine Karte geschickt. Dass er ein Smartphone benutzen soll, sagt niemand.",
+          "ja": "{祖父|そふ}とスマートフォンの{話|はなし}は{書|か}いてありません。",
+          "stellen": [[3, "祖父から届いた年賀状"]],
+          "w": [
+            ["祖父", "{祖父|そふ}", "(mein) Großvater"],
+            ["使う", "{使|つか}う", "benutzen"],
+            ["思う", "{思|おも}う", "denken, meinen"],
+            ["話", "{話|はなし}", "Thema, Rede"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{祖父|そふ}について、本文の{内容|ないよう}と{合|あ}っているものはどれか。",
+      "qDe": "Welche Aussage über den Großvater stimmt mit dem Text überein?",
+      "options": ["字を書くのは{大変|たいへん}だが、時間をかけて書いた", "手が{痛|いた}いので、{年賀状|ねんがじょう}をメールで送ってきた", "手が{痛|いた}いので、{短|みじか}い{言葉|ことば}だけを書いて出した", "お金がかかるので、{年賀状|ねんがじょう}を{一枚|いちまい}だけ出した"],
+      "answer": 0,
+      "explain": "Satz 5: Obwohl ihm die Hand wehtut, hat der Großvater Zeichen für Zeichen sorgfältig geschrieben.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Richtig: „obwohl die Hand wehtut“ (手が痛いのに) wird zu „Schreiben ist anstrengend“, „Zeichen für Zeichen sorgfältig“ (一字ずつていねいに) zu „hat sich Zeit genommen“.",
+          "ja": "{手|て}が{痛|いた}いのに、{一|いち}{字|じ}ずつ{書|か}きました。だから、{時間|じかん}がかかりました。",
+          "stellen": [[4, "手が痛いのに、一字ずつていねいに"]],
+          "w": [
+            ["字", "{字|じ}", "Schriftzeichen"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["大変", "{大変|たいへん}", "schwer, anstrengend"],
+            ["時間", "{時間|じかん}", "Zeit"],
+            ["手", "{手|て}", "Hand"],
+            ["痛い", "{痛|いた}い", "schmerzhaft, wehtun"]
+          ]
+        },
+        {
+          "de": "Person vertauscht: Die Mails hat die schreibende Person verschickt, nicht der Großvater.",
+          "ja": "メールを{送|おく}ったのは{筆者|ひっしゃ}です。{祖父|そふ}ではありません。",
+          "stellen": [[2, "私も去年は、全部メール"]],
+          "w": [
+            ["手", "{手|て}", "Hand"],
+            ["痛い", "{痛|いた}い", "schmerzhaft, wehtun"],
+            ["年賀状", "{年賀状|ねんがじょう}", "Neujahrskarte"],
+            ["送る", "{送|おく}る", "schicken, senden"],
+            ["筆者", "{筆者|ひっしゃ}", "Verfasser/in des Textes"],
+            ["祖父", "{祖父|そふ}", "(mein) Großvater"]
+          ]
+        },
+        {
+          "de": "Nur halb richtig: Die Hand tut ihm weh, aber dass sein Text kurz war, steht nicht da. „Kurz“ gehört zu dem, was die schreibende Person selbst schicken will.",
+          "ja": "「{短|みじか}くても」は、{筆者|ひっしゃ}が{送|おく}りたい{言葉|ことば}の{話|はなし}です。",
+          "stellen": [[6, "短くても"]],
+          "w": [
+            ["手", "{手|て}", "Hand"],
+            ["痛い", "{痛|いた}い", "schmerzhaft, wehtun"],
+            ["短い", "{短|みじか}い", "kurz"],
+            ["言葉", "{言葉|ことば}", "Wort, Worte"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["出す", "{出|だ}す", "abschicken, einwerfen"],
+            ["筆者", "{筆者|ひっしゃ}", "Verfasser/in des Textes"],
+            ["送る", "{送|おく}る", "schicken, senden"],
+            ["話", "{話|はなし}", "Thema, Rede"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Wie viele Karten der Großvater schrieb, erfährt man nicht. Die eine Karte will die schreibende Person schicken.",
+          "ja": "{一枚|いちまい}{書|か}くのは{筆者|ひっしゃ}です。{祖父|そふ}が{何枚|なんまい}{出|だ}したかは{分|わ}かりません。",
+          "stellen": [[8, "まず祖父に一枚書く"]],
+          "w": [
+            ["お金", "お{金|かね}", "Geld"],
+            ["年賀状", "{年賀状|ねんがじょう}", "Neujahrskarte"],
+            ["出す", "{出|だ}す", "abschicken, einwerfen"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["筆者", "{筆者|ひっしゃ}", "Verfasser/in des Textes"],
+            ["祖父", "{祖父|そふ}", "(mein) Großvater"],
+            ["何枚", "{何枚|なんまい}", "wie viele (Karten)"],
+            ["分かる", "{分|わ}かる", "verstehen, wissen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに{合|あ}うものはどれか。",
+      "qDe": "Was entspricht der Meinung der schreibenden Person?",
+      "options": ["{年賀状|ねんがじょう}は、{全員|ぜんいん}に{一枚|いちまい}ずつ書いたほうがいい", "メールは悪いので、もう使わないほうがいい", "{短|みじか}い{言葉|ことば}では、大切な気持ちは{伝|つた}わらない", "少しの人にだけでも、{年賀状|ねんがじょう}を書くのがいい"],
+      "answer": 3,
+      "explain": "Satz 7 und 8 zusammen: Wichtigen Menschen möchte die Person von Hand schreiben, aber es müssen nicht alle eine Karte bekommen.",
+      "evidence": [5, 6, 7],
+      "why": [
+        {
+          "de": "Das Gegenteil steht im Text: Man muss nicht allen eine Karte schicken.",
+          "ja": "{全員|ぜんいん}に{出|だ}す{必要|ひつよう}はないと{書|か}いてあります。",
+          "stellen": [[7, "全員に出さなくてもいい"]],
+          "w": [
+            ["年賀状", "{年賀状|ねんがじょう}", "Neujahrskarte"],
+            ["全員", "{全員|ぜんいん}", "alle (Personen)"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["出す", "{出|だ}す", "abschicken, einwerfen"],
+            ["必要", "{必要|ひつよう}", "nötig, Notwendigkeit"]
+          ]
+        },
+        {
+          "de": "Falsch: Die Person sagt ausdrücklich, dass sie Mails nicht schlecht findet.",
+          "ja": "メールが{悪|わる}いとは{書|か}いてありません。",
+          "stellen": [[5, "メールが悪いとは思いません"]],
+          "w": [
+            ["悪い", "{悪|わる}い", "schlecht"],
+            ["使う", "{使|つか}う", "benutzen"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Falsch: Auch kurze Worte sind gut, wenn sie von Hand geschrieben sind.",
+          "ja": "{短|みじか}くてもいいと{書|か}いてあります。",
+          "stellen": [[6, "短くても自分の手で書いた言葉"]],
+          "w": [
+            ["短い", "{短|みじか}い", "kurz"],
+            ["言葉", "{言葉|ことば}", "Wort, Worte"],
+            ["大切", "{大切|たいせつ}", "wichtig, wertvoll"],
+            ["気持ち", "{気持|きも}ち", "Gefühl"],
+            ["伝わる", "{伝|つた}わる", "ankommen, verstanden werden"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Richtig: „wichtigen Menschen“ (大切な人には) und „nicht allen“ (全員に出さなくてもいい) werden mit „wenigstens an ein paar Leute“ zusammengefasst.",
+          "ja": "{全員|ぜんいん}ではなくて、{大切|たいせつ}な{人|ひと}に{書|か}けばいいという{考|かんが}えです。",
+          "stellen": [[6, "大切な人には"], [7, "全員に出さなくてもいい"]],
+          "w": [
+            ["少し", "{少|すこ}し", "ein wenig"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["年賀状", "{年賀状|ねんがじょう}", "Neujahrskarte"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["全員", "{全員|ぜんいん}", "alle (Personen)"],
+            ["大切", "{大切|たいせつ}", "wichtig, wertvoll"],
+            ["考え", "{考|かんが}え", "Gedanke, Meinung"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「{全員|ぜんいん}に{出|だ}さなくてもいい」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれか。",
+      "qDe": "Was kommt der Bedeutung von „全員に出さなくてもいい“ am nächsten?",
+      "options": ["みんなに{出|だ}してはいけない", "みんなに{出|だ}す{必要|ひつよう}はない", "だれにも{出|だ}さないほうがいい", "みんなに{出|だ}さなければならない"],
+      "answer": 1,
+      "explain": "〜なくてもいい heißt „nicht müssen“: Es ist erlaubt, aber nicht nötig. 全員 = みんな.",
+      "evidence": [7],
+      "why": [
+        {
+          "de": "〜てはいけない ist ein Verbot („nicht dürfen“). Hier ist es nur nicht nötig.",
+          "ja": "「〜てはいけない」は、だめだという{意味|いみ}です。",
+          "stellen": [[7, "出さなくてもいい"]],
+          "w": [
+            ["出す", "{出|だ}す", "abschicken, einwerfen"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Richtig: 〜なくてもいい = 〜必要はない, also „nicht müssen“.",
+          "ja": "「〜なくてもいい」は、しなくても{大丈夫|だいじょうぶ}だという{意味|いみ}です。",
+          "stellen": [[7, "出さなくてもいい"]],
+          "w": [
+            ["出す", "{出|だ}す", "abschicken, einwerfen"],
+            ["必要", "{必要|ひつよう}", "nötig, Notwendigkeit"],
+            ["大丈夫", "{大丈夫|だいじょうぶ}", "in Ordnung"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Das hieße, niemandem eine Karte zu schicken. Der Text sagt nur: nicht allen.",
+          "ja": "「だれにも」ではありません。{大切|たいせつ}な{人|ひと}には{出|だ}します。",
+          "stellen": [[7, "全員に"]],
+          "w": [
+            ["出す", "{出|だ}す", "abschicken, einwerfen"],
+            ["大切", "{大切|たいせつ}", "wichtig, wertvoll"],
+            ["人", "{人|ひと}", "Mensch, Person"]
+          ]
+        },
+        {
+          "de": "〜なければならない heißt „müssen“ und ist das Gegenteil.",
+          "ja": "「〜なければならない」は、{反対|はんたい}の{意味|いみ}です。",
+          "stellen": [[7, "出さなくてもいい"]],
+          "w": [
+            ["出す", "{出|だ}す", "abschicken, einwerfen"],
+            ["反対", "{反対|はんたい}", "Gegenteil"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

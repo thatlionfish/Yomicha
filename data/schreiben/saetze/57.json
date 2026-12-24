@@ -136,5 +136,20 @@
 "de": "Vor dem Hausbau prüft man den Untergrund.",
 "r": "{家|いえ}を{建|た}てる{前|まえ}に[{地質|ちしつ}]を{調|しら}べる。",
 "bedeutung": "Bodenbeschaffenheit"
+},
+"坊さん|ぼうさん": {
+"s": "寺の[お坊さん]が庭を掃除している。",
+"de": "Der Mönch des Tempels fegt den Garten.",
+"r": "{寺|てら}の[お{坊|ぼう}さん]が{庭|にわ}を{掃除|そうじ}している。"
+},
+"坊っちゃん|ぼっちゃん": {
+"s": "お宅の[坊っちゃん]は、もう小学生ですか。",
+"de": "Ist Ihr Sohn schon in der Grundschule?",
+"r": "お{宅|たく}の[{坊|ぼ}っちゃん]は、もう{小学生|しょうがくせい}ですか。"
+},
+"坊や|ぼうや": {
+"s": "「[坊や]、年はいくつ？」と店の人が聞いた。",
+"de": "„Na, Kleiner, wie alt bist du?“, fragte die Person im Laden.",
+"r": "「[{坊|ぼう}や]、{年|とし}はいくつ？」と{店|みせ}の{人|ひと}が{聞|き}いた。"
 }
 }

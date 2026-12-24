@@ -403,6 +403,11 @@
 "de": "Zur Feier habe ich erstklassigen Tee bekommen.",
 "r": "お{祝|いわ}いに[{上等|じょうとう}]なお{茶|ちゃ}をもらった。"
 },
+"上級|じょうきゅう": {
+"s": "来月から[上級]のクラスで勉強する。",
+"de": "Ab nächstem Monat lerne ich im Kurs für Fortgeschrittene.",
+"r": "{来月|らいげつ}から[{上級|じょうきゅう}]のクラスで{勉強|べんきょう}する。"
+},
 "上達|じょうたつ": {
 "s": "毎日練習すれば、必ず[上達]する。",
 "de": "Wenn man jeden Tag übt, wird man bestimmt besser.",
@@ -1511,6 +1516,16 @@
 "s": "十時[以降]は、大きな音を出さないでください。",
 "de": "Bitte machen Sie ab zehn Uhr keinen lauten Lärm.",
 "r": "{十時|じゅうじ}[{以降|いこう}]は、{大|おお}きな{音|おと}を{出|だ}さないでください。"
+},
+"仮名|かな": {
+"s": "難しい漢字には[仮名]がつけてある。",
+"de": "Schwierige Kanji sind mit Kana versehen.",
+"r": "{難|むずか}しい{漢字|かんじ}には[{仮名|かな}]がつけてある。"
+},
+"仮定|かてい": {
+"s": "雨が降ると[仮定]して、計画を立てた。",
+"de": "Wir haben unter der Annahme geplant, dass es regnet.",
+"r": "{雨|あめ}が{降|ふ}ると[{仮定|かてい}]して、{計画|けいかく}を{立|た}てた。"
 },
 "任す|まかす": {
 "s": "細かいことは君に[任す]よ。",

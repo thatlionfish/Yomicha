@@ -32,5 +32,10 @@
 "s": "山に登るなら、動きやすい[格好]で来てください。",
 "de": "Wenn wir auf den Berg steigen, kommen Sie bitte in bequemer Kleidung.",
 "r": "{山|やま}に{登|のぼ}るなら、{動|うご}きやすい[{格好|かっこう}]で{来|き}てください。"
+},
+"案内|あんない": {
+"s": "友だちに京都の町を[案内]してもらった。",
+"de": "Ein Freund hat mir die Stadt Kyoto gezeigt.",
+"r": "{友|とも}だちに{京都|きょうと}の{町|まち}を[{案内|あんない}]してもらった。"
 }
 }

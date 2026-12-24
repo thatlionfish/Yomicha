@@ -110,6 +110,11 @@
 "de": "Ich habe noch nicht entschieden, welches Studienfach ich wähle.",
 "r": "どの[{学科|がっか}]に{進|すす}むか、まだ{決|き}めていない。"
 },
+"学級|がっきゅう": {
+"s": "[学級]のみんなで旅行の計画を立てた。",
+"de": "Die ganze Klasse hat zusammen die Reise geplant.",
+"r": "[{学級|がっきゅう}]のみんなで{旅行|りょこう}の{計画|けいかく}を{立|た}てた。"
+},
 "学習|がくしゅう": {
 "s": "パソコンで外国語を[学習]している。",
 "de": "Ich lerne am Computer eine Fremdsprache.",
@@ -173,6 +178,11 @@
 "s": "新しい駅ビルが来月[完成]する。",
 "de": "Das neue Bahnhofsgebäude wird nächsten Monat fertiggestellt.",
 "r": "{新|あたら}しい{駅|えき}ビルが{来月|らいげつ}[{完成|かんせい}]する。"
+},
+"定価|ていか": {
+"s": "この本を[定価]の半分で買った。",
+"de": "Ich habe dieses Buch zum halben Festpreis gekauft.",
+"r": "この{本|ほん}を[{定価|ていか}]の{半分|はんぶん}で{買|か}った。"
 },
 "定規|じょうぎ": {
 "s": "[定規]を使ってまっすぐな線を引いた。",
@@ -344,6 +354,11 @@
 "s": "夜行列車の[寝台]で、ぐっすり眠れた。",
 "de": "In der Liege des Nachtzugs konnte ich tief schlafen.",
 "r": "{夜行|やこう}{列車|れっしゃ}の[{寝台|しんだい}]で、ぐっすり{眠|ねむ}れた。"
+},
+"寝坊|ねぼう": {
+"s": "今朝は[寝坊]して、電車に乗り遅れた。",
+"de": "Heute Morgen habe ich verschlafen und den Zug verpasst.",
+"r": "{今朝|けさ}は[{寝坊|ねぼう}]して、{電車|でんしゃ}に{乗|の}り{遅|おく}れた。"
 },
 "寝間着|ねまき": {
 "s": "寒いので、あたたかい[寝間着]を着て寝る。",

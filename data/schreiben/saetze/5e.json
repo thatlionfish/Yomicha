@@ -62,6 +62,11 @@
 "de": "Im Zug nicht laut zu sprechen, ist selbstverständlich.",
 "r": "{電車|でんしゃ}の{中|なか}で{大|おお}きな{声|こえ}で{話|はな}さないのは[{常識|じょうしき}]だ。"
 },
+"平仮名|ひらがな": {
+"s": "漢字が分からないときは、[平仮名]で書いてもいい。",
+"de": "Wenn man das Kanji nicht kennt, darf man es in Hiragana schreiben.",
+"r": "{漢字|かんじ}が{分|わ}からないときは、[{平仮名|ひらがな}]で{書|か}いてもいい。"
+},
 "平凡|へいぼん": {
 "s": "[平凡]な毎日だが、わたしは幸せだ。",
 "de": "Mein Alltag ist gewöhnlich, aber ich bin glücklich.",

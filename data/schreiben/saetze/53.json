@@ -29,6 +29,11 @@
 "de": "Der Taifun zieht nach Norden.",
 "r": "{台風|たいふう}は[{北|きた}]へ{進|すす}んでいる。"
 },
+"北極|ほっきょく": {
+"s": "[北極]の氷が少しずつ減っている。",
+"de": "Das Eis am Nordpol nimmt nach und nach ab.",
+"r": "[{北極|ほっきょく}]の{氷|こおり}が{少|すこ}しずつ{減|へ}っている。"
+},
 "区|く": {
 "s": "姉は東京の静かな[区]に住んでいる。",
 "de": "Meine ältere Schwester wohnt in einem ruhigen Bezirk von Tokio.",
@@ -131,6 +136,11 @@
 "de": "Dieses Land erstreckt sich lang von Nord nach Süd.",
 "r": "この{国|くに}は[{南北|なんぼく}]に{長|なが}い。",
 "bedeutung": "Süden und Norden"
+},
+"南極|なんきょく": {
+"s": "[南極]には、たくさんのペンギンがいる。",
+"de": "In der Antarktis gibt es viele Pinguine.",
+"r": "[{南極|なんきょく}]には、たくさんのペンギンがいる。"
 },
 "単なる|たんなる": {
 "s": "それは[単なる]うわさにすぎない。",

@@ -42,6 +42,11 @@
 "de": "Räumen Sie bitte den Tisch auf, wenn das Essen vorbei ist.",
 "r": "{食事|しょくじ}が{終|お}わったら、テーブルの{上|うえ}を[{片付|かたづ}けて]ください。"
 },
+"片仮名|かたかな": {
+"s": "外国人の名前は、ふつう[片仮名]で書く。",
+"de": "Ausländische Namen schreibt man normalerweise in Katakana.",
+"r": "{外国人|がいこくじん}の{名前|なまえ}は、ふつう[{片仮名|かたかな}]で{書|か}く。"
+},
 "片寄る|かたよる": {
 "s": "食事の内容が[片寄る]と、体によくない。",
 "de": "Wenn das Essen einseitig ist, ist es nicht gut für den Körper.",
@@ -79,6 +84,11 @@
 "de": "Am Himmel sah man ein leuchtendes Objekt.",
 "r": "{空|そら}に{光|ひか}る[{物体|ぶったい}]が{見|み}えた。",
 "bedeutung": "Gegenstand, Körper"
+},
+"物価|ぶっか": {
+"s": "[物価]が上がって、生活が苦しくなった。",
+"de": "Die Preise sind gestiegen, und das Leben ist schwerer geworden.",
+"r": "[{物価|ぶっか}]が{上|あ}がって、{生活|せいかつ}が{苦|くる}しくなった。"
 },
 "物差し|ものさし": {
 "s": "[物差し]を使って、紙の長さを測った。",

@@ -18,6 +18,11 @@
 "紙": "し"
 }
 },
+"級|きゅう": {
+"s": "来年、一つ上の[級]の試験を受けるつもりだ。",
+"de": "Nächstes Jahr will ich die Prüfung der nächsthöheren Stufe ablegen.",
+"r": "{来年|らいねん}、{一|ひと}つ{上|うえ}の[{級|きゅう}]の{試験|しけん}を{受|う}けるつもりだ。"
+},
 "終える|おえる": {
 "s": "今日の仕事を早めに[終えた]。",
 "de": "Ich habe die heutige Arbeit früh beendet.",

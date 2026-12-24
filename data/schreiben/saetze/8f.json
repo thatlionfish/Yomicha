@@ -14,6 +14,40 @@
 "de": "Weil es mir nicht passte, habe ich die Einladung abgelehnt.",
 "r": "{都合|つごう}が{悪|わる}く、{招待|しょうたい}を[{辞退|じたい}]した。"
 },
+"農家|のうか": {
+"s": "この[農家]では、野菜と米を作っている。",
+"de": "Dieser Bauernhof baut Gemüse und Reis an.",
+"r": "この[{農家|のうか}]では、{野菜|やさい}と{米|こめ}を{作|つく}っている。",
+"lesungen": {
+"米": "こめ"
+}
+},
+"農業|のうぎょう": {
+"s": "兄は会社を辞めて[農業]を始めた。",
+"de": "Mein älterer Bruder hat seine Firma verlassen und mit Landwirtschaft angefangen.",
+"r": "{兄|あに}は{会社|かいしゃ}を{辞|や}めて[{農業|のうぎょう}]を{始|はじ}めた。"
+},
+"農民|のうみん": {
+"s": "昔、この村の[農民]は米で税を納めた。",
+"de": "Früher zahlten die Bauern dieses Dorfes ihre Steuern in Reis.",
+"r": "{昔|むかし}、この{村|むら}の[{農民|のうみん}]は{米|こめ}で{税|ぜい}を{納|おさ}めた。",
+"lesungen": {
+"米": "こめ"
+}
+},
+"農産物|のうさんぶつ": {
+"s": "駅前の市場で地元の[農産物]を売っている。",
+"de": "Auf dem Markt vor dem Bahnhof werden Agrarprodukte aus der Region verkauft.",
+"r": "{駅前|えきまえ}の{市場|いちば}で{地元|じもと}の[{農産物|のうさんぶつ}]を{売|う}っている。",
+"lesungen": {
+"市場": "いちば"
+}
+},
+"農薬|のうやく": {
+"s": "この野菜は[農薬]を使わずに育てられた。",
+"de": "Dieses Gemüse wurde ohne Pflanzenschutzmittel angebaut.",
+"r": "この{野菜|やさい}は[{農薬|のうやく}]を{使|つか}わずに{育|そだ}てられた。"
+},
 "迎え|むかえ": {
 "s": "雨なので、母が車で[迎え]に来てくれた。",
 "de": "Weil es regnete, hat mich meine Mutter mit dem Auto abgeholt.",

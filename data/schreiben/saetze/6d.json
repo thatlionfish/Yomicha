@@ -87,6 +87,11 @@
 "de": "Reisbrei ist ein leicht verdauliches Essen.",
 "r": "おかゆは[{消化|しょうか}]にいい{食|た}べ{物|もの}だ。"
 },
+"消極的|しょうきょくてき": {
+"s": "彼は新しい計画に[消極的]な態度を見せた。",
+"de": "Er zeigte sich dem neuen Plan gegenüber zurückhaltend.",
+"r": "{彼|かれ}は{新|あたら}しい{計画|けいかく}に[{消極的|しょうきょくてき}]な{態度|たいど}を{見|み}せた。"
+},
 "消費|しょうひ": {
 "s": "冬は電気の[消費]が多くなる。",
 "de": "Im Winter steigt der Stromverbrauch.",

@@ -93,6 +93,11 @@
 "de": "Ein angenehmer Morgen, nicht wahr?",
 "r": "{気持|きも}ちのいい[{朝|あさ}]ですね。"
 },
+"朝寝坊|あさねぼう": {
+"s": "休みの日は、つい[朝寝坊]をしてしまう。",
+"de": "An freien Tagen schlafe ich unwillkürlich lange.",
+"r": "{休|やす}みの{日|ひ}は、つい[{朝寝坊|あさねぼう}]をしてしまう。"
+},
 "朝御飯|あさごはん": {
 "s": "今朝は[朝御飯]を食べる時間がなかった。",
 "de": "Heute Morgen hatte ich keine Zeit zu frühstücken.",

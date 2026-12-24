@@ -28,6 +28,11 @@
 "de": "Mein Großvater soll nächste Woche aus dem Krankenhaus entlassen werden.",
 "r": "{祖父|そふ}は{来週|らいしゅう}[{退院|たいいん}]する{予定|よてい}です。"
 },
+"送り仮名|おくりがな": {
+"s": "この漢字の[送り仮名]を間違えてしまった。",
+"de": "Ich habe bei diesem Kanji die Okurigana falsch geschrieben.",
+"r": "この{漢字|かんじ}の[{送|おく}り{仮名|がな}]を{間違|まちが}えてしまった。"
+},
 "送る|おくる": {
 "s": "実家の母に果物を[送った]。",
 "de": "Ich habe meiner Mutter Obst geschickt.",
@@ -313,6 +318,11 @@
 "s": "雪で[道路]がすべりやすい。",
 "de": "Wegen des Schnees ist die Straße rutschig.",
 "r": "{雪|ゆき}で[{道路|どうろ}]がすべりやすい。"
+},
+"道順|みちじゅん": {
+"s": "駅から会場までの[道順]を教えてください。",
+"de": "Bitte erklären Sie mir den Weg vom Bahnhof zum Veranstaltungsort.",
+"r": "{駅|えき}から{会場|かいじょう}までの[{道順|みちじゅん}]を{教|おし}えてください。"
 },
 "達する|たっする": {
 "s": "気温は昼ごろに三十度に[達する]だろう。",

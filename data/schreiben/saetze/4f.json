@@ -411,6 +411,16 @@
 "de": "Diese Fabrik versorgt die Stadt mit Strom.",
 "r": "この{工場|こうじょう}は、{町|まち}に{電気|でんき}を[{供給|きょうきゅう}]している。"
 },
+"価値|かち": {
+"s": "この映画は、もう一度見る[価値]がある。",
+"de": "Dieser Film ist es wert, noch einmal gesehen zu werden.",
+"r": "この{映画|えいが}は、もう{一度|いちど}{見|み}る[{価値|かち}]がある。"
+},
+"価格|かかく": {
+"s": "店によって商品の[価格]が違う。",
+"de": "Je nach Geschäft ist der Preis der Ware unterschiedlich.",
+"r": "{店|みせ}によって{商品|しょうひん}の[{価格|かかく}]が{違|ちが}う。"
+},
 "便|びん": {
 "s": "次の[便]は午後三時に出発します。",
 "de": "Der nächste Flug startet um drei Uhr nachmittags.",

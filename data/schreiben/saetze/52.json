@@ -155,6 +155,11 @@
 "r": "{大雪|おおゆき}のため、[{列車|れっしゃ}]が{一時間|いちじかん}{遅|おく}れた。",
 "bedeutung": "Zug (Eisenbahn)"
 },
+"初級|しょきゅう": {
+"s": "この本は[初級]の学習者に向いている。",
+"de": "Dieses Buch eignet sich für Lernende der Anfängerstufe.",
+"r": "この{本|ほん}は[{初級|しょきゅう}]の{学習者|がくしゅうしゃ}に{向|む}いている。"
+},
 "判|はん": {
 "s": "この雑誌は[判]が大きい。",
 "de": "Diese Zeitschrift hat ein großes Format.",
