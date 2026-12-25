@@ -25,7 +25,8 @@
         {"t": "出た", "r": "でた", "ruby": [["出", "で"], ["た", ""]], "b": "出る", "g": "aufbrechen; 旅に出る = auf Reisen gehen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Letzten Monat bin ich zum ersten Mal allein auf Reisen gegangen."
     },
     {
       "tokens": [
@@ -43,7 +44,8 @@
         {"t": "だ", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Ich war in einer kleinen Stadt in den Bergen."
     },
     {
       "tokens": [
@@ -119,7 +121,8 @@
         {"t": "した", "b": "する", "g": "machen, tun; 〜ことにする = sich entscheiden, … zu tun", "j": 5, "bg": "tun, machen"},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "In der Stadt habe ich einen alten Tempel besichtigt und die Leute nach dem Weg gefragt."
     },
     {
       "tokens": [
@@ -162,7 +165,8 @@
         {"t": "だ", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Das Gute am Alleinreisen ist, dass man alles selbst entscheiden kann."
     },
     {
       "tokens": [
@@ -182,7 +186,8 @@
         {"t": "ない", "g": "nicht (Verneinung)", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Auch wenn man seine Pläne ändern möchte, muss man niemanden fragen."
     },
     {
       "p": true,
@@ -279,7 +284,8 @@
       "options": ["{新幹線|しんかんせん}が高かったから", "急ぐ旅ではなかったから", "{新幹線|しんかんせん}が止まっていたから", "町の人にすすめられたから"],
       "answer": 1,
       "explain": "Satz 3: 急ぐ旅ではないので、普通の電車でゆっくり行くことにした. Vom Preis steht im Text nichts.",
-      "evidence": [2]
+      "evidence": [2],
+      "optDe": ["weil der Shinkansen teuer war", "weil es keine eilige Reise war", "weil der Shinkansen nicht fuhr", "weil Leute aus der Stadt es empfohlen haben"]
     },
     {
       "kind": "inhalt",
@@ -288,7 +294,9 @@
       "options": ["町の人が親切だったから", "道がわからなかったから", "一人で旅をしていたから", "小さな町だったから"],
       "answer": 2,
       "explain": "Satz 6: 一人だったおかげで、知らない人とも自然に話せた – der Grund ist, dass sie allein unterwegs war.",
-      "evidence": [5]
+      "evidence": [5],
+      "optDe": ["weil die Leute in der Stadt freundlich waren", "weil sie den Weg nicht kannte", "weil sie allein unterwegs war", "weil es eine kleine Stadt war"],
+      "unterschied": "一人（ひとり）だった sagt nur „ich war allein“. 一人で旅（たび）をする sagt auch, was man dabei tut: allein reisen."
     },
     {
       "kind": "inhalt",
@@ -297,7 +305,8 @@
       "options": ["一人の時間だけを大切にするようになった", "いつも友だちと旅行するようになった", "一人の時間も人と過ごす時間も大切にするようになった", "予定をだれかに相談するようになった"],
       "answer": 2,
       "explain": "Satz 10: 一人の時間も人と過ごす時間も、どちらも大切にするようになった – beides. Satz 9 zeigt, warum: Sie wollte den Geschmack mit jemandem teilen.",
-      "evidence": [8, 9]
+      "evidence": [8, 9],
+      "optDe": ["Ihr ist jetzt nur noch die Zeit allein wichtig.", "Sie reist jetzt immer mit Freunden.", "Ihr sind jetzt beide wichtig: die Zeit allein und die mit anderen.", "Sie bespricht ihre Pläne jetzt mit jemandem."]
     },
     {
       "kind": "sprache",

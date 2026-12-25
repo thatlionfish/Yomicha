@@ -31,7 +31,8 @@
         {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Es ist kalt geworden, die Zeit der Wollpullover ist da."
     },
     {
       "tokens": [
@@ -244,7 +245,9 @@
       "options": ["{暖|あたた}かくて{軽|かる}いセーターを着たとき", "ウールに合った{洗剤|せんざい}で洗ったとき", "正しくない方法で洗ったとき", "平らな所に置いて{乾|かわ}かしたとき"],
       "answer": 2,
       "explain": "Satz 2: 洗い方を間違えると、縮んでしまう – wer falsch wäscht (= 正しくない方法で洗う), riskiert, dass die Wolle einläuft. Wollwaschmittel und flaches Trocknen werden in Satz 4–5 gerade empfohlen.",
-      "evidence": [1]
+      "evidence": [1],
+      "optDe": ["wenn man einen warmen, leichten Pullover trägt", "wenn man ihn mit einem Waschmittel für Wolle wäscht", "wenn man ihn falsch wäscht", "wenn man ihn auf einer flachen Unterlage trocknet"],
+      "unterschied": "間違（まちが）える heißt „einen Fehler machen“. 正（ただ）しくない方法（ほうほう）heißt „eine Methode, die nicht richtig ist“. Einmal geht es um das Tun, einmal um die Methode."
     },
     {
       "kind": "inhalt",
@@ -253,7 +256,9 @@
       "options": ["つるして{干|ほ}すと、セーターの大きさや形が変わるから", "ハンガーにかけると、ウールが{縮|ちぢ}んでしまうから", "ハンガーにかけると、{乾|かわ}くまでに時間がかかるから", "風通しのいい所にハンガーをかけられないから"],
       "answer": 0,
       "explain": "Satz 5: ハンガーにかけると形が伸びてしまうため – auf dem Bügel dehnt sich der Pullover (= 大きさや形が変わる). Vom Einlaufen spricht Satz 2, aber als Folge falschen Waschens, nicht des Bügels.",
-      "evidence": [1, 4]
+      "evidence": [1, 4],
+      "optDe": ["weil sich beim Trocknen im Hängen Größe und Form des Pullovers ändern", "weil die Wolle auf dem Bügel einläuft", "weil das Trocknen auf dem Bügel lange dauert", "weil man an luftigen Orten keinen Bügel aufhängen kann"],
+      "unterschied": "伸（の）びる sagt genau, was passiert: Der Pullover wird länger. 大（おお）きさや形（かたち）が変（か）わる sagt nur, dass er danach anders aussieht."
     },
     {
       "kind": "inhalt",
@@ -262,7 +267,9 @@
       "options": ["三十度ぐらいの水で、毎回やさしく洗う", "すぐに店に持っていって、洗ってもらう", "ハンガーにかけて、平らな所で休ませる", "ほこりを落として、空気がよく通る場所に置いておく"],
       "answer": 3,
       "explain": "Satz 6–7: Nach einem Tag Tragen genügt es, ihn zu bürsten (= ほこりを落とす) und an einem luftigen Ort (風通しのいい所 = 空気がよく通る場所) ruhen zu lassen. Das Geschäft bietet nur Beratung an (Satz 8), und vom Bügel rät Satz 5 ab.",
-      "evidence": [5, 6]
+      "evidence": [5, 6],
+      "optDe": ["ihn jedes Mal sanft in etwa 30 Grad warmem Wasser waschen", "ihn gleich in den Laden bringen und waschen lassen", "ihn auf den Bügel hängen und auf einer flachen Unterlage ruhen lassen", "den Staub entfernen und ihn an einen gut belüfteten Ort legen"],
+      "unterschied": "風通（かぜとお）し heißt, wie gut der Wind durchkommt. 空気（くうき）が通（とお）る sagt es einfacher: Luft kommt durch."
     },
     {
       "kind": "inhalt",
@@ -271,7 +278,9 @@
       "options": ["ウールのセーターは、家で洗ってはいけない", "自宅で{洗濯|せんたく}できるかどうかは、服に付いている説明を見て判断する", "洗う前には、必ず店員に相談しなければならない", "強くこすって洗えば、セーターの形は{伸|の}びない"],
       "answer": 1,
       "explain": "Satz 3–4: Vor dem Waschen das Etikett innen (表示 = 服に付いている説明) prüfen und sich danach richten; nur 家で洗ってもいい場合 wäscht man zu Hause. Zu Hause waschen ist also nicht verboten, die Beratung ist ein Angebot für Unsichere (Satz 8), und kräftiges Reiben soll man gerade vermeiden (Satz 4).",
-      "evidence": [2, 3, 7]
+      "evidence": [2, 3, 7],
+      "optDe": ["Wollpullover darf man nicht zu Hause waschen.", "Ob man ihn zu Hause waschen kann, sieht man an der Angabe im Kleidungsstück.", "Vor dem Waschen muss man unbedingt das Personal fragen.", "Wenn man ihn kräftig reibt, leiert er nicht aus."],
+      "unterschied": "表示（ひょうじ）ist das Etikett mit den Zeichen. 説明（せつめい）ist jede Art von Erklärung, also ein weiteres Wort."
     }
   ],
   "sources": []

@@ -178,7 +178,8 @@
         {"t": "している", "b": "する", "g": "machen, tun", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Das Forschungsteam hofft, dass dieser Ort für die Suche nach der Antwort wichtig wird."
     },
     {
       "tokens": [
@@ -250,7 +251,8 @@
       "options": ["{石器|せっき}が見つかったのは今年だ", "{調査|ちょうさ}はもう終わった", "去年、日本で最も古いとみられる{石器|せっき}が見つかった", "{石器|せっき}は四百点だけ見つかった"],
       "answer": 2,
       "explain": "Satz 2: 去年、日本で最も古いとみられる … 石器が発見され. Laut Satz 1 geht die Grabung weiter; laut Satz 4 kamen später noch über 400 weitere Stücke dazu.",
-      "evidence": [0, 1, 3]
+      "evidence": [0, 1, 3],
+      "optDe": ["Die Steinwerkzeuge wurden dieses Jahr gefunden.", "Die Untersuchung ist schon beendet.", "Letztes Jahr wurden Steinwerkzeuge gefunden, die als die ältesten Japans gelten.", "Es wurden nur 400 Steinwerkzeuge gefunden."]
     },
     {
       "kind": "inhalt",
@@ -259,7 +261,8 @@
       "options": ["{石器|せっき}の数", "人類がいつ、どの道を通って日本{列島|れっとう}に来たのか", "{調査|ちょうさ}がどこで行われているのか", "市が何をしたいのか"],
       "answer": 1,
       "explain": "Satz 5: 人類がいつ、どの道を通ってやって来たのかについては、まだ分かっていないことが多い.",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["die Zahl der Steinwerkzeuge", "wann und auf welchem Weg die Menschen auf die japanischen Inseln kamen", "wo die Untersuchung stattfindet", "was die Stadt machen möchte"]
     },
     {
       "kind": "inhalt",
@@ -268,7 +271,9 @@
       "options": ["研究所に売りたい", "教育や観光の場として活用したい", "{発掘|はっくつ}をやめたい", "新しい研究所を作りたい"],
       "answer": 1,
       "explain": "Satz 7: この場所を教育や観光の場として活用したい考えを示している.",
-      "evidence": [6]
+      "evidence": [6],
+      "optDe": ["Sie will sie an das Forschungsinstitut verkaufen.", "Sie will sie als Ort für Bildung und Tourismus nutzen.", "Sie will die Ausgrabung beenden.", "Sie will ein neues Forschungsinstitut bauen."],
+      "unterschied": "学習（がくしゅう）ist das Lernen selbst, 教育（きょういく）die Bildung, die man anderen gibt. 活用（かつよう）する heißt: etwas so nutzen, dass es viel bringt."
     },
     {
       "kind": "sprache",
@@ -277,7 +282,9 @@
       "options": ["ちょうど", "約", "以上", "まだ"],
       "answer": 1,
       "explain": "およそ heißt „ungefähr“, wie 約 (Satz 2 und 3).",
-      "evidence": [2]
+      "evidence": [2],
+      "optDe": ["genau", "ungefähr", "mehr als", "noch"],
+      "unterschied": "およそ steht am Anfang und klingt ruhig und förmlich. 約（やく）steht direkt vor der Zahl, so wie in Nachrichten. Beides heißt „ungefähr“."
     }
   ],
   "sources": [

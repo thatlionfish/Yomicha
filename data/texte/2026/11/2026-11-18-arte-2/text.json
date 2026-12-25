@@ -28,7 +28,8 @@
         {"t": "できました", "b": "できる", "g": "entstehen, eröffnet werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Am 18. November wurde in Chita in der Präfektur Aichi ein neues Kunstmuseum eröffnet."
     },
     {
       "tokens": [
@@ -158,7 +159,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Laut den Nachrichten kamen in die gleichen Museen im Ausland bisher über 12 Millionen Menschen."
     },
     {
       "tokens": [
@@ -189,7 +191,8 @@
         {"t": "ありません", "b": "ある", "g": "es gibt, vorhanden sein", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Das Museum hat keinen Ruhetag."
     }
   ],
   "grammar": [
@@ -234,7 +237,8 @@
       "options": ["{韓国|かんこく}にできた{初|はじ}めての{美術館|びじゅつかん}です", "日本にできた{初|はじ}めてのアルテミュージアムです", "{名古屋城|なごやじょう}の中にあります", "{部屋|へや}は十八あります"],
       "answer": 1,
       "explain": "Satz 2 und 3: Das Museum stammt ursprünglich aus Südkorea, und in Japan ist es das erste (日本にできたのは、これが初めてです). Die 18 ist das Datum (Satz 1), Räume gibt es 17 (Satz 6).",
-      "evidence": [1, 2, 5]
+      "evidence": [1, 2, 5],
+      "optDe": ["Es ist das erste Museum in Südkorea.", "Es ist das erste Arte Museum in Japan.", "Es liegt in der Burg Nagoya.", "Es hat 18 Räume."]
     },
     {
       "kind": "inhalt",
@@ -243,7 +247,8 @@
       "options": ["動く{絵|え}と音楽とにおい", "{名古屋城|なごやじょう}の{本当|ほんとう}のかべ", "海で{泳|およ}ぐこと", "{韓国|かんこく}の料理"],
       "answer": 0,
       "explain": "Satz 4 und 5: Bilder bewegen sich auf Wänden und Boden, man hört Musik und riecht Blumen und Meer.",
-      "evidence": [3, 4]
+      "evidence": [3, 4],
+      "optDe": ["bewegte Bilder, Musik und Düfte", "die echten Wände der Burg Nagoya", "im Meer schwimmen", "koreanisches Essen"]
     },
     {
       "kind": "inhalt",
@@ -252,7 +257,8 @@
       "options": ["歩いて{三分|さんぷん}", "電車で{三分|さんぷん}", "歩いて{十七分|じゅうななふん}", "電車で{十八分|じゅうはっぷん}"],
       "answer": 0,
       "explain": "Satz 8: 新舞子駅から歩いて三分 – drei Minuten zu Fuß.",
-      "evidence": [7]
+      "evidence": [7],
+      "optDe": ["drei Minuten zu Fuß", "drei Minuten mit dem Zug", "17 Minuten zu Fuß", "18 Minuten mit dem Zug"]
     },
     {
       "kind": "sprache",

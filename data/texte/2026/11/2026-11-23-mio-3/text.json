@@ -280,7 +280,7 @@
           ]
         },
         {
-          "de": "Nach dem Start 2018 ist Mio „約八年かけて“ bis zum Merkur geflogen. „八年ほどかかった“ sagt dasselbe mit anderen Worten (約 ≈ ほど).",
+          "de": "Nach dem Start 2018 ist Mio „約八年かけて“ bis zum Merkur geflogen. „八年ほどかかった“ meint hier dasselbe (約 ≈ ほど).",
           "ja": "{本文|ほんぶん}の「{約八年|やくはちねん}かけて」は、「{八年|はちねん}ほどかかった」と{同|おな}じ{意味|いみ}です。",
           "stellen": [[1, "約八年かけて水星まで飛んできた"]],
           "w": [
@@ -303,7 +303,9 @@
             ["飛ぶ", "{飛|と}ぶ"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Sie begann 2018, den Merkur zu umkreisen.", "Sie bremste mit dem eigenen Triebwerk ab.", "Vom Start bis zur Ankunft am Merkur dauerte es rund acht Jahre.", "Sie flog zusammen mit einer amerikanischen Sonde zum Merkur."],
+      "unterschied": "約（やく）steht vor der Zahl und klingt nach Nachrichten. ほど steht nach der Zahl und klingt weicher. Beides heißt „ungefähr“."
     },
     {
       "kind": "inhalt",
@@ -372,7 +374,9 @@
             ["理由", "{理由|りゆう}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil die Sonne sie anzieht und sie immer schneller wird", "weil der Merkur weit von der Sonne entfernt ist und wenig Schwerkraft hat", "weil man das Triebwerk nur 37 Minuten benutzen kann", "weil sie sich von der europäischen Sonde trennen muss"],
+      "unterschied": "引（ひ）かれる heißt „angezogen werden“, so sagt man es bei Schwerkraft. 引（ひ）っ張（ぱ）られる ist stärker: Es zieht richtig, wie an einem Seil."
     },
     {
       "kind": "inhalt",
@@ -448,7 +452,9 @@
             ["最初", "{最初|さいしょ}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["dass Japan und Europa gemeinsam eine Sonde gebaut haben", "dass die starke Schwerkraft der Sonne die Sonde angezogen hat", "dass eine amerikanische Sonde das Magnetfeld des Merkurs untersucht hat", "dass die Sonde eines Landes, das nicht die USA ist, um den Merkur fliegt"],
+      "unterschied": "〜以外（いがい）heißt „alle außer …“. 〜ではない heißt nur „ist nicht …“."
     },
     {
       "kind": "inhalt",
@@ -519,7 +525,9 @@
             ["予定", "{予定|よてい}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Ab Dezember untersucht sie das Magnetfeld des Merkurs.", "Sie trennt sich von der europäischen Sonde und beginnt im Frühling mit der Beobachtung.", "Sie beobachtet die ganze Zeit auf derselben Bahn wie die europäische Sonde.", "Im April nächsten Jahres bereitet sie die Rückkehr nach Japan vor."],
+      "unterschied": "分（わ）かれる: Zwei, die zusammen waren, gehen verschiedene Wege. 離（はな）れる: Der Abstand wird größer."
     }
   ],
   "sources": [

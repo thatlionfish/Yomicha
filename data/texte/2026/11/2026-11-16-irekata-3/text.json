@@ -41,7 +41,8 @@
         {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "veranstalten, abhalten; öffnen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In diesem Laden findet nächsten Samstag ab 15 Uhr der Kurs „Japanischen Tee aufgießen“ für Anfängerinnen und Anfänger statt."
     },
     {
       "tokens": [
@@ -137,7 +138,8 @@
         {"t": "比べます", "r": "くらべます", "ruby": [["比", "くら"], ["べます", ""]], "b": "比べる", "g": "vergleichen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Die Teilnehmenden gießen drei Sorten Tee selbst auf und vergleichen den Geschmack."
     },
     {
       "tokens": [
@@ -174,7 +176,8 @@
         {"t": "付きます", "r": "つきます", "ruby": [["付", "つ"], ["きます", ""]], "b": "付く", "g": "dabei sein, inbegriffen sein", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Die Gebühr beträgt 500 Yen, etwas Süßes ist dabei."
     },
     {
       "tokens": [
@@ -184,7 +187,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Es gibt zehn Plätze."
     },
     {
       "tokens": [
@@ -227,7 +231,8 @@
         {"t": "できます", "b": "できる", "g": "können", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "An dem Tag kann man den im Kurs verwendeten Tee auch mit Rabatt kaufen."
     }
   ],
   "grammar": [
@@ -264,7 +269,8 @@
       "options": ["{甘|あま}さを感じることができます", "苦くなります", "味は変わりません", "{温度|おんど}がすぐに下がります"],
       "answer": 1,
       "explain": "Satz 3: 熱いお湯で入れると苦くなります. Die Süße spürt man erst mit etwas abgekühltem Wasser (少し冷ましたお湯).",
-      "evidence": [1, 2]
+      "evidence": [1, 2],
+      "optDe": ["Man kann die Süße schmecken.", "Er wird bitter.", "Der Geschmack ändert sich nicht.", "Die Temperatur sinkt sofort."]
     },
     {
       "kind": "inhalt",
@@ -273,7 +279,8 @@
       "options": ["お{湯|ゆ}の{温度|おんど}", "待つ時間", "お茶の注ぎ方", "お茶の育て方"],
       "answer": 3,
       "explain": "Satz 4 nennt Temperatur, Ziehzeit (待つ時間) und das Eingießen (注ぎ方). Vom Anbau des Tees steht nichts im Text.",
-      "evidence": [3]
+      "evidence": [3],
+      "optDe": ["die Wassertemperatur", "die Ziehzeit", "wie man den Tee eingießt", "wie man Tee anbaut"]
     },
     {
       "kind": "inhalt",
@@ -282,7 +289,8 @@
       "options": ["道具を用意して持っていきます", "金曜日までに店員に申し込みます", "当日、店でお茶を買います", "土曜日までに参加費を送ります"],
       "answer": 1,
       "explain": "Satz 9: 金曜日までに店員に申し込んでください. Utensilien stellt das Geschäft (Satz 6), und Tee zu kaufen ist nur ein Angebot (Satz 10).",
-      "evidence": [5, 8]
+      "evidence": [5, 8],
+      "optDe": ["die Utensilien vorbereiten und mitbringen", "sich bis Freitag beim Personal anmelden", "am selben Tag im Laden Tee kaufen", "bis Samstag die Teilnahmegebühr schicken"]
     },
     {
       "kind": "sprache",
@@ -291,7 +299,8 @@
       "options": ["大雨によって、電車が止まりました。", "この絵は有名な人によってかかれました。", "{季節|きせつ}によって、店に{並|なら}ぶお茶は違います。", "インターネットによって、世界のニュースを知ることができます。"],
       "answer": 2,
       "explain": "In Satz 2 heißt によって „je nach“ – wie bei 季節によって (je nach Jahreszeit). In den anderen Sätzen nennt es die Ursache (Starkregen), den Handelnden im Passiv oder das Mittel.",
-      "evidence": [1]
+      "evidence": [1],
+      "optDe": ["Durch starken Regen blieben die Züge stehen.", "Dieses Bild wurde von einer berühmten Person gemalt.", "Je nach Jahreszeit stehen im Laden andere Tees.", "Durch das Internet erfährt man Nachrichten aus aller Welt."]
     }
   ],
   "sources": [],

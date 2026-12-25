@@ -305,7 +305,9 @@
             ["お金", "お{金|かね}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Man kann jeden Sonntag hingehen und Kleidung tauschen.", "Die Leute am Empfang waschen die mitgebrachte Kleidung.", "Man bekommt so viele andere Kleidungsstücke, wie man abgegeben hat.", "Auch zerschlissene Kleidung wird angenommen, wenn man 100 Yen zahlt."],
+      "unterschied": "同（おな）じ数（かず）heißt „die gleiche Anzahl“. 同（おな）じだけ heißt „genauso viel“. もらう: bekommen. 手（て）に入（い）れる: sich etwas beschaffen."
     },
     {
       "kind": "inhalt",
@@ -368,7 +370,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["am Empfang den Namen aufschreiben und eine Karte leihen", "Geld bezahlen und eine Karte bekommen", "am Ende umsonst etwas aus der übrigen Kleidung aussuchen", "versprechen, im nächsten Monat Kleidung mitzubringen"],
+      "unterschied": "買（か）う heißt kaufen. 手（て）に入（い）れる heißt „an etwas herankommen“, das geht auch ohne Geld. Darum steht お金（かね）を払（はら）って dabei."
     },
     {
       "kind": "inhalt",
@@ -427,7 +431,9 @@
             ["残る", "{残|のこ}る"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Kleidung, die man wieder mit nach Hause nimmt", "Kleidung, die am Empfang zurückgegeben wurde, weil sie schmutzig war", "Kleidung, die man nicht abgeben konnte, weil es mehr als fünf Stücke waren", "Kleidung, die beim Tausch niemand genommen hat"],
+      "unterschied": "残（のこ）る heißt „übrig bleiben“. だれももらわなかった sagt, warum: weil niemand es genommen hat."
     },
     {
       "kind": "sprache",
@@ -474,7 +480,9 @@
           "stellen": [[4, "ぼろぼろの服"]],
           "w": [["洗う", "{洗|あら}う"], ["服", "{服|ふく}"], ["言う", "{言|い}う"]]
         }
-      ]
+      ],
+      "optDe": ["Kleidung, die alt und stark abgenutzt ist", "Kleidung, die zu groß ist und nicht passt", "neue Kleidung, die noch nie getragen wurde", "frisch gewaschene Kleidung, die noch nass ist"],
+      "unterschied": "ぼろぼろ malt ein Bild: Stoff voller Löcher und Fäden. いたむ heißt nüchtern „beschädigt werden“."
     }
   ],
   "sources": []

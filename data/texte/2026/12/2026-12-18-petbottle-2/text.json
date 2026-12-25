@@ -154,7 +154,8 @@
         {"t": "生まれ変わります", "r": "うまれかわります", "ruby": [["生", "う"], ["まれ", ""], ["変", "か"], ["わります", ""]], "b": "生まれ変わる", "g": "wiedergeboren werden; hier: zu etwas Neuem werden"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Saubere PET-Flaschen werden zu neuer Kleidung und Taschen."
     },
     {
       "tokens": [
@@ -166,7 +167,8 @@
         {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Danke für Ihre Mithilfe."
     }
   ],
   "grammar": [
@@ -272,7 +274,9 @@
             ["置く", "{置|お}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Deckel und Etikett gibt man montags und donnerstags mit den PET-Flaschen ab.", "Man macht Deckel und Etikett ab, spült die Flasche innen aus und stellt sie am festen Tag hinaus.", "Man muss sie nicht ausspülen, macht aber Deckel und Etikett ab.", "Man spült die PET-Flaschen aus und stellt sie neben die Fahrräder vor dem Müllplatz."],
+      "unterschied": "とる heißt einfach „wegnehmen“. 取（と）り外（はず）す heißt „etwas abmachen, das fest dran war“. 洗（あら）う: waschen. 洗（あら）い流（なが）す: mit Wasser wegspülen."
     },
     {
       "kind": "inhalt",
@@ -336,7 +340,9 @@
             ["関係", "{関係|かんけい}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Obwohl man gut spült, geht der Geruch innen kaum weg.", "Jemand von der Hausverwaltung kommt in die Wohnung.", "Es riecht schlecht, und kleine Tiere kommen.", "Vor dem Müllplatz stehen immer mehr Fahrräder."],
+      "unterschied": "虫（むし）sind Insekten und Würmer. 生（い）き物（もの）ist alles, was lebt, auch Katzen und Fische."
     },
     {
       "kind": "inhalt",
@@ -394,7 +400,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["nicht am Flaschentag, sondern am Tag für den normalen Müll", "montags und donnerstags morgens zusammen mit den PET-Flaschen", "ab nächstem Monat gar nicht mehr, man behält sie zu Hause", "man bringt sie mit dem Etikett zur Hausverwaltung"],
+      "unterschied": "ふつう heißt „normal, wie immer“ und passt überall. 一般（いっぱん）heißt „allgemein, für alle“ und steht oft auf Schildern und in Regeln."
     },
     {
       "kind": "sprache",

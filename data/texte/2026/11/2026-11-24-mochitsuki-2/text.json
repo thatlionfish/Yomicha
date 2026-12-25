@@ -96,7 +96,8 @@
         {"t": "つきます", "b": "つく", "g": "stampfen, schlagen (Mochi)", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "Mit großen Holzgeräten stampft man warmen Reis."
     },
     {
       "tokens": [
@@ -113,7 +114,8 @@
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Kinder und Erwachsene, alle dürfen stampfen."
     },
     {
       "tokens": [
@@ -304,7 +306,9 @@
             ["本文", "{本文|ほんぶん}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["am 13. abends im Bahnhof", "am 10. morgens im Park", "am 13. um die Mittagszeit im Park", "am 10. um die Mittagszeit vor dem Bahnhof"],
+      "unterschied": "午前（ごぜん）11時から12時半（はん）ist die genaue Uhrzeit. お昼（ひる）ごろ heißt nur „so um die Mittagszeit“."
     },
     {
       "kind": "inhalt",
@@ -366,7 +370,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["bis zum 10. dem Nachbarschaftsverein Geld zahlen", "bis zum 10. dem Nachbarschaftsverein sagen, dass man kommt", "am 13. eigenes Mochi mitbringen", "am 13. neue Kleidung anziehen"],
+      "unterschied": "電話（でんわ）する sagt, wie man es macht: anrufen. 知（し）らせる sagt nur, dass man Bescheid gibt. Wie, bleibt offen."
     },
     {
       "kind": "inhalt",
@@ -421,7 +427,9 @@
             ["予定", "{予定|よてい}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Es findet am Nachmittag desselben Tages statt.", "Es findet am nächsten Tag, dem 14., statt.", "Es findet eine Woche später, am 20., statt.", "Es fällt aus."],
+      "unterschied": "次（つぎ）の週（しゅう）ist die nächste Woche im Kalender. 一週間（いっしゅうかん）あと sind genau sieben Tage später."
     },
     {
       "kind": "sprache",

@@ -34,7 +34,8 @@
         {"t": "広がっている", "r": "ひろがっている", "ruby": [["広", "ひろ"], ["がっている", ""]], "b": "広がる", "g": "sich ausbreiten, sich verbreiten", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "An Grund- und Mittelschulen verbreitet sich Unterricht, in dem jede Person ein eigenes Tablet benutzt."
     },
     {
       "tokens": [
@@ -150,7 +151,8 @@
         {"t": "言われている", "r": "いわれている", "ruby": [["言", "い"], ["われている", ""]], "b": "言う", "g": "sagen; 〜という = es heißt; 〜と言われている = man sagt, dass …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Man sagt, dass man sich die Form der Zeichen leichter merkt, wenn man sie oft von Hand schreibt."
     },
     {
       "p": true,
@@ -275,7 +277,8 @@
       "options": ["タブレットの値段が高いこと", "手で字を書く機会が{減|へ}ったこと", "宿題が増えたこと", "インターネットで調べられないこと"],
       "answer": 1,
       "explain": "Satz 2–3: Es gibt einen besorgniserregenden Punkt, その一つは、手で字を書く機会が減ったことだ. Hausaufgaben und Internet-Recherche sind laut Satz 2 einfacher geworden.",
-      "evidence": [1, 2]
+      "evidence": [1, 2],
+      "optDe": ["dass Tablets teuer sind", "dass man seltener von Hand schreibt", "dass es mehr Hausaufgaben gibt", "dass man nicht im Internet nachschlagen kann"]
     },
     {
       "kind": "inhalt",
@@ -284,7 +287,8 @@
       "options": ["読み方を入力すれば、正しい漢字がすぐに出てくるから", "漢字の{授業|じゅぎょう}がなくなったから", "紙のノートを使ってはいけないから", "インターネットの漢字が正しくないから"],
       "answer": 0,
       "explain": "Satz 4–5: Auf dem Tablet erscheint nach Eingabe der Lesung sofort das richtige Kanji, そのため können viele es nur noch lesen.",
-      "evidence": [3, 4]
+      "evidence": [3, 4],
+      "optDe": ["weil sofort das richtige Kanji erscheint, wenn man die Lesung eingibt", "weil es keinen Kanji-Unterricht mehr gibt", "weil man keine Hefte aus Papier benutzen darf", "weil die Kanji im Internet nicht richtig sind"]
     },
     {
       "kind": "inhalt",
@@ -293,7 +297,8 @@
       "options": ["学校ではタブレットを使わないほうがいい", "学校は紙に書く時間も大切にするべきだ", "漢字は読めれば書けなくてもいい", "これからはタブレットだけで学習するべきだ"],
       "answer": 1,
       "explain": "Satz 9: 学校は紙に書く時間も大切にするべきだ. Tablets lehnt sie nicht ab (Satz 7: 悪いわけではない), sie will beides passend zum Zweck nutzen (Satz 10).",
-      "evidence": [6, 8, 9]
+      "evidence": [6, 8, 9],
+      "optDe": ["In der Schule sollte man besser keine Tablets benutzen.", "Die Schule sollte auch die Zeit zum Schreiben auf Papier wichtig nehmen.", "Wer Kanji lesen kann, muss sie nicht schreiben können.", "Künftig sollte man nur noch mit dem Tablet lernen."]
     },
     {
       "kind": "sprache",
@@ -302,7 +307,9 @@
       "options": ["役に立つ", "気に入る", "間に合う", "手に入る"],
       "answer": 0,
       "explain": "役立つ ist die kurze, schriftliche Form von 役に立つ (nützlich sein), Satz 8. 気に入る = gefallen, 間に合う = rechtzeitig sein, 手に入る = bekommen.",
-      "evidence": [7]
+      "evidence": [7],
+      "optDe": ["nützlich sein", "gefallen", "rechtzeitig sein", "bekommen"],
+      "unterschied": "役立つ（やくだつ）ist kurz und steht eher in geschriebenen Texten. 役（やく）に立（た）つ sagt man auch im Gespräch."
     }
   ],
   "sources": [],

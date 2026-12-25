@@ -22,7 +22,8 @@
         {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Emma, wie geht es dir?"
     },
     {
       "tokens": [
@@ -185,7 +186,8 @@
         {"t": "思っています", "r": "おもっています", "ruby": [["思", "おも"], ["っています", ""]], "b": "思う", "g": "denken; 送ろうと思っています = ich habe vor zu schicken", "j": 4, "gr": "g4"},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Ich möchte dir auch welchen schicken."
     },
     {
       "tokens": [
@@ -203,7 +205,8 @@
         {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
-      "audio": "s11.mp3"
+      "audio": "s11.mp3",
+      "de": "Wollen wir nächsten Frühling zusammen Tee pflücken gehen?"
     }
   ],
   "grammar": [
@@ -305,7 +308,9 @@
             ["持つ", "{持|も}つ"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Letzte Woche kam die Oma aus Shizuoka zu Besuch.", "Die Person hat in der Nähe von Omas Haus Teeblätter gekauft.", "Am Wochenende fuhr die Person in die Stadt, in der die Oma wohnt.", "Die Person hat in Shizuoka mit der Oma ein Teefeld angelegt."],
+      "unterschied": "行（い）く heißt „gehen, fahren“. 出（で）かける betont, dass man von zu Hause weggeht, oft für einen Ausflug."
     },
     {
       "kind": "inhalt",
@@ -381,7 +386,9 @@
             ["意味", "{意味|いみ}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Sie blüht lange, vom Frühling bis zum Sommer.", "Man sieht sie nur kurz im Jahr, wenn es kalt wird.", "Sie ist weiß und rund, darum verwechselt man sie oft mit Teeblättern.", "Die Person hat sie früher schon oft gesehen."],
+      "unterschied": "〜しか…ない heißt „nur“ und klingt nach „leider so wenig“. 〜だけ heißt auch „nur“, aber ohne dieses Gefühl."
     },
     {
       "kind": "inhalt",
@@ -457,7 +464,9 @@
             ["意味", "{意味|いみ}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil viele Leute die Blüten ansehen kommen und das Feld müde wird", "weil die Blüten weiß sind und die Farbe des Tees schlechter wird", "weil es zu Winterbeginn kalt ist und die Blüten schnell weg sind", "weil viele Blüten dem Strauch die Kraft nehmen"],
+      "unterschied": "疲（つか）れる heißt „müde werden“. 元気（げんき）がなくなる heißt „die Kraft verlieren“. Müde ist man kurz, kraftlos kann man lange sein."
     },
     {
       "kind": "sprache",

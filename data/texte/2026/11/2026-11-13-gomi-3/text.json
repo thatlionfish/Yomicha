@@ -31,7 +31,8 @@
         {"t": "集めています", "r": "あつめています", "ruby": [["集", "あつ"], ["めています", ""]], "b": "集める", "g": "sammeln, abholen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In dieser Stadt wird der Müll in vier Arten getrennt gesammelt, um ihn zu verringern."
     },
     {
       "tokens": [
@@ -128,7 +129,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Bitte stellen Sie den Müll am Abholtag bis 8 Uhr morgens an den festgelegten Ort."
     },
     {
       "tokens": [
@@ -195,7 +197,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Wenn Sie nicht wissen, wie man trennt, schauen Sie bitte auf der Website der Stadt nach oder fragen Sie im Rathaus."
     }
   ],
   "grammar": [
@@ -240,7 +243,8 @@
       "options": ["{燃|も}えるごみ", "ビンとカン", "{燃|も}えないごみと古紙", "ペットボトル"],
       "answer": 2,
       "explain": "Satz 3: 燃えないごみと古紙は月に一回ずつ集めます. Brennbarer Müll und Flaschen kommen jede Woche dran (Satz 2).",
-      "evidence": [1, 2]
+      "evidence": [1, 2],
+      "optDe": ["brennbarer Müll", "Flaschen und Dosen", "nicht brennbarer Müll und Altpapier", "PET-Flaschen"]
     },
     {
       "kind": "inhalt",
@@ -249,7 +253,8 @@
       "options": ["ごみを{減|へ}らすため", "カラスなどにごみを散らかされないため", "シールをはるため", "雨にぬれないため"],
       "answer": 1,
       "explain": "Satz 6: カラスなどにごみを散らかされないよう、必ずネットをかけてください.",
-      "evidence": [5]
+      "evidence": [5],
+      "optDe": ["um den Müll zu verringern", "damit Krähen und andere Tiere den Müll nicht verstreuen", "um Aufkleber anzubringen", "damit er nicht im Regen nass wird"]
     },
     {
       "kind": "inhalt",
@@ -258,7 +263,8 @@
       "options": ["すぐに集められる", "シールがはられ、集められない", "市役所に送られる", "次の日に集められる"],
       "answer": 1,
       "explain": "Satz 7: 黄色いシールがはられ、集められないことがあります.",
-      "evidence": [6]
+      "evidence": [6],
+      "optDe": ["Er wird sofort abgeholt.", "Er bekommt einen Aufkleber und wird nicht abgeholt.", "Er wird ins Rathaus geschickt.", "Er wird am nächsten Tag abgeholt."]
     },
     {
       "kind": "sprache",

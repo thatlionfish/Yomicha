@@ -237,7 +237,7 @@
       "evidence": [4],
       "why": [
         {
-          "de": "Richtig: ほかの人がすわる sagt mit anderen Worten dasselbe wie 客が使う, und 本当に steht für 実際に.",
+          "de": "Richtig: ほかの人がすわる meint hier dasselbe wie 客が使う, und 本当に steht für 実際に.",
           "ja": "そのいすを{客|きゃく}が{本当|ほんとう}に{使|つか}うと{聞|き}いたからです。",
           "stellen": [[4, "実際に客が使うと聞いて"]],
           "w": [
@@ -290,7 +290,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil danach wirklich andere Leute auf dem signierten Stuhl sitzen", "weil unter den Stühlen des Museums viele Namen früherer Gäste standen", "weil die Person erst an dem Tag erfuhr, dass die Ausgezeichneten jedes Jahr unterschreiben", "weil Gäste des Cafés wirklich gekommen waren, um etwas über die Forschung zu hören"],
+      "unterschied": "使（つか）う heißt „benutzen“. すわる sagt genauer, was man mit einem Stuhl macht. 実際（じっさい）に heißt „in der Wirklichkeit“, 本当（ほんとう）に heißt „wirklich, echt“."
     },
     {
       "kind": "inhalt",
@@ -355,7 +357,9 @@
             ["客", "{客|きゃく}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["vor der Preisverleihung im Museum über die chemische Forschung zu sprechen", "dem Nobelpreis-Museum einen neuen Stuhl als Andenken zu schicken", "einen Stuhl aus dem Café unten zu signieren", "nach der Preisverleihung mit Gästen im Café auf einem Stuhl zu sitzen"],
+      "unterschied": "裏（うら）ist die Seite, die man nicht sieht. 下（した）の方（ほう）heißt „unten irgendwo“. サイン ist die Unterschrift, 名前（なまえ）を書（か）く nur „den Namen schreiben“."
     },
     {
       "kind": "inhalt",
@@ -424,7 +428,9 @@
             ["話", "{話|はなし}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["eine Veränderung, bei der das Entstandene immer kleiner wird und am Ende verschwindet", "eine Veränderung, bei der das Entstandene hilft, dass noch mehr Gleiches entsteht", "eine Veränderung, bei der das Entstandene zu etwas anderem wird und etwas anderes herstellt", "eine Veränderung, bei der nur in der Nähe von Lebewesen etwas entsteht"],
+      "unterschied": "同（おな）じ heißt „gleich“. そっくり heißt „zum Verwechseln ähnlich“."
     },
     {
       "kind": "sprache",

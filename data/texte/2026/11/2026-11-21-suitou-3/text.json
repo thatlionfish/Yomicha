@@ -210,7 +210,8 @@
         {"t": "か", "g": "(Fragepartikel)"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Wie wäre es, es erst einmal eine Woche lang auszuprobieren?"
     }
   ],
   "grammar": [
@@ -247,7 +248,9 @@
       "options": ["コンビニで、{水筒|すいとう}に入れるためのお茶を買っていた", "家でいれたお茶を、ペットボトルに入れて持っていた", "飲み物がほしくなるたびに、店でお茶を買っていた", "のどがかわいても、お茶は買わないようにしていた"],
       "answer": 2,
       "explain": "Satz 2: のどがかわくと … 買ってばかりいた – jedes Mal, wenn sie Durst hatte (= 飲み物がほしくなるたびに), kaufte sie im Laden Tee. Tee zu Hause aufbrühen und in die Flasche füllen tut sie erst seit letztem Herbst (Satz 1).",
-      "evidence": [0, 1]
+      "evidence": [0, 1],
+      "optDe": ["Sie kaufte im Konbini Tee, um ihn in die Trinkflasche zu füllen.", "Sie füllte zu Hause aufgegossenen Tee in eine PET-Flasche und nahm ihn mit.", "Immer wenn sie etwas trinken wollte, kaufte sie im Laden Tee.", "Auch wenn sie Durst hatte, kaufte sie möglichst keinen Tee."],
+      "unterschied": "〜てばかりいる heißt „nur noch das tun“ und klingt nach „zu viel“. 〜たびに heißt „jedes Mal, wenn“ und zählt nur, wie oft."
     },
     {
       "kind": "inhalt",
@@ -256,7 +259,9 @@
       "options": ["{自分|じぶん}で飲み物を用意すれば、毎日買わなくて済むから", "リサイクルされるペットボトルは、安く買えるから", "{水筒|すいとう}を使えば、一年で七百本のお茶がもらえるから", "{季節|きせつ}に合わせて茶葉を変えると、安く手に入るから"],
       "answer": 0,
       "explain": "Satz 3 und 5: Wer täglich zwei Flaschen kauft, kommt auf über 700 im Jahr; mit der eigenen Flasche fallen diese Käufe weg (= 毎日買わなくて済む). Von billigeren Recycling-Flaschen, geschenktem Tee oder günstigen Teeblättern steht nichts im Text.",
-      "evidence": [2, 4]
+      "evidence": [2, 4],
+      "optDe": ["weil man nicht jeden Tag kaufen muss, wenn man selbst etwas zu trinken mitbringt", "weil man recycelte PET-Flaschen billig kaufen kann", "weil man mit einer Trinkflasche 700 Flaschen Tee im Jahr geschenkt bekommt", "weil man die Teeblätter billig bekommt, wenn man sie nach der Jahreszeit wechselt"],
+      "unterschied": "節約（せつやく）heißt sparen. 買（か）わなくて済（す）む heißt „man kommt ohne Kaufen aus“. Das eine ist die Folge des anderen."
     },
     {
       "kind": "inhalt",
@@ -265,7 +270,9 @@
       "options": ["毎朝コンビニに寄るのが楽しみになった", "{水筒|すいとう}を洗うのが面倒ではなくなった", "ペットボトルを洗ってリサイクルするようになった", "その時期に合うお茶を{自分|じぶん}で決めて味わえるようになった"],
       "answer": 3,
       "explain": "Satz 7: Sie kann ihre Lieblingsteeblätter selbst wählen und den Geschmack der Jahreszeit anpassen (= その時期に合うお茶を自分で決める). Das Spülen ist laut Satz 6 manchmal immer noch lästig, und in den Konbini geht sie nicht mehr.",
-      "evidence": [5, 6]
+      "evidence": [5, 6],
+      "optDe": ["Sie freut sich jetzt jeden Morgen auf den Konbini.", "Das Spülen der Trinkflasche ist nicht mehr lästig.", "Sie spült jetzt PET-Flaschen aus und recycelt sie.", "Sie kann den Tee, der zur Jahreszeit passt, selbst aussuchen und genießen."],
+      "unterschied": "好（す）きな heißt: was man mag. その時期（じき）に合（あ）う heißt: was zur Jahreszeit passt. Hier wählt sie beides zusammen aus."
     },
     {
       "kind": "inhalt",
@@ -274,7 +281,9 @@
       "options": ["ペットボトルのお茶は、{環境|かんきょう}のために絶対に買うべきではない", "手間がかかっても、{身近|みじか}な工夫を重ねていけば、自然を守る力になる", "{水筒|すいとう}を洗うのは面倒なので、毎日続けるのは難しい", "リサイクルされるなら、ペットボトルを使っても問題はない"],
       "answer": 1,
       "explain": "Satz 6 und 8: Auch wenn es manchmal mühsam ist (= 手間がかかっても), nützt eine kleine Gewohnheit (= 身近な工夫) der Umwelt (= 自然を守る力になる), wenn man sie fortsetzt (= 重ねていく). Ein Verbot fordert sie nicht, die Mühe hält sie nicht vom Weitermachen ab, und Satz 4 sagt, dass viele Flaschen trotz Recycling verbrannt werden.",
-      "evidence": [3, 5, 7]
+      "evidence": [3, 5, 7],
+      "optDe": ["Tee in PET-Flaschen darf man der Umwelt zuliebe auf keinen Fall kaufen.", "Auch wenn es Mühe macht: Viele kleine Schritte im Alltag helfen, die Natur zu schützen.", "Die Trinkflasche zu spülen ist lästig, deshalb hält man es schwer jeden Tag durch.", "Solange recycelt wird, sind PET-Flaschen kein Problem."],
+      "unterschied": "習慣（しゅうかん）ist etwas, das man immer wieder tut. 工夫（くふう）ist eine kleine gute Idee, mit der etwas besser geht."
     }
   ],
   "sources": []

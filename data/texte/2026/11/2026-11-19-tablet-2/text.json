@@ -20,7 +20,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Ich bin im zweiten Jahr der Mittelschule."
     },
     {
       "tokens": [
@@ -36,7 +37,8 @@
         {"t": "使っています", "r": "つかっています", "ruby": [["使", "つか"], ["っています", ""]], "b": "使う", "g": "benutzen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Seit letztem Jahr benutzt an unserer Schule jede Person ein eigenes Tablet."
     },
     {
       "p": true,
@@ -48,7 +50,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Tablets sind sehr praktisch."
     },
     {
       "tokens": [
@@ -118,7 +121,8 @@
         {"t": "覚えられません", "r": "おぼえられません", "ruby": [["覚", "おぼ"], ["えられません", ""]], "b": "覚える", "g": "sich merken, lernen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Obwohl ich jeden Tag viel übe, kann ich sie mir kaum merken."
     },
     {
       "p": true,
@@ -173,7 +177,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Ich wünsche mir Unterricht, in dem man Tablet und Heft benutzt."
     }
   ],
   "grammar": [
@@ -210,7 +215,8 @@
       "options": ["長くなった", "少なくなった", "前と同じ", "まったくなくなった"],
       "answer": 1,
       "explain": "Satz 5: ノートに字を書く時間が少なくなりました – die Zeit ist weniger geworden, aber nicht ganz verschwunden.",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["Sie wurde länger.", "Sie wurde weniger.", "Sie ist gleich geblieben.", "Sie ist ganz verschwunden."]
     },
     {
       "kind": "inhalt",
@@ -219,7 +225,8 @@
       "options": ["{宿題|しゅくだい}を送ること", "漢字をすぐに{覚|おぼ}えること", "紙のノートを作ること", "先生と電話で話すこと"],
       "answer": 0,
       "explain": "Satz 4: 宿題を送ったり、ビデオを見たりすることができます. Dass man Kanji damit schnell lernt, steht nicht im Text – im Gegenteil (Satz 7).",
-      "evidence": [3]
+      "evidence": [3],
+      "optDe": ["Hausaufgaben abschicken", "Kanji sofort behalten", "Hefte aus Papier machen", "mit der Lehrkraft telefonieren"]
     },
     {
       "kind": "inhalt",
@@ -228,7 +235,8 @@
       "options": ["タブレットで{練習|れんしゅう}する", "紙に手で書いて{練習|れんしゅう}する", "ビデオを見て{練習|れんしゅう}する", "毎日先生に聞く"],
       "answer": 1,
       "explain": "Satz 8–9: 漢字は紙に書いて練習したほうがいい, denn mit der Hand merkt man sich die Zeichen gut.",
-      "evidence": [7, 8]
+      "evidence": [7, 8],
+      "optDe": ["mit dem Tablet üben", "von Hand auf Papier schreiben und so üben", "mit Videos üben", "jeden Tag die Lehrkraft fragen"]
     },
     {
       "kind": "sprache",

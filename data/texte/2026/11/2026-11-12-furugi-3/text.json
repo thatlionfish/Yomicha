@@ -32,7 +32,8 @@
         {"t": "高まっている", "r": "たかまっている", "ruby": [["高", "たか"], ["まっている", ""]], "b": "高まる", "g": "steigen, zunehmen", "j": 3},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Seit einigen Jahren wird Secondhandkleidung bei jungen Leuten in Japan immer beliebter."
     },
     {
       "tokens": [
@@ -112,7 +113,8 @@
         {"t": "混んでいる", "r": "こんでいる", "ruby": [["混", "こ"], ["んでいる", ""]], "b": "混む", "g": "voll sein, überfüllt; 混んでいる = ist voll"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "In Shimokitazawa und Kōenji in Tokio gibt es viele Secondhandläden, und am Wochenende sind sie voller Kundschaft."
     },
     {
       "tokens": [
@@ -233,7 +235,8 @@
       "options": ["新品より安く買える", "{自分|じぶん}の好きなおしゃれが楽しめる", "{環境|かんきょう}を守ることにつながる", "新品より品質がいい"],
       "answer": 3,
       "explain": "Satz 2 (günstiger), Satz 3 (eigener Stil) und Satz 6 (Umweltschutz) stehen im Text. Dass die Qualität besser ist als bei Neuware, steht nirgends.",
-      "evidence": [1, 2, 5]
+      "evidence": [1, 2, 5],
+      "optDe": ["Man kann sie billiger kaufen als Neuware.", "Man kann sich nach dem eigenen Geschmack anziehen.", "Sie trägt zum Umweltschutz bei.", "Die Qualität ist besser als bei Neuware."]
     },
     {
       "kind": "inhalt",
@@ -242,7 +245,8 @@
       "options": ["古着を{捨|す}てる人", "着なくなった服を店に売る人", "新品だけを買う人", "{下北沢|しもきたざわ}に住む人"],
       "answer": 1,
       "explain": "Satz 5: 着なくなった服を店に売る人も増えている – mehr Menschen verkaufen Kleidung, die sie nicht mehr tragen.",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["Menschen, die Secondhandkleidung wegwerfen", "Menschen, die nicht mehr getragene Kleidung an Läden verkaufen", "Menschen, die nur Neuware kaufen", "Menschen, die in Shimokitazawa wohnen"]
     },
     {
       "kind": "inhalt",
@@ -251,7 +255,9 @@
       "options": ["すぐに終わる", "これからも続きそうだ", "東京だけで人気だ", "もう人気がない"],
       "answer": 1,
       "explain": "Satz 7 endet mit 続きそうだ – „es sieht so aus, als würde es weitergehen“.",
-      "evidence": [6]
+      "evidence": [6],
+      "optDe": ["Sie ist bald vorbei.", "Sie wird wohl auch weiterhin anhalten.", "Sie ist nur in Tokio beliebt.", "Sie ist nicht mehr beliebt."],
+      "unterschied": "〜そうだ heißt „es sieht so aus, als ob …“. Es ist eine Vermutung nach dem, was man gerade sieht, keine Gewissheit."
     },
     {
       "kind": "sprache",

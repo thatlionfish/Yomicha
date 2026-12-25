@@ -36,7 +36,8 @@
         {"t": "続いている", "r": "つづいている", "ruby": [["続", "つづ"], ["いている", ""]], "b": "続く", "g": "andauern, weitergehen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In den Bergen von Hatsukaichi in der Präfektur Hiroshima geht die Suche nach alten Steinwerkzeugen weiter."
     },
     {
       "tokens": [
@@ -180,7 +181,8 @@
         {"t": "くるだろう", "b": "くる", "g": "kommen; 出てくる = zum Vorschein kommen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Mit der Untersuchung wird wohl nach und nach sichtbar werden, wie die Geschichte Japans begann."
     }
   ],
   "grammar": [
@@ -225,7 +227,8 @@
       "options": ["約五千年前のものだ", "日本で最も古いとみられている", "{奈良|なら}で見つかった", "四百点のうちの一つだ"],
       "answer": 1,
       "explain": "Satz 2: 日本で最も古いとみられる、およそ四万二千年前の石器 – es gilt vermutlich als das älteste Japans. Die 5.000 Jahre (Satz 3) sind der Abstand zum bisherigen Rekord; die 400 Stücke (Satz 4) kamen erst später dazu.",
-      "evidence": [1, 2, 3]
+      "evidence": [1, 2, 3],
+      "optDe": ["Es ist etwa 5.000 Jahre alt.", "Es gilt als das älteste Japans.", "Es wurde in Nara gefunden.", "Es ist eines der 400 Stücke."]
     },
     {
       "kind": "inhalt",
@@ -234,7 +237,8 @@
       "options": ["{石器|せっき}の値段", "人がいつ、どのように日本に来たのか", "観光客の数", "山がいつできたのか"],
       "answer": 1,
       "explain": "Satz 5: 人がいつ、どのように日本に来たのかを明らかにしたい.",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["den Preis der Steinwerkzeuge", "wann und wie die Menschen nach Japan kamen", "die Zahl der Touristen", "wann der Berg entstanden ist"]
     },
     {
       "kind": "inhalt",
@@ -243,7 +247,8 @@
       "options": ["学習や観光に使いたい", "{調査|ちょうさ}をやめたい", "{石器|せっき}を売りたい", "新しい道を作りたい"],
       "answer": 0,
       "explain": "Satz 6: この場所を学習や観光に使いたい考えだ – für Lernen und Tourismus nutzen.",
-      "evidence": [5]
+      "evidence": [5],
+      "optDe": ["Sie will ihn für Lernen und Tourismus nutzen.", "Sie will die Untersuchung beenden.", "Sie will die Steinwerkzeuge verkaufen.", "Sie will eine neue Straße bauen."]
     },
     {
       "kind": "sprache",
@@ -252,7 +257,9 @@
       "options": ["だけ", "ぐらい", "しか", "まで"],
       "answer": 1,
       "explain": "ほど nach einer Zahl bedeutet „ungefähr“, wie ぐらい (Satz 3).",
-      "evidence": [2]
+      "evidence": [2],
+      "optDe": ["nur", "ungefähr", "nichts außer", "bis"],
+      "unterschied": "ほど klingt etwas förmlicher und steht oft in Zeitungen. ぐらい sagt man im Alltag. Nach einer Zahl heißt beides „ungefähr“."
     }
   ],
   "sources": [

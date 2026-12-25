@@ -19,7 +19,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Hallo zusammen, hier ist Yamada."
     },
     {
       "tokens": [
@@ -34,7 +35,8 @@
         {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen, veranstalten", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Nächsten Mittwoch findet in der Firma die Gesundheitsuntersuchung statt."
     },
     {
       "tokens": [
@@ -49,14 +51,14 @@
         {"t": "、"},
         {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
         {"t": "は", "g": "(Thema)"},
-        {"t": "三階", "r": "さんがい", "g": "dritter Stock (in Japan: 2. OG)", "j": 5},
+        {"t": "三階", "r": "さんがい", "g": "zweiter Stock (dritte Etage)", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "会議室", "r": "かいぎしつ", "g": "Besprechungsraum", "j": 4},
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s03.mp3",
-      "de": "Die Zeit ist von 8 bis 12 Uhr, der Ort ist der Besprechungsraum im dritten Stock."
+      "de": "Die Zeit ist von 8 bis 12 Uhr, der Ort ist der Besprechungsraum im zweiten Stock."
     },
     {
       "p": true,
@@ -147,7 +149,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …; 〜ないでください = bitte nicht …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Wenn etwas unklar ist, fragen Sie jederzeit."
     }
   ],
   "grammar": [
@@ -192,7 +195,8 @@
       "options": ["病院", "{三階|さんがい}の{会議室|かいぎしつ}", "山田さんの{部屋|へや}", "山田さんの家"],
       "answer": 1,
       "explain": "Satz 3: 場所は三階の会議室です. Ins Krankenhaus muss nur, wer nicht teilnimmt (Satz 7).",
-      "evidence": [2, 6]
+      "evidence": [2, 6],
+      "optDe": ["im Krankenhaus", "im Besprechungsraum im zweiten Stock", "in Yamadas Zimmer", "bei Yamada zu Hause"]
     },
     {
       "kind": "inhalt",
@@ -201,7 +205,8 @@
       "options": ["水を飲む", "何かを食べる", "山田さんに{連絡|れんらく}する", "{寝|ね}る"],
       "answer": 1,
       "explain": "Satz 4: 何も食べないでください – nichts essen. Wasser ist erlaubt (Satz 5).",
-      "evidence": [3, 4]
+      "evidence": [3, 4],
+      "optDe": ["Wasser trinken", "etwas essen", "sich bei Yamada melden", "schlafen"]
     },
     {
       "kind": "inhalt",
@@ -210,7 +215,8 @@
       "options": ["何もしなくてもいい", "月曜日までに山田さんに{連絡|れんらく}する", "水曜日に{会議室|かいぎしつ}に行く", "午後に来る"],
       "answer": 1,
       "explain": "Satz 6: 月曜日までに私に連絡してください – „私“ ist Yamada, wer die E-Mail schreibt.",
-      "evidence": [5]
+      "evidence": [5],
+      "optDe": ["Man muss nichts tun.", "Man meldet sich bis Montag bei Yamada.", "Man geht am Mittwoch in den Besprechungsraum.", "Man kommt am Nachmittag."]
     },
     {
       "kind": "sprache",
@@ -219,7 +225,9 @@
       "options": ["体の{調子|ちょうし}が悪い", "その日は用事があって行けない", "仕事が{好|す}きではない", "時間がたくさんある"],
       "answer": 1,
       "explain": "都合が悪い heißt: zu dem Termin verhindert sein, keine Zeit haben (Satz 6). Mit Krankheit hat es nichts zu tun.",
-      "evidence": [5]
+      "evidence": [5],
+      "optDe": ["sich krank fühlen", "an dem Tag etwas vorhaben und nicht hingehen können", "die Arbeit nicht mögen", "viel Zeit haben"],
+      "unterschied": "都合（つごう）が悪い sagt nur, dass der Termin nicht passt. 用事（ようじ）がある nennt den Grund: Man hat etwas anderes vor."
     }
   ],
   "sources": [],

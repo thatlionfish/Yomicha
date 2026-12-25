@@ -306,7 +306,9 @@
             ["話", "{話|はなし}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil dünne Kleidung mehr Wärme erzeugt als ein dicker Pullover", "weil die Luft in der Kleidung die Wärme festhält", "weil kalte Luft zwischen die Schichten kommt und den Körper abkühlt", "weil bei vielen Schichten sogar die Luft im Zimmer warm wird"],
+      "unterschied": "熱（ねつ）ist die Wärme als messbare Energie. あたたかさ ist, wie warm es sich anfühlt. 出（で）る heißt „hinausgehen“, 逃（に）げる „entkommen“."
     },
     {
       "kind": "inhalt",
@@ -371,7 +373,9 @@
             ["冷やす", "{冷|ひ}やす", "kühlen, auskühlen lassen"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Die Person trug schon seit dem letzten Winter mehrere dünne Schichten.", "Die Person bekam von einem Freund einen Schal und lange Socken.", "Die Heizung wurde höher gestellt, darum wurde der Körper warm.", "Als Hals und Füße nicht mehr froren, fühlte sich der Körper warm an."],
+      "unterschied": "冷（ひ）やさない: nicht kalt werden lassen. 寒（さむ）くないようにする: dafür sorgen, dass man nicht friert. 冷（ひ）やす sagt man bei Dingen und Körperteilen, 寒（さむ）い beim Wetter und wenn man friert."
     },
     {
       "kind": "inhalt",
@@ -436,7 +440,9 @@
             ["言う", "{言|い}う", "sagen"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Man sollte so viele Schichten tragen, dass man sich gut bewegen kann und gut aussieht.", "Je mehr Kleidung, desto wärmer und schicker sieht es aus.", "Auch wenn man sich schlecht bewegen kann: Hauptsache, es ist warm.", "Über Farben nachzudenken ist mühsam, darum trägt man besser ein dickes Teil."],
+      "unterschied": "動（うご）きにくい heißt „schwer zu bewegen“, 動（うご）きやすさ „wie leicht man sich bewegt“. にくい = schwer, やすい = leicht. ちょうどいい heißt „genau richtig“."
     },
     {
       "kind": "sprache",
@@ -490,7 +496,9 @@
             ["話", "{話|はなし}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["zittern, weil es kalt ist", "stark schwitzen und sich unwohl fühlen", "warm sein und sich wohlfühlen", "schwere Kleidung tragen und sich nicht bewegen können"],
+      "unterschied": "ぽかぽか malt ein Gefühl: Wärme, die langsam durch den ganzen Körper geht. 温（あたた）かい sagt nur, dass etwas warm ist."
     }
   ],
   "sources": []

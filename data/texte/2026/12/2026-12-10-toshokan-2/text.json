@@ -29,7 +29,8 @@
         {"t": "開きます", "r": "ひらきます", "ruby": [["開", "ひら"], ["きます", ""]], "b": "開く", "g": "geöffnet sein, öffnen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Die Bücherei von Midori hat ab nächster Woche bis 21 Uhr geöffnet."
     },
     {
       "tokens": [
@@ -64,7 +65,8 @@
         {"t": "はじめます", "b": "はじめる", "g": "Verbstamm + はじめる = anfangen zu …", "j": 4, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Im Winter kommen viele Schülerinnen und Schüler, die bald Prüfungen haben."
     },
     {
       "tokens": [
@@ -187,7 +189,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Bis 21 Uhr geöffnet ist voraussichtlich bis Ende Februar."
     }
   ],
   "grammar": [
@@ -280,7 +283,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil viele Schülerinnen und Schüler bis spät nachts nicht nach Hause wollen", "weil bisher niemand den Raum im ersten Stock benutzt hat", "weil manche keinen Sitzplatz fanden und gingen, ohne zu lernen", "weil Kinder aus der Mittelschule sagten, sie könnten zu Hause nicht in Ruhe lernen"],
+      "unterschied": "席（せき）が足（た）りない heißt „es gibt nicht genug Plätze“. すわる所（ところ）がない heißt „ich finde keinen“. Einmal von der Bücherei aus gesehen, einmal vom Gast."
     },
     {
       "kind": "inhalt",
@@ -305,7 +310,7 @@
           ]
         },
         {
-          "de": "Richtig: 前もって申し込まなくても使える sagt dasselbe wie 予約もいりません.",
+          "de": "Richtig: 前もって申し込まなくても使える meint hier dasselbe wie 予約もいりません.",
           "ja": "{予約|よやく}はいりません。",
           "stellen": [[6, "予約もいりません"]],
           "w": [
@@ -341,7 +346,9 @@
             ["お金", "お{金|かね}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Mittel- und Oberschule dürfen den Raum im ersten Stock bis 21 Uhr benutzen.", "Den Raum im ersten Stock kann man ohne Anmeldung benutzen.", "Auch bisher war die Bücherei nur im Winter bis spät abends offen.", "Wer den Raum im ersten Stock benutzt, zahlt ein wenig Geld."],
+      "unterschied": "予約（よやく）ist die Reservierung. 前（まえ）もって申（もう）し込（こ）む heißt „sich vorher anmelden“. Reservieren sichert einen Platz, anmelden sagt nur, dass man kommt."
     },
     {
       "kind": "inhalt",
@@ -405,7 +412,9 @@
             ["話す", "{話|はな}す"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Lernenden, die in der Bücherei nicht leise sind", "Lernenden, die zu Hause allein lernen können", "Kindern aus der Mittelschule, die bis 20 Uhr nach Hause gehen", "Menschen, die jeden Tag ein wenig und mit Ernst lernen"],
+      "unterschied": "こつこつ malt ein Bild: Schritt für Schritt, ohne aufzugeben. まじめに heißt „ernsthaft“, 少（すこ）しずつ „nach und nach“. Erst zusammen sagen sie こつこつ."
     },
     {
       "kind": "sprache",

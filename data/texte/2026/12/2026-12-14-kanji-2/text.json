@@ -274,7 +274,7 @@
           ]
         },
         {
-          "de": "Richtig: みんなから集まった umschreibt 送られた, und 数がいちばん大きい sagt dasselbe wie いちばん多く.",
+          "de": "Richtig: みんなから集まった umschreibt 送られた, und 数がいちばん大きい meint hier dasselbe wie いちばん多く.",
           "ja": "いちばん{多|おお}く{送|おく}られた{漢字|かんじ}が{選|えら}ばれます。",
           "stellen": [[3, "いちばん多く送られた"]],
           "w": [
@@ -301,7 +301,9 @@
             ["決める", "{決|き}める"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Ein Mönch im Tempel sucht sich selbst ein Zeichen aus.", "Es ist das Zeichen, das in den Fernsehnachrichten am häufigsten vorkam.", "Es ist das Zeichen, das von allen eingesandten am häufigsten war.", "Leute aus Kyōto schicken Postkarten, und daraus wird gelost."],
+      "unterschied": "送（おく）られた heißt „wurde geschickt“. 集（あつ）まった heißt „ist zusammengekommen“. Das eine sieht vom Absender aus, das andere vom Ziel."
     },
     {
       "kind": "inhalt",
@@ -313,7 +315,7 @@
       "evidence": [6, 7],
       "why": [
         {
-          "de": "Richtig: 人が住んでいる所 umschreibt 町, und 何度も現れた sagt dasselbe wie たくさん出て.",
+          "de": "Richtig: 人が住んでいる所 umschreibt 町, und 何度も現れた meint hier dasselbe wie たくさん出て.",
           "ja": "{町|まち}に{熊|くま}がたくさん{出|で}たので、みんな{心配|しんぱい}しました。",
           "stellen": [[7, "町に熊がたくさん出て"]],
           "w": [
@@ -366,7 +368,9 @@
             ["出る", "{出|で}る"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil dort, wo Menschen wohnen, immer wieder Bären auftauchten", "weil am Kiyomizu-Tempel ein Bär auftauchte und nichts bekannt gegeben werden konnte", "weil es schwer war, das Zeichen für Bär auf ein großes Papier zu schreiben", "weil man in der Stadt seltener Bären sehen konnte"],
+      "unterschied": "出（で）る heißt „herauskommen“. 現（あらわ）れる heißt „auftauchen, plötzlich da sein“. たくさん heißt „viele“, 何度（なんど）も heißt „viele Male“."
     },
     {
       "kind": "inhalt",
@@ -429,7 +433,9 @@
             ["分かる", "{分|わ}かる"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Das Kanji des Jahres wurde schon gestern Nachmittag bekannt gegeben.", "Nur Leute aus dem Tempel dürfen Kanji einschicken.", "Der Mönch schreibt kleine Zeichen auf eine Postkarte und zeigt sie.", "Als dieser Text geschrieben wurde, war das Zeichen des Jahres noch nicht bekannt."],
+      "unterschied": "分（わ）からない: Ich weiß es nicht. 知（し）られていない: Es ist bei den Leuten nicht bekannt."
     },
     {
       "kind": "sprache",

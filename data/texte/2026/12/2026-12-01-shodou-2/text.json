@@ -273,7 +273,7 @@
           ]
         },
         {
-          "de": "Richtig: 次の人に教えて、残してきた sagt mit anderen Worten dasselbe wie 人から人へ伝えられてきた.",
+          "de": "Richtig: 次の人に教えて、残してきた meint hier dasselbe wie 人から人へ伝えられてきた.",
           "ja": "{人|ひと}から{人|ひと}へ{長|なが}く{伝|つた}えられた{文化|ぶんか}です。",
           "stellen": [[2, "人から人へ伝えられてきた文化"]],
           "w": [
@@ -317,7 +317,9 @@
             ["場所", "{場所|ばしょ}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["alte Gebäude, die Menschen früher gebaut haben und die man bis heute schützt", "was viele Menschen lange Zeit weitergegeben und bewahrt haben", "eine Kultur, die auf einer Weltkonferenz ganz neu geschaffen wird", "wertvolle Dinge, die Menschen aus China nach Japan geschickt haben"],
+      "unterschied": "伝（つた）える heißt „weitergeben“, auch Gefühle oder Nachrichten. 教（おし）える heißt „beibringen“. 残（のこ）す heißt „bewahren, damit es bleibt“."
     },
     {
       "kind": "inhalt",
@@ -382,7 +384,9 @@
             ["発表", "{発表|はっぴょう}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil in Japan immer mehr Kinder an Neujahr schreiben", "weil am 30. November in Xiamen in China eine Weltkonferenz begann", "weil Japan die Schreibkunst früher als andere Länder vorgeschlagen hat", "weil Fachleute gesagt haben, dass man sie auswählen sollte"],
+      "unterschied": "〜のがよい und 〜ほうがいい sind beide ein Rat. 〜ほうがいい vergleicht: Es ist besser, als es nicht zu tun."
     },
     {
       "kind": "inhalt",
@@ -447,7 +451,9 @@
             ["会議", "{会議|かいぎ}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["An Neujahr schreiben viele Kinder frei und mit Freude.", "Die Unesco-Konferenz dauerte nur einen Tag, den 30. November.", "Schreibkunst heißt, ohne Pinsel nur Kanji zu schreiben.", "Die Schreibkunst wurde schon im November zum immateriellen Kulturerbe."],
+      "unterschied": "のびのび beschreibt ein Gefühl: frei, locker, ohne Druck. 自由（じゆう）に heißt nur „so, wie man möchte“."
     },
     {
       "kind": "sprache",

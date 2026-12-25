@@ -23,7 +23,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Guten Tag zusammen, hier ist Yamada aus der Verwaltung."
     },
     {
       "tokens": [
@@ -38,12 +39,13 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
-        {"t": "三階", "r": "さんがい", "g": "dritter Stock (in Japan: 2. OG)", "j": 5},
+        {"t": "三階", "r": "さんがい", "g": "zweiter Stock (dritte Etage)", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Die diesjährige Gesundheitsuntersuchung findet nächsten Mittwoch im zweiten Stock der Firma statt."
     },
     {
       "tokens": [
@@ -225,7 +227,8 @@
       "options": ["午前8時から12時まで", "午前8時から11時半まで", "夜8時以降", "月曜日まで"],
       "answer": 1,
       "explain": "Satz 3: 受付は午前8時から11時半まで. 夜8時 (Satz 4) ist die Zeit, ab der man nichts mehr essen soll.",
-      "evidence": [2, 3]
+      "evidence": [2, 3],
+      "optDe": ["von 8 bis 12 Uhr vormittags", "von 8 bis 11:30 Uhr vormittags", "ab 8 Uhr abends", "bis Montag"]
     },
     {
       "kind": "inhalt",
@@ -234,7 +237,8 @@
       "options": ["食事をする", "水やお茶を少し飲む", "お{菓子|かし}を食べる", "病院に行く"],
       "answer": 1,
       "explain": "Satz 5: ただし、水やお茶を少し飲むのはかまいません. Essen ist nach Satz 4 nicht erlaubt.",
-      "evidence": [3, 4]
+      "evidence": [3, 4],
+      "optDe": ["eine Mahlzeit essen", "ein wenig Wasser oder Tee trinken", "Süßigkeiten essen", "ins Krankenhaus gehen"]
     },
     {
       "kind": "inhalt",
@@ -243,7 +247,8 @@
       "options": ["{健康診断|けんこうしんだん}を受けなくてもいい", "別の日に、会社が決めた病院で受ける", "来年まで待つ", "{自分|じぶん}で病院を決める"],
       "answer": 1,
       "explain": "Satz 7: 別の日に、会社が決めた病院で受けてもらいます – das Krankenhaus bestimmt die Firma.",
-      "evidence": [5, 6]
+      "evidence": [5, 6],
+      "optDe": ["Man muss die Untersuchung nicht machen.", "Man macht sie an einem anderen Tag in einem Krankenhaus, das die Firma bestimmt.", "Man wartet bis nächstes Jahr.", "Man sucht sich selbst ein Krankenhaus aus."]
     },
     {
       "kind": "sprache",

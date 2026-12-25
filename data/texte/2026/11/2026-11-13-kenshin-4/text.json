@@ -24,7 +24,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Guten Tag zusammen, hier ist Yamada aus der Verwaltung."
     },
     {
       "tokens": [
@@ -44,7 +45,7 @@
         {"t": "、"},
         {"t": "会社", "r": "かいしゃ", "g": "Firma", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
-        {"t": "三階", "r": "さんがい", "g": "dritter Stock (in Japan: 2. OG)", "j": 5},
+        {"t": "三階", "r": "さんがい", "g": "zweiter Stock (dritte Etage)", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "会議室", "r": "かいぎしつ", "g": "Besprechungsraum", "j": 4},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
@@ -52,7 +53,7 @@
         {"t": "。"}
       ],
       "audio": "s02.mp3",
-      "de": "Die jährliche Gesundheitsuntersuchung findet auch dieses Jahr nächsten Mittwoch im Besprechungsraum im dritten Stock der Firma statt."
+      "de": "Die jährliche Gesundheitsuntersuchung findet auch dieses Jahr nächsten Mittwoch im Besprechungsraum im zweiten Stock der Firma statt."
     },
     {
       "tokens": [
@@ -147,7 +148,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Kommen Sie an dem Tag bitte in Kleidung, die man leicht wechseln kann."
     },
     {
       "tokens": [
@@ -219,7 +221,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Die Gesundheitsuntersuchung ist eine wichtige Gelegenheit, Krankheiten früh zu erkennen."
     },
     {
       "tokens": [
@@ -239,7 +242,8 @@
         {"t": "いたします", "b": "いたす", "g": "(bescheiden für する); お願いいたします = ich bitte darum", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Es ist sicher eine arbeitsreiche Zeit, aber bitte helfen Sie mit, damit alle teilnehmen können."
     }
   ],
   "grammar": [
@@ -284,7 +288,8 @@
       "options": ["{出張|しゅっちょう}の予定", "{健康診断|けんこうしんだん}の日時と注意すること", "会議室の場所が変わったこと", "新しい病院ができたこと"],
       "answer": 1,
       "explain": "Die ganze E-Mail erklärt Termin (Satz 2–3) und Regeln (Satz 4–8) der Gesundheitsuntersuchung.",
-      "evidence": [1, 2, 3]
+      "evidence": [1, 2, 3],
+      "optDe": ["Pläne für eine Dienstreise", "Termin der Gesundheitsuntersuchung und worauf man achten muss", "dass der Besprechungsraum verlegt wurde", "dass es ein neues Krankenhaus gibt"]
     },
     {
       "kind": "inhalt",
@@ -293,7 +298,9 @@
       "options": ["何も飲んではいけない", "ジュースなら飲んでもいい", "{砂糖|さとう}の入っていないお茶なら少し飲んでもいい", "{軽|かる}い食事ならしてもいい"],
       "answer": 2,
       "explain": "Satz 5: 砂糖の入っていない飲み物であれば、少しなら飲んでもかまいません. Saft enthält Zucker; Essen ist laut Satz 4 nicht erlaubt.",
-      "evidence": [3, 4]
+      "evidence": [3, 4],
+      "optDe": ["Man darf gar nichts trinken.", "Saft darf man trinken.", "Ein wenig Tee ohne Zucker darf man trinken.", "Eine leichte Mahlzeit ist erlaubt."],
+      "unterschied": "砂糖（さとう）の入っていない飲み物 meint jedes Getränk ohne Zucker. お茶（ちゃ）ist nur ein Beispiel dafür."
     },
     {
       "kind": "inhalt",
@@ -302,7 +309,8 @@
       "options": ["来週の水曜日までに{連絡|れんらく}する", "今週の金曜日までに{総務部|そうむぶ}へ{連絡|れんらく}する", "{自分|じぶん}で病院を決めて受ける", "部ごとに{順番|じゅんばん}を決める"],
       "answer": 1,
       "explain": "Satz 7: 今週の金曜日までに総務部へご連絡ください. Das Krankenhaus legt laut Satz 8 die Firma fest.",
-      "evidence": [6, 7]
+      "evidence": [6, 7],
+      "optDe": ["sich bis nächsten Mittwoch melden", "sich bis Freitag dieser Woche bei der Verwaltung melden", "sich selbst ein Krankenhaus suchen und dort hingehen", "die Reihenfolge nach Abteilungen festlegen"]
     },
     {
       "kind": "sprache",

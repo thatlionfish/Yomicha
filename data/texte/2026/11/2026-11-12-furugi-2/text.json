@@ -28,7 +28,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In letzter Zeit ist Secondhandkleidung bei jungen Leuten in Japan beliebt."
     },
     {
       "tokens": [
@@ -101,7 +102,8 @@
         {"t": "あります", "b": "ある", "g": "es gibt; (〜てある) ist …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "In Shimokitazawa in Tokio gibt es viele Läden mit Secondhandkleidung."
     },
     {
       "tokens": [
@@ -163,7 +165,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Ich möchte auch bald einmal in einen Secondhandladen gehen."
     }
   ],
   "grammar": [
@@ -216,7 +219,8 @@
       "options": ["新しく作った服", "だれかが前に着ていた服", "外国で買った服", "{自分|じぶん}で作った服"],
       "answer": 1,
       "explain": "Satz 2: 古着は、だれかが前に着ていた服のことです – Kleidung, die vorher schon jemand getragen hat.",
-      "evidence": [1]
+      "evidence": [1],
+      "optDe": ["neu hergestellte Kleidung", "Kleidung, die vorher schon jemand getragen hat", "Kleidung, die man im Ausland gekauft hat", "selbst gemachte Kleidung"]
     },
     {
       "kind": "inhalt",
@@ -225,7 +229,8 @@
       "options": ["新しい服より高い", "ほかの人とちがう服が見つかる", "{洗|あら}っていない", "店が少ない"],
       "answer": 1,
       "explain": "Satz 4: Sie ist günstiger als neue Kleidung, und man findet Kleidung, die anders ist als die der anderen. Laut Satz 3 ist sie sauber gewaschen.",
-      "evidence": [3, 2]
+      "evidence": [3, 2],
+      "optDe": ["Sie ist teurer als neue Kleidung.", "Man findet Kleidung, die andere nicht haben.", "Sie ist nicht gewaschen.", "Es gibt nur wenige Läden."]
     },
     {
       "kind": "inhalt",
@@ -234,7 +239,8 @@
       "options": ["安いから", "服をすてなくてもいいから", "東京にあるから", "{若者|わかもの}に人気だから"],
       "answer": 1,
       "explain": "Satz 7 nennt den Grund mit ので: 服をすてなくてもいいので – man muss die Kleidung nicht wegwerfen. Die anderen Antworten stehen auch im Text, sind aber nicht der Grund.",
-      "evidence": [6]
+      "evidence": [6],
+      "optDe": ["weil sie billig ist", "weil man die Kleidung nicht wegwerfen muss", "weil es sie in Tokio gibt", "weil sie bei jungen Leuten beliebt ist"]
     },
     {
       "kind": "sprache",

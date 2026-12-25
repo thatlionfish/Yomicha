@@ -274,7 +274,7 @@
           ]
         },
         {
-          "de": "Richtig: まだ役に立ちそうな物をごみにするのはよくない sagt mit anderen Worten dasselbe wie 捨てるのはもったいない.",
+          "de": "Richtig: まだ役に立ちそうな物をごみにするのはよくない meint hier dasselbe wie 捨てるのはもったいない.",
           "ja": "{捨|す}てるのはもったいないと{思|おも}ったからです。",
           "stellen": [[3, "捨てるのはもったいない気がして"]],
           "w": [
@@ -300,7 +300,9 @@
             ["後", "{後|あと}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil die Regenschirme vor dem Bahnhof schnell verbiegen", "weil die Person wusste, dass Reparieren viel billiger ist als ein neuer Schirm", "weil die Person es nicht gut fand, etwas noch Brauchbares wegzuwerfen", "weil der alte Mann im Laden sagte, der Schirm sei noch gut und man solle ihn reparieren"],
+      "unterschied": "もったいない ist ein Gefühl: „zu schade darum“. よくない ist ein Urteil: „nicht gut“. 捨（す）てる heißt wegwerfen, ごみにする heißt „zu Müll machen“."
     },
     {
       "kind": "inhalt",
@@ -370,7 +372,9 @@
             ["言う", "{言|い}う"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Der Schirm war schnell repariert und kostete ungefähr so viel wie ein neuer.", "Die Reparatur dauerte viele Tage, kostete aber gar nichts.", "Der Vater, der den Schirm vor drei Jahren schenkte, brachte ihn in den kleinen Laden.", "Der alte Mann sah sich den Schirm an und empfahl, einen billigen neuen zu kaufen."],
+      "unterschied": "十分（じゅっぷん）ぐらい sagt, wie lange: etwa zehn Minuten. あまり待（ま）たずに sagt nur „ohne lange zu warten“."
     },
     {
       "kind": "inhalt",
@@ -436,7 +440,9 @@
             ["考える", "{考|かんが}える"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Es gibt viele billige Schirme, darum sollte man gleich einen neuen kaufen, wenn einer kaputtgeht.", "Damit man bei Regen kein Problem hat, sollte man mehrere gute Schirme haben.", "Den Schirm vom Vater sollte man nicht benutzen, damit er nicht kaputtgeht.", "Wer seine Sachen repariert und gut behandelt, hilft auch der Umwelt."],
+      "unterschied": "使（つか）い続（つづ）ける heißt „weiter benutzen“. 大事（だいじ）にする heißt „gut behandeln“. Wer etwas gut behandelt, kann es länger benutzen."
     },
     {
       "kind": "sprache",

@@ -286,7 +286,9 @@
             ["書く", "{書|か}く", "schreiben"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Die Person findet, man könne mit Neujahrskarten ganz aufhören.", "Der Person ist klar geworden, dass E-Mails besser sind, weil sie nichts kosten.", "Die Person findet es jetzt auch schön, Gefühle mit dem Stift auf Papier mitzuteilen.", "Die Person möchte, dass auch der Opa ein Smartphone benutzt."],
+      "unterschied": "言葉（ことば）を送（おく）る: Worte schicken. 気持（きも）ちを伝（つた）える: Gefühle mitteilen. Die Worte sind der Weg, das Gefühl ist das, was ankommen soll."
     },
     {
       "kind": "inhalt",
@@ -354,7 +356,9 @@
             ["分かる", "{分|わ}かる", "verstehen, wissen"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Schreiben fällt ihm schwer, aber er hat sich Zeit dafür genommen.", "Weil ihm die Hand wehtut, schickte er die Neujahrskarte per E-Mail.", "Weil ihm die Hand wehtut, schrieb er nur ein paar kurze Worte.", "Weil es Geld kostet, schickte er nur eine einzige Neujahrskarte."],
+      "unterschied": "ていねいに heißt „sorgfältig“. 時間（じかん）をかける heißt „sich Zeit nehmen“. Wer sorgfältig schreibt, braucht mehr Zeit."
     },
     {
       "kind": "inhalt",
@@ -414,7 +418,9 @@
             ["考え", "{考|かんが}え", "Gedanke, Meinung"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Man sollte allen je eine Neujahrskarte schreiben.", "E-Mails sind schlecht, man sollte sie nicht mehr benutzen.", "Kurze Worte können wichtige Gefühle nicht vermitteln.", "Man sollte Neujahrskarten schreiben, und sei es nur an wenige Menschen."],
+      "unterschied": "大切（たいせつ）な人（ひと）sind Menschen, die einem wichtig sind. 少（すこ）しの人（ひと）sagt nur, wie viele: wenige."
     },
     {
       "kind": "sprache",
@@ -465,7 +471,9 @@
             ["意味", "{意味|いみ}", "Bedeutung"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Man darf nicht allen eine schicken.", "Man muss nicht allen eine schicken.", "Man schickt besser niemandem eine.", "Man muss allen eine schicken."],
+      "unterschied": "〜なくてもいい heißt „man muss nicht“ und klingt freundlich. 〜必要（ひつよう）はない heißt „es ist nicht nötig“ und klingt sachlicher."
     }
   ],
   "sources": []

@@ -24,7 +24,8 @@
         {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Oma, wie geht es dir?"
     },
     {
       "tokens": [
@@ -198,7 +199,8 @@
         {"t": "しています", "b": "する", "g": "machen, tun", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s11.mp3"
+      "audio": "s11.mp3",
+      "de": "Ich bin schon ganz aufgeregt."
     }
   ],
   "grammar": [
@@ -257,7 +259,7 @@
           ]
         },
         {
-          "de": "Richtig: おばあちゃんの家へ行くことができない sagt dasselbe wie そちらへ帰れません, und だから zeigt, dass das der Grund ist.",
+          "de": "Richtig: おばあちゃんの家へ行くことができない meint hier dasselbe wie そちらへ帰れません, und だから zeigt, dass das der Grund ist.",
           "ja": "お{正月|しょうがつ}はそちらへ{帰|かえ}れません。だから、ビデオ{通話|つうわ}をします。",
           "stellen": [[1, "そちらへ帰れません"], [2, "だから"]],
           "w": [
@@ -294,7 +296,9 @@
             ["理由", "{理由|りゆう}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil die Oma jede Woche zum Smartphone-Kurs geht", "weil die Person an Neujahr nicht zur Oma fahren kann", "weil die Person bei der Arbeit oft Videoanrufe macht", "weil der Bildschirm klein ist und man das Gesicht schlecht sieht"],
+      "unterschied": "帰（かえ）る heißt „dahin zurück, wo man hingehört“ – darum sagt die Person es auch bei der Oma. 行（い）く heißt nur „hinfahren“."
     },
     {
       "kind": "inhalt",
@@ -357,7 +361,9 @@
             ["会社", "{会社|かいしゃ}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["die Stadt der Oma, in die man an Neujahr fährt", "der Bildschirm, auf dem man sich beim Reden sieht", "der Kurs für ältere Menschen im Gemeindezentrum", "die Firma, in der die Person arbeitet"],
+      "unterschied": "お年寄（としよ）り ist das höfliche Wort für ältere Menschen. 年（とし）をとった人（ひと）beschreibt es: jemand, der alt geworden ist."
     },
     {
       "kind": "inhalt",
@@ -423,7 +429,9 @@
             ["大きい", "{大|おお}きい"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Den Smartphone-Kurs gibt es nur über Neujahr.", "Die Person zeigt der Oma im Gemeindezentrum, wie es geht.", "Am Neujahrsmorgen isst die Person bei der Oma Ozōni.", "Wenn man schlecht sieht, kann man auch einen größeren Bildschirm benutzen."],
+      "unterschied": "見（み）えにくい heißt „schwer zu sehen“. よく見（み）えない heißt „nicht gut zu sehen“, das ist noch etwas stärker."
     },
     {
       "kind": "sprache",

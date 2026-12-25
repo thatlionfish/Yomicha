@@ -31,7 +31,8 @@
         {"t": "見つかりました", "r": "みつかりました", "ruby": [["見", "み"], ["つかりました", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Letztes Jahr wurden in den Bergen von Hatsukaichi in der Präfektur Hiroshima sehr alte Steinwerkzeuge gefunden."
     },
     {
       "tokens": [
@@ -72,7 +73,8 @@
         {"t": "わかりました", "b": "わかる", "g": "verstehen; 〜とわかる = es stellt sich heraus, dass …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Eine Untersuchung zeigte, dass diese Steinwerkzeuge etwa 42.000 Jahre alt sind."
     },
     {
       "tokens": [
@@ -116,7 +118,8 @@
         {"t": "見つかりました", "r": "みつかりました", "ruby": [["見", "み"], ["つかりました", ""]], "b": "見つかる", "g": "gefunden werden", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Auch jetzt untersuchen Forschende den Berg und haben über 400 neue Steinwerkzeuge gefunden."
     },
     {
       "tokens": [
@@ -219,7 +222,8 @@
       "options": ["{石|いし}で作った{道具|どうぐ}", "古い山", "{石|いし}でできた家", "研究者の名前"],
       "answer": 0,
       "explain": "Satz 2: 石器というのは、石で作った道具のことです – ein Werkzeug aus Stein.",
-      "evidence": [1]
+      "evidence": [1],
+      "optDe": ["aus Stein gemachte Werkzeuge", "ein alter Berg", "ein Haus aus Stein", "der Name einer Forscherin oder eines Forschers"]
     },
     {
       "kind": "inhalt",
@@ -228,7 +232,8 @@
       "options": ["五千年ぐらい新しい", "四百年ぐらい古い", "五千年ぐらい古い", "同じぐらい古い"],
       "answer": 2,
       "explain": "Satz 4: 五千年ぐらい古いそうです – es soll etwa 5.000 Jahre älter sein.",
-      "evidence": [3]
+      "evidence": [3],
+      "optDe": ["Es ist etwa 5.000 Jahre jünger.", "Es ist etwa 400 Jahre älter.", "Es ist etwa 5.000 Jahre älter.", "Es ist ungefähr gleich alt."]
     },
     {
       "kind": "inhalt",
@@ -237,7 +242,8 @@
       "options": ["{石器|せっき}がいくらで売れるか", "人がいつ、どうやって日本に来たのか", "{市|し}にどのぐらい人が来るのか", "山がいつできたのか"],
       "answer": 1,
       "explain": "Satz 6: 人がいつ、どうやって日本に来たのかを知りたい – wann und wie Menschen nach Japan kamen.",
-      "evidence": [5]
+      "evidence": [5],
+      "optDe": ["für wie viel man die Steinwerkzeuge verkaufen kann", "wann und wie die Menschen nach Japan kamen", "wie viele Leute in die Stadt kommen", "wann der Berg entstanden ist"]
     },
     {
       "kind": "sprache",

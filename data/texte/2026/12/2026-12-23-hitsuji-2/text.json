@@ -295,7 +295,9 @@
             ["理由", "{理由|りゆう}", "Grund"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil im Jahr des Pferdes wenig Gutes passiert ist", "weil die Kinder das Schaf schön abgewischt haben", "weil das Tier des nächsten Jahres ruhig ist und viele Freunde hat", "weil alle das Tier ihres Geburtsjahres um etwas gebeten haben"],
+      "unterschied": "やさしい heißt „lieb, freundlich“. おとなしい heißt „ruhig, brav“. 仲（なか）がいい: sich gut verstehen. 友（とも）だちが多（おお）い: viele Freunde haben."
     },
     {
       "kind": "inhalt",
@@ -353,7 +355,9 @@
             ["書く", "{書|か}く", "schreiben"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil der Schrein Anfang Januar sehr voll ist", "weil an den drei Neujahrstagen die Steintiere geputzt werden", "weil die Leute vom Schrein an Neujahr drei Tage freihaben", "weil das Jahr besser wird, wenn man an einem anderen Tag kommt"],
+      "unterschied": "約四万人（やくよんまんにん）が来（く）る nennt die Zahl. こむ sagt, wie es dort ist: voll, man kommt kaum durch."
     },
     {
       "kind": "inhalt",
@@ -416,7 +420,9 @@
             ["羊", "{羊|ひつじ}", "Schaf"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Die Kindergartenkinder haben Steintiere gemacht und aufgestellt.", "Die Kinder haben alle zwölf Tiere sauber gemacht.", "In diesem Schrein bittet man nur das Tier des nächsten Jahres um etwas.", "Die Kinder haben zwei Tiere sauber gemacht."],
+      "unterschied": "ふく heißt „abwischen“, mit einem Tuch. きれいにする heißt „sauber machen“, egal womit."
     },
     {
       "kind": "sprache",
@@ -464,7 +470,9 @@
           "stellen": [[0, "ぴかぴかにみがきました"]],
           "w": [["光る", "{光|ひか}る", "glänzen"]]
         }
-      ]
+      ],
+      "optDe": ["Man hat neue Steine genommen.", "Man hat sie ins Wasser gelegt.", "Man hat sie weiß angemalt.", "Man hat sie so sauber gemacht, dass sie glänzen."],
+      "unterschied": "ぴかぴか malt ein Bild: Es glänzt und blitzt. みがく heißt „polieren, putzen“, wie bei den Zähnen. きれいにする ist allgemeiner."
     }
   ],
   "sources": [

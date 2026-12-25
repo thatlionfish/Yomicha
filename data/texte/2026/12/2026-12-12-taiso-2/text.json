@@ -273,7 +273,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Alle sollen sich an die Regeln für Park und Gemeindezentrum halten.", "Alle sollen zur Morgengymnastik kommen.", "Allen soll gezeigt werden, wie man Tee trinkt, um nachts gut zu schlafen.", "Das Gemeindezentrum sucht ein paar neue Leute für die Arbeit."],
+      "unterschied": "ラジオ体操（たいそう）ist der feste Name. 体（からだ）を動（うご）かす集（あつ）まり beschreibt es nur: „ein Treffen, bei dem man sich bewegt“. 参加（さんか）する: mitmachen. 来（く）る: kommen."
     },
     {
       "kind": "inhalt",
@@ -323,7 +325,7 @@
           ]
         },
         {
-          "de": "Richtig: 朝のうちに運動をしておく umschreibt 朝に体を動かす, und よく休める sagt dasselbe wie ぐっすり眠れる. ので zeigt, dass das der Grund ist.",
+          "de": "Richtig: 朝のうちに運動をしておく umschreibt 朝に体を動かす, und よく休める meint hier dasselbe wie ぐっすり眠れる. ので zeigt, dass das der Grund ist.",
           "ja": "{朝|あさ}に{体|からだ}を{動|うご}かすので、{夜|よる}はぐっすり{眠|ねむ}れます。",
           "stellen": [[4, "朝に体を動かすので"], [4, "ぐっすり眠れます"]],
           "w": [
@@ -336,7 +338,9 @@
             ["眠れる", "{眠|ねむ}れる", "schlafen können", "can sleep"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil nach der Gymnastik alle Tee trinken und reden", "weil man bei Regen in der Turnhalle Gymnastik machen kann", "weil die Gymnastik um halb sieben im Park beginnt", "weil man nachts gut schläft, wenn man sich morgens bewegt hat"],
+      "unterschied": "ぐっすり heißt „tief und fest“ und gehört immer zum Schlafen. よく休（やす）む heißt „sich gut ausruhen“, das geht auch ohne Schlaf. 運動（うんどう）ist Sport, 体（からだ）を動（うご）かす jede Bewegung."
     },
     {
       "kind": "inhalt",
@@ -409,7 +413,9 @@
             ["変わる", "{変|か}わる"]
           ]
         }
-      ]
+      ],
+      "optDe": ["mit etwas gegen den Schweiß und etwas zu trinken in die Halle gehen", "ohne Handtuch und Getränk in den Sakura-Park gehen", "im Gemeindezentrum anrufen und einen Tag für die Gymnastik ausmachen", "mit Tee früher als sonst im Sakura-Park zusammenkommen"],
+      "unterschied": "飲（の）み物（もの）ist ein Getränk. 水分（すいぶん）heißt „Flüssigkeit für den Körper“, so liest man es oft in Hinweisen. タオル ist das Ding, 汗（あせ）をふくもの sagt, wofür es da ist."
     },
     {
       "kind": "sprache",

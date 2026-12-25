@@ -259,7 +259,9 @@
             ["毎日", "{毎日|まいにち}", "jeden Tag"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil die App nach jedem Einkauf den Betrag selbst einträgt", "weil die Person alles noch am selben Tag einträgt und nichts liegen lässt", "weil die Person seltener einkauft und weniger eintragen muss", "weil es reicht, die Beträge einmal im Monat einzutragen"],
+      "unterschied": "すぐに heißt „sofort“. その日（ひ）のうちに heißt „noch am selben Tag“, das darf auch abends sein. 入（い）れる: hineintun. 入力（にゅうりょく）する: eintippen."
     },
     {
       "kind": "inhalt",
@@ -315,7 +317,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["wie oft die Person zu Hause ein Bentō macht", "wie lange die Person die App benutzt", "das Geld, das die Person im Konbini ausgegeben hat", "die Mühe, jeden Tag Beträge einzutragen"],
+      "unterschied": "買（か）い物（もの）ist das Einkaufen. 使（つか）ったお金（かね）ist das ausgegebene Geld. Wer viel einkauft, gibt viel aus."
     },
     {
       "kind": "inhalt",
@@ -381,7 +385,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil sie gemerkt hat, dass sie im Konbini zu viel ausgibt", "weil in der App Rezepte für Bentō standen", "weil sie viel gespart hat und mehr Zeit hat", "weil sie gern Bentō macht und es jeden Tag tun möchte"],
+      "unterschied": "思（おも）ったより多（おお）い: mehr, als man dachte. 〜すぎる: zu viel. Das erste überrascht, das zweite ist ein Urteil."
     },
     {
       "kind": "sprache",

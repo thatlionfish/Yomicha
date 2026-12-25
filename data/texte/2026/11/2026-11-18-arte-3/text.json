@@ -154,7 +154,8 @@
         {"t": "ある", "g": "es gibt, vorhanden sein; 〜にある = liegt in …", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Es gibt auch Werke über die Kultur dieser Gegend, etwa über die Burg Nagoya."
     },
     {
       "p": true,
@@ -179,7 +180,8 @@
         {"t": "される", "b": "する", "g": "machen; 香りがする = es duftet", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Weltweit sollen bisher über 12 Millionen Menschen diese Museen besucht haben."
     },
     {
       "tokens": [
@@ -275,7 +277,8 @@
       "options": ["日本で九つ目の美術館だ", "日本で初めてのアルテミュージアムだ", "{韓国|かんこく}で最も新しい美術館だ", "部屋が十八ある"],
       "answer": 1,
       "explain": "Satz 2: 日本では初めて、世界では九つ目 – in Japan das erste, weltweit das neunte. Die 18 ist das Datum (Satz 1), Räume gibt es 17 (Satz 3).",
-      "evidence": [0, 1, 2]
+      "evidence": [0, 1, 2],
+      "optDe": ["Es ist das neunte Museum in Japan.", "Es ist das erste Arte Museum in Japan.", "Es ist das neueste Museum in Südkorea.", "Es hat 18 Räume."]
     },
     {
       "kind": "inhalt",
@@ -284,7 +287,9 @@
       "options": ["{映像|えいぞう}を目で見るだけの美術館だ", "{映像|えいぞう}に加えて、音楽や{香|かお}りも楽しめる", "{名古屋城|なごやじょう}の中にある", "部屋が一つしかない"],
       "answer": 1,
       "explain": "Satz 3 und 4: Bewegte Bilder erscheinen auf Wänden und Boden, dazu laufen Musik und Düfte – man genießt die Werke auch mit Ohren und Nase.",
-      "evidence": [2, 3]
+      "evidence": [2, 3],
+      "optDe": ["Es ist ein Museum, in dem man Bilder nur mit den Augen ansieht.", "Neben Bildern kann man auch Musik und Düfte genießen.", "Es liegt in der Burg Nagoya.", "Es hat nur einen Raum."],
+      "unterschied": "香り（かおり）ist immer ein guter Duft. におい kann gut oder schlecht riechen."
     },
     {
       "kind": "inhalt",
@@ -293,7 +298,8 @@
       "options": ["名古屋の中心に近いこと", "自然に近いこと", "駅が大きいこと", "{韓国|かんこく}から近いこと"],
       "answer": 1,
       "explain": "Satz 8: 自然に近いことも、この場所を選んだ理由の一つ – die Nähe zur Natur. Vom Zentrum Nagoyas ist es dagegen entfernt (Satz 7).",
-      "evidence": [6, 7]
+      "evidence": [6, 7],
+      "optDe": ["dass er nah am Zentrum von Nagoya liegt", "dass er nah an der Natur liegt", "dass der Bahnhof groß ist", "dass er nah an Südkorea liegt"]
     },
     {
       "kind": "sprache",

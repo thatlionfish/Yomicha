@@ -38,7 +38,7 @@
         {"t": "12時", "r": "じゅうにじ", "g": "zwölf Uhr"},
         {"t": "まで", "g": "bis"},
         {"t": "、"},
-        {"t": "三階", "r": "さんがい", "g": "dritter Stock (in Japan: 2. OG)", "j": 5},
+        {"t": "三階", "r": "さんがい", "g": "zweiter Stock (dritte Etage)", "j": 5},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "部屋", "r": "へや", "g": "Zimmer, Raum", "j": 5},
         {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
@@ -53,7 +53,7 @@
         {"t": "。"}
       ],
       "audio": "s02.mp3",
-      "de": "Von 8 bis 12 Uhr untersucht der Arzt Sie alle in einem Raum im dritten Stock."
+      "de": "Von 8 bis 12 Uhr untersucht der Arzt Sie alle in einem Raum im zweiten Stock."
     },
     {
       "p": true,
@@ -163,7 +163,8 @@
       "options": ["{山田|やまだ}さん", "お{医者|いしゃ}さん", "先生", "みなさんの{家族|かぞく}"],
       "answer": 1,
       "explain": "Satz 1: お医者さんが会社に来ます – eine Ärztin oder ein Arzt kommt.",
-      "evidence": [0]
+      "evidence": [0],
+      "optDe": ["Yamada", "eine Ärztin oder ein Arzt", "eine Lehrkraft", "die Familien von allen"]
     },
     {
       "kind": "inhalt",
@@ -172,7 +173,8 @@
       "options": ["{朝|あさ}ごはんを食べる", "水を{少|すこ}し{飲|の}む", "{部屋|へや}で{寝|ね}る", "{会社|かいしゃ}に来ない"],
       "answer": 1,
       "explain": "Satz 4: 水は少し飲んでもいいです. Frühstück ist laut Satz 3 nicht erlaubt.",
-      "evidence": [2, 3]
+      "evidence": [2, 3],
+      "optDe": ["frühstücken", "ein wenig Wasser trinken", "im Zimmer schlafen", "nicht in die Firma kommen"]
     },
     {
       "kind": "inhalt",
@@ -181,7 +183,8 @@
       "options": ["{山田|やまだ}さんに電話する", "お{医者|いしゃ}さんに{会|あ}う", "名前を書いた{紙|かみ}を出す", "{三階|さんがい}の{部屋|へや}に行く"],
       "answer": 2,
       "explain": "Satz 5: 名前を書いた紙を、月曜日までに出してください. Anrufen soll man nur, wenn man etwas nicht versteht (Satz 6).",
-      "evidence": [4, 5]
+      "evidence": [4, 5],
+      "optDe": ["Yamada anrufen", "zur Ärztin oder zum Arzt gehen", "den Zettel mit dem Namen abgeben", "in den Raum im zweiten Stock gehen"]
     },
     {
       "kind": "sprache",

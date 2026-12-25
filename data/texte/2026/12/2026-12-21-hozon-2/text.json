@@ -297,7 +297,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil es neben dem Herd in der Küche sehr heiß wird", "weil Licht den Tee schlechter macht", "weil sonst feuchte Luft an die Teeblätter kommt", "weil man den Beutel an einem dunklen Ort leichter öffnen kann"],
+      "unterschied": "悪（わる）くなる heißt „schlechter werden“, auch bei Wetter oder Gesundheit. 質（しつ）が落（お）ちる heißt genauer: „die Qualität sinkt“."
     },
     {
       "kind": "inhalt",
@@ -361,7 +363,9 @@
             ["話", "{話|はなし}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil der Duft des Tees in die Luft verfliegt", "weil man bei kaltem Tee den Geschmack nicht erkennt", "weil sich Feuchtigkeit an die kalten Blätter setzt und der Tee leichter verdirbt", "weil Tee im Kühlschrank nach einem Monat alt ist"],
+      "unterschied": "味（あじ）が悪（わる）くなる: Es schmeckt schlechter. 傷（いた）む sagt man bei Essen: Es fängt an zu verderben. Das ist schlimmer."
     },
     {
       "kind": "inhalt",
@@ -421,7 +425,9 @@
             ["開ける", "{開|あ}ける", "öffnen"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Geöffneten Tee trinkt man am besten innerhalb von etwa einem Monat aus.", "Geöffnete Teeblätter nimmt man aus dem Beutel und füllt sie in eine Dose.", "Tee hält sich länger, wenn man ihn neben den Herd stellt.", "Bei Tee aus dem Kühlschrank öffnet man den Beutel am besten sofort."],
+      "unterschied": "一か月（いっかげつ）ぐらいで heißt „in etwa einem Monat“. 一か月以内（いっかげついない）に setzt eine Grenze: „nicht später als“. 飲（の）み終（お）える: fertig trinken."
     },
     {
       "kind": "sprache",

@@ -266,7 +266,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil das Personal die Waren über die Kasse zieht und es bequem ist", "weil es wenig Kundschaft gibt und man sich in Ruhe umsehen kann", "weil man nicht anstehen muss, wenn man nur wenig kauft", "weil es billiger wird, wenn man selbst bezahlt"],
+      "unterschied": "並（なら）ぶ heißt „sich anstellen“. 列（れつ）に立（た）つ heißt „in der Reihe stehen“. 〜ずにすむ sagt dazu: Zum Glück muss man es nicht."
     },
     {
       "kind": "inhalt",
@@ -340,7 +342,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Sie haben weniger mit dem Kassieren zu tun und mehr Zeit für Gespräche mit der Kundschaft.", "Sie ziehen die Waren jetzt statt der Kundschaft über die Kasse.", "Sie zeigen älteren Menschen jetzt jeden Tag, wie die Kasse funktioniert.", "Durch die Selbstbedienungskassen kam weniger Kundschaft, und viele haben gekündigt."],
+      "unterschied": "減（へ）る heißt „weniger werden“, 少（すく）なくなる auch. 減（へ）る ist kürzer und klingt sachlicher. ゆっくり答（こた）える: in Ruhe antworten."
     },
     {
       "kind": "inhalt",
@@ -401,7 +405,9 @@
             ["教える", "{教|おし}える"]
           ]
         }
-      ]
+      ],
+      "optDe": ["die Selbstbedienungskassen abschaffen und nur die alten Kassen behalten", "mehr Personal, das Menschen hilft, die mit Maschinen nicht gut zurechtkommen", "die Einkäufe älterer Menschen nach Hause bringen", "neben der Kasse eine schriftliche Anleitung aufhängen"],
+      "unterschied": "教（おし）える heißt „zeigen, wie es geht“. 助（たす）ける heißt „helfen“, egal wie."
     },
     {
       "kind": "sprache",

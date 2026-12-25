@@ -287,7 +287,9 @@
             ["理由", "{理由|りゆう}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil man Tee in PET-Flaschen nicht mehr kaufen konnte", "weil die Person bei Freunden lernte, wie man das Teekännchen spült", "weil der Tee bei Freunden sehr gut schmeckte", "weil immer weniger Leute Tee aufgießen"],
+      "unterschied": "味（あじ）がやさしい heißt „mild, nicht stark“. おいしい heißt „lecker“. Mild ist, wie es schmeckt; lecker ist, wie man es findet."
     },
     {
       "kind": "inhalt",
@@ -350,7 +352,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Die Person benutzt jetzt jeden Morgen das Teekännchen.", "Die Person trinkt noch immer oft Tee aus PET-Flaschen.", "Bei den Freunden gibt es kein Teekännchen.", "Um das Teekännchen zu spülen, braucht man viel heißes Wasser."],
+      "unterschied": "毎朝（まいあさ）heißt „jeden Morgen“. 朝（あさ）になると heißt „wenn es Morgen wird“ und beschreibt eine Gewohnheit."
     },
     {
       "kind": "inhalt",
@@ -413,7 +417,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Das Teekännchen lässt sich schwer spülen, darum benutzt man es besser selten.", "Tee in PET-Flaschen duftet besser als Tee aus dem Kännchen.", "Wer keine Zeit zum Aufgießen hat, muss keinen Tee trinken.", "Wenn man wartet, bis der Tee fertig ist, fühlt man sich leichter."],
+      "unterschied": "心（こころ）が休（やす）まる: Das Herz kommt zur Ruhe. 気持（きも）ちが楽（らく）になる: Etwas Schweres fällt ab, man fühlt sich leichter."
     },
     {
       "kind": "sprache",

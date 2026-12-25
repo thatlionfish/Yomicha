@@ -207,7 +207,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Nächstes Mal will ich diesen Haori anziehen und meine Oma besuchen."
     }
   ],
   "grammar": [
@@ -308,7 +309,9 @@
             ["持つ", "{持|も}つ"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil der Haori sehr alt war und die Person Angst hatte, ihn zu tragen", "weil die Person auch nach Omas Erklärung nicht wusste, wie man einen Haori anzieht", "weil die Person das nicht hatte, was man normalerweise unter dem Haori trägt", "weil die Farbe des Haori nicht zum eigenen Kimono passte"],
+      "unterschied": "着物（きもの）ist genau ein Kleidungsstück. 羽織（はおり）の下（した）に着（き）る服（ふく）beschreibt es nur: „das, was man darunter trägt“."
     },
     {
       "kind": "inhalt",
@@ -334,7 +337,7 @@
           ]
         },
         {
-          "de": "Richtig: いいことを言われました sagt dasselbe wie 「すてきですね」とほめられました.",
+          "de": "Richtig: いいことを言われました meint hier dasselbe wie 「すてきですね」とほめられました.",
           "ja": "{店|みせ}の{人|ひと}は「すてきですね」とほめました。",
           "stellen": [[7, "「すてきですね」とほめられました"]],
           "w": [
@@ -377,7 +380,9 @@
             ["若い", "{若|わか}い"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Die Oma sagte, einen Haori müsse man mit einem Kimono tragen.", "Unterwegs hat jemand etwas Nettes über die Kleidung gesagt.", "Die Person hat am Sonntag in einem Laden einen alten grünen Haori gekauft.", "Die Oma trägt den Haori auch heute noch oft, wenn sie in die Stadt geht."],
+      "unterschied": "ほめられる heißt „gelobt werden“. いいことを言（い）われる heißt nur „etwas Nettes gesagt bekommen“. Lob ist stärker."
     },
     {
       "kind": "inhalt",
@@ -452,7 +457,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Alte Kleidung sollte man genauso tragen wie früher.", "Wer neu aussehende Kleidung möchte, sollte Grün wählen.", "Auch alte Kleidung macht Freude, wenn man sie mit anderen Sachen trägt.", "Junge Leute sollten lieber neue westliche Kleidung tragen als alte Kimonos."],
+      "unterschied": "合（あ）わせ方（かた）を変（か）える: anders kombinieren. いっしょに着（き）る服（ふく）をかえる sagt genau, was man wechselt: die Kleidung dazu."
     },
     {
       "kind": "sprache",

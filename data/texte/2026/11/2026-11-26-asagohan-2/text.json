@@ -58,7 +58,8 @@
         {"t": "働きません", "r": "はたらきません", "ruby": [["働", "はたら"], ["きません", ""]], "b": "働く", "g": "arbeiten; 頭が働く = der Kopf ist wach, man kann gut denken", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Wenn man aber nichts isst, arbeitet der Kopf im Unterricht nicht gut."
     },
     {
       "tokens": [
@@ -259,7 +260,7 @@
           ]
         },
         {
-          "de": "Richtig: できるだけ長くねむっていたかった sagt dasselbe wie 少しでも長く寝ていたかった.",
+          "de": "Richtig: できるだけ長くねむっていたかった meint hier dasselbe wie 少しでも長く寝ていたかった.",
           "ja": "{文章|ぶんしょう}の「{少|すこ}しでも{長|なが}く{寝|ね}ていたかった」と{同|おな}じ{意味|いみ}です。",
           "stellen": [[1, "少しでも長く寝ていたかった"]],
           "w": [
@@ -289,7 +290,9 @@
             ["理由", "{理由|りゆう}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil der Unterricht früh begann und keine Zeit für Onigiri blieb", "weil die Person morgens so lange wie möglich schlafen wollte", "weil die Person morgens nie Hunger hatte", "weil die Person mittags viel essen wollte"],
+      "unterschied": "寝（ね）る heißt auch einfach „im Bett liegen“ oder „ins Bett gehen“. 眠（ねむ）る heißt wirklich „schlafen“. 少（すこ）しでも長（なが）く: jede Minute zählt. できるだけ長（なが）く: so lange es geht."
     },
     {
       "kind": "inhalt",
@@ -347,7 +350,9 @@
             ["朝", "{朝|あさ}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Die Person steht früh auf und kocht reichlich Reis und Gerichte.", "Die Person hat wenig Zeit und isst nur ein Brötchen und eine Banane.", "Die Person isst morgens nichts und trinkt mittags Misosuppe.", "Die Person isst auch etwas, das sie am Abend vorher selbst vorbereitet hat."],
+      "unterschied": "寝（ね）る前（まえ）ist der Moment vor dem Schlafen. 前（まえ）の晩（ばん）ist der ganze Abend davor. 作（つく）る heißt machen, 準備（じゅんび）する vorbereiten."
     },
     {
       "kind": "inhalt",
@@ -412,7 +417,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Auch wenn es etwas Einfaches ist: Man sollte am Anfang des Tages etwas essen.", "Für das Frühstück sollte man sich Zeit nehmen und richtig kochen.", "Wer wenig Zeit hat, sollte lieber länger schlafen als frühstücken.", "Man sollte früh schlafen gehen, damit man im Unterricht nicht müde wird."],
+      "unterschied": "立派（りっぱ）でなくてもいい heißt „es muss nichts Großes sein“. かんたんなもの heißt „etwas Einfaches“. Das erste verneint, das zweite sagt es direkt."
     },
     {
       "kind": "sprache",

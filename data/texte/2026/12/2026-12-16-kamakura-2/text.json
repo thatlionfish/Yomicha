@@ -90,7 +90,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s04.mp3"
+      "audio": "s04.mp3",
+      "de": "In Kamakura sehen wir uns große Tempel an und spazieren am Meer entlang."
     },
     {
       "tokens": [
@@ -105,7 +106,8 @@
         {"t": "食べます", "r": "たべます", "ruby": [["食", "た"], ["べます", ""]], "b": "食べる", "g": "essen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Zu Mittag essen wir alle zusammen in einem kleinen Lokal."
     },
     {
       "tokens": [
@@ -123,7 +125,8 @@
         {"t": "ください", "b": "くださる", "g": "geben (ehrerbietig); 〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Im Januar ist es sehr kalt, zieht euch bitte warm an."
     },
     {
       "p": true,
@@ -179,7 +182,8 @@
         {"t": "ください", "b": "くださる", "g": "geben (ehrerbietig); 〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Schaut euch bitte am Tag davor den Wetterbericht an."
     }
   ],
   "grammar": [
@@ -259,7 +263,7 @@
           ]
         },
         {
-          "de": "Richtig: 初めの土曜日 umschreibt 最初の土曜日, und その日のうちに帰る sagt dasselbe wie 日帰り.",
+          "de": "Richtig: 初めの土曜日 umschreibt 最初の土曜日, und その日のうちに帰る meint hier dasselbe wie 日帰り.",
           "ja": "{一月|いちがつ}の{最初|さいしょ}の{土曜日|どようび}に{行|い}って、{同|おな}じ{日|ひ}に{帰|かえ}ります。",
           "stellen": [[0, "日帰り旅行"], [1, "最初の土曜日"]],
           "w": [
@@ -288,7 +292,9 @@
             ["日帰り旅行", "{日帰|ひがえ}り{旅行|りょこう}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Am 20. Dezember trifft man sich am Bahnhof Tokio und fährt mit dem Zug nach Kamakura.", "Am letzten Samstag im Januar trifft man sich am Bahnhof Kamakura und fährt mit dem Zug.", "Am ersten Samstag im Januar fährt man mit dem Zug von Tokio los und kommt am selben Tag zurück.", "Am ersten Samstag im Januar sieht man sich in Kamakura zwei Tage lang Tempel an."],
+      "unterschied": "最初（さいしょ）ist „das allererste“, das Gegenteil von 最後（さいご）. 初（はじ）め heißt „Anfang“ und ist etwas weiter. 日帰（ひがえ）り ist ein Wort nur für Tagesausflüge."
     },
     {
       "kind": "inhalt",
@@ -338,7 +344,9 @@
             ["書く", "{書|か}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["bis zum 20. Dezember per E-Mail Bescheid geben", "sich bis zum 20. Dezember telefonisch melden", "am 20. Dezember zum Bahnhof Tokio kommen und den Namen aufschreiben", "sich bei Regen bis zum Tag davor per E-Mail melden"],
+      "unterschied": "連絡（れんらく）する heißt „Kontakt aufnehmen“. 知（し）らせる heißt „jemanden etwas wissen lassen“."
     },
     {
       "kind": "inhalt",
@@ -400,7 +408,9 @@
             ["週", "{週|しゅう}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["am Sonntag, dem Tag danach", "am Samstag in der Woche vor dem ersten Samstag im Januar", "am Samstag in der Woche nach dem 20. Dezember", "am Samstag eine Woche nach dem zuerst geplanten Tag"],
+      "unterschied": "次（つぎ）の週（しゅう）heißt „die Woche danach“. 一週間（いっしゅうかん）あと heißt genau „sieben Tage später“."
     },
     {
       "kind": "sprache",

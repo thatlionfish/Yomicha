@@ -19,7 +19,8 @@
         {"t": "きました", "r": "きました", "b": "くる", "j": 5, "g": "(allmählich) geworden", "gr": "g1"},
         {"t": "ね", "g": "nicht wahr?"},
         {"t": "。"}
-      ]
+      ],
+      "de": "Es ist kalt geworden, nicht wahr?"
     },
     {
       "audio": "s02.mp3",
@@ -36,7 +37,8 @@
         {"t": "を", "g": "(Objekt)"},
         {"t": "飲みます", "r": "のみます", "ruby": [["飲", "の"], ["みます", ""]], "b": "飲む", "j": 5, "g": "trinken"},
         {"t": "。"}
-      ]
+      ],
+      "de": "Wenn es Winter wird, trinke ich oft Hōjicha."
     },
     {
       "audio": "s03.mp3",
@@ -57,7 +59,8 @@
         {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "j": 5, "g": "Tee"},
         {"t": "です", "g": "ist"},
         {"t": "。"}
-      ]
+      ],
+      "de": "Hōjicha ist ein Tee, für den man Grünteeblätter bei starker Hitze röstet."
     },
     {
       "audio": "s04.mp3",
@@ -147,7 +150,8 @@
         {"t": "みて", "b": "みる", "j": 5, "g": "(mal) versuchen", "gr": "g8"},
         {"t": "ください", "j": 5, "g": "bitte"},
         {"t": "。"}
-      ]
+      ],
+      "de": "Trinken Sie an einem kalten Tag doch auch einmal warmen Hōjicha."
     }
   ],
   "grammar": [
@@ -224,7 +228,8 @@
       "options": ["{緑茶|りょくちゃ}より{苦|にが}い。", "{子|こ}どもは{飲|の}めない。", "カフェインが{少|すく}ない。", "{夏|なつ}だけ{飲|の}む。"],
       "answer": 2,
       "explain": "Satz 6: カフェインが少ない – „wenig Koffein“. Hōjicha ist laut Satz 5 nicht bitterer, sondern weniger bitter als Grüntee, und sogar für Kinder leicht zu trinken (子どもでも飲みやすい).",
-      "evidence": [5, 4]
+      "evidence": [5, 4],
+      "optDe": ["Er ist bitterer als Grüntee.", "Kinder können ihn nicht trinken.", "Er enthält wenig Koffein.", "Man trinkt ihn nur im Sommer."]
     },
     {
       "kind": "inhalt",
@@ -233,7 +238,8 @@
       "options": ["あたたかいから", "カフェインが{少|すく}ないから", "{香|かお}りがいいから", "{苦|にが}くないから"],
       "answer": 1,
       "explain": "Satz 6 nennt den Grund mit ので: カフェインが少ないので – „weil er wenig Koffein hat“. Die anderen Antworten stehen auch im Text, sind aber nicht der Grund fürs Schlafen – typisch JLPT.",
-      "evidence": [5]
+      "evidence": [5],
+      "optDe": ["weil er warm ist", "weil er wenig Koffein enthält", "weil er gut duftet", "weil er nicht bitter ist"]
     },
     {
       "kind": "inhalt",
@@ -242,7 +248,8 @@
       "options": ["{緑茶|りょくちゃ}のアイスクリーム", "ほうじ{茶|ちゃ}のラテ", "{茶色|ちゃいろ}のケーキ", "あたたかい{緑茶|りょくちゃ}"],
       "answer": 1,
       "explain": "Satz 7: ほうじ茶のラテやアイスクリームも人気があります. Beliebt sind Latte und Eis aus Hōjicha, nicht aus Grüntee.",
-      "evidence": [6]
+      "evidence": [6],
+      "optDe": ["Eis aus Grüntee", "Latte aus Hōjicha", "brauner Kuchen", "warmer Grüntee"]
     },
     {
       "kind": "sprache",

@@ -21,7 +21,8 @@
         {"t": "か", "g": "(Frage)"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Oma, wie geht es dir?"
     },
     {
       "tokens": [
@@ -193,7 +194,8 @@
         {"t": "ね", "g": "(Satzende) nicht wahr"},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Es macht auch Freude, alte Kleidung lange zu tragen."
     },
     {
       "tokens": [
@@ -281,7 +283,7 @@
           ]
         },
         {
-          "de": "Richtig: 体に合わない umschreibt 私には少し大きい, und 内側も悪くなっていた sagt dasselbe wie 中の布もぼろぼろ.",
+          "de": "Richtig: 体に合わない umschreibt 私には少し大きい, und 内側も悪くなっていた meint hier dasselbe wie 中の布もぼろぼろ.",
           "ja": "コートは{大|おお}きくて、{中|なか}の{布|ぬの}も{古|ふる}くなっていました。",
           "stellen": [[2, "私には少し大きくて、中の布もぼろぼろ"]],
           "w": [
@@ -311,7 +313,9 @@
             ["着る", "{着|き}る", "(Kleidung) anziehen, tragen"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil die Farbe und Form des Mantels nicht gefielen", "weil die Oma darum bat, ihn im Laden vor dem Bahnhof reparieren zu lassen", "weil er nicht passte und innen kaputt war", "weil die Person den alten Mantel vor dem Kauf neuer Kleidung verkaufen wollte"],
+      "unterschied": "大（おお）きい sagt genau, was nicht stimmt: zu groß. 体（からだ）に合（あ）わない sagt nur „passt nicht“, er könnte auch zu klein sein. ぼろぼろ ist viel stärker als 悪（わる）い: ganz zerschlissen."
     },
     {
       "kind": "inhalt",
@@ -365,7 +369,9 @@
             ["暖かい", "{暖|あたた}かい", "warm"]
           ]
         }
-      ]
+      ],
+      "optDe": ["um das Frühere nicht zu vergessen und in Ehren zu halten", "weil es im Laden keinen einzigen neuen Knopf gab", "weil die Leute im Laden sagten, die Knöpfe halten noch zehn Jahre", "weil die alten Knöpfe größer und wärmer sind"],
+      "unterschied": "思（おも）い出（で）ist die Erinnerung selbst. 昔（むかし）のことを忘（わす）れない sagt, was man damit tut: nicht vergessen."
     },
     {
       "kind": "inhalt",
@@ -429,7 +435,9 @@
             ["行く", "{行|い}く", "gehen"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Die Person bekommt an Neujahr von der Oma einen alten Mantel.", "Der Laden hat der Person in zwei Wochen neue Kleidung gemacht.", "Die Oma hat den Mantel im Laden vor dem Bahnhof reparieren lassen.", "Die Person will die Oma Anfang Januar im reparierten Mantel besuchen."],
+      "unterschied": "お正月（しょうがつ）ist das Neujahrsfest mit allem, was dazugehört. 一月（いちがつ）の初（はじ）め ist nur die Zeit im Kalender."
     },
     {
       "kind": "sprache",
@@ -450,7 +458,7 @@
           ]
         },
         {
-          "de": "Richtig: ちょうどいい (genau richtig) sagt dasselbe wie ぴったり (genau passend).",
+          "de": "Richtig: ちょうどいい (genau richtig) meint hier dasselbe wie ぴったり (genau passend).",
           "ja": "「ぴったり」は、「ちょうどいい」と同（おな）じ意味（いみ）です。",
           "stellen": [[5, "サイズがぴったり"]],
           "w": [
@@ -477,7 +485,9 @@
             ["前", "{前|まえ}", "vorher; 前のもの = der bisherige, der frühere"]
           ]
         }
-      ]
+      ],
+      "optDe": ["ein wenig zu klein", "genau richtig", "sehr groß", "nicht viel anders"],
+      "unterschied": "ぴったり heißt „passt ganz genau“, ohne Lücke. ちょうどいい heißt „genau richtig“, nicht zu viel und nicht zu wenig. Bei Kleidung passt beides."
     }
   ],
   "sources": []

@@ -30,7 +30,8 @@
         {"t": "なっています", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "In dieser Stadt ist es so geregelt, dass man den Müll in drei Arten trennt."
     },
     {
       "tokens": [
@@ -122,7 +123,8 @@
         {"t": "出します", "r": "だします", "ruby": [["出", "だ"], ["します", ""]], "b": "出す", "g": "(Müll) rausbringen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Alte Zeitungen und Zeitschriften stellt man einmal im Monat am Freitag hinaus."
     },
     {
       "p": true,
@@ -146,7 +148,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Bitte stellen Sie den Müll am Abholtag bis 8 Uhr morgens an den festgelegten Ort."
     },
     {
       "tokens": [
@@ -182,7 +185,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Wenn Sie etwas nicht wissen, fragen Sie bitte im Rathaus."
     }
   ],
   "grammar": [
@@ -227,7 +231,8 @@
       "options": ["ビン", "カン", "{台所|だいどころ}のごみ", "ペットボトル"],
       "answer": 2,
       "explain": "Satz 3: 台所のごみや、よごれた紙などが燃えるごみです. Flaschen, Dosen und PET-Flaschen werden mittwochs abgeholt (Satz 4).",
-      "evidence": [2, 3]
+      "evidence": [2, 3],
+      "optDe": ["Flaschen", "Dosen", "Küchenabfälle", "PET-Flaschen"]
     },
     {
       "kind": "inhalt",
@@ -236,7 +241,8 @@
       "options": ["{洗|あら}わないで、そのまま出す", "中を{洗|あら}って、青いふくろに入れる", "ひもでまとめる", "金曜日に出す"],
       "answer": 1,
       "explain": "Satz 5: 中を水で洗ってから、青いふくろに入れてください.",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["ungespült, so wie sie sind", "innen ausspülen und in einen blauen Beutel geben", "mit einer Schnur zusammenbinden", "am Freitag hinausstellen"]
     },
     {
       "kind": "inhalt",
@@ -245,7 +251,8 @@
       "options": ["{市役所|しやくしょ}が{閉|し}まっているから", "カラスに食べられることがあるから", "8時に集めるから", "ふくろがないから"],
       "answer": 1,
       "explain": "Satz 8 nennt den Grund mit 〜からです: カラスに食べられることがあるからです.",
-      "evidence": [7]
+      "evidence": [7],
+      "optDe": ["weil das Rathaus geschlossen ist", "weil Krähen ihn manchmal fressen", "weil er um 8 Uhr abgeholt wird", "weil es keine Beutel gibt"]
     },
     {
       "kind": "sprache",

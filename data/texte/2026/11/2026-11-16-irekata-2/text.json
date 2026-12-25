@@ -107,7 +107,8 @@
         {"t": "教えます", "r": "おしえます", "ruby": [["教", "おし"], ["えます", ""]], "b": "教える", "g": "beibringen, zeigen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Im Kurs zeigen die Leute vom Laden freundlich, wie man guten Tee aufgießt."
     },
     {
       "tokens": [
@@ -127,7 +128,8 @@
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Den selbst aufgegossenen Tee kann man mit etwas Süßem trinken."
     },
     {
       "p": true,
@@ -138,7 +140,8 @@
         {"t": "かかります", "b": "かかる", "g": "kosten (Geld), dauern (Zeit)", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Es kostet 500 Yen."
     },
     {
       "tokens": [
@@ -152,7 +155,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Am Kurs können bis zu zehn Personen teilnehmen."
     },
     {
       "tokens": [
@@ -191,7 +195,8 @@
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5, "gr": "g3"},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Wenn Ihnen ein Tee gefällt, können Sie ihn an dem Tag billiger kaufen."
     }
   ],
   "grammar": [
@@ -236,7 +241,8 @@
       "options": ["今週の金曜日", "来週の金曜日", "来週の土曜日", "今週の土曜日"],
       "answer": 2,
       "explain": "Satz 1: 来週の土曜日に … 開きます. Der Freitag (Satz 9) ist nur der letzte Tag zum Anmelden.",
-      "evidence": [0, 8]
+      "evidence": [0, 8],
+      "optDe": ["diesen Freitag", "nächsten Freitag", "nächsten Samstag", "diesen Samstag"]
     },
     {
       "kind": "inhalt",
@@ -245,7 +251,8 @@
       "options": ["おいしくなります", "{苦|にが}くなります", "安くなります", "味が{変|か}わりません"],
       "answer": 1,
       "explain": "Satz 4: お湯が熱すぎると、お茶は苦くなります – er wird bitter. Nach Satz 3 ändert sich der Geschmack mit der Temperatur.",
-      "evidence": [2, 3]
+      "evidence": [2, 3],
+      "optDe": ["Er schmeckt besser.", "Er wird bitter.", "Er wird billiger.", "Der Geschmack ändert sich nicht."]
     },
     {
       "kind": "inhalt",
@@ -254,7 +261,8 @@
       "options": ["金曜日までに店の人に言います", "土曜日までにお金を送ります", "お{菓子|かし}を持って行きます", "お茶を買ってから教室に入ります"],
       "answer": 0,
       "explain": "Satz 9: 来たい方は、金曜日までに店の人に言ってください. Gebäck gibt es im Kurs (Satz 6), man bringt es nicht mit.",
-      "evidence": [8]
+      "evidence": [8],
+      "optDe": ["Man sagt bis Freitag im Laden Bescheid.", "Man schickt bis Samstag das Geld.", "Man bringt Süßigkeiten mit.", "Man kauft Tee und betritt dann den Kurs."]
     },
     {
       "kind": "sprache",

@@ -227,7 +227,7 @@
       "evidence": [1],
       "why": [
         {
-          "de": "Richtig: 家にいないとき ist dasselbe wie 留守の間, und 荷物がもらえる umschreibt 受け取ることができます.",
+          "de": "Richtig: 家にいないとき meint hier dasselbe wie 留守の間, und 荷物がもらえる umschreibt 受け取ることができます.",
           "ja": "{家|いえ}にいないときに{荷物|にもつ}が{来|き}ても、あとで{受|う}け{取|と}れます。",
           "stellen": [[1, "留守の間に荷物が届いても、あとで受け取ることができます"]],
           "w": [
@@ -278,7 +278,9 @@
             ["聞く", "{聞|き}く"]
           ]
         }
-      ]
+      ],
+      "optDe": ["dass man Pakete auch bekommt, wenn man nicht zu Hause ist", "dass man große Briefe verschicken kann, die nicht in den Briefkasten passen", "dass man kaltes Essen in die Box legen und kühlen kann", "dass der Hausmeister die Pakete bis ins Zimmer bringt"],
+      "unterschied": "留守（るす）ist ein eigenes Wort für „niemand ist zu Hause“. 家（いえ）にいない sagt es Wort für Wort. 受（う）け取（と）る: etwas entgegennehmen. もらう: etwas bekommen."
     },
     {
       "kind": "inhalt",
@@ -348,7 +350,9 @@
             ["押す", "{押|お}す"]
           ]
         }
-      ]
+      ],
+      "optDe": ["den Lieferdienst anrufen und sich die Nummer der Box geben lassen", "die Nummer auf dem Zettel im Briefkasten lesen und die Tasten der Box benutzen", "die eigene Zimmernummer auf einen Zettel schreiben und in den Briefkasten legen", "dem Hausmeister den Zettel zeigen und sich die Tür öffnen lassen"],
+      "unterschied": "番号（ばんごう）ist eine Nummer, zum Beispiel von einer Tür. 数（かず）ist jede Zahl oder Anzahl."
     },
     {
       "kind": "inhalt",
@@ -408,7 +412,9 @@
             ["使える", "{使|つか}える", "benutzen können", "can use"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Auch Pakete mit Fleisch oder Fisch kann man über die Box bekommen.", "Für die nächste Person lässt man die Tür der Box offen.", "Man darf sein Paket nicht viele Tage in der Box lassen.", "Die Paketbox kann man schon vor dem 7. Dezember benutzen."],
+      "unterschied": "二日以内（ふつかいない）sagt genau: höchstens zwei Tage. 何日（なんにち）も heißt „viele Tage lang“, ohne genaue Zahl."
     },
     {
       "kind": "sprache",

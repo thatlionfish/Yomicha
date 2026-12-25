@@ -272,7 +272,7 @@
           ]
         },
         {
-          "de": "Richtig: 十二日より前に umschreibt 十二月十二日までに, und 電話で参加したいと伝える ist dasselbe wie 電話でお申し込みください.",
+          "de": "Richtig: 十二日より前に umschreibt 十二月十二日までに, und 電話で参加したいと伝える meint hier dasselbe wie 電話でお申し込みください.",
           "ja": "{十二日|じゅうににち}までに{電話|でんわ}で{申|もう}し{込|こ}みます。",
           "stellen": [[7, "十二月十二日までに電話でお申し込みください"]],
           "w": [
@@ -297,7 +297,9 @@
             ["公民館", "{公民館|こうみんかん}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["am 19. zum Empfang im Gemeindezentrum gehen und den Namen eintragen", "vorher 500 Yen zahlen und sich einen Platz sichern", "vor dem 12. anrufen und sagen, dass man mitmachen möchte", "das eigene Teegerät zu Hause bereitlegen"],
+      "unterschied": "Genau genommen gehört bei 十二日（じゅうににち）までに der 12. noch dazu. より前（まえ）に heißt „vor dem 12.“ und klingt etwas früher. 申（もう）し込（こ）む ist das feste Wort für „sich anmelden“."
     },
     {
       "kind": "inhalt",
@@ -347,7 +349,7 @@
           ]
         },
         {
-          "de": "Richtig: 使う物 umschreibt 道具, und 公民館が準備しておく ist dasselbe wie 公民館で用意します. Das ので zeigt den Grund.",
+          "de": "Richtig: 使う物 umschreibt 道具, und 公民館が準備しておく meint hier dasselbe wie 公民館で用意します. Das ので zeigt den Grund.",
           "ja": "{道具|どうぐ}は{公民館|こうみんかん}が{用意|ようい}するので、{持|も}ってこなくていいです。",
           "stellen": [[5, "道具は公民館で用意しますので"]],
           "w": [
@@ -360,7 +362,9 @@
             ["持つ", "{持|も}つ"]
           ]
         }
-      ]
+      ],
+      "optDe": ["weil es nur 20 Plätze gibt und der Raum eng ist", "weil alle auch ohne Geld mitmachen können", "weil die Lehrerin zeigt, wie man Matcha trinkt", "weil das Gemeindezentrum alles bereitstellt, was man braucht"],
+      "unterschied": "道具（どうぐ）sind Geräte und Werkzeuge. 使（つか）う物（もの）ist alles, was man benutzt. 用意（ようい）する sagt man im Alltag, 準備（じゅんび）する auch bei größeren Vorhaben."
     },
     {
       "kind": "inhalt",
@@ -418,7 +422,9 @@
             ["数", "{数|かず}"]
           ]
         }
-      ]
+      ],
+      "optDe": ["Das Teetreffen ist an einem Sonntagmorgen im Dezember.", "Kinder können nicht allein kommen.", "Das Geld zahlt man, wenn man sich am Telefon anmeldet.", "Insgesamt stehen 20 Plätze mit Stühlen bereit."],
+      "unterschied": "Der Text bittet: いっしょに来（き）てください. Die Antwort zieht den Schluss daraus: ひとりで来（く）ることはできない. Einmal Bitte, einmal Regel."
     },
     {
       "kind": "sprache",

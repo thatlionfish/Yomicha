@@ -24,7 +24,8 @@
         {"t": "行きました", "r": "いきました", "ruby": [["行", "い"], ["きました", ""]], "b": "行く", "g": "gehen, fahren", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Letzten Monat bin ich zum ersten Mal allein verreist."
     },
     {
       "tokens": [
@@ -42,7 +43,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Ich war in einer kleinen Stadt in den Bergen."
     },
     {
       "tokens": [
@@ -109,7 +111,8 @@
         {"t": "見ました", "r": "みました", "ruby": [["見", "み"], ["ました", ""]], "b": "見る", "g": "sehen, anschauen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s05.mp3"
+      "audio": "s05.mp3",
+      "de": "Nach der Ankunft habe ich einen alten Tempel und ein kleines Museum besichtigt."
     },
     {
       "tokens": [
@@ -154,7 +157,8 @@
         {"t": "た", "g": "(Vergangenheit)"},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Allein zu reisen war sehr frei, denn man kann gehen, wohin und wann man möchte."
     },
     {
       "tokens": [
@@ -229,7 +233,8 @@
       "options": ["{速|はや}い電車が高いから", "{速|はや}い電車がなかったから", "{窓|まど}の外を見たかったから", "友だちがふつうの電車で来たから"],
       "answer": 0,
       "explain": "Satz 3: 速い電車は高いので – der schnelle Zug ist teuer. Aus dem Fenster geschaut hat die Person zwar auch (Satz 4), aber das war nicht der Grund.",
-      "evidence": [2, 3]
+      "evidence": [2, 3],
+      "optDe": ["weil der schnelle Zug teuer ist", "weil es keinen schnellen Zug gab", "weil sie aus dem Fenster schauen wollte", "weil Freunde mit dem normalen Zug kamen"]
     },
     {
       "kind": "inhalt",
@@ -238,7 +243,8 @@
       "options": ["旅館に電話した", "外を見ながらお{弁当|べんとう}を食べた", "{博物館|はくぶつかん}の本を読んだ", "友だちと話した"],
       "answer": 1,
       "explain": "Satz 4: 窓の外の山や川を見ながら、お弁当を食べました.",
-      "evidence": [3]
+      "evidence": [3],
+      "optDe": ["im Ryokan angerufen", "beim Hinausschauen ein Bentō gegessen", "ein Buch aus dem Museum gelesen", "sich mit Freunden unterhalten"]
     },
     {
       "kind": "inhalt",
@@ -247,7 +253,8 @@
       "options": ["一人がいちばんいい", "もっと食べたい", "だれかと話したい", "早く家に帰りたい"],
       "answer": 2,
       "explain": "Satz 8: だれかと話したいと思いました. Deshalb will die Person das nächste Mal mit Freunden fahren (Satz 9).",
-      "evidence": [7, 8]
+      "evidence": [7, 8],
+      "optDe": ["Allein ist es am schönsten.", "Sie möchte noch mehr essen.", "Sie möchte mit jemandem reden.", "Sie möchte schnell nach Hause."]
     },
     {
       "kind": "sprache",

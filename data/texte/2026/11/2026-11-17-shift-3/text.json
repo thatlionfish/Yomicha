@@ -27,7 +27,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "An alle Aushilfen: Danke für euren Einsatz."
     },
     {
       "tokens": [
@@ -37,7 +38,8 @@
         {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
-      "audio": "s02.mp3"
+      "audio": "s02.mp3",
+      "de": "Hier ist Mori, Filialleitung."
     },
     {
       "p": true,
@@ -135,7 +137,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Bitte antwortet bis nächsten Freitag auf diese E-Mail mit den Tagen und Zeiten, zu denen ihr arbeiten könnt."
     },
     {
       "tokens": [
@@ -150,7 +153,8 @@
         {"t": "上がります", "r": "あがります", "ruby": [["上", "あ"], ["がります", ""]], "b": "上がる", "g": "steigen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s07.mp3"
+      "audio": "s07.mp3",
+      "de": "Am 24. und 25. steigt der Stundenlohn um 100 Yen."
     },
     {
       "tokens": [
@@ -192,7 +196,8 @@
         {"t": "なります", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Der Laden bleibt vom 31. bis zum 3. Januar geschlossen."
     },
     {
       "tokens": [
@@ -201,7 +206,8 @@
         {"t": "します", "b": "する", "g": "tun, machen", "j": 5},
         {"t": "。"}
       ],
-      "audio": "s10.mp3"
+      "audio": "s10.mp3",
+      "de": "Vielen Dank im Voraus."
     }
   ],
   "grammar": [
@@ -238,7 +244,8 @@
       "options": ["アルバイトが二人増えるから", "クリスマスケーキの予約が増えるから", "店が三十一日から休業するから", "時給が百円上がるから"],
       "answer": 1,
       "explain": "Satz 3: クリスマスケーキの予約が増えるため – mehr Vorbestellungen sind der Grund. Die zwei zusätzlichen Aushilfen (Satz 4) sind die Reaktion darauf, nicht der Grund.",
-      "evidence": [2, 3]
+      "evidence": [2, 3],
+      "optDe": ["weil zwei Aushilfen dazukommen", "weil es mehr Vorbestellungen für Weihnachtskuchen gibt", "weil der Laden ab dem 31. geschlossen ist", "weil der Stundenlohn um 100 Yen steigt"]
     },
     {
       "kind": "inhalt",
@@ -247,7 +254,8 @@
       "options": ["新しいアルバイトに仕事を教えること", "できるだけ多くシフトに入ること", "二十四日と二十五日に必ず働くこと", "新しいアルバイトに電話すること"],
       "answer": 1,
       "explain": "Satz 5: 経験のある方には、できるだけ多くシフトに入っていただけないでしょうか – so viele Schichten wie möglich. Die Neuen brauchen Zeit zum Einarbeiten.",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["den neuen Aushilfen die Arbeit beizubringen", "so viele Schichten wie möglich zu übernehmen", "am 24. und 25. unbedingt zu arbeiten", "die neuen Aushilfen anzurufen"]
     },
     {
       "kind": "inhalt",
@@ -256,7 +264,8 @@
       "options": ["メールで店長に{連絡|れんらく}する", "金曜日までにメールに返信する", "電話で{連絡|れんらく}する", "代わりに働く人を探す"],
       "answer": 2,
       "explain": "Satz 8: 急に休む場合は、メールの代わりに、必ず電話で連絡してください – nicht per E-Mail, sondern per Telefon.",
-      "evidence": [7]
+      "evidence": [7],
+      "optDe": ["der Filialleitung eine E-Mail schreiben", "bis Freitag auf die E-Mail antworten", "telefonisch Bescheid geben", "jemanden suchen, der stattdessen arbeitet"]
     },
     {
       "kind": "sprache",
@@ -265,7 +274,9 @@
       "options": ["シフトに入ってはいけません", "シフトに入ってくれませんか", "シフトに入ったことがありますか", "シフトに入らなくてもいいです"],
       "answer": 1,
       "explain": "〜ていただけないでしょうか ist eine sehr höfliche Bitte (Satz 5). Weniger höflich, aber gleich in der Bedeutung: 〜てくれませんか = Würdest du bitte …?",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["Ihr dürft keine Schichten übernehmen.", "Würdet ihr Schichten übernehmen?", "Habt ihr schon einmal eine Schicht übernommen?", "Ihr müsst keine Schichten übernehmen."],
+      "unterschied": "〜ていただけないでしょうか ist sehr höflich, so bittet man in Mails. 〜てくれませんか ist freundlich, aber einfacher. Die Bitte ist dieselbe."
     }
   ],
   "sources": [],

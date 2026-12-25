@@ -43,7 +43,8 @@
         {"t": "集めています", "r": "あつめています", "ruby": [["集", "あつ"], ["めています", ""]], "b": "集める", "g": "sammeln, abholen", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s01.mp3"
+      "audio": "s01.mp3",
+      "de": "Um die Müllmenge zu verringern und Rohstoffe sinnvoll zu nutzen, sammelt die Stadt den Hausmüll in vier Arten getrennt."
     },
     {
       "tokens": [
@@ -100,7 +101,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s03.mp3"
+      "audio": "s03.mp3",
+      "de": "Nicht brennbarer Müll und Altpapier werden je einmal im Monat abgeholt; die Termine finden Sie im Kalender der Stadt."
     },
     {
       "p": true,
@@ -169,7 +171,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s06.mp3"
+      "audio": "s06.mp3",
+      "de": "Bitte stellen Sie den Müll außerdem am Abholtag bis 8 Uhr morgens an den für Ihre Gegend festgelegten Ort."
     },
     {
       "tokens": [
@@ -223,7 +226,8 @@
         {"t": "あります", "b": "ある", "g": "es gibt", "j": 5, "gr": "g4"},
         {"t": "。"}
       ],
-      "audio": "s08.mp3"
+      "audio": "s08.mp3",
+      "de": "Müll, bei dem die Regeln nicht eingehalten wurden, bekommt manchmal einen Hinweisaufkleber und bleibt stehen."
     },
     {
       "p": true,
@@ -250,7 +254,8 @@
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
       ],
-      "audio": "s09.mp3"
+      "audio": "s09.mp3",
+      "de": "Wenn Sie nicht wissen, wie man trennt, schauen Sie auf der Website der Stadt nach oder fragen Sie die Umweltabteilung im Rathaus."
     }
   ],
   "grammar": [
@@ -295,7 +300,8 @@
       "options": ["月に一回集める", "洗わないで出してもいい", "{中身|なかみ}を空にし、洗ってから出す", "{燃|も}えるごみといっしょに出す"],
       "answer": 2,
       "explain": "Satz 4: 中身を空にし、軽く水で洗ってから出すようお願いします. Sie werden jede Woche (Satz 2) abgeholt.",
-      "evidence": [1, 3]
+      "evidence": [1, 3],
+      "optDe": ["Er wird einmal im Monat abgeholt.", "Man darf ihn auch ungespült abgeben.", "Man leert ihn, spült ihn aus und gibt ihn dann ab.", "Man gibt ihn zusammen mit brennbarem Müll ab."]
     },
     {
       "kind": "inhalt",
@@ -304,7 +310,8 @@
       "options": ["{燃|も}えやすいから", "洗っていないとリサイクルできないから", "水曜日に出したから", "ネットをかけなかったから"],
       "answer": 1,
       "explain": "Satz 5: 洗っていないものはリサイクルできないため – ungespült lässt es sich nicht recyceln.",
-      "evidence": [4]
+      "evidence": [4],
+      "optDe": ["weil er leicht brennt", "weil man Ungespültes nicht recyceln kann", "weil man ihn am Mittwoch hinausgestellt hat", "weil man kein Netz darübergelegt hat"]
     },
     {
       "kind": "inhalt",
@@ -313,7 +320,8 @@
       "options": ["シールが{貼|は}れなくなる", "カラスや猫に散らかされ、近所の{迷惑|めいわく}になる", "市役所に{連絡|れんらく}が必要になる", "ごみの{量|りょう}が増える"],
       "answer": 1,
       "explain": "Satz 7: カラスや猫に散らかされる原因となり、近所の迷惑にもなります.",
-      "evidence": [6]
+      "evidence": [6],
+      "optDe": ["Man kann keine Aufkleber mehr anbringen.", "Krähen und Katzen verstreuen ihn, und das stört die Nachbarschaft.", "Man muss sich beim Rathaus melden.", "Die Müllmenge nimmt zu."]
     },
     {
       "kind": "sprache",
