@@ -7,17 +7,17 @@
   "titleDe": "Leserbrief: Die Tablets in der Schule",
   "title": [
     {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
-    {"t": "の"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
     {"t": "タブレット", "g": "Tablet (Computer)"}
   ],
   "sentences": [
     {
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "中学", "r": "ちゅうがく", "g": "Mittelschule (7.–9. Klasse)", "j": 3},
         {"t": "二年生", "r": "にねんせい", "g": "Schülerin der 2. Klasse", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s01.mp3"
@@ -25,14 +25,14 @@
     {
       "tokens": [
         {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
-        {"t": "から", "g": "seit, ab"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "、"},
         {"t": "学校", "r": "がっこう", "g": "Schule", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "一人", "r": "ひとり", "g": "eine Person, pro Person", "j": 5},
         {"t": "一台", "r": "いちだい", "g": "ein Gerät (Zählwort für Maschinen)", "j": 5},
         {"t": "タブレット", "g": "Tablet (Computer)"},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "使っています", "r": "つかっています", "ruby": [["使", "つか"], ["っています", ""]], "b": "使う", "g": "benutzen", "j": 5},
         {"t": "。"}
       ],
@@ -42,10 +42,10 @@
       "p": true,
       "tokens": [
         {"t": "タブレット", "g": "Tablet (Computer)"},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "とても", "g": "sehr", "j": 5},
         {"t": "便利", "r": "べんり", "g": "praktisch, bequem", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s03.mp3"
@@ -53,17 +53,17 @@
     {
       "tokens": [
         {"t": "宿題", "r": "しゅくだい", "g": "Hausaufgabe", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "送っ", "r": "おくっ", "ruby": [["送", "おく"], ["っ", ""]], "b": "送る", "g": "schicken, abgeben (online)", "j": 4},
-        {"t": "たり"},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
         {"t": "、"},
         {"t": "ビデオ", "g": "Video", "j": 3},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "見", "r": "み", "b": "見る", "g": "sehen, anschauen", "j": 5},
-        {"t": "たり"},
+        {"t": "たり", "g": "unter anderem (…たり…たり)"},
         {"t": "する", "g": "tun, machen; 〜することができる = … können", "j": 5},
         {"t": "こと", "g": "〜ことができる = … können", "j": 4},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5},
         {"t": "。"}
       ],
@@ -75,12 +75,12 @@
         {"t": "でも", "g": "aber", "j": 5},
         {"t": "、"},
         {"t": "ノート", "g": "Heft", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "字", "r": "じ", "g": "Schriftzeichen, Schrift", "j": 4},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
         {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "少なく", "r": "すくなく", "ruby": [["少", "すく"], ["なく", ""]], "b": "少ない", "g": "wenig; 少なくなる = weniger werden", "j": 5},
         {"t": "なりました", "b": "なる", "g": "werden", "j": 5},
         {"t": "。"}
@@ -91,14 +91,14 @@
     {
       "tokens": [
         {"t": "先生", "r": "せんせい", "g": "Lehrerin, Lehrer", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "わたしたち", "g": "wir"},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "漢字", "r": "かんじ", "g": "Kanji (chinesische Schriftzeichen)", "j": 5},
         {"t": "も", "g": "auch; AもBも = sowohl A als auch B"},
         {"t": "タブレット", "g": "Tablet (Computer)"},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5, "gr": "g1"},
         {"t": "させます", "b": "する", "g": "üben lassen (Kausativ von する)", "j": 5, "gr": "g1"},
         {"t": "。"}
@@ -124,17 +124,17 @@
       "p": true,
       "tokens": [
         {"t": "わたし", "g": "ich", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "漢字", "r": "かんじ", "g": "Kanji (chinesische Schriftzeichen)", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "紙", "r": "かみ", "g": "Papier", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
         {"t": "練習", "r": "れんしゅう", "g": "Übung", "j": 5, "gr": "g3"},
         {"t": "した", "b": "する", "g": "tun, machen; 〜することができる = … können", "j": 5, "gr": "g3", "bg": "tun, machen"},
         {"t": "ほう", "g": "〜たほうがいい = es wäre besser, …", "j": 3, "gr": "g3"},
-        {"t": "が", "gr": "g3"},
+        {"t": "が", "gr": "g3", "g": "(Subjekt)"},
         {"t": "いい", "g": "gut", "j": 5, "gr": "g3"},
         {"t": "と", "g": "(Zitat) dass …"},
         {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, meinen", "j": 4},
@@ -146,14 +146,14 @@
     {
       "tokens": [
         {"t": "手", "r": "て", "g": "Hand", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
         {"t": "と", "g": "wenn (immer dann, wenn …)"},
         {"t": "、"},
         {"t": "よく", "g": "gut", "j": 5},
         {"t": "覚えられる", "r": "おぼえられる", "ruby": [["覚", "おぼ"], ["えられる", ""]], "b": "覚える", "g": "sich merken können (Möglichkeitsform von 覚える)", "j": 5},
-        {"t": "から", "g": "seit, ab"},
-        {"t": "です"},
+        {"t": "から", "g": "weil"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s09.mp3",
@@ -167,10 +167,10 @@
         {"t": "も", "g": "auch; AもBも = sowohl A als auch B"},
         {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
         {"t": "授業", "r": "じゅぎょう", "g": "Unterricht", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "なって", "b": "なる", "g": "werden", "j": 5},
         {"t": "ほしい", "g": "〜てほしい = ich wünsche mir, dass …", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s10.mp3"

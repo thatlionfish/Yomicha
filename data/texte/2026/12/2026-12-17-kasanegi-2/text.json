@@ -8,22 +8,22 @@
   "titleDe": "Essay: Warm durch den Zwiebellook",
   "title": [
     {"t": "重ね着", "r": "かさねぎ", "ruby": [["重", "かさ"], ["ね", ""], ["着", "ぎ"]], "g": "Kleidung in Schichten, Zwiebellook"},
-    {"t": "で"},
+    {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
     {"t": "暖かく", "r": "あたたかく", "ruby": [["暖", "あたた"], ["かく", ""]], "b": "暖かい", "g": "warm", "j": 5}
   ],
   "sentences": [
     {
       "tokens": [
         {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
         {"t": "、"},
         {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "着方", "r": "きかた", "g": "Art, sich anzuziehen"},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "beibringen, erklären", "j": 5},
         {"t": "もらいました", "b": "もらう", "g": "bekommen; 〜てもらう = jemand tut etwas für mich", "j": 4},
         {"t": "。"}
@@ -34,18 +34,18 @@
     {
       "tokens": [
         {"t": "前", "r": "まえ", "g": "früher", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "私", "r": "わたし", "g": "ich", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "厚い", "r": "あつい", "ruby": [["厚", "あつ"], ["い", ""]], "g": "dick", "j": 5},
         {"t": "セーター", "g": "Pullover", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "一枚", "r": "いちまい", "g": "ein Stück (Kleidungsstück)", "j": 5},
         {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "anziehen, tragen", "j": 5},
         {"t": "だけ", "g": "nur"},
-        {"t": "でし", "b": "です"},
-        {"t": "た"},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
         {"t": "。"}
       ],
       "audio": "s02.mp3",
@@ -54,19 +54,19 @@
     {
       "tokens": [
         {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund, Freundin", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "薄い", "r": "うすい", "ruby": [["薄", "うす"], ["い", ""]], "g": "dünn", "j": 5},
         {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "何枚", "r": "なんまい", "g": "wie viele Stück; 何枚か = ein paar Stück"},
-        {"t": "か"},
+        {"t": "か", "g": "einige (何度か = einige Male)"},
         {"t": "重ねて", "r": "かさねて", "ruby": [["重", "かさ"], ["ねて", ""]], "b": "重ねる", "g": "übereinanderlegen, übereinander anziehen", "j": 3},
         {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "anziehen, tragen", "j": 5},
         {"t": "ほう", "g": "die Seite; 〜ほうが = … ist (im Vergleich) …er", "j": 3},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "暖かい", "r": "あたたかい", "ruby": [["暖", "あたた"], ["かい", ""]], "g": "warm", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "言います", "r": "いいます", "ruby": [["言", "い"], ["います", ""]], "b": "言う", "g": "sagen", "j": 5},
         {"t": "。"}
       ],
@@ -76,22 +76,22 @@
     {
       "tokens": [
         {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "間", "r": "あいだ", "g": "Zwischenraum, dazwischen", "j": 4},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "空気", "r": "くうき", "g": "Luft", "j": 4},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "、"},
         {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "熱", "r": "ねつ", "g": "Wärme, Hitze", "j": 4},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "外", "r": "そと", "g": "draußen, nach außen", "j": 5},
-        {"t": "へ"},
+        {"t": "へ", "g": "nach, zu"},
         {"t": "出にくく", "r": "でにくく", "ruby": [["出", "で"], ["にくく", ""]], "b": "出にくい", "g": "schwer hinauskommen"},
         {"t": "なる", "g": "werden", "j": 5},
         {"t": "そう", "g": "出にくくなるそうです = es heißt, … (Hörensagen)", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s04.mp3",
@@ -101,16 +101,16 @@
       "p": true,
       "tokens": [
         {"t": "首", "r": "くび", "g": "Hals", "j": 4},
-        {"t": "と"},
+        {"t": "と", "g": "und; mit"},
         {"t": "手", "r": "て", "g": "Hand", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "und; mit"},
         {"t": "足", "r": "あし", "g": "Fuß, Bein", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "冷やさない", "r": "ひやさない", "ruby": [["冷", "ひ"], ["やさない", ""]], "b": "冷やす", "g": "kühlen, auskühlen lassen", "j": 3},
         {"t": "こと", "g": "Sache; (macht den Satz zum Nomen) dass …", "j": 4},
-        {"t": "も"},
+        {"t": "も", "g": "auch"},
         {"t": "大切", "r": "たいせつ", "g": "wichtig", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s05.mp3",
@@ -119,15 +119,15 @@
     {
       "tokens": [
         {"t": "そこ", "g": "そこで = deshalb, daraufhin", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "、"},
         {"t": "マフラー", "g": "Schal", "j": 2},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "して", "b": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
         {"t": "、"},
         {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
         {"t": "靴下", "r": "くつした", "g": "Socken, Strümpfe", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "はいて", "b": "はく", "g": "(Hosen, Schuhe, Socken) anziehen", "j": 5},
         {"t": "みました", "b": "みる", "g": "〜てみる = etwas ausprobieren", "j": 5},
         {"t": "。"}
@@ -138,16 +138,16 @@
     {
       "tokens": [
         {"t": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "暖房", "r": "だんぼう", "g": "Heizung", "j": 4},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "弱い", "r": "よわい", "ruby": [["弱", "よわ"], ["い", ""]], "g": "schwach", "j": 5},
         {"t": "部屋", "r": "へや", "g": "Zimmer", "j": 5},
         {"t": "でも", "g": "auch, sogar", "j": 5},
         {"t": "、"},
         {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "ぽかぽか", "g": "wohlig warm"},
         {"t": "して", "b": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
         {"t": "きました", "b": "くる", "g": "〜てくる = allmählich werden", "j": 5},
@@ -166,10 +166,10 @@
         {"t": "ほど", "g": "je …, desto", "gr": "g1"},
         {"t": "いい", "g": "gut", "j": 5},
         {"t": "わけ", "g": "〜わけではない = es ist nicht so, dass …", "j": 4, "gr": "g3"},
-        {"t": "で", "gr": "g3"},
-        {"t": "は", "gr": "g3"},
+        {"t": "で", "gr": "g3", "g": "ist (Form von だ)"},
+        {"t": "は", "gr": "g3", "g": "(Thema)"},
         {"t": "ないよう", "b": "ない", "g": "わけではないようです = es scheint nicht so zu sein, dass …", "bg": "nicht", "j": 5, "gr": "g3"},
-        {"t": "です", "gr": "g3"},
+        {"t": "です", "gr": "g3", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s08.mp3",
@@ -179,9 +179,9 @@
       "tokens": [
         {"t": "重ね", "r": "かさね", "ruby": [["重", "かさ"], ["ね", ""]], "b": "重ねる", "g": "übereinanderlegen, übereinander anziehen", "j": 3},
         {"t": "すぎる", "g": "zu viel …", "j": 4},
-        {"t": "と"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
         {"t": "動きにくい", "r": "うごきにくい", "ruby": [["動", "うご"], ["きにくい", ""]], "g": "man kann sich schlecht bewegen", "j": 4},
-        {"t": "し"},
+        {"t": "し", "g": "und außerdem"},
         {"t": "、"},
         {"t": "もこもこ", "g": "dick eingepackt, bauschig"},
         {"t": "して", "b": "する", "g": "machen; マフラーをする = einen Schal tragen", "j": 5},
@@ -195,18 +195,18 @@
     {
       "tokens": [
         {"t": "これから", "g": "von jetzt an", "j": 4},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
-        {"t": "に"},
-        {"t": "も"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "も", "g": "auch"},
         {"t": "気", "r": "き", "g": "気をつける = achten auf", "j": 4},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "つけて", "b": "つける", "g": "気をつける = achten auf", "j": 5},
         {"t": "、"},
         {"t": "重ね着", "r": "かさねぎ", "ruby": [["重", "かさ"], ["ね", ""], ["着", "ぎ"]], "g": "Kleidung in Schichten, Zwiebellook"},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "楽しみたい", "r": "たのしみたい", "ruby": [["楽", "たの"], ["しみたい", ""]], "b": "楽しむ", "g": "genießen, Spaß haben an"},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s10.mp3",
@@ -417,7 +417,7 @@
           "w": [
             ["動きにくい", "{動|うご}きにくい", "man kann sich schlecht bewegen"],
             ["暖かい", "{暖|あたた}かい", "warm"],
-            ["十分", "{十分|じゅうふん}"]
+            ["十分", "{十分|じゅっぷん}"]
           ]
         },
         {
@@ -433,7 +433,7 @@
             ["着る", "{着|き}る", "anziehen, tragen"],
             ["重ね着", "{重|かさ}ね{着|ぎ}", "Kleidung in Schichten, Zwiebellook"],
             ["楽しむ", "{楽|たの}しむ", "genießen, Spaß haben an"],
-            ["言う", "{言|ゆ}う", "sagen"]
+            ["言う", "{言|い}う", "sagen"]
           ]
         }
       ]

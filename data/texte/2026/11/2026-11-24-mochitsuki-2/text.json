@@ -8,7 +8,7 @@
   "title": [
     {"t": "もちつき", "g": "Mochi-Stampfen (gedämpften Klebreis zu Reiskuchen schlagen)"},
     {"t": "大会", "r": "たいかい", "g": "Veranstaltung, Treffen; もちつき大会 = Mochi-Stampf-Fest", "j": 3},
-    {"t": "の"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
     {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung, Aushang"}
   ],
   "sentences": [
@@ -16,19 +16,19 @@
       "tokens": [
         {"t": "さくら", "g": "Kirschblüte (hier Teil des Ortsnamens)", "j": 3},
         {"t": "町", "r": "まち", "g": "Stadtviertel, Stadt", "j": 5},
-        {"t": "で"},
-        {"t": "は"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "十二月", "r": "じゅうにがつ", "g": "Dezember"},
         {"t": "十三日", "r": "じゅうさんにち", "g": "der 13. (Tag des Monats)"},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "「"},
         {"t": "もちつき", "g": "Mochi-Stampfen (gedämpften Klebreis zu Reiskuchen schlagen)"},
         {"t": "大会", "r": "たいかい", "g": "Veranstaltung, Treffen; もちつき大会 = Mochi-Stampf-Fest", "j": 3},
         {"t": "」"},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen, veranstalten", "j": 4},
         {"t": "。"}
       ],
@@ -38,19 +38,19 @@
     {
       "tokens": [
         {"t": "場所", "r": "ばしょ", "g": "Ort", "j": 4},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "さくら", "g": "Kirschblüte (hier Teil des Ortsnamens)", "j": 3},
         {"t": "公園", "r": "こうえん", "g": "Park", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "、"},
         {"t": "時間", "r": "じかん", "g": "Zeit, Uhrzeit", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "午前", "r": "ごぜん", "g": "Vormittag", "j": 5},
         {"t": "11時", "r": "じゅういちじ", "g": "elf Uhr"},
-        {"t": "から"},
+        {"t": "から", "g": "von, aus; ab"},
         {"t": "12時半", "r": "じゅうにじはん", "g": "halb eins (12:30 Uhr)"},
         {"t": "まで", "g": "bis"},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s02.mp3",
@@ -60,22 +60,22 @@
       "p": true,
       "tokens": [
         {"t": "もちつき", "g": "Mochi-Stampfen (gedämpften Klebreis zu Reiskuchen schlagen)"},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
-        {"t": "年", "r": "ねん", "g": "Jahr", "j": 5},
-        {"t": "の"},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "終わり", "r": "おわり", "ruby": [["終", "お"], ["わり", ""]], "g": "Ende; 年の終わり = Jahresende", "j": 4},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft; 近所の人 = Nachbarn", "j": 4},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
         {"t": "する", "g": "machen, tun", "j": 5},
         {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt", "j": 5},
         {"t": "習慣", "r": "しゅうかん", "g": "Brauch, Gewohnheit", "j": 4},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s03.mp3",
@@ -85,14 +85,14 @@
       "tokens": [
         {"t": "大きな", "r": "おおきな", "ruby": [["大", "おお"], ["きな", ""]], "g": "groß", "j": 5},
         {"t": "木", "r": "き", "g": "Holz; Baum", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "道具", "r": "どうぐ", "g": "Werkzeug, Gerät", "j": 4},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen, verwenden", "j": 5},
         {"t": "、"},
         {"t": "温かい", "r": "あたたかい", "ruby": [["温", "あたた"], ["かい", ""]], "g": "warm", "j": 3},
         {"t": "ご飯", "r": "ごはん", "ruby": [["ご", ""], ["飯", "はん"]], "g": "gekochter Reis", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "つきます", "b": "つく", "g": "stampfen, schlagen (Mochi)", "j": 5},
         {"t": "。"}
       ],
@@ -101,15 +101,15 @@
     {
       "tokens": [
         {"t": "子ども", "r": "こども", "ruby": [["子", "こ"], ["ども", ""]], "g": "Kind", "j": 5, "gr": "g3"},
-        {"t": "も", "gr": "g3"},
+        {"t": "も", "gr": "g3", "g": "auch"},
         {"t": "大人", "r": "おとな", "g": "Erwachsener", "j": 5, "gr": "g3"},
-        {"t": "も", "gr": "g3"},
+        {"t": "も", "gr": "g3", "g": "auch"},
         {"t": "、"},
         {"t": "だれ", "g": "wer; だれでも = jeder, egal wer", "j": 5},
         {"t": "でも", "g": "だれでも = jeder, egal wer", "j": 5},
         {"t": "つく", "g": "stampfen, schlagen (Mochi)", "j": 5},
         {"t": "こと", "g": "〜ことができる = … können; 〜ことも〜こともできる = man kann sowohl … als auch …", "j": 4},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5},
         {"t": "。"}
       ],
@@ -119,21 +119,21 @@
       "tokens": [
         {"t": "ついた", "b": "つく", "g": "stampfen, schlagen (Mochi)", "j": 5},
         {"t": "もの", "g": "Ding, Sache; ついたもの = das Gestampfte", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "その", "g": "dieser, jener", "j": 5},
         {"t": "場", "r": "ば", "g": "Ort, Stelle", "j": 3},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5, "gr": "g3"},
         {"t": "こと", "g": "〜ことができる = … können; 〜ことも〜こともできる = man kann sowohl … als auch …", "j": 4, "gr": "g3"},
-        {"t": "も", "gr": "g3"},
+        {"t": "も", "gr": "g3", "g": "auch"},
         {"t": "、"},
         {"t": "家", "r": "いえ", "g": "Zuhause, Haus", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, tragen; 持って帰る = mit nach Hause nehmen", "j": 5},
         {"t": "帰る", "r": "かえる", "ruby": [["帰", "かえ"], ["る", ""]], "g": "nach Hause gehen, zurückkehren", "j": 5},
         {"t": "こと", "g": "〜ことができる = … können; 〜ことも〜こともできる = man kann sowohl … als auch …", "j": 4},
-        {"t": "も"},
+        {"t": "も", "g": "auch"},
         {"t": "できます", "b": "できる", "g": "können; 〜ことができる = … können", "j": 5},
         {"t": "。"}
       ],
@@ -144,20 +144,20 @@
       "p": true,
       "tokens": [
         {"t": "お金", "r": "おかね", "ruby": [["お", ""], ["金", "かね"]], "g": "Geld", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "かかりません", "b": "かかる", "g": "kosten (Geld)", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "数", "r": "かず", "g": "Anzahl, Menge", "j": 3},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "足りなく", "r": "たりなく", "ruby": [["足", "た"], ["りなく", ""]], "b": "足りる", "g": "ausreichen; 足りなくなる = knapp werden, nicht mehr reichen", "j": 4},
         {"t": "ならないように", "b": "なる", "g": "werden", "j": 5, "gr": "g1"},
         {"t": "、"},
-        {"t": "十日", "r": "とうか", "g": "der 10. (Tag des Monats)", "j": 5},
+        {"t": "十日", "r": "とおか", "g": "der 10. (Tag des Monats)", "j": 5},
         {"t": "まで", "g": "bis"},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "町内会", "r": "ちょうないかい", "g": "Nachbarschaftsverein (des Stadtviertels)"},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "電話", "r": "でんわ", "g": "Telefon; 電話する = anrufen", "j": 5},
         {"t": "して", "b": "する", "g": "machen, tun", "j": 5},
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
@@ -169,10 +169,10 @@
     {
       "tokens": [
         {"t": "汚れて", "r": "よごれて", "ruby": [["汚", "よご"], ["れて", ""]], "b": "汚れる", "g": "schmutzig werden", "j": 4, "gr": "g2"},
-        {"t": "も", "gr": "g2"},
+        {"t": "も", "gr": "g2", "g": "auch"},
         {"t": "いい", "g": "gut; 〜てもいい = darf …", "j": 5, "gr": "g2"},
         {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "来て", "r": "きて", "ruby": [["来", "き"], ["て", ""]], "b": "来る", "g": "kommen", "j": 5},
         {"t": "ください", "b": "くださる", "g": "〜てください = bitte …", "j": 4},
         {"t": "。"}
@@ -183,19 +183,19 @@
     {
       "tokens": [
         {"t": "雨", "r": "あめ", "g": "Regen", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "時", "r": "とき", "g": "Uhr (Uhrzeit)", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "次", "r": "つぎ", "g": "nächster", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "週", "r": "しゅう", "g": "Woche; 次の週 = die Woche darauf", "j": 3},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "行う", "r": "おこなう", "ruby": [["行", "おこな"], ["う", ""]], "g": "durchführen, veranstalten", "j": 4, "gr": "g4"},
         {"t": "予定", "r": "よてい", "g": "Plan; 〜予定です = es ist geplant, dass …", "j": 4, "gr": "g4"},
-        {"t": "です", "gr": "g4"},
+        {"t": "です", "gr": "g4", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s09.mp3",
@@ -248,7 +248,7 @@
       "why": [
         {
           "de": "Das Datum stimmt, aber Zeit und Ort nicht: Das Fest ist von 11 bis 12:30 Uhr im Sakura-Park – nicht am Abend und nicht im Bahnhof.",
-          "ja": "{日|ひ}にちは{正|ただ}しいですが、{時間|じかん}は{午前|ごぜん}{11時|いちいちじ}から{12時半|いちにじはん}まで、{場所|ばしょ}は{公園|こうえん}です。",
+          "ja": "{日|ひ}にちは{正|ただ}しいですが、{時間|じかん}は{午前|ごぜん}{11時|じゅういちじ}から{12時半|じゅうにじはん}まで、{場所|ばしょ}は{公園|こうえん}です。",
           "stellen": [[1, "さくら公園"], [1, "午前11時から12時半まで"]],
           "w": [
             ["夕方", "{夕方|ゆうがた}"],
@@ -265,7 +265,7 @@
         },
         {
           "de": "Der 10. ist nur der letzte Tag zum Anrufen (十日までに). Das Fest selbst ist am 13.",
-          "ja": "{十日|とうか}は{電話|でんわ}をする{最後|さいご}の{日|ひ}です。{大会|たいかい}は{十三日|じゅうさんにち}に{行|おこな}います。",
+          "ja": "{十日|とおか}は{電話|でんわ}をする{最後|さいご}の{日|ひ}です。{大会|たいかい}は{十三日|じゅうさんにち}に{行|おこな}います。",
           "stellen": [[6, "十日までに町内会に電話してください"], [0, "十二月十三日"]],
           "w": [
             ["朝", "{朝|あさ}"],
@@ -279,7 +279,7 @@
         },
         {
           "de": "13. Dezember, Sakura-Park, 11 bis 12:30 Uhr – also um die Mittagszeit (お昼ごろ).",
-          "ja": "{午前|ごぜん}{11時|いちいちじ}から{12時半|いちにじはん}までは「お{昼|ひる}ごろ」です。{場所|ばしょ}はさくら{公園|こうえん}です。",
+          "ja": "{午前|ごぜん}{11時|じゅういちじ}から{12時半|じゅうにじはん}までは「お{昼|ひる}ごろ」です。{場所|ばしょ}はさくら{公園|こうえん}です。",
           "stellen": [[0, "十二月十三日"], [1, "さくら公園"], [1, "午前11時から12時半まで"]],
           "w": [
             ["お昼ごろ", "お{昼|ひる}ごろ", "gegen Mittag", "around noon"],
@@ -291,7 +291,7 @@
         },
         {
           "de": "Auch hier ist der 10. nur die Anmeldefrist. Von einem Bahnhof steht nichts im Text.",
-          "ja": "{十日|とうか}は{大会|たいかい}の{日|ひ}ではありません。{駅|えき}の{話|はなし}も{本文|ほんぶん}にありません。",
+          "ja": "{十日|とおか}は{大会|たいかい}の{日|ひ}ではありません。{駅|えき}の{話|はなし}も{本文|ほんぶん}にありません。",
           "stellen": [[6, "十日までに"], [1, "さくら公園"]],
           "w": [
             ["お昼ごろ", "お{昼|ひる}ごろ", "gegen Mittag", "around noon"],
@@ -327,7 +327,7 @@
         },
         {
           "de": "Man soll bis zum 10. beim Nachbarschaftsverein anrufen, also Bescheid geben, dass man kommt – damit es für alle reicht.",
-          "ja": "{十日|とうか}までに{町内会|ちょうないかい}に{電話|でんわ}して、{行|い}くことを{知|し}らせます。{数|かず}が{足|た}りなくならないようにするためです。",
+          "ja": "{十日|とおか}までに{町内会|ちょうないかい}に{電話|でんわ}して、{行|い}くことを{知|し}らせます。{数|かず}が{足|た}りなくならないようにするためです。",
           "stellen": [[6, "十日までに町内会に電話してください"], [6, "数が足りなくならないように"]],
           "w": [
             ["行く", "{行|い}く"],
@@ -393,7 +393,7 @@
         },
         {
           "de": "次の週 heißt „nächste Woche“, nicht „nächster Tag“ (次の日). Außerdem wäre der 14. ein Montag.",
-          "ja": "「{次|つぎ}の{週|しゅう}」は「{次|つぎ}の{日|ひ}」とちがいます。{十四日|じゅうよんか}は{月曜日|げつようび}です。",
+          "ja": "「{次|つぎ}の{週|しゅう}」は「{次|つぎ}の{日|ひ}」とちがいます。{十四日|じゅうよっか}は{月曜日|げつようび}です。",
           "stellen": [[8, "次の週の日曜日"]],
           "w": [
             ["次の日", "{次|つぎ}の{日|ひ}", "nächster Tag", "next day"],
@@ -404,7 +404,7 @@
         },
         {
           "de": "Bei Regen am Sonntag der nächsten Woche. Der 13. ist ein Sonntag, eine Woche später ist also der 20.",
-          "ja": "{十三日|じゅうさんにち}は{日曜日|にちようび}です。{次|つぎ}の{週|しゅう}の{日曜日|にちようび}は、{一週間|いちしゅうかん}あとの{二十日|にとうか}です。",
+          "ja": "{十三日|じゅうさんにち}は{日曜日|にちようび}です。{次|つぎ}の{週|しゅう}の{日曜日|にちようび}は、{一週間|いっしゅうかん}あとの{二十日|はつか}です。",
           "stellen": [[0, "十三日の日曜日"], [8, "次の週の日曜日"]],
           "w": [["日曜日", "{日曜日|にちようび}"], ["次", "{次|つぎ}"], ["週", "{週|しゅう}"]]
         },

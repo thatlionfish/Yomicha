@@ -8,32 +8,32 @@
   "titleDe": "Infoblatt: So funktioniert die Kleidertauschbörse",
   "title": [
     {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-    {"t": "の"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
     {"t": "交換", "r": "こうかん", "g": "Tausch; 交換する = tauschen", "j": 3},
     {"t": "会", "r": "かい", "g": "Treffen, Veranstaltung", "j": 4},
-    {"t": "の"},
+    {"t": "の", "g": "(Zugehörigkeit)"},
     {"t": "案内", "r": "あんない", "g": "Information, Hinweis", "j": 4}
   ],
   "sentences": [
     {
       "tokens": [
         {"t": "駅前", "r": "えきまえ", "g": "vor dem Bahnhof"},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "公民館", "r": "こうみんかん", "g": "Gemeindezentrum, Bürgerhaus"},
-        {"t": "で"},
-        {"t": "は"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "毎月", "r": "まいつき", "g": "jeden Monat", "j": 5},
         {"t": "第二", "r": "だいに", "g": "der zweite", "j": 5},
         {"t": "日曜日", "r": "にちようび", "g": "Sonntag", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "「"},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "交換", "r": "こうかん", "g": "Tausch; 交換する = tauschen", "j": 3},
         {"t": "会", "r": "かい", "g": "Treffen, Veranstaltung", "j": 4},
         {"t": "」"},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "開いています", "r": "ひらいています", "ruby": [["開", "ひら"], ["いています", ""]], "b": "開く", "g": "veranstalten, abhalten", "j": 4},
         {"t": "。"}
       ],
@@ -45,17 +45,17 @@
         {"t": "まだ", "g": "noch", "j": 5},
         {"t": "着られる", "r": "きられる", "ruby": [["着", "き"], ["られる", ""]], "b": "着る", "g": "tragen können, noch tragbar", "bg": "anziehen, tragen", "j": 5, "gr": "g1"},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
         {"t": "くる", "g": "(her)kommen; 持ってくる = mitbringen", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "ほか", "g": "anderer", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "und; mit"},
         {"t": "交換", "r": "こうかん", "g": "Tausch; 交換する = tauschen", "j": 3},
         {"t": "できます", "b": "できる", "g": "können", "j": 5},
         {"t": "。"}
@@ -69,12 +69,12 @@
         {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
         {"t": "くる", "g": "(her)kommen; 持ってくる = mitbringen", "j": 5},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "一人", "r": "ひとり", "g": "eine Person, pro Person", "j": 5},
         {"t": "五まい", "r": "ごまい", "ruby": [["五", "ご"], ["まい", ""]], "g": "fünf Stück (flache Dinge)", "j": 5},
         {"t": "まで", "g": "bis, höchstens"},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s03.mp3",
@@ -83,9 +83,9 @@
     {
       "tokens": [
         {"t": "家", "r": "いえ", "g": "Haus, Zuhause", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "洗って", "r": "あらって", "ruby": [["洗", "あら"], ["って", ""]], "b": "洗う", "g": "waschen", "j": 5},
-        {"t": "から"},
+        {"t": "から", "g": "nachdem, seit"},
         {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
         {"t": "きて", "b": "くる", "g": "(her)kommen", "bg": "(her)kommen; 持ってくる = mitbringen", "j": 5},
         {"t": "ください", "b": "くださる", "g": "bitte (tun Sie …)", "j": 4},
@@ -98,16 +98,16 @@
       "tokens": [
         {"t": "買った", "r": "かった", "ruby": [["買", "か"], ["った", ""]], "b": "買う", "g": "gekauft", "bg": "kaufen", "j": 5, "gr": "g2"},
         {"t": "ばかり", "g": "〜たばかり = gerade erst …", "gr": "g2"},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "喜ばれます", "r": "よろこばれます", "ruby": [["喜", "よろこ"], ["ばれます", ""]], "b": "喜ぶ", "g": "sehr willkommen sein (man freut sich darüber)", "bg": "sich freuen", "j": 4},
-        {"t": "が"},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
         {"t": "、"},
         {"t": "ぼろぼろ", "g": "zerschlissen, abgetragen"},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "受け取れません", "r": "うけとれません", "ruby": [["受", "う"], ["け", ""], ["取", "と"], ["れません", ""]], "b": "受け取れる", "g": "nicht annehmen können", "bg": "annehmen können"},
         {"t": "。"}
       ],
@@ -118,17 +118,17 @@
       "p": true,
       "tokens": [
         {"t": "受付", "r": "うけつけ", "g": "Empfang, Annahme (Tisch)", "j": 4},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "わたす", "g": "übergeben", "j": 5},
-        {"t": "と"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "、"},
         {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich, derselbe", "j": 5},
         {"t": "数", "r": "かず", "g": "Anzahl", "j": 3},
-        {"t": "の"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "カード", "g": "Karte", "j": 3},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "もらえます", "b": "もらえる", "g": "bekommen können"},
         {"t": "。"}
       ],
@@ -139,11 +139,11 @@
       "tokens": [
         {"t": "カード", "g": "Karte", "j": 3},
         {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein Stück (flaches Ding)", "j": 5},
-        {"t": "で", "b": "だ"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "、"},
         {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "mögen; 好きな = beliebig, was einem gefällt", "j": 5},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein Stück (flaches Ding)", "j": 5},
         {"t": "もらえます", "b": "もらえる", "g": "bekommen können"},
         {"t": "。"}
@@ -154,15 +154,15 @@
     {
       "tokens": [
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "持っていない", "r": "もっていない", "ruby": [["持", "も"], ["っていない", ""]], "b": "持つ", "g": "halten, mitnehmen", "j": 5},
         {"t": "方", "r": "かた", "g": "Person (höflich)", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "百円", "r": "ひゃくえん", "g": "100 Yen", "j": 5},
-        {"t": "で"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
         {"t": "カード", "g": "Karte", "j": 3},
-        {"t": "を"},
+        {"t": "を", "g": "(Objekt)"},
         {"t": "一まい", "r": "いちまい", "ruby": [["一", "いち"], ["まい", ""]], "g": "ein Stück (flaches Ding)", "j": 5},
         {"t": "買えます", "r": "かえます", "ruby": [["買", "か"], ["えます", ""]], "b": "買える", "g": "kaufen können"},
         {"t": "。"}
@@ -174,7 +174,7 @@
       "tokens": [
         {"t": "いろいろな", "b": "いろいろ", "g": "verschieden, allerlei", "j": 5},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "ある", "g": "es gibt", "j": 5},
         {"t": "ので", "g": "weil, da"},
         {"t": "、"},
@@ -182,7 +182,7 @@
         {"t": "だけ", "g": "nur", "gr": "g3"},
         {"t": "でも", "g": "auch; 〜だけでも = schon allein …", "j": 5, "gr": "g3"},
         {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "macht Spaß, schön", "j": 5},
-        {"t": "です"},
+        {"t": "です", "g": "ist"},
         {"t": "。"}
       ],
       "audio": "s09.mp3",
@@ -192,14 +192,14 @@
       "tokens": [
         {"t": "残った", "r": "のこった", "ruby": [["残", "のこ"], ["った", ""]], "b": "残る", "g": "übrig geblieben", "bg": "übrig bleiben", "j": 4},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "は"},
+        {"t": "は", "g": "(Thema)"},
         {"t": "、"},
         {"t": "服", "r": "ふく", "g": "Kleidung, Kleidungsstück", "j": 5},
-        {"t": "が"},
+        {"t": "が", "g": "(Subjekt)"},
         {"t": "必要", "r": "ひつよう", "g": "nötig; 服が必要な人 = Menschen, die Kleidung brauchen", "j": 4},
-        {"t": "な", "b": "だ"},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "に"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "送らせて", "r": "おくらせて", "ruby": [["送", "おく"], ["らせて", ""]], "b": "送る", "g": "schicken (dürfen)", "bg": "schicken", "j": 4, "gr": "g4"},
         {"t": "いただきます", "b": "いただく", "g": "(bescheiden) bekommen", "bg": "(bescheiden) bekommen; 〜させていただきます = wir werden …", "j": 4, "gr": "g4"},
         {"t": "。"}
@@ -453,7 +453,7 @@
             ["体", "{体|からだ}"],
             ["合う", "{合|あ}う"],
             ["服", "{服|ふく}"],
-            ["言う", "{言|ゆ}う"]
+            ["言う", "{言|い}う"]
           ]
         },
         {
@@ -472,7 +472,7 @@
           "de": "Nasse Kleidung beschreibt man mit びしょびしょ.",
           "ja": "ぬれている服は「びしょびしょ」と言（い）います。",
           "stellen": [[4, "ぼろぼろの服"]],
-          "w": [["洗う", "{洗|あら}う"], ["服", "{服|ふく}"], ["言う", "{言|ゆ}う"]]
+          "w": [["洗う", "{洗|あら}う"], ["服", "{服|ふく}"], ["言う", "{言|い}う"]]
         }
       ]
     }
