@@ -63,7 +63,7 @@
         {"t": "から", "g": "von, aus; ab"},
         {"t": "11時半", "r": "じゅういちじはん", "g": "halb zwölf"},
         {"t": "まで", "g": "bis"},
-        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "g": "(〜となる = zu … werden)"},
         {"t": "なって", "b": "なる", "g": "werden; 〜となっております = ist (höflich)", "j": 5, "gr": "g1"},
         {"t": "おります", "b": "おる", "g": "(bescheiden für いる); 〜ております = ist", "j": 4, "gr": "g1"},
         {"t": "ので", "g": "weil, da"},

@@ -158,7 +158,7 @@
         {"t": "、"},
         {"t": "いつか", "g": "irgendwann", "j": 5},
         {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freund(in)", "j": 5},
-        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "g": "und; mit"},
         {"t": "見", "r": "み", "b": "見る", "g": "sehen, anschauen", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "行きたい", "r": "いきたい", "ruby": [["行", "い"], ["きたい", ""]], "b": "行く", "g": "gehen", "j": 5},

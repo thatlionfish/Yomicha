@@ -167,7 +167,7 @@
         {"t": "歩いて", "r": "あるいて", "ruby": [["歩", "ある"], ["いて", ""]], "b": "歩く", "g": "zu Fuß gehen", "j": 5},
         {"t": "三分", "r": "さんぷん", "g": "drei Minuten", "j": 5},
         {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
-        {"t": "ので", "g": "das (macht aus dem Satzteil ein Nomen)"},
+        {"t": "ので", "g": "weil, da"},
         {"t": "、"},
         {"t": "電車", "r": "でんしゃ", "g": "Zug", "j": 5},
         {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},

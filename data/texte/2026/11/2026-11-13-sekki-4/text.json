@@ -39,7 +39,7 @@
         {"t": "専門家", "r": "せんもんか", "g": "Fachleute, Expert(inn)en"},
         {"t": "を", "gr": "g1", "g": "(Objekt)"},
         {"t": "中心", "r": "ちゅうしん", "g": "Mitte, Zentrum; 〜を中心とする = unter der Leitung von …", "j": 3, "gr": "g1"},
-        {"t": "と", "gr": "g1", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "gr": "g1", "g": "(〜とする = als … festlegen)"},
         {"t": "する", "g": "machen, tun", "j": 5, "gr": "g1"},
         {"t": "調査", "r": "ちょうさ", "g": "Untersuchung", "j": 3},
         {"t": "が", "g": "(Subjekt)"},

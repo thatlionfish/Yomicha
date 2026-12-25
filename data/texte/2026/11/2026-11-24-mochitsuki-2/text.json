@@ -69,7 +69,7 @@
         {"t": "近所", "r": "きんじょ", "g": "Nachbarschaft; 近所の人 = Nachbarn", "j": 4},
         {"t": "の", "g": "(Zugehörigkeit)"},
         {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
-        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "g": "und; mit"},
         {"t": "する", "g": "machen, tun", "j": 5},
         {"t": "日本", "r": "にほん", "g": "Japan", "j": 3},
         {"t": "の", "g": "(Zugehörigkeit)"},

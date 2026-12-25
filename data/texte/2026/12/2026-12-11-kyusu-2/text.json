@@ -132,7 +132,7 @@
         {"t": "急須", "r": "きゅうす", "g": "Kyūsu (japanische Teekanne mit Seitengriff)"},
         {"t": "は", "g": "(Thema)"},
         {"t": "洗いにくい", "r": "あらいにくい", "ruby": [["洗", "あら"], ["いにくい", ""]], "g": "waschen, spülen", "gr": "g2", "j": 5},
-        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
         {"t": "人", "r": "ひと", "g": "Mensch, Person; Leute", "j": 5},
         {"t": "も", "g": "auch"},

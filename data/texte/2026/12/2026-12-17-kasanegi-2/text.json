@@ -179,7 +179,7 @@
       "tokens": [
         {"t": "重ね", "r": "かさね", "ruby": [["重", "かさ"], ["ね", ""]], "b": "重ねる", "g": "übereinanderlegen, übereinander anziehen", "j": 3},
         {"t": "すぎる", "g": "zu viel …", "j": 4},
-        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "g": "wenn, sobald"},
         {"t": "動きにくい", "r": "うごきにくい", "ruby": [["動", "うご"], ["きにくい", ""]], "g": "man kann sich schlecht bewegen", "j": 4},
         {"t": "し", "g": "und außerdem"},
         {"t": "、"},

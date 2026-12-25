@@ -86,7 +86,7 @@
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "一回", "r": "いっかい", "g": "einmal"},
         {"t": "ずつ", "g": "jeweils"},
-        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "g": "(〜となる = zu … werden)"},
         {"t": "なります", "b": "なる", "g": "werden; 〜となります = ist (höflich)", "j": 5},
         {"t": "ので", "g": "weil, da"},
         {"t": "、"},

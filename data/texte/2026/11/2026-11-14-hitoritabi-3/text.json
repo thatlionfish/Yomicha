@@ -202,7 +202,7 @@
         {"t": "だれか", "g": "jemand", "j": 5},
         {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
         {"t": "伝えたい", "r": "つたえたい", "ruby": [["伝", "つた"], ["えたい", ""]], "b": "伝える", "g": "mitteilen, vermitteln", "j": 4},
-        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
         {"t": "強く", "r": "つよく", "ruby": [["強", "つよ"], ["く", ""]], "b": "強い", "g": "stark; 強く = stark, sehr", "j": 5},
         {"t": "感じた", "r": "かんじた", "ruby": [["感", "かん"], ["じた", ""]], "b": "感ずる", "g": "fühlen, empfinden", "j": 2},
         {"t": "。"}
