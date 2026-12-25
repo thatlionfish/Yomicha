@@ -1,0 +1,503 @@
+{
+  "id": "2026-12-26-dansui-2",
+  "date": "2026-12-26",
+  "topic": "jlpt",
+  "type": "aushang",
+  "stufe": 2,
+  "feinstufe": 2.5,
+  "titleDe": "Aushang: An diesem Tag gibt es kein Wasser",
+  "title": [
+    {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+    {"t": "が", "g": "(Subjekt)"},
+    {"t": "止まる", "r": "とまる", "ruby": [["止", "と"], ["まる", ""]], "g": "stoppen, ausfallen", "j": 5},
+    {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "お知らせ", "r": "おしらせ", "ruby": [["お", ""], ["知", "し"], ["らせ", ""]], "g": "Mitteilung, Aushang"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "一月", "r": "いちがつ", "g": "Januar", "j": 5},
+        {"t": "十四日", "r": "じゅうよっか", "g": "der 14. (Tag im Monat)"},
+        {"t": "（"},
+        {"t": "木", "r": "もく", "g": "Do. (Abkürzung für Donnerstag)", "j": 5},
+        {"t": "）"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "午後", "r": "ごご", "g": "nachmittags", "j": 5},
+        {"t": "一時", "r": "いちじ", "g": "ein Uhr", "j": 3},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "四時", "r": "よじ", "g": "vier Uhr", "j": 3},
+        {"t": "まで", "g": "bis"},
+        {"t": "、"},
+        {"t": "マンション", "g": "Wohnhaus, Apartmenthaus", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am 14. Januar (Do.) finden von 13 bis 16 Uhr Arbeiten an der Wasserleitung des Wohnhauses statt."
+    },
+    {
+      "tokens": [
+        {"t": "水道", "r": "すいどう", "g": "Wasserleitung", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "設備", "r": "せつび", "g": "Anlage, Einrichtung", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "古く", "r": "ふるく", "ruby": [["古", "ふる"], ["く", ""]], "b": "古い", "g": "alt; 古くなる = alt werden", "bg": "alt", "j": 5},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "ため", "g": "wegen, weil", "j": 4, "gr": "g1"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Der Grund ist, dass die Wasseranlage alt geworden ist."
+    },
+    {
+      "tokens": [
+        {"t": "雪", "r": "ゆき", "g": "Schnee", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "降った", "r": "ふった", "ruby": [["降", "ふ"], ["った", ""]], "b": "降る", "g": "fallen (Schnee, Regen)", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall; 〜場合は = falls", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "次の日", "r": "つぎのひ", "ruby": [["次", "つぎ"], ["の", ""], ["日", "ひ"]], "g": "der nächste Tag"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich, derselbe", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit, Uhrzeit", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行います", "r": "おこないます", "ruby": [["行", "おこな"], ["います", ""]], "b": "行う", "g": "durchführen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Falls es schneit, finden die Arbeiten am nächsten Tag zur gleichen Zeit statt."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "間", "r": "あいだ", "g": "während; Zeitraum", "j": 4, "gr": "g2"},
+        {"t": "は", "g": "(Thema)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "台所", "r": "だいどころ", "g": "Küche", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "おふろ", "g": "Bad, Badewanne", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "トイレ", "g": "Toilette", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出ません", "r": "でません", "ruby": [["出", "で"], ["ません", ""]], "b": "出る", "g": "herauskommen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Während der Arbeiten kommt weder in der Küche noch im Bad noch in der Toilette Wasser."
+    },
+    {
+      "tokens": [
+        {"t": "飲み水", "r": "のみみず", "ruby": [["飲", "の"], ["み", ""], ["水", "みず"]], "g": "Trinkwasser"},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "料理", "r": "りょうり", "g": "Kochen, Gericht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "使う", "r": "つかう", "ruby": [["使", "つか"], ["う", ""]], "g": "benutzen", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "うち", "g": "innerhalb; 〜のうちに = noch während", "j": 5, "gr": "g3"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "用意", "r": "ようい", "g": "Vorbereitung; 用意する = bereitstellen", "j": 4},
+        {"t": "して", "b": "する", "g": "machen", "j": 5},
+        {"t": "おいて", "b": "おく", "g": "〜ておく = im Voraus tun", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (höfliche Bitte)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bitte stellen Sie Wasser zum Trinken und Kochen noch am Tag davor bereit."
+    },
+    {
+      "tokens": [
+        {"t": "足りない", "r": "たりない", "ruby": [["足", "た"], ["りない", ""]], "b": "足りる", "g": "nicht ausreichen, fehlen", "bg": "ausreichen", "j": 4},
+        {"t": "方", "r": "かた", "say": "かた", "g": "Person (höflich)", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "一階", "r": "いっかい", "g": "Erdgeschoss", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "入り口", "r": "いりぐち", "ruby": [["入", "い"], ["り", ""], ["口", "ぐち"]], "g": "Eingang", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "ある", "g": "da sein, stehen", "j": 5},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "使って", "r": "つかって", "ruby": [["使", "つか"], ["って", ""]], "b": "使う", "g": "benutzen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (höfliche Bitte)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wem es nicht reicht, der kann das Wasser am Eingang im Erdgeschoss benutzen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "工事", "r": "こうじ", "g": "Bauarbeiten", "j": 2},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "終わった", "r": "おわった", "ruby": [["終", "お"], ["わった", ""]], "b": "終わる", "g": "enden, fertig sein"},
+        {"t": "後", "r": "あと", "g": "nachdem, danach", "j": 5},
+        {"t": "、"},
+        {"t": "はじめ", "g": "am Anfang", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "茶色", "r": "ちゃいろ", "g": "braun, braune Farbe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "出る", "r": "でる", "ruby": [["出", "で"], ["る", ""]], "g": "herauskommen", "j": 5},
+        {"t": "こと", "g": "Sache; 〜ことがある = es kommt vor, dass", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "da sein, stehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Nach dem Ende der Arbeiten kann am Anfang braunes Wasser kommen."
+    },
+    {
+      "tokens": [
+        {"t": "水", "r": "みず", "g": "Wasser", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "きれいに", "b": "きれい", "g": "sauber, klar", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5, "gr": "g4"},
+        {"t": "まで", "g": "bis", "gr": "g4"},
+        {"t": "、"},
+        {"t": "しばらく", "g": "eine Weile", "j": 4},
+        {"t": "流して", "r": "ながして", "ruby": [["流", "なが"], ["して", ""]], "b": "流す", "g": "fließen lassen", "j": 3},
+        {"t": "ください", "b": "くださる", "g": "bitte (höfliche Bitte)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Bitte lassen Sie das Wasser eine Weile laufen, bis es klar wird."
+    },
+    {
+      "tokens": [
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "汚れる", "r": "よごれる", "ruby": [["汚", "よご"], ["れる", ""]], "g": "schmutzig werden", "j": 4},
+        {"t": "か", "g": "(かもしれない = vielleicht)"},
+        {"t": "も", "g": "auch"},
+        {"t": "しれない", "b": "しれる", "g": "〜かもしれない = vielleicht, könnte sein"},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "それ", "g": "das; それまで = bis dahin", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "洗濯", "r": "せんたく", "g": "Wäsche waschen", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "しないで", "b": "する", "g": "machen", "j": 5},
+        {"t": "ください", "b": "くださる", "g": "bitte (höfliche Bitte)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Waschen Sie bis dahin bitte keine Wäsche, da die Kleidung schmutzig werden könnte."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ため（理由）",
+      "j": 3,
+      "de": "Einfache Form + ため: nennt den Grund („weil“). Klingt sachlicher als から und steht oft in Aushängen und Nachrichten.",
+      "ex": "{雪|ゆき}が{降|ふ}ったため、{電車|でんしゃ}が{止|と}まりました。",
+      "exDe": "Weil es geschneit hat, sind die Züge ausgefallen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜間は",
+      "j": 4,
+      "de": "Nomen + の間は oder Verb (ている) + 間は: die ganze Zeit über, solange etwas dauert. Mit 間に wäre nur ein Zeitpunkt darin gemeint.",
+      "ex": "{授業|じゅぎょう}の{間|あいだ}は、{電話|でんわ}を{使|つか}わないでください。",
+      "exDe": "Bitte benutzen Sie während des Unterrichts kein Telefon."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜うちに",
+      "j": 3,
+      "de": "Etwas tun, solange ein Zeitraum oder Zustand noch andauert, also bevor er vorbei ist. 前の日のうちに = noch am Tag davor.",
+      "ex": "{今日|きょう}のうちに{宿題|しゅくだい}をします。",
+      "exDe": "Ich mache die Hausaufgaben noch heute."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜まで（動詞）",
+      "j": 4,
+      "de": "Verb (Wörterbuchform) + まで: so lange, bis etwas eintritt. Die Handlung im Hauptsatz dauert bis dahin an.",
+      "ex": "{友達|ともだち}が{来|く}るまで、ここで{待|ま}ちます。",
+      "exDe": "Ich warte hier, bis meine Freundin kommt."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「それまで{洗濯|せんたく}はしないでください」とあるが、いつまでか。",
+      "qDe": "Es heißt „Waschen Sie bis dahin bitte keine Wäsche“. Bis wann ist damit gemeint?",
+      "options": ["午後四時に工事が終わるまで", "水の色がいつもと同じになるまで", "入り口にある水がなくなるまで", "{次|つぎ}の{日|ひ}の午後一時になるまで"],
+      "answer": 1,
+      "explain": "Satz 7, 8 und 9 zusammen: Nach den Arbeiten kommt manchmal braunes Wasser. それまで meint „bis das Wasser klar wird“ aus dem Satz davor.",
+      "evidence": [6, 7, 8],
+      "why": [
+        {
+          "de": "Zu früh: Gerade nach dem Ende der Arbeiten kann zuerst braunes Wasser kommen. Dann würde die Wäsche schmutzig.",
+          "ja": "{工事|こうじ}が{終|お}わった{後|あと}も、{茶色|ちゃいろ}の{水|みず}が{出|で}ることがあります。",
+          "stellen": [[6, "工事が終わった後、はじめは茶色の水が出る"]],
+          "w": [
+            ["午後", "{午後|ごご}", "nachmittags"],
+            ["工事", "{工事|こうじ}", "Bauarbeiten"],
+            ["終わる", "{終|お}わる", "enden, fertig sein"],
+            ["後", "{後|あと}", "nachdem, danach"],
+            ["茶色", "{茶色|ちゃいろ}", "braun, braune Farbe"],
+            ["水", "{水|みず}", "Wasser"],
+            ["出る", "{出|で}る", "herauskommen"]
+          ]
+        },
+        {
+          "de": "Richtig: „bis das Wasser klar wird“ (きれいになるまで) wird mit „bis die Farbe des Wassers wieder wie immer ist“ umschrieben.",
+          "ja": "「それ」は、{茶色|ちゃいろ}の{水|みず}がきれいになるときのことです。",
+          "stellen": [[7, "水がきれいになるまで"], [6, "茶色の水"]],
+          "w": [
+            ["水", "{水|みず}", "Wasser"],
+            ["色", "{色|いろ}", "Farbe"],
+            ["同じ", "{同|おな}じ", "gleich, derselbe"],
+            ["茶色", "{茶色|ちゃいろ}", "braun, braune Farbe"]
+          ]
+        },
+        {
+          "de": "Falscher Bezug: Das Wasser am Eingang ist für Leute, denen das eigene nicht reicht. Mit dem Waschen hat es nichts zu tun.",
+          "ja": "{入|い}り{口|ぐち}の{水|みず}は、{水|みず}が{足|た}りない{人|ひと}のための{水|みず}です。",
+          "stellen": [[5, "一階の入り口にある水"]],
+          "w": [
+            ["入り口", "{入|い}り{口|ぐち}", "Eingang"],
+            ["水", "{水|みず}", "Wasser"],
+            ["足りる", "{足|た}りる", "ausreichen"],
+            ["人", "{人|ひと}", "Mensch, Person"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: Der nächste Tag gilt nur als Ersatztermin für die Arbeiten, falls es schneit.",
+          "ja": "{次|つぎ}の{日|ひ}というのは、{雪|ゆき}が{降|ふ}った{場合|ばあい}の{工事|こうじ}の{日|ひ}です。",
+          "stellen": [[2, "雪が降った場合は、次の日"]],
+          "w": [
+            ["次の日", "{次|つぎ}の{日|ひ}", "der nächste Tag"],
+            ["午後", "{午後|ごご}", "nachmittags"],
+            ["雪", "{雪|ゆき}", "Schnee"],
+            ["降る", "{降|ふ}る", "fallen (Schnee, Regen)"],
+            ["場合", "{場合|ばあい}", "Fall; 〜場合は = falls"],
+            ["工事", "{工事|こうじ}", "Bauarbeiten"],
+            ["日", "{日|ひ}", "Tag"]
+          ]
+        }
+      ],
+      "optDe": ["Bis die Arbeiten um vier Uhr nachmittags fertig sind.", "Bis das Wasser wieder dieselbe Farbe hat wie sonst.", "Bis das Wasser am Eingang aufgebraucht ist.", "Bis es am nächsten Tag ein Uhr nachmittags ist."],
+      "unterschied": "きれいになる heißt „sauber, klar werden“ und bewertet das Wasser. いつもと同（おな）じになる heißt „so werden wie immer“ und vergleicht es nur mit dem normalen Zustand."
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせによると、工事の前の日に何をしたほうがいいか。",
+      "qDe": "Was sollte man laut diesem Aushang am Tag vor den Arbeiten tun?",
+      "options": ["{台所|だいどころ}とおふろをきれいに{洗|あら}っておく", "{一階|いっかい}の入り口に水を{置|お}いておく", "食事のときに{必要|ひつよう}な水を{取|と}っておく", "茶色の水が出ないか、{流|なが}して見ておく"],
+      "answer": 2,
+      "explain": "Satz 5: Wasser zum Trinken und Kochen soll man noch am Tag davor bereitstellen, weil während der Arbeiten keines kommt (Satz 4).",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Steht nicht im Text: Küche und Bad werden nur genannt, weil dort kein Wasser kommt. Vom Putzen ist keine Rede.",
+          "ja": "{台所|だいどころ}とおふろは、{水|みず}が{出|で}ない{場所|ばしょ}です。{洗|あら}う{話|はなし}はありません。",
+          "stellen": [[3, "台所もおふろもトイレも水が出ません"]],
+          "w": [
+            ["台所", "{台所|だいどころ}", "Küche"],
+            ["洗う", "{洗|あら}う", "waschen, spülen"],
+            ["水", "{水|みず}", "Wasser"],
+            ["出る", "{出|で}る", "herauskommen"],
+            ["場所", "{場所|ばしょ}", "Ort, Stelle"],
+            ["話", "{話|はなし}", "Thema, Rede"]
+          ]
+        },
+        {
+          "de": "Rollen vertauscht: Am Eingang steht Wasser für die Bewohner bereit. Sie sollen es benutzen, nicht hinstellen.",
+          "ja": "{入|い}り{口|ぐち}の{水|みず}は、{足|た}りない{人|ひと}が{使|つか}う{水|みず}です。",
+          "stellen": [[5, "一階の入り口にある水を使ってください"]],
+          "w": [
+            ["入り口", "{入|い}り{口|ぐち}", "Eingang"],
+            ["水", "{水|みず}", "Wasser"],
+            ["置く", "{置|お}く", "hinstellen"],
+            ["足りる", "{足|た}りる", "ausreichen"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["使う", "{使|つか}う", "benutzen"]
+          ]
+        },
+        {
+          "de": "Richtig: „Wasser zum Trinken und Kochen“ (飲み水や料理に使う水) wird zu „Wasser, das man beim Essen braucht“, „bereitstellen“ (用意しておいて) zu „zurücklegen“.",
+          "ja": "{飲|の}む{水|みず}と{料理|りょうり}の{水|みず}を、{前|まえ}の{日|ひ}に{用意|ようい}します。",
+          "stellen": [[4, "飲み水や料理に使う水は、前の日のうちに用意しておいて"]],
+          "w": [
+            ["食事", "{食事|しょくじ}", "Mahlzeit, Essen"],
+            ["必要", "{必要|ひつよう}", "nötig, Notwendigkeit"],
+            ["水", "{水|みず}", "Wasser"],
+            ["取る", "{取|と}る", "nehmen; 取っておく = zurücklegen"],
+            ["飲む", "{飲|の}む", "trinken"],
+            ["料理", "{料理|りょうり}", "Kochen, Gericht"],
+            ["前の日", "{前|まえ}の{日|ひ}", "der Tag davor"],
+            ["用意", "{用意|ようい}", "Vorbereitung; 用意する = bereitstellen"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: Das braune Wasser kommt erst nach den Arbeiten, und erst dann soll man es laufen lassen.",
+          "ja": "{水|みず}を{流|なが}すのは、{工事|こうじ}が{終|お}わった{後|あと}です。",
+          "stellen": [[6, "工事が終わった後"], [7, "しばらく流してください"]],
+          "w": [
+            ["茶色", "{茶色|ちゃいろ}", "braun, braune Farbe"],
+            ["水", "{水|みず}", "Wasser"],
+            ["出る", "{出|で}る", "herauskommen"],
+            ["流す", "{流|なが}す", "fließen lassen"],
+            ["見る", "{見|み}る", "sehen, nachsehen"],
+            ["工事", "{工事|こうじ}", "Bauarbeiten"],
+            ["終わる", "{終|お}わる", "enden, fertig sein"],
+            ["後", "{後|あと}", "nachdem, danach"]
+          ]
+        }
+      ],
+      "optDe": ["Küche und Bad im Voraus sauber putzen.", "Wasser an den Eingang im Erdgeschoss stellen.", "Das Wasser zurücklegen, das man zum Essen braucht.", "Wasser laufen lassen und nachsehen, ob es braun ist."],
+      "unterschied": "用意（ようい）しておく heißt „im Voraus bereitstellen“. 取（と）っておく heißt „zurücklegen, aufheben“: Man nimmt etwas beiseite, damit es später noch da ist."
+    },
+    {
+      "kind": "inhalt",
+      "q": "このお知らせの{内容|ないよう}と{合|あ}っているものはどれか。",
+      "qDe": "Welche Aussage stimmt mit dem Inhalt dieses Aushangs überein?",
+      "options": ["{雪|ゆき}が{降|ふ}った{場合|ばあい}は、工事の時間が{短|みじか}くなる", "一月十四日は、朝から夜まで水が出ない", "工事の間も、トイレの水だけは使える", "用意した水がなくなっても、{困|こま}らない"],
+      "answer": 3,
+      "explain": "Satz 5 und 6 zusammen: Man stellt selbst Wasser bereit. Reicht es nicht, darf man das Wasser am Eingang benutzen.",
+      "evidence": [4, 5],
+      "why": [
+        {
+          "de": "Falsch: Bei Schnee ändert sich der Tag, nicht die Dauer. Die Uhrzeit bleibt gleich.",
+          "ja": "{雪|ゆき}の{場合|ばあい}は、{日|ひ}が{変|か}わります。{時間|じかん}は{同|おな}じです。",
+          "stellen": [[2, "次の日の同じ時間に行います"]],
+          "w": [
+            ["雪", "{雪|ゆき}", "Schnee"],
+            ["降る", "{降|ふ}る", "fallen (Schnee, Regen)"],
+            ["場合", "{場合|ばあい}", "Fall; 〜場合は = falls"],
+            ["工事", "{工事|こうじ}", "Bauarbeiten"],
+            ["時間", "{時間|じかん}", "Zeit, Uhrzeit"],
+            ["短い", "{短|みじか}い", "kurz"],
+            ["日", "{日|ひ}", "Tag"],
+            ["変わる", "{変|か}わる", "sich ändern"],
+            ["同じ", "{同|おな}じ", "gleich, derselbe"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: Das Wasser fehlt nur am Nachmittag, von eins bis vier.",
+          "ja": "{水|みず}が{出|で}ないのは、{午後|ごご}{一時|いちじ}から{四時|よじ}までです。",
+          "stellen": [[0, "午後一時から四時まで"]],
+          "w": [
+            ["朝", "{朝|あさ}", "Morgen"],
+            ["夜", "{夜|よる}", "Abend, Nacht"],
+            ["水", "{水|みず}", "Wasser"],
+            ["出る", "{出|で}る", "herauskommen"],
+            ["午後", "{午後|ごご}", "nachmittags"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil steht im Text: Auch in der Toilette kommt kein Wasser.",
+          "ja": "トイレも{水|みず}が{出|で}ないと{書|か}いてあります。",
+          "stellen": [[3, "トイレも水が出ません"]],
+          "w": [
+            ["工事", "{工事|こうじ}", "Bauarbeiten"],
+            ["間", "{間|あいだ}", "während; Zeitraum"],
+            ["水", "{水|みず}", "Wasser"],
+            ["使える", "{使|つか}える", "benutzen können"],
+            ["出る", "{出|で}る", "herauskommen"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Richtig: „wem es nicht reicht“ (足りない方は) wird zu „auch wenn das Wasser ausgeht“. Weil am Eingang Wasser steht, hat man dann kein Problem.",
+          "ja": "{水|みず}が{足|た}りない{人|ひと}は、{入|い}り{口|ぐち}の{水|みず}を{使|つか}うことができます。",
+          "stellen": [[5, "足りない方は、一階の入り口にある水を使ってください"]],
+          "w": [
+            ["用意", "{用意|ようい}", "Vorbereitung; 用意する = bereitstellen"],
+            ["水", "{水|みず}", "Wasser"],
+            ["困る", "{困|こま}る", "ein Problem haben"],
+            ["足りる", "{足|た}りる", "ausreichen"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["入り口", "{入|い}り{口|ぐち}", "Eingang"],
+            ["使う", "{使|つか}う", "benutzen"]
+          ]
+        }
+      ],
+      "optDe": ["Falls es schneit, dauern die Arbeiten weniger lang.", "Am 14. Januar kommt von morgens bis abends kein Wasser.", "Auch während der Arbeiten kann man das Wasser in der Toilette benutzen.", "Auch wenn das bereitgestellte Wasser ausgeht, hat man kein Problem."],
+      "unterschied": "足（た）りない heißt „nicht ausreichen“: Es ist zu wenig da. なくなる heißt „ausgehen“: Es ist gar nichts mehr da."
+    },
+    {
+      "kind": "sprache",
+      "q": "「{前|まえ}の{日|ひ}のうちに{用意|ようい}しておいてください」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれか。",
+      "qDe": "Was kommt der Bedeutung von „前の日のうちに用意しておいてください“ am nächsten?",
+      "options": ["{前|まえ}の{日|ひ}が{終|お}わるまでに{準備|じゅんび}してください", "{前|まえ}の{日|ひ}が{終|お}わってから{準備|じゅんび}してください", "{前|まえ}の{日|ひ}には、まだ{準備|じゅんび}しないでください", "{前|まえ}の{日|ひ}と{同|おな}じ{物|もの}を{準備|じゅんび}してください"],
+      "answer": 0,
+      "explain": "〜のうちに heißt „noch innerhalb dieser Zeit“, hier: bevor der Tag davor zu Ende ist. 用意 = 準備.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Richtig: のうちに nennt den Zeitraum, in dem etwas fertig sein soll. Das ist dasselbe Ziel wie „bis der Tag endet“ (終わるまでに).",
+          "ja": "「{前|まえ}の{日|ひ}のうちに」は、{前|まえ}の{日|ひ}が{終|お}わる{前|まえ}にという{意味|いみ}です。",
+          "stellen": [[4, "前の日のうちに"]],
+          "w": [
+            ["前の日", "{前|まえ}の{日|ひ}", "der Tag davor"],
+            ["終わる", "{終|お}わる", "enden, fertig sein"],
+            ["準備", "{準備|じゅんび}", "Vorbereitung"],
+            ["前", "{前|まえ}", "vorher; 前の日 = der Tag davor"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Zu spät: 〜てから heißt „erst nachdem“. Dann wäre schon der Tag der Arbeiten.",
+          "ja": "「{終|お}わってから」は、{後|あと}でするという{意味|いみ}です。",
+          "stellen": [[4, "前の日のうちに"]],
+          "w": [
+            ["前の日", "{前|まえ}の{日|ひ}", "der Tag davor"],
+            ["終わる", "{終|お}わる", "enden, fertig sein"],
+            ["準備", "{準備|じゅんび}", "Vorbereitung"],
+            ["後", "{後|あと}", "nachdem, danach"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil: Hier würde man gebeten, am Tag davor noch nichts vorzubereiten.",
+          "ja": "{反対|はんたい}の{意味|いみ}です。{前|まえ}の{日|ひ}に{準備|じゅんび}します。",
+          "stellen": [[4, "用意しておいてください"]],
+          "w": [
+            ["前の日", "{前|まえ}の{日|ひ}", "der Tag davor"],
+            ["準備", "{準備|じゅんび}", "Vorbereitung"],
+            ["反対", "{反対|はんたい}", "Gegenteil"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Falsch: Es geht um den Zeitpunkt, nicht um einen Vergleich mit dem, was es am Tag davor gab.",
+          "ja": "「うちに」は{時間|じかん}の{話|はなし}です。「{同|おな}じ」という{意味|いみ}はありません。",
+          "stellen": [[4, "うちに"]],
+          "w": [
+            ["前の日", "{前|まえ}の{日|ひ}", "der Tag davor"],
+            ["同じ", "{同|おな}じ", "gleich, derselbe"],
+            ["物", "{物|もの}", "Sache, Ding"],
+            ["準備", "{準備|じゅんび}", "Vorbereitung"],
+            ["時間", "{時間|じかん}", "Zeit, Uhrzeit"],
+            ["話", "{話|はなし}", "Thema, Rede"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        }
+      ],
+      "optDe": ["Bereiten Sie es bitte vor, bevor der Tag davor zu Ende ist.", "Bereiten Sie es bitte erst vor, wenn der Tag davor vorbei ist.", "Bereiten Sie es am Tag davor bitte noch nicht vor.", "Bereiten Sie bitte das Gleiche vor wie am Tag davor."],
+      "unterschied": "〜のうちに betont den Zeitraum: noch an diesem Tag. 〜までに betont die Grenze: spätestens dann. 用意（ようい）passt gut zu Dingen, die man bereitstellt, 準備（じゅんび）auch zu längeren Vorbereitungen."
+    }
+  ],
+  "sources": []
+}

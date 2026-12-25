@@ -70,6 +70,26 @@
 "de": "Der Hund ist aus dem Garten weggelaufen.",
 "r": "{犬|いぬ}が{庭|にわ}から[{逃|に}げて]しまった。"
 },
+"逆|ぎゃく": {
+"s": "駅と[逆]の方向に歩いてしまった。",
+"de": "Ich bin versehentlich in die dem Bahnhof entgegengesetzte Richtung gegangen.",
+"r": "{駅|えき}と[{逆|ぎゃく}]の{方向|ほうこう}に{歩|ある}いてしまった。"
+},
+"逆さ|さかさ": {
+"s": "コップを洗って、[逆さ]に置いておいた。",
+"de": "Ich habe die Gläser gespült und verkehrt herum hingestellt.",
+"r": "コップを{洗|あら}って、[{逆|さか}さ]に{置|お}いておいた。"
+},
+"逆らう|さからう": {
+"s": "魚が川の流れに[逆らって]泳いでいる。",
+"de": "Die Fische schwimmen gegen die Strömung des Flusses.",
+"r": "{魚|さかな}が{川|かわ}の{流|なが}れに[{逆|さか}らって]{泳|およ}いでいる。"
+},
+"逆様|さかさま": {
+"s": "壁の絵が[逆様]になっていることに気づいた。",
+"de": "Mir ist aufgefallen, dass das Bild an der Wand auf dem Kopf hängt.",
+"r": "{壁|かべ}の{絵|え}が[{逆様|さかさま}]になっていることに{気|き}づいた。"
+},
 "途中|とちゅう": {
 "s": "駅へ行く[途中]で、友だちに会った。",
 "de": "Auf dem Weg zum Bahnhof habe ich eine Freundin getroffen.",
@@ -187,6 +207,11 @@
 "s": "急ぎの手紙を[速達]で送った。",
 "de": "Ich habe den eiligen Brief per Eilpost geschickt.",
 "r": "{急|いそ}ぎの{手紙|てがみ}を[{速達|そくたつ}]で{送|おく}った。"
+},
+"造船|ぞうせん": {
+"s": "この町は、昔から[造船]の仕事で有名だ。",
+"de": "Diese Stadt ist seit jeher für ihren Schiffbau bekannt.",
+"r": "この{町|まち}は、{昔|むかし}から[{造船|ぞうせん}]の{仕事|しごと}で{有名|ゆうめい}だ。"
 },
 "週|しゅう": {
 "s": "雨の少ない[週]だった。",

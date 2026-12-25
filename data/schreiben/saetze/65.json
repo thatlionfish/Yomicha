@@ -61,6 +61,11 @@
 "de": "Im Frühjahr nächsten Jahres wird dieses Gesetz geändert.",
 "r": "{来年|らいねん}の{春|はる}に、この{法律|ほうりつ}が[{改正|かいせい}]される。"
 },
+"改造|かいぞう": {
+"s": "古い倉庫を[改造]して、喫茶店を開いた。",
+"de": "Wir haben ein altes Lagerhaus umgebaut und ein Café eröffnet.",
+"r": "{古|ふる}い{倉庫|そうこ}を[{改造|かいぞう}]して、{喫茶店|きっさてん}を{開|ひら}いた。"
+},
 "敗|はい": {
 "s": "今年のチームは五勝[二敗]だった。",
 "de": "Die Mannschaft hatte dieses Jahr fünf Siege und zwei Niederlagen.",

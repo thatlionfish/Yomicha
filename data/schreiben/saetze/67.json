@@ -57,6 +57,11 @@
 "r": "{彼|かれ}が{次|つぎ}の{市長|しちょう}の[{有力|ゆうりょく}]な{候補|こうほ}だ。",
 "bedeutung": "einflussreich, aussichtsreich"
 },
+"有効|ゆうこう": {
+"s": "このチケットは来月の終わりまで[有効]だ。",
+"de": "Dieses Ticket ist bis Ende nächsten Monats gültig.",
+"r": "このチケットは{来月|らいげつ}の{終|お}わりまで[{有効|ゆうこう}]だ。"
+},
 "有名|ゆうめい": {
 "s": "この町はお茶で[有名]だ。",
 "de": "Diese Stadt ist für ihren Tee berühmt.",

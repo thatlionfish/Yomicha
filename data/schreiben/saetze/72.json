@@ -197,5 +197,33 @@
 "s": "夜の町は、[犯罪]に気をつけたほうがいい。",
 "de": "In der Stadt bei Nacht sollte man sich vor Verbrechen in Acht nehmen.",
 "r": "{夜|よる}の{町|まち}は、[{犯罪|はんざい}]に{気|き}をつけたほうがいい。"
+},
+"独り|ひとり": {
+"s": "休みの日は、[独り]で静かに本を読みたい。",
+"de": "An freien Tagen möchte ich allein in Ruhe lesen.",
+"r": "{休|やす}みの{日|ひ}は、[{独|ひと}り]で{静|しず}かに{本|ほん}を{読|よ}みたい。"
+},
+"独り言|ひとりごと": {
+"s": "祖母は料理をしながら、よく[独り言]を言う。",
+"de": "Meine Großmutter führt beim Kochen oft Selbstgespräche.",
+"r": "{祖母|そぼ}は{料理|りょうり}をしながら、よく[{独|ひと}り{言|ごと}]を{言|い}う。",
+"lesungen": {
+"言う": "いう"
+}
+},
+"独特|どくとく": {
+"s": "このお茶には[独特]の香りがある。",
+"de": "Dieser Tee hat einen ganz eigenen Duft.",
+"r": "このお{茶|ちゃ}には[{独特|どくとく}]の{香|かお}りがある。"
+},
+"独立|どくりつ": {
+"s": "彼は会社を辞めて、[独立]することにした。",
+"de": "Er hat beschlossen, die Firma zu verlassen und sich selbstständig zu machen.",
+"r": "{彼|かれ}は{会社|かいしゃ}を{辞|や}めて、[{独立|どくりつ}]することにした。"
+},
+"独身|どくしん": {
+"s": "兄はまだ[独身]で、一人で暮らしている。",
+"de": "Mein älterer Bruder ist noch ledig und lebt allein.",
+"r": "{兄|あに}はまだ[{独身|どくしん}]で、{一人|ひとり}で{暮|く}らしている。"
 }
 }

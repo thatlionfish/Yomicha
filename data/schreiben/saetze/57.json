@@ -151,5 +151,30 @@
 "s": "「[坊や]、年はいくつ？」と店の人が聞いた。",
 "de": "„Na, Kleiner, wie alt bist du?“, fragte die Person im Laden.",
 "r": "「[{坊|ぼう}や]、{年|とし}はいくつ？」と{店|みせ}の{人|ひと}が{聞|き}いた。"
+},
+"基|もと": {
+"s": "この映画は、本当にあった話を[基]にしている。",
+"de": "Dieser Film beruht auf einer wahren Geschichte.",
+"r": "この{映画|えいが}は、{本当|ほんとう}にあった{話|はなし}を[{基|もと}]にしている。"
+},
+"基づく|もとづく": {
+"s": "調査の結果に[基づいて]、計画を立てた。",
+"de": "Auf Grundlage der Untersuchungsergebnisse haben wir einen Plan aufgestellt.",
+"r": "{調査|ちょうさ}の{結果|けっか}に[{基|もと}づいて]、{計画|けいかく}を{立|た}てた。"
+},
+"基地|きち": {
+"s": "南極の[基地]では、多くの研究者が働いている。",
+"de": "Auf der Station in der Antarktis arbeiten viele Forscher.",
+"r": "{南極|なんきょく}の[{基地|きち}]では、{多|おお}くの{研究者|けんきゅうしゃ}が{働|はたら}いている。"
+},
+"基本|きほん": {
+"s": "まず、料理の[基本]から習うことにした。",
+"de": "Ich habe beschlossen, zuerst die Grundlagen des Kochens zu lernen.",
+"r": "まず、{料理|りょうり}の[{基本|きほん}]から{習|なら}うことにした。"
+},
+"基準|きじゅん": {
+"s": "この商品は、安全の[基準]を満たしている。",
+"de": "Dieses Produkt erfüllt die Sicherheitsstandards.",
+"r": "この{商品|しょうひん}は、{安全|あんぜん}の[{基準|きじゅん}]を{満|み}たしている。"
 }
 }

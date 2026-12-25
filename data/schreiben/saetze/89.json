@@ -185,6 +185,11 @@
 "de": "In diesem Wohnheim gibt es strenge Regeln.",
 "r": "この{寮|りょう}には{厳|きび}しい[{規則|きそく}]がある。"
 },
+"規準|きじゅん": {
+"s": "社会の[規準]に従って行動することが大切だ。",
+"de": "Es ist wichtig, sich nach den Normen der Gesellschaft zu verhalten.",
+"r": "{社会|しゃかい}の[{規準|きじゅん}]に{従|したが}って{行動|こうどう}することが{大切|たいせつ}だ。"
+},
 "覚える|おぼえる": {
 "s": "毎日、新しい漢字を五つ[覚えて]います。",
 "de": "Ich lerne jeden Tag fünf neue Kanji.",

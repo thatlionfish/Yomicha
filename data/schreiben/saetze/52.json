@@ -386,6 +386,16 @@
 "de": "Dieses Medikament wirkt gut gegen Kopfschmerzen.",
 "r": "この{薬|くすり}は{頭痛|ずつう}によく[{効|き}く]。"
 },
+"効力|こうりょく": {
+"s": "名前を書かないと、この契約は[効力]を持たない。",
+"de": "Ohne Unterschrift hat dieser Vertrag keine Gültigkeit.",
+"r": "{名前|なまえ}を{書|か}かないと、この{契約|けいやく}は[{効力|こうりょく}]を{持|も}たない。"
+},
+"効果|こうか": {
+"s": "この薬は、飲んでから一時間ほどで[効果]が出る。",
+"de": "Dieses Medikament wirkt etwa eine Stunde nach der Einnahme.",
+"r": "この{薬|くすり}は、{飲|の}んでから{一時間|いちじかん}ほどで[{効果|こうか}]が{出|で}る。"
+},
 "勉強|べんきょう": {
 "s": "試験のための[勉強]で毎日いそがしい。",
 "de": "Mit dem Lernen für die Prüfung bin ich täglich beschäftigt.",

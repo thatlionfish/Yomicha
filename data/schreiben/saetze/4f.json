@@ -348,6 +348,11 @@
 "r": "この{本|ほん}の[{作者|さくしゃ}]に{会|あ}ってみたい。",
 "bedeutung": "Verfasser(in)"
 },
+"作製|さくせい": {
+"s": "授業で、小さな家の模型を[作製]した。",
+"de": "Im Unterricht haben wir das Modell eines kleinen Hauses angefertigt.",
+"r": "{授業|じゅぎょう}で、{小|ちい}さな{家|いえ}の{模型|もけい}を[{作製|さくせい}]した。"
+},
 "使い道|つかいみち": {
 "s": "もらったお金の[使い道]を考えた。",
 "de": "Ich habe überlegt, wofür ich das Geld nutze.",
@@ -459,5 +464,15 @@
 "s": "彼女はみんなから[信頼]されている。",
 "de": "Sie genießt das Vertrauen aller.",
 "r": "{彼女|かのじょ}はみんなから[{信頼|しんらい}]されている。"
+},
+"修正|しゅうせい": {
+"s": "間違いを[修正]してから、書類を送った。",
+"de": "Ich habe die Fehler korrigiert und dann die Unterlagen abgeschickt.",
+"r": "{間違|まちが}いを[{修正|しゅうせい}]してから、{書類|しょるい}を{送|おく}った。"
+},
+"修理|しゅうり": {
+"s": "壊れた自転車を店で[修理]してもらった。",
+"de": "Ich habe mein kaputtes Fahrrad im Laden reparieren lassen.",
+"r": "{壊|こわ}れた{自転車|じてんしゃ}を{店|みせ}で[{修理|しゅうり}]してもらった。"
 }
 }

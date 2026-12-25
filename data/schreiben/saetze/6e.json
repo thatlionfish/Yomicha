@@ -119,5 +119,10 @@
 "de": "Ich bin mit dem Verlauf der Reise sehr zufrieden.",
 "r": "{旅行|りょこう}の{結果|けっか}にとても[{満足|まんぞく}]している。",
 "bedeutung": "Zufriedenheit"
+},
+"準備|じゅんび": {
+"s": "旅行の[準備]は、もう全部終わった。",
+"de": "Die Reisevorbereitungen sind schon alle abgeschlossen.",
+"r": "{旅行|りょこう}の[{準備|じゅんび}]は、もう{全部|ぜんぶ}{終|お}わった。"
 }
 }

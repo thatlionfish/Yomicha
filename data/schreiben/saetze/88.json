@@ -69,5 +69,40 @@
 "de": "Niemand weiß, wo die Katze geblieben ist.",
 "r": "ねこの[{行方|ゆくえ}]が{分|わ}からない。",
 "bedeutung": "Verbleib"
+},
+"衣料|いりょう": {
+"s": "二階では、子ども用の[衣料]を売っている。",
+"de": "Im ersten Stock wird Kinderbekleidung verkauft.",
+"r": "{二階|にかい}では、{子|こ}ども{用|よう}の[{衣料|いりょう}]を{売|う}っている。"
+},
+"衣服|いふく": {
+"s": "ぬれた[衣服]は、早く着替えたほうがいい。",
+"de": "Nasse Kleidung sollte man schnell wechseln.",
+"r": "ぬれた[{衣服|いふく}]は、{早|はや}く{着替|きが}えたほうがいい。"
+},
+"衣食住|いしょくじゅう": {
+"s": "[衣食住]は、生活に欠かせないものだ。",
+"de": "Kleidung, Essen und Wohnen sind für das Leben unverzichtbar.",
+"r": "[{衣食住|いしょくじゅう}]は、{生活|せいかつ}に{欠|か}かせないものだ。"
+},
+"製|せい": {
+"s": "父は[日本製]の時計を大切に使っている。",
+"de": "Mein Vater hält seine in Japan hergestellte Uhr in Ehren.",
+"r": "{父|ちち}は[{日本製|にほんせい}]の{時計|とけい}を{大切|たいせつ}に{使|つか}っている。"
+},
+"製作|せいさく": {
+"s": "この家具の[製作]には、三か月かかった。",
+"de": "Die Herstellung dieses Möbelstücks hat drei Monate gedauert.",
+"r": "この{家具|かぐ}の[{製作|せいさく}]には、{三|さん}か{月|げつ}かかった。"
+},
+"製品|せいひん": {
+"s": "新しい[製品]の使い方を店の人に聞いた。",
+"de": "Ich habe das Verkaufspersonal gefragt, wie man das neue Produkt benutzt.",
+"r": "{新|あたら}しい[{製品|せいひん}]の{使|つか}い{方|かた}を{店|みせ}の{人|ひと}に{聞|き}いた。"
+},
+"製造|せいぞう": {
+"s": "この工場では、車の部品を[製造]している。",
+"de": "In dieser Fabrik werden Autoteile hergestellt.",
+"r": "この{工場|こうじょう}では、{車|くるま}の{部品|ぶひん}を[{製造|せいぞう}]している。"
 }
 }

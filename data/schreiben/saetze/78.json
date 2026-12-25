@@ -5,6 +5,11 @@
 "r": "{父|ちち}は{毎週|まいしゅう}、{包丁|ほうちょう}を[{研|と}ぐ]。",
 "bedeutung": "schleifen"
 },
+"研修|けんしゅう": {
+"s": "新入社員は、四月に二週間の[研修]を受ける。",
+"de": "Neue Angestellte nehmen im April an einer zweiwöchigen Schulung teil.",
+"r": "{新入社員|しんにゅうしゃいん}は、{四月|しがつ}に{二週間|にしゅうかん}の[{研修|けんしゅう}]を{受|う}ける。"
+},
 "研究|けんきゅう": {
 "s": "大学で海の生物を[研究]している。",
 "de": "An der Universität erforsche ich Meereslebewesen.",

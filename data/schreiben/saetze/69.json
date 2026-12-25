@@ -55,6 +55,11 @@
 "de": "Dieses Buch besteht aus drei Kapiteln.",
 "r": "この{本|ほん}は{三|みっ}つの{章|しょう}で[{構成|こうせい}]されている。"
 },
+"構造|こうぞう": {
+"s": "この建物は、地震に強い[構造]になっている。",
+"de": "Dieses Gebäude ist erdbebensicher gebaut.",
+"r": "この{建物|たてもの}は、{地震|じしん}に{強|つよ}い[{構造|こうぞう}]になっている。"
+},
 "様式|ようしき": {
 "s": "この寺は古い建築[様式]で建てられている。",
 "de": "Dieser Tempel ist in einem alten Baustil errichtet.",
