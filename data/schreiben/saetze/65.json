@@ -46,6 +46,21 @@
 "de": "Dieses Land wurde lange von einem König beherrscht.",
 "r": "この{国|くに}は{長|なが}い{間|あいだ}、{王|おう}に[{支配|しはい}]されていた。"
 },
+"改めて|あらためて": {
+"s": "詳しいことは[改めて]ご連絡します。",
+"de": "Wegen der Einzelheiten melde ich mich noch einmal bei Ihnen.",
+"r": "{詳|くわ}しいことは[{改|あらた}めて]ご{連絡|れんらく}します。"
+},
+"改める|あらためる": {
+"s": "夜遅く寝る習慣を[改めたい]。",
+"de": "Ich möchte meine Gewohnheit ändern, spät ins Bett zu gehen.",
+"r": "{夜|よる}{遅|おそ}く{寝|ね}る{習慣|しゅうかん}を[{改|あらた}めたい]。"
+},
+"改正|かいせい": {
+"s": "来年の春に、この法律が[改正]される。",
+"de": "Im Frühjahr nächsten Jahres wird dieses Gesetz geändert.",
+"r": "{来年|らいねん}の{春|はる}に、この{法律|ほうりつ}が[{改正|かいせい}]される。"
+},
 "敗|はい": {
 "s": "今年のチームは五勝[二敗]だった。",
 "de": "Die Mannschaft hatte dieses Jahr fünf Siege und zwei Niederlagen.",
@@ -148,6 +163,26 @@
 "s": "アルバイトで[敬語]の使い方を覚えた。",
 "de": "Beim Nebenjob habe ich gelernt, die Höflichkeitssprache zu benutzen.",
 "r": "アルバイトで[{敬語|けいご}]の{使|つか}い{方|かた}を{覚|おぼ}えた。"
+},
+"整う|ととのう": {
+"s": "旅行の準備がやっと[整った]。",
+"de": "Die Reisevorbereitungen sind endlich abgeschlossen.",
+"r": "{旅行|りょこう}の{準備|じゅんび}がやっと[{整|ととの}った]。"
+},
+"整備|せいび": {
+"s": "この町では、自転車の道が[整備]されている。",
+"de": "In dieser Stadt sind die Radwege gut ausgebaut.",
+"r": "この{町|まち}では、{自転車|じてんしゃ}の{道|みち}が[{整備|せいび}]されている。"
+},
+"整数|せいすう": {
+"s": "答えは[整数]で書いてください。",
+"de": "Bitte schreiben Sie die Antwort als ganze Zahl.",
+"r": "{答|こた}えは[{整数|せいすう}]で{書|か}いてください。"
+},
+"整理|せいり": {
+"s": "週末に机の引き出しを[整理]した。",
+"de": "Am Wochenende habe ich die Schreibtischschublade aufgeräumt.",
+"r": "{週末|しゅうまつ}に{机|つくえ}の{引|ひ}き{出|だ}しを[{整理|せいり}]した。"
 },
 "文|ぶん": {
 "s": "短い[文]で答えてください。",
@@ -460,6 +495,11 @@
 "s": "旅行の[日程]が決まったら教えてください。",
 "de": "Sag mir bitte Bescheid, wenn der Reiseplan feststeht.",
 "r": "{旅行|りょこう}の[{日程|にってい}]が{決|き}まったら{教|おし}えてください。"
+},
+"日課|にっか": {
+"s": "朝の散歩が父の[日課]になっている。",
+"de": "Der Morgenspaziergang gehört für meinen Vater zum täglichen Programm.",
+"r": "{朝|あさ}の{散歩|さんぽ}が{父|ちち}の[{日課|にっか}]になっている。"
 },
 "早い|はやい": {
 "s": "今朝はいつもより[早く]目がさめた。",

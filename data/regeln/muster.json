@@ -11,6 +11,7 @@
 {"p": "〜て仕方がない", "g": "grund", "j": 3, "de": "„unbedingt, kaum auszuhalten“.", "ex": "{結果|けっか}が{気|き}になって{仕方|しかた}がない。", "exDe": "Das Ergebnis lässt mir keine Ruhe."},
 {"p": "〜につき", "g": "grund", "j": 3, "de": "Menge + につき: pro …", "ex": "{一人|ひとり}につき{二|ふた}つまでです。", "exDe": "Pro Person höchstens zwei."},
 {"p": "〜によって", "g": "grund", "j": 3, "de": "„je nach …“.", "ex": "{町|まち}によって{習慣|しゅうかん}が{違|ちが}う。", "exDe": "Je nach Ort sind die Bräuche anders."},
+{"p": "〜のおかげで", "g": "grund", "j": 3, "de": "Nomen + のおかげで: „dank …“. Nennt den Grund für etwas Gutes; Dankbarkeit schwingt mit.", "ex": "{先生|せんせい}のおかげで、{試験|しけん}に{合格|ごうかく}しました。", "exDe": "Dank meiner Lehrerin habe ich die Prüfung bestanden."},
 {"p": "〜のである", "g": "grund", "j": 3, "de": "Satz + のである: nachdrückliche Erklärung (Schriftsprache).", "ex": "{地球|ちきゅう}は{回|まわ}っているのである。", "exDe": "Die Erde dreht sich eben."},
 {"p": "〜のは〜からです", "g": "grund", "j": 3, "de": "Den Grund hervorheben: „Dass …, liegt daran, dass …“. Zuerst steht die Sache (〜のは), am Ende der Grund (〜からです).", "ex": "{遅|おく}れたのは、{電車|でんしゃ}が{止|と}まったからです。", "exDe": "Dass ich zu spät war, lag daran, dass der Zug stehen geblieben ist."},
 {"p": "〜わけだ", "g": "grund", "j": 3, "de": "„das heißt also“, „kein Wunder, dass“ – zieht den Schluss.", "ex": "{窓|まど}が{開|あ}いている。{寒|さむ}いわけだ。", "exDe": "Das Fenster ist offen. Kein Wunder, dass es kalt ist."},

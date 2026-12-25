@@ -1,0 +1,484 @@
+{
+  "id": "2026-12-25-coat-2",
+  "date": "2026-12-25",
+  "topic": "mode",
+  "type": "email",
+  "stufe": 2,
+  "feinstufe": 2.5,
+  "titleDe": "E-Mail: Omas alter Mantel",
+  "title": [
+    {"t": "おばあちゃん", "g": "Oma (liebevolle Anrede)"},
+    {"t": "の"},
+    {"t": "コート", "g": "Mantel", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "おばあちゃん", "g": "Oma (liebevolle Anrede)"},
+        {"t": "、"},
+        {"t": "お元気", "r": "おげんき", "ruby": [["お", ""], ["元気", "げんき"]], "g": "gesund, munter; お元気ですか = Wie geht es dir?", "j": 5},
+        {"t": "です"},
+        {"t": "か"},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "先月", "r": "せんげつ", "g": "letzter Monat", "j": 5},
+        {"t": "もらった", "b": "もらう", "g": "bekommen; 〜てもらう = etwas für sich tun lassen", "j": 4},
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt (Dinge)", "j": 5},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "の"},
+        {"t": "話", "r": "はなし", "g": "Erzählung, Gespräch; 話をする = erzählen", "j": 5},
+        {"t": "を"},
+        {"t": "します", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Ich erzähle dir von dem alten Mantel, den ich letzten Monat bekommen habe."
+    },
+    {
+      "tokens": [
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "は"},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "も"},
+        {"t": "形", "r": "かたち", "g": "Form, Schnitt", "j": 4},
+        {"t": "も"},
+        {"t": "きれい", "g": "schön", "j": 5},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "が"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "大きくて", "r": "おおきくて", "ruby": [["大", "おお"], ["きくて", ""]], "b": "大きい", "g": "groß", "j": 5},
+        {"t": "、"},
+        {"t": "中", "r": "なか", "g": "Inneres, innen", "j": 5},
+        {"t": "の"},
+        {"t": "布", "r": "ぬの", "g": "Stoff", "j": 3},
+        {"t": "も"},
+        {"t": "ぼろぼろ", "g": "zerschlissen, ganz abgenutzt"},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Farbe und Schnitt des Mantels waren schön, aber mir war er etwas zu groß, und auch der Stoff innen war ganz zerschlissen."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "駅前", "r": "えきまえ", "g": "vor dem Bahnhof"},
+        {"t": "の"},
+        {"t": "店", "r": "みせ", "g": "Laden, Geschäft", "j": 5},
+        {"t": "に"},
+        {"t": "持って", "r": "もって", "ruby": [["持", "も"], ["って", ""]], "b": "持つ", "g": "halten, tragen; 持って行く = hinbringen", "j": 5},
+        {"t": "行って", "r": "いって", "ruby": [["行", "い"], ["って", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "、"},
+        {"t": "直して", "r": "なおして", "ruby": [["直", "なお"], ["して", ""]], "b": "直す", "g": "reparieren, ausbessern", "j": 4, "gr": "g1"},
+        {"t": "もらいました", "b": "もらう", "g": "bekommen; 〜てもらう = etwas für sich tun lassen", "j": 4, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Deshalb habe ich ihn in den Laden vor dem Bahnhof gebracht und ausbessern lassen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "店", "r": "みせ", "g": "Laden, Geschäft", "j": 5},
+        {"t": "の"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "に"},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "布", "r": "ぬの", "g": "Stoff", "j": 3},
+        {"t": "な", "b": "だ"},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "まだ", "g": "noch", "j": 5},
+        {"t": "十年", "r": "じゅうねん", "g": "zehn Jahre", "j": 5},
+        {"t": "は"},
+        {"t": "着られます", "r": "きられます", "ruby": [["着", "き"], ["られます", ""]], "b": "着る", "g": "(Kleidung) anziehen, tragen", "j": 5},
+        {"t": "よ"},
+        {"t": "」"},
+        {"t": "と"},
+        {"t": "言われました", "r": "いわれました", "ruby": [["言", "い"], ["われました", ""]], "b": "言う", "g": "sagen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Im Laden sagte man mir: „Das ist guter Stoff, den können Sie noch zehn Jahre tragen.“"
+    },
+    {
+      "tokens": [
+        {"t": "二週間後", "r": "にしゅうかんご", "g": "zwei Wochen später", "j": 5},
+        {"t": "に"},
+        {"t": "着て", "r": "きて", "ruby": [["着", "き"], ["て", ""]], "b": "着る", "g": "(Kleidung) anziehen, tragen", "j": 5, "gr": "g2"},
+        {"t": "みる", "g": "sehen; 〜てみる = etwas ausprobieren", "j": 5, "gr": "g2"},
+        {"t": "と"},
+        {"t": "、"},
+        {"t": "サイズ", "g": "Größe", "j": 1},
+        {"t": "が"},
+        {"t": "ぴったりで", "b": "ぴったり", "g": "genau passend", "j": 3},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "の"},
+        {"t": "よう", "g": "wie, als ob", "j": 4},
+        {"t": "でし", "b": "です"},
+        {"t": "た"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Als ich ihn zwei Wochen später anprobierte, passte die Größe genau, und er war wie ein neues Kleidungsstück."
+    },
+    {
+      "tokens": [
+        {"t": "ボタン", "g": "Knopf", "j": 5},
+        {"t": "は"},
+        {"t": "、"},
+        {"t": "思い出", "r": "おもいで", "ruby": [["思", "おも"], ["い", ""], ["出", "で"]], "g": "Erinnerung", "j": 3, "gr": "g3"},
+        {"t": "の", "gr": "g3"},
+        {"t": "ため", "g": "Zweck; 〜のために = für, wegen", "j": 4, "gr": "g3"},
+        {"t": "に", "gr": "g3"},
+        {"t": "、"},
+        {"t": "前", "r": "まえ", "g": "vorher; 前のもの = der bisherige, der frühere", "j": 5},
+        {"t": "の"},
+        {"t": "もの", "g": "Ding, Sache", "j": 5},
+        {"t": "を"},
+        {"t": "残しました", "r": "のこしました", "ruby": [["残", "のこ"], ["しました", ""]], "b": "残す", "g": "übrig lassen, behalten", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Bei den Knöpfen habe ich zur Erinnerung die bisherigen behalten."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "この", "g": "dieser, diese, dieses", "j": 5},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "の", "gr": "g4"},
+        {"t": "おかげ", "g": "Hilfe, Verdienst; 〜のおかげで = dank", "j": 4, "gr": "g4"},
+        {"t": "で", "b": "だ", "gr": "g4"},
+        {"t": "、"},
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "の"},
+        {"t": "冬", "r": "ふゆ", "g": "Winter", "j": 5},
+        {"t": "は"},
+        {"t": "毎日", "r": "まいにち", "g": "jeden Tag", "j": 5},
+        {"t": "暖かい", "r": "あたたかい", "ruby": [["暖", "あたた"], ["かい", ""]], "g": "warm", "j": 5},
+        {"t": "です"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Dank dieses Mantels habe ich es diesen Winter jeden Tag warm."
+    },
+    {
+      "tokens": [
+        {"t": "古い", "r": "ふるい", "ruby": [["古", "ふる"], ["い", ""]], "g": "alt (Dinge)", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "を"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lang", "j": 5},
+        {"t": "着る", "r": "きる", "ruby": [["着", "き"], ["る", ""]], "g": "(Kleidung) anziehen, tragen", "j": 5},
+        {"t": "の"},
+        {"t": "も"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön, Freude machend", "j": 5},
+        {"t": "です"},
+        {"t": "ね"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3"
+    },
+    {
+      "tokens": [
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr", "j": 4},
+        {"t": "に"},
+        {"t": "、"},
+        {"t": "この", "g": "dieser, diese, dieses", "j": 5},
+        {"t": "コート", "g": "Mantel", "j": 5},
+        {"t": "を"},
+        {"t": "着て", "r": "きて", "ruby": [["着", "き"], ["て", ""]], "b": "着る", "g": "(Kleidung) anziehen, tragen", "j": 5},
+        {"t": "会い", "r": "あい", "ruby": [["会", "あ"], ["い", ""]], "b": "会う", "g": "treffen, besuchen", "j": 5},
+        {"t": "に"},
+        {"t": "行きます", "r": "いきます", "ruby": [["行", "い"], ["きます", ""]], "b": "行く", "g": "gehen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "An Neujahr ziehe ich diesen Mantel an und komme dich besuchen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜てもらう",
+      "j": 4,
+      "de": "て-Form + もらう: Jemand tut etwas für mich, weil ich darum gebeten habe. 直してもらいました = Ich habe ihn reparieren lassen.",
+      "ex": "{友達|ともだち}に{漢字|かんじ}を{教|おし}えてもらいました。",
+      "exDe": "Ich habe mir von einem Freund Kanji erklären lassen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜てみる",
+      "j": 4,
+      "de": "て-Form + みる: etwas ausprobieren, um zu sehen, wie es ist. 着てみる = anprobieren.",
+      "ex": "この{料理|りょうり}を{作|つく}ってみます。",
+      "exDe": "Ich probiere aus, dieses Gericht zu kochen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜のために",
+      "j": 4,
+      "de": "Nomen + のために: für etwas oder jemanden, mit diesem Ziel. 思い出のために = der Erinnerung zuliebe.",
+      "ex": "{健康|けんこう}のために、{毎朝|まいあさ}{歩|ある}いています。",
+      "exDe": "Für die Gesundheit gehe ich jeden Morgen zu Fuß."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜のおかげで",
+      "j": 3,
+      "de": "Nomen + のおかげで: „dank …“. Nennt den Grund für etwas Gutes; Dankbarkeit schwingt mit.",
+      "ex": "{先生|せんせい}のおかげで、{試験|しけん}に{合格|ごうかく}しました。",
+      "exDe": "Dank meiner Lehrerin habe ich die Prüfung bestanden."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "この人がコートを店に持って行った{理由|りゆう}として、{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Was ist der passendste Grund dafür, dass die Person den Mantel in den Laden gebracht hat?",
+      "options": ["コートの色と{形|かたち}が、あまり{好|す}きではなかったから", "おばあちゃんに、駅前の店で{直|なお}してほしいと{頼|たの}まれたから", "{自分|じぶん}の体に{合|あ}わなくて、{内側|うちがわ}も悪くなっていたから", "新しい服を買う前に、古いコートを売りたかったから"],
+      "answer": 2,
+      "explain": "Satz 3 und 4 zusammen: Der Mantel war etwas zu groß und das Futter zerschlissen, deshalb (それで) kam er in den Laden. 体に合わない umschreibt 少し大きい, 内側も悪くなっていた umschreibt 中の布もぼろぼろ.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Das Gegenteil: Farbe und Schnitt fand die Person schön.",
+          "ja": "{色|いろ}も{形|かたち}もきれいだと{書|か}いてあります。",
+          "stellen": [[2, "色も形もきれい"]],
+          "w": [
+            ["色", "{色|いろ}", "Farbe"],
+            ["形", "{形|かたち}", "Form, Schnitt"],
+            ["好き", "{好|す}き", "gern mögen"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Der Laden vor dem Bahnhof stimmt, aber von einer Bitte der Oma steht nichts im Text.",
+          "ja": "おばあちゃんが{頼|たの}んだとは{書|か}いてありません。",
+          "stellen": [[3, "駅前の店に持って行って"]],
+          "w": [
+            ["駅前", "{駅前|えきまえ}", "vor dem Bahnhof"],
+            ["店", "{店|みせ}", "Laden, Geschäft"],
+            ["直す", "{直|なお}す", "reparieren, ausbessern"],
+            ["頼む", "{頼|たの}む", "bitten, beauftragen"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Richtig: 体に合わない umschreibt 私には少し大きい, und 内側も悪くなっていた sagt dasselbe wie 中の布もぼろぼろ.",
+          "ja": "コートは{大|おお}きくて、{中|なか}の{布|ぬの}も{古|ふる}くなっていました。",
+          "stellen": [[2, "私には少し大きくて、中の布もぼろぼろ"]],
+          "w": [
+            ["自分", "{自分|じぶん}", "selbst, eigen"],
+            ["体", "{体|からだ}", "Körper"],
+            ["合う", "{合|あ}う", "passen"],
+            ["内側", "{内側|うちがわ}", "Innenseite"],
+            ["悪い", "{悪|わる}い", "schlecht"],
+            ["大きい", "{大|おお}きい", "groß"],
+            ["中", "{中|なか}", "Inneres, innen"],
+            ["布", "{布|ぬの}", "Stoff"],
+            ["古い", "{古|ふる}い", "alt (Dinge)"]
+          ]
+        },
+        {
+          "de": "Der Mantel wurde repariert, nicht verkauft.",
+          "ja": "コートを{売|う}りませんでした。{直|なお}して{着|き}ています。",
+          "stellen": [[3, "直してもらいました"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["買う", "{買|か}う", "kaufen"],
+            ["前", "{前|まえ}", "vorher; 前のもの = der bisherige, der frühere"],
+            ["古い", "{古|ふる}い", "alt (Dinge)"],
+            ["売る", "{売|う}る", "verkaufen"],
+            ["直す", "{直|なお}す", "reparieren, ausbessern"],
+            ["着る", "{着|き}る", "(Kleidung) anziehen, tragen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "「前のものを{残|のこ}しました」とあるが、それはなぜですか。",
+      "qDe": "Es heißt „die bisherigen habe ich behalten“ – warum?",
+      "options": ["{昔|むかし}のことを{忘|わす}れないで、大切にしたいから", "店に、新しいボタンが一つもなかったから", "ボタンはまだ十年使えると、店の人から聞いたから", "前のボタンのほうが、大きくて{暖|あたた}かいから"],
+      "answer": 0,
+      "explain": "Satz 7: Die alten Knöpfe blieben 思い出のために, der Erinnerung zuliebe. 昔のことを忘れない umschreibt 思い出.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Richtig: 昔のことを忘れないで、大切にしたい umschreibt 思い出のために.",
+          "ja": "{思|おも}い{出|で}を{大切|たいせつ}にしたいからです。",
+          "stellen": [[6, "思い出のために"]],
+          "w": [
+            ["昔", "{昔|むかし}", "früher, alte Zeiten"],
+            ["忘れる", "{忘|わす}れる", "vergessen"],
+            ["大切", "{大切|たいせつ}", "wichtig, wertvoll"],
+            ["思い出", "{思|おも}い{出|で}", "Erinnerung"]
+          ]
+        },
+        {
+          "de": "Dass es im Laden keine neuen Knöpfe gab, steht nicht im Text.",
+          "ja": "{新|あたら}しいボタンについては、{書|か}いてありません。",
+          "stellen": [[6, "ボタンは"]],
+          "w": [
+            ["店", "{店|みせ}", "Laden, Geschäft"],
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Die zehn Jahre beziehen sich auf den Mantel mit seinem guten Stoff, nicht auf die Knöpfe.",
+          "ja": "{十年|じゅうねん}は、ボタンではなく、コートの{話|はなし}です。",
+          "stellen": [[4, "まだ十年は着られますよ"]],
+          "w": [
+            ["使える", "{使|つか}える", "benutzen können"],
+            ["店", "{店|みせ}", "Laden, Geschäft"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["聞く", "{聞|き}く", "hören, fragen"],
+            ["話", "{話|はなし}", "Erzählung, Gespräch; 話をする = erzählen"]
+          ]
+        },
+        {
+          "de": "Warm hält der Mantel, nicht der Knopf. Auch die Größe der Knöpfe wird nicht erwähnt.",
+          "ja": "{暖|あたた}かいのは、ボタンではなくコートです。",
+          "stellen": [[7, "このコートのおかげで"]],
+          "w": [
+            ["前", "{前|まえ}", "vorher; 前のもの = der bisherige, der frühere"],
+            ["大きい", "{大|おお}きい", "groß"],
+            ["暖かい", "{暖|あたた}かい", "warm"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "inhalt",
+      "q": "このメールの{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt dieser E-Mail überein?",
+      "options": ["この人は、お正月におばあちゃんから古いコートをもらう", "店の人は、二週間でこの人に新しい服を作った", "おばあちゃんは、駅前の店でコートを{直|なお}してもらった", "この人は、一月の{初|はじ}めに、{直|なお}した服でおばあちゃんに会うつもりだ"],
+      "answer": 3,
+      "explain": "Satz 4 und 10 zusammen: Die Person hat den Mantel reparieren lassen und will ihn an Neujahr beim Besuch tragen. 一月の初め umschreibt お正月, 直した服 meint den Mantel.",
+      "evidence": [3, 9],
+      "why": [
+        {
+          "de": "Die Zeit ist falsch: Den Mantel hat die Person schon letzten Monat bekommen. An Neujahr besucht sie die Oma.",
+          "ja": "コートは{先月|せんげつ}もらいました。",
+          "stellen": [[1, "先月もらった古いコート"]],
+          "w": [
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["お正月", "お{正月|しょうがつ}", "Neujahr"],
+            ["古い", "{古|ふる}い", "alt (Dinge)"],
+            ["先月", "{先月|せんげつ}", "letzter Monat"]
+          ]
+        },
+        {
+          "de": "Der Laden hat kein neues Kleidungsstück gemacht. Der reparierte Mantel sah nur wie neu aus.",
+          "ja": "{新|あたら}しい{服|ふく}ではありません。{古|ふる}いコートを{直|なお}しました。",
+          "stellen": [[5, "新しい服のようでした"]],
+          "w": [
+            ["店", "{店|みせ}", "Laden, Geschäft"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["作る", "{作|つく}る", "machen, herstellen"],
+            ["古い", "{古|ふる}い", "alt (Dinge)"],
+            ["直す", "{直|なお}す", "reparieren, ausbessern"]
+          ]
+        },
+        {
+          "de": "Die Personen sind vertauscht: Nicht die Oma, sondern die Person, die schreibt, war im Laden.",
+          "ja": "{店|みせ}に{行|い}ったのは、メールを{書|か}いた{人|ひと}です。",
+          "stellen": [[3, "駅前の店に持って行って"]],
+          "w": [
+            ["駅前", "{駅前|えきまえ}", "vor dem Bahnhof"],
+            ["店", "{店|みせ}", "Laden, Geschäft"],
+            ["直す", "{直|なお}す", "reparieren, ausbessern"],
+            ["行く", "{行|い}く", "gehen"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["人", "{人|ひと}", "Mensch, Person"]
+          ]
+        },
+        {
+          "de": "Richtig: 一月の初め umschreibt お正月, und 直した服 ist der reparierte Mantel.",
+          "ja": "お{正月|しょうがつ}に、{直|なお}したコートを{着|き}て{会|あ}いに{行|い}きます。",
+          "stellen": [[3, "直してもらいました"], [9, "このコートを着て会いに行きます"]],
+          "w": [
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["初め", "{初|はじ}め", "Anfang"],
+            ["直す", "{直|なお}す", "reparieren, ausbessern"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["会う", "{会|あ}う", "treffen, besuchen"],
+            ["お正月", "お{正月|しょうがつ}", "Neujahr"],
+            ["着る", "{着|き}る", "(Kleidung) anziehen, tragen"],
+            ["行く", "{行|い}く", "gehen"]
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "sprache",
+      "q": "「サイズがぴったりで」の「ぴったり」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "qDe": "Was kommt der Bedeutung von ぴったり in „サイズがぴったりで“ am nächsten?",
+      "options": ["{少|すこ}し{小|ちい}さい", "ちょうどいい", "とても{大|おお}きい", "あまり{変|か}わらない"],
+      "answer": 1,
+      "explain": "ぴったり heißt „genau passend“, also ちょうどいい. Nach der Änderung hatte der Mantel genau die richtige Größe.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "Zu klein ist der Mantel nicht. ぴったり heißt, dass nichts zu klein oder zu groß ist.",
+          "ja": "「ぴったり」は、小（ちい）さくないです。",
+          "stellen": [[5, "サイズがぴったり"]],
+          "w": [
+            ["少し", "{少|すこ}し", "ein wenig"],
+            ["小さい", "{小|ちい}さい", "klein"]
+          ]
+        },
+        {
+          "de": "Richtig: ちょうどいい (genau richtig) sagt dasselbe wie ぴったり (genau passend).",
+          "ja": "「ぴったり」は、「ちょうどいい」と同（おな）じ意味（いみ）です。",
+          "stellen": [[5, "サイズがぴったり"]],
+          "w": [
+            ["同じ", "{同|おな}じ", "gleich, dasselbe"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Etwas zu groß war der Mantel vor der Änderung, danach nicht mehr.",
+          "ja": "大（おお）きかったのは、直（なお）す前（まえ）です。",
+          "stellen": [[2, "私には少し大きくて"]],
+          "w": [
+            ["大きい", "{大|おお}きい", "groß"],
+            ["直す", "{直|なお}す", "reparieren, ausbessern"],
+            ["前", "{前|まえ}", "vorher; 前のもの = der bisherige, der frühere"]
+          ]
+        },
+        {
+          "de": "Die Größe hat sich geändert: Vorher war der Mantel zu groß, jetzt passt er.",
+          "ja": "サイズは、前（まえ）と変（か）わりました。",
+          "stellen": [[2, "私には少し大きくて"], [5, "サイズがぴったり"]],
+          "w": [
+            ["変わる", "{変|か}わる", "sich ändern"],
+            ["前", "{前|まえ}", "vorher; 前のもの = der bisherige, der frühere"]
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": []
+}

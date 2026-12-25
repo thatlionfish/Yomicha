@@ -20,6 +20,21 @@
 "de": "Die Hausaufgaben sind endlich erledigt.",
 "r": "{宿題|しゅくだい}がやっと[{済|す}んだ]。"
 },
+"減らす|へらす": {
+"s": "健康のために、甘い物を[減らして]いる。",
+"de": "Meiner Gesundheit zuliebe esse ich weniger Süßes.",
+"r": "{健康|けんこう}のために、{甘|あま}い{物|もの}を[{減|へ}らして]いる。"
+},
+"減る|へる": {
+"s": "運動を始めてから、体重が少し[減った]。",
+"de": "Seit ich Sport treibe, habe ich etwas abgenommen.",
+"r": "{運動|うんどう}を{始|はじ}めてから、{体重|たいじゅう}が{少|すこ}し[{減|へ}った]。"
+},
+"減少|げんしょう": {
+"s": "この村の人口は少しずつ[減少]している。",
+"de": "Die Einwohnerzahl dieses Dorfes nimmt nach und nach ab.",
+"r": "この{村|むら}の{人口|じんこう}は{少|すこ}しずつ[{減少|げんしょう}]している。"
+},
 "渡す|わたす": {
 "s": "駅で友達に旅行のお土産を[渡した]。",
 "de": "Am Bahnhof habe ich meiner Freundin das Reisemitbringsel gegeben.",

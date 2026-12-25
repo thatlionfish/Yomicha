@@ -34,6 +34,21 @@
 "de": "Die neue Arbeit geht reibungslos voran.",
 "r": "{新|あたら}しい{仕事|しごと}は[{順調|じゅんちょう}]に{進|すす}んでいる。"
 },
+"領|りょう": {
+"s": "この島は昔、[イギリス領]だった。",
+"de": "Diese Insel war früher britisches Gebiet.",
+"r": "この{島|しま}は{昔|むかし}、[イギリス{領|りょう}]だった。"
+},
+"領事|りょうじ": {
+"s": "困った時は、[領事]に相談することができる。",
+"de": "In einer Notlage kann man sich an den Konsul wenden.",
+"r": "{困|こま}った{時|とき}は、[{領事|りょうじ}]に{相談|そうだん}することができる。"
+},
+"領収|りょうしゅう": {
+"s": "すみません、[領収書]をください。",
+"de": "Entschuldigung, ich hätte gern eine Quittung.",
+"r": "すみません、[{領収書|りょうしゅうしょ}]をください。"
+},
 "頭痛|ずつう": {
 "s": "[頭痛]がひどいので、今日は早く寝る。",
 "de": "Ich habe starke Kopfschmerzen und gehe heute früh schlafen.",

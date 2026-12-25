@@ -62,6 +62,11 @@
 "r": "{会社|かいしゃ}は{人員|じんいん}を[{増強|ぞうきょう}]した。",
 "bedeutung": "Verstärkung, Aufstockung"
 },
+"増減|ぞうげん": {
+"s": "客の数は季節によって[増減]する。",
+"de": "Die Zahl der Gäste steigt und sinkt je nach Jahreszeit.",
+"r": "{客|きゃく}の{数|かず}は{季節|きせつ}によって[{増減|ぞうげん}]する。"
+},
 "増進|ぞうしん": {
 "s": "適度な運動は食欲を[増進]させる。",
 "de": "Mäßige Bewegung steigert den Appetit.",

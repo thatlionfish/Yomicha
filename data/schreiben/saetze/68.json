@@ -33,9 +33,19 @@
 "de": "Wenn wir auf den Berg steigen, kommen Sie bitte in bequemer Kleidung.",
 "r": "{山|やま}に{登|のぼ}るなら、{動|うご}きやすい[{格好|かっこう}]で{来|き}てください。"
 },
+"案|あん": {
+"s": "会議で新しい[案]を出した。",
+"de": "Ich habe in der Besprechung einen neuen Vorschlag gemacht.",
+"r": "{会議|かいぎ}で{新|あたら}しい[{案|あん}]を{出|だ}した。"
+},
 "案内|あんない": {
 "s": "友だちに京都の町を[案内]してもらった。",
 "de": "Ein Freund hat mir die Stadt Kyoto gezeigt.",
 "r": "{友|とも}だちに{京都|きょうと}の{町|まち}を[{案内|あんない}]してもらった。"
+},
+"案外|あんがい": {
+"s": "この問題は[案外]簡単だった。",
+"de": "Diese Aufgabe war unerwartet leicht.",
+"r": "この{問題|もんだい}は[{案外|あんがい}]{簡単|かんたん}だった。"
 }
 }

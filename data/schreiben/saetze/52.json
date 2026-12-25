@@ -337,6 +337,11 @@
 "r": "{先生|せんせい}の[{力強|ちからづよ}い]{言葉|ことば}に{元気|げんき}が{出|で}た。",
 "bedeutung": "kraftvoll"
 },
+"加減|かげん": {
+"s": "スープの塩の量を[加減]する。",
+"de": "Ich passe die Salzmenge in der Suppe an.",
+"r": "スープの{塩|しお}の{量|りょう}を[{加減|かげん}]する。"
+},
 "加熱|かねつ": {
 "s": "この肉はよく[加熱]して食べてください。",
 "de": "Bitte essen Sie dieses Fleisch gut durchgegart.",
@@ -375,6 +380,11 @@
 "de": "Langes Arbeiten ist nicht gut für den Körper.",
 "r": "{長時間|ちょうじかん}の[{労働|ろうどう}]は{体|からだ}によくない。",
 "bedeutung": "Arbeit (körperlich, als Leistung)"
+},
+"効く|きく": {
+"s": "この薬は頭痛によく[効く]。",
+"de": "Dieses Medikament wirkt gut gegen Kopfschmerzen.",
+"r": "この{薬|くすり}は{頭痛|ずつう}によく[{効|き}く]。"
 },
 "勉強|べんきょう": {
 "s": "試験のための[勉強]で毎日いそがしい。",

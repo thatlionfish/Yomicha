@@ -35,6 +35,11 @@
 "de": "Ich habe die Frage des Lehrers laut beantwortet.",
 "r": "{先生|せんせい}の{質問|しつもん}に{大|おお}きな{声|こえ}で[{答|こた}えた]。"
 },
+"答案|とうあん": {
+"s": "名前を書いてから[答案]を出してください。",
+"de": "Bitte schreiben Sie Ihren Namen darauf, bevor Sie das Prüfungsblatt abgeben.",
+"r": "{名前|なまえ}を{書|か}いてから[{答案|とうあん}]を{出|だ}してください。"
+},
 "算数|さんすう": {
 "s": "弟は[算数]の宿題をしている。",
 "de": "Mein jüngerer Bruder macht gerade seine Mathehausaufgaben.",

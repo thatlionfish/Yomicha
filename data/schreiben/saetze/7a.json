@@ -10,6 +10,21 @@
 "de": "Etwa dreißig Minuten am Tag könnte ich wohl jeden Tag gehen.",
 "r": "{一日|いちにち}{三十分|さんじゅうふん}[{程度|ていど}]なら、{毎日|まいにち}{歩|ある}けそうだ。"
 },
+"税|ぜい": {
+"s": "この値段には[税]が含まれています。",
+"de": "In diesem Preis ist die Steuer enthalten.",
+"r": "この{値段|ねだん}には[{税|ぜい}]が{含|ふく}まれています。"
+},
+"税金|ぜいきん": {
+"s": "この図書館は[税金]で建てられた。",
+"de": "Diese Bibliothek wurde mit Steuergeldern gebaut.",
+"r": "この{図書館|としょかん}は[{税金|ぜいきん}]で{建|た}てられた。"
+},
+"税関|ぜいかん": {
+"s": "空港の[税関]で荷物を調べられた。",
+"de": "Beim Zoll am Flughafen wurde mein Gepäck kontrolliert.",
+"r": "{空港|くうこう}の[{税関|ぜいかん}]で{荷物|にもつ}を{調|しら}べられた。"
+},
 "種|たね": {
 "s": "春になったら、庭に花の[種]をまこう。",
 "de": "Wenn der Frühling kommt, säen wir Blumensamen im Garten.",

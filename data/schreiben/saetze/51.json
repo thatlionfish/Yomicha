@@ -187,6 +187,11 @@
 "de": "Wenn man lange in starkes Licht sieht, tun die Augen weh.",
 "r": "{強|つよ}い[{光線|こうせん}]を{長|なが}く{見|み}ると、{目|め}が{痛|いた}くなる。"
 },
+"免税|めんぜい": {
+"s": "空港の[免税店]でお土産を買った。",
+"de": "Ich habe im Duty-free-Laden am Flughafen Mitbringsel gekauft.",
+"r": "{空港|くうこう}の[{免税店|めんぜいてん}]でお{土産|みやげ}を{買|か}った。"
+},
 "免許|めんきょ": {
 "s": "姉は去年、車の[免許]を取った。",
 "de": "Meine ältere Schwester hat letztes Jahr den Führerschein gemacht.",

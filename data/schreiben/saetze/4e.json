@@ -914,6 +914,16 @@
 "r": "{父|ちち}は{私|わたし}を{車|くるま}に[{乗|の}せて]{駅|えき}まで{送|おく}ってくれた。",
 "bedeutung": "mitnehmen (im Fahrzeug), auf etwas legen"
 },
+"乗り換え|のりかえ": {
+"s": "この駅は[乗り換え]の客でいつも込んでいる。",
+"de": "Dieser Bahnhof ist immer voller Fahrgäste, die umsteigen.",
+"r": "この{駅|えき}は[{乗|の}り{換|か}え]の{客|きゃく}でいつも{込|こ}んでいる。"
+},
+"乗り換える|のりかえる": {
+"s": "次の駅で地下鉄に[乗り換えます]。",
+"de": "Am nächsten Bahnhof steige ich in die U-Bahn um.",
+"r": "{次|つぎ}の{駅|えき}で{地下鉄|ちかてつ}に[{乗|の}り{換|か}えます]。"
+},
 "乗り物|のりもの": {
 "s": "弟は[乗り物]の本が大好きだ。",
 "de": "Mein kleiner Bruder liebt Bücher über Fahrzeuge.",
@@ -1135,6 +1145,11 @@
 "s": "次の[交差点]を右に曲がってください。",
 "de": "Bitte biegen Sie an der nächsten Kreuzung rechts ab.",
 "r": "{次|つぎ}の[{交差点|こうさてん}]を{右|みぎ}に{曲|ま}がってください。"
+},
+"交換|こうかん": {
+"s": "時計の電池を[交換]してもらった。",
+"de": "Ich habe die Batterie der Uhr wechseln lassen.",
+"r": "{時計|とけい}の{電池|でんち}を[{交換|こうかん}]してもらった。"
 },
 "交替|こうたい": {
 "s": "夜の八時に次の人と[交替]する予定だ。",

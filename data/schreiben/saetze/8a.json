@@ -202,6 +202,36 @@
 "r": "{秋|あき}の{夜|よる}は[{読書|どくしょ}]を{楽|たの}しむ。",
 "bedeutung": "Lektüre, Lesen"
 },
+"課|か": {
+"s": "今日は教科書の次の[課]を勉強する。",
+"de": "Heute lernen wir die nächste Lektion im Lehrbuch.",
+"r": "{今日|きょう}は{教科書|きょうかしょ}の{次|つぎ}の[{課|か}]を{勉強|べんきょう}する。"
+},
+"課程|かてい": {
+"s": "彼女は大学で教員になるための[課程]を取っている。",
+"de": "Sie belegt an der Universität den Lehrgang für das Lehramt.",
+"r": "{彼女|かのじょ}は{大学|だいがく}で{教員|きょういん}になるための[{課程|かてい}]を{取|と}っている。"
+},
+"課税|かぜい": {
+"s": "この収入は[課税]の対象になる。",
+"de": "Dieses Einkommen ist steuerpflichtig.",
+"r": "この{収入|しゅうにゅう}は[{課税|かぜい}]の{対象|たいしょう}になる。"
+},
+"課長|かちょう": {
+"s": "[課長]は今、電話に出ています。",
+"de": "Der Gruppenleiter ist gerade am Telefon.",
+"r": "[{課長|かちょう}]は{今|いま}、{電話|でんわ}に{出|で}ています。"
+},
+"課題|かだい": {
+"s": "金曜日までに[課題]を出さなければならない。",
+"de": "Ich muss die Aufgabe bis Freitag abgeben.",
+"r": "{金曜日|きんようび}までに[{課題|かだい}]を{出|だ}さなければならない。"
+},
+"調整|ちょうせい": {
+"s": "会議の日程を[調整]しています。",
+"de": "Ich stimme gerade den Termin für die Besprechung ab.",
+"r": "{会議|かいぎ}の{日程|にってい}を[{調整|ちょうせい}]しています。"
+},
 "論争|ろんそう": {
 "s": "新しい法律をめぐって[論争]が続いている。",
 "de": "Um das neue Gesetz hält die Kontroverse an.",

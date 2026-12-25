@@ -346,6 +346,26 @@
 "de": "Bitte schreiben Sie hier Ihre Telefonnummer hin.",
 "r": "ここに{電話|でんわ}[{番号|ばんごう}]を{書|か}いてください。"
 },
+"異|い": {
+"s": "その計画に[異]を唱える人はいなかった。",
+"de": "Niemand erhob Einwände gegen den Plan.",
+"r": "その{計画|けいかく}に[{異|い}]を{唱|とな}える{人|ひと}はいなかった。"
+},
+"異なる|ことなる": {
+"s": "国によって食事の習慣が[異なる]。",
+"de": "Die Essgewohnheiten unterscheiden sich von Land zu Land.",
+"r": "{国|くに}によって{食事|しょくじ}の{習慣|しゅうかん}が[{異|こと}なる]。"
+},
+"異動|いどう": {
+"s": "四月から大阪の支店に[異動]することになった。",
+"de": "Ab April werde ich in die Filiale in Ōsaka versetzt.",
+"r": "{四月|しがつ}から{大阪|おおさか}の{支店|してん}に[{異動|いどう}]することになった。"
+},
+"異常|いじょう": {
+"s": "機械に[異常]がないか、毎日調べている。",
+"de": "Wir prüfen täglich, ob die Maschine eine Störung hat.",
+"r": "{機械|きかい}に[{異常|いじょう}]がないか、{毎日|まいにち}{調|しら}べている。"
+},
 "疑う|うたがう": {
 "s": "彼の話を[疑う]理由は何もない。",
 "de": "Es gibt keinen Grund, seine Geschichte anzuzweifeln.",
