@@ -1,4 +1,19 @@
 {
+"植える|うえる": {
+"s": "春になったら、庭に花を[植える]つもりだ。",
+"de": "Wenn es Frühling wird, will ich im Garten Blumen pflanzen.",
+"r": "{春|はる}になったら、{庭|にわ}に{花|はな}を[{植|う}える]つもりだ。"
+},
+"植木|うえき": {
+"s": "祖父は毎朝、[植木]に水をやっている。",
+"de": "Mein Großvater gießt jeden Morgen seine Topfpflanzen.",
+"r": "{祖父|そふ}は{毎朝|まいあさ}、[{植木|うえき}]に{水|みず}をやっている。"
+},
+"植物|しょくぶつ": {
+"s": "この[植物]は、水が少なくても育つ。",
+"de": "Diese Pflanze wächst auch mit wenig Wasser.",
+"r": "この[{植物|しょくぶつ}]は、{水|みず}が{少|すく}なくても{育|そだ}つ。"
+},
 "業|ぎょう": {
 "s": "父はサービス[業]で働いている。",
 "de": "Mein Vater arbeitet in der Dienstleistungsbranche.",

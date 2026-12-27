@@ -1,0 +1,22 @@
+{
+"蒸し暑い|むしあつい": {
+"s": "日本の夏は[蒸し暑くて]、夜も眠りにくい。",
+"de": "Der japanische Sommer ist schwül, und auch nachts schläft man schlecht.",
+"r": "{日本|にほん}の{夏|なつ}は[{蒸|む}し{暑|あつ}くて]、{夜|よる}も{眠|ねむ}りにくい。"
+},
+"蒸す|むす": {
+"s": "野菜は[蒸す]と、甘くておいしくなる。",
+"de": "Wenn man Gemüse dämpft, wird es süß und lecker.",
+"r": "{野菜|やさい}は[{蒸|む}す]と、{甘|あま}くておいしくなる。"
+},
+"蒸気|じょうき": {
+"s": "なべのふたを開けると、白い[蒸気]が出た。",
+"de": "Als ich den Topfdeckel öffnete, stieg weißer Dampf auf.",
+"r": "なべのふたを{開|あ}けると、{白|しろ}い[{蒸気|じょうき}]が{出|で}た。"
+},
+"蒸発|じょうはつ": {
+"s": "暑い日は、庭の水がすぐに[蒸発]する。",
+"de": "An heißen Tagen verdunstet das Wasser im Garten schnell.",
+"r": "{暑|あつ}い{日|ひ}は、{庭|にわ}の{水|みず}がすぐに[{蒸発|じょうはつ}]する。"
+}
+}

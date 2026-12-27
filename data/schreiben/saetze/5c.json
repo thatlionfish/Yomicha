@@ -181,5 +181,15 @@
 "s": "晴れた日は遠くの[山]がよく見える。",
 "de": "An klaren Tagen sieht man die fernen Berge gut.",
 "r": "{晴|は}れた{日|ひ}は{遠|とお}くの[{山|やま}]がよく{見|み}える。"
+},
+"島|しま": {
+"s": "その[島]へは船でしか行けない。",
+"de": "Auf diese Insel kommt man nur mit dem Schiff.",
+"r": "その[{島|しま}]へは{船|ふね}でしか{行|い}けない。"
+},
+"島|とう": {
+"s": "夏休みに、船で[無人島]へ行った。",
+"de": "In den Sommerferien bin ich mit dem Schiff auf eine unbewohnte Insel gefahren.",
+"r": "{夏休|なつやす}みに、{船|ふね}で[{無人島|むじんとう}]へ{行|い}った。"
 }
 }

@@ -1,4 +1,14 @@
 {
+"鉄|てつ": {
+"s": "この橋は[鉄]でできている。",
+"de": "Diese Brücke ist aus Eisen.",
+"r": "この{橋|はし}は[{鉄|てつ}]でできている。"
+},
+"鉄道|てつどう": {
+"s": "山の町まで新しい[鉄道]が通った。",
+"de": "Bis in die Stadt in den Bergen fährt jetzt eine neue Eisenbahn.",
+"r": "{山|やま}の{町|まち}まで{新|あたら}しい[{鉄道|てつどう}]が{通|とお}った。"
+},
 "銀|ぎん": {
 "s": "大会で[銀]のメダルを取った。",
 "de": "Beim Wettkampf habe ich Silber gewonnen.",

@@ -1,4 +1,14 @@
 {
+"氏|し": {
+"s": "新しい社長には[山田氏]が選ばれた。",
+"de": "Zum neuen Firmenchef wurde Herr Yamada gewählt.",
+"r": "{新|あたら}しい{社長|しゃちょう}には[{山田|やまだ}{氏|し}]が{選|えら}ばれた。"
+},
+"氏名|しめい": {
+"s": "この紙に住所と[氏名]を書いてください。",
+"de": "Schreiben Sie bitte Adresse und vollen Namen auf dieses Blatt.",
+"r": "この{紙|かみ}に{住所|じゅうしょ}と[{氏名|しめい}]を{書|か}いてください。"
+},
 "気|き": {
 "s": "失敗はあまり[気]にしないほうがいい。",
 "de": "Über Fehler macht man sich besser nicht zu viele Gedanken.",
@@ -143,6 +153,11 @@
 "de": "Vor der Fahrt ans Meer habe ich Badezeug gekauft.",
 "r": "{海|うみ}へ{行|い}く{前|まえ}に[{水着|みずぎ}]を{買|か}った。",
 "bedeutung": "Badeanzug"
+},
+"水蒸気|すいじょうき": {
+"s": "空気の中の[水蒸気]が冷えると、雲になる。",
+"de": "Wenn der Wasserdampf in der Luft abkühlt, wird er zu Wolken.",
+"r": "{空気|くうき}の{中|なか}の[{水蒸気|すいじょうき}]が{冷|ひ}えると、{雲|くも}になる。"
 },
 "水道|すいどう": {
 "s": "この国では[水道]の水がそのまま飲める。",

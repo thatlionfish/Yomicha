@@ -114,6 +114,21 @@
 "de": "Meine große Schwester hat ein fröhliches Wesen und viele Freunde.",
 "r": "{姉|あね}は{明|あか}るい[{性格|せいかく}]で、{友達|ともだち}が{多|おお}い。"
 },
+"恋|こい": {
+"s": "二人は旅行先で出会い、[恋]に落ちた。",
+"de": "Die beiden begegneten sich auf einer Reise und verliebten sich.",
+"r": "{二人|ふたり}は{旅行先|りょこうさき}で{出会|であ}い、[{恋|こい}]に{落|お}ちた。"
+},
+"恋しい|こいしい": {
+"s": "外国に住んでいると、母の料理が[恋しく]なる。",
+"de": "Wenn man im Ausland lebt, sehnt man sich nach Mutters Essen.",
+"r": "{外国|がいこく}に{住|す}んでいると、{母|はは}の{料理|りょうり}が[{恋|こい}しく]なる。"
+},
+"恋人|こいびと": {
+"s": "姉は[恋人]と映画を見に行った。",
+"de": "Meine ältere Schwester ist mit ihrem Freund ins Kino gegangen.",
+"r": "{姉|あね}は[{恋人|こいびと}]と{映画|えいが}を{見|み}に{行|い}った。"
+},
 "恐らく|おそらく": {
 "s": "明日は[恐らく]雨になるだろう。",
 "de": "Morgen wird es wahrscheinlich regnen.",

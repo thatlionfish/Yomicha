@@ -1,0 +1,519 @@
+{
+  "id": "2026-12-28-oobukucha-2",
+  "date": "2026-12-28",
+  "topic": "tee",
+  "type": "essay",
+  "stufe": 2,
+  "feinstufe": 2.5,
+  "titleDe": "Der Tee, den man an Neujahr trinkt",
+  "title": [
+    {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr", "j": 4},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5},
+    {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "京都", "r": "きょうと", "g": "Kyōto (alte Kaiserstadt)"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "「"},
+        {"t": "大福茶", "r": "おおぶくちゃ", "say": "おおぶくちゃ", "g": "Ōbukucha, Neujahrstee aus Kyōto (wörtlich „Tee des großen Glücks“)"},
+        {"t": "」"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "いう", "g": "heißen; 〜という = namens …", "j": 5},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲む", "r": "のむ", "ruby": [["飲", "の"], ["む", ""]], "g": "trinken", "j": 5},
+        {"t": "習慣", "r": "しゅうかん", "g": "Brauch, Gewohnheit", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "あります", "b": "ある", "g": "geben, vorhanden sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In Kyōto gibt es den Brauch, an Neujahr einen Tee namens „Ōbukucha“ zu trinken."
+    },
+    {
+      "tokens": [
+        {"t": "梅干し", "r": "うめぼし", "ruby": [["梅干", "うめぼ"], ["し", ""]], "g": "Umeboshi, sauer eingelegte Pflaume", "j": 1},
+        {"t": "と", "g": "und; mit"},
+        {"t": "昆布", "r": "こんぶ", "g": "Kombu (essbarer Seetang)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れた", "r": "いれた", "ruby": [["入", "い"], ["れた", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Das ist Tee, in den man Umeboshi und Kombu gibt."
+    },
+    {
+      "tokens": [
+        {"t": "千年", "r": "せんねん", "g": "tausend Jahre", "j": 5},
+        {"t": "以上", "r": "いじょう", "g": "mehr als", "j": 4},
+        {"t": "前", "r": "まえ", "g": "vor, früher", "j": 5},
+        {"t": "、"},
+        {"t": "病気", "r": "びょうき", "g": "Krankheit", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "はやった", "b": "はやる", "g": "sich verbreiten, umgehen (Krankheit); in Mode sein", "j": 3},
+        {"t": "とき", "g": "Zeit; 〜たとき = als", "j": 5},
+        {"t": "、"},
+        {"t": "ある", "g": "ein gewisser, ein bestimmter", "j": 5},
+        {"t": "お坊さん", "r": "おぼうさん", "ruby": [["お", ""], ["坊", "ぼう"], ["さん", ""]], "g": "buddhistischer Mönch"},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "梅干し", "r": "うめぼし", "ruby": [["梅干", "うめぼ"], ["し", ""]], "g": "Umeboshi, sauer eingelegte Pflaume", "j": 1},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "みんな", "g": "alle", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "あげた", "b": "あげる", "g": "geben, schenken", "j": 4},
+        {"t": "そう", "g": "〜そうです = man sagt, es heißt", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Vor mehr als tausend Jahren, als eine Krankheit umging, soll ein Mönch allen Tee mit Umeboshi gegeben haben."
+    },
+    {
+      "tokens": [
+        {"t": "それ", "g": "das (eben Genannte)", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲んだ", "r": "のんだ", "ruby": [["飲", "の"], ["んだ", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "だんだん", "g": "allmählich, nach und nach", "j": 5},
+        {"t": "元気", "r": "げんき", "g": "gesund, munter", "j": 5},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
+        {"t": "なった", "b": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)", "gr": "g1"},
+        {"t": "言われています", "r": "いわれています", "ruby": [["言", "い"], ["われています", ""]], "b": "言う", "g": "sagen", "j": 5, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Man sagt, dass die Menschen, die ihn tranken, nach und nach gesund wurden."
+    },
+    {
+      "tokens": [
+        {"t": "昆布", "r": "こんぶ", "g": "Kombu (essbarer Seetang)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れる", "r": "いれる", "ruby": [["入", "い"], ["れる", ""]], "g": "hineintun", "j": 5},
+        {"t": "の", "g": "(macht aus dem Satz davor ein Nomen)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "「"},
+        {"t": "よろこぶ", "g": "sich freuen", "j": 4},
+        {"t": "」"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "音", "r": "おと", "g": "Klang, Laut", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "似ている", "r": "にている", "ruby": [["似", "に"], ["ている", ""]], "b": "似る", "g": "ähneln", "j": 4},
+        {"t": "から", "g": "weil"},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Kombu gibt man hinein, weil es ähnlich klingt wie „yorokobu“ (sich freuen)."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "家", "r": "いえ", "g": "Haus, Familie", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "いつも", "g": "immer", "j": 5},
+        {"t": "祖母", "r": "そぼ", "g": "(meine) Großmutter", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "この", "g": "dieser, diese, dieses", "j": 5},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "(grüner) Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "作ります", "r": "つくります", "ruby": [["作", "つく"], ["ります", ""]], "b": "作る", "g": "machen, zubereiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Bei uns zu Hause macht immer meine Großmutter diesen Tee."
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "aber, jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "今度", "r": "こんど", "g": "dieses Mal, nächstes Mal", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "お正月", "r": "おしょうがつ", "ruby": [["お", ""], ["正月", "しょうがつ"]], "g": "Neujahr", "j": 4},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "祖母", "r": "そぼ", "g": "(meine) Großmutter", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "旅行", "r": "りょこう", "g": "Reise", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行く", "r": "いく", "ruby": [["行", "い"], ["く", ""]], "g": "gehen, fahren", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "代わり", "r": "かわり", "ruby": [["代", "か"], ["わり", ""]], "g": "Ersatz; 代わりに = stattdessen, an jemandes Stelle", "j": 4, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "作ります", "r": "つくります", "ruby": [["作", "つく"], ["ります", ""]], "b": "作る", "g": "machen, zubereiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Aber an diesem Neujahr verreist meine Großmutter, deshalb mache ich ihn an ihrer Stelle."
+    },
+    {
+      "tokens": [
+        {"t": "昨日", "r": "きのう", "g": "gestern", "j": 5},
+        {"t": "、"},
+        {"t": "祖母", "r": "そぼ", "g": "(meine) Großmutter", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "教えて", "r": "おしえて", "ruby": [["教", "おし"], ["えて", ""]], "b": "教える", "g": "lehren, erklären", "j": 5},
+        {"t": "もらった", "b": "もらう", "g": "bekommen; 〜てもらう = etwas für sich tun lassen", "j": 4},
+        {"t": "とおり", "g": "Art und Weise; 〜とおりに = genau so, wie …", "j": 4, "gr": "g3"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g3"},
+        {"t": "作る", "r": "つくる", "ruby": [["作", "つく"], ["る", ""]], "g": "machen, zubereiten", "j": 5},
+        {"t": "と", "g": "wenn, sobald"},
+        {"t": "、"},
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "すっぱくて", "b": "すっぱい", "g": "sauer", "j": 3},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "温まりました", "r": "あたたまりました", "ruby": [["温", "あたた"], ["まりました", ""]], "b": "温まる", "g": "warm werden", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Als ich ihn gestern genau so machte, wie meine Großmutter es mir erklärt hatte, war er ein wenig sauer, und mir wurde warm."
+    },
+    {
+      "tokens": [
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "喜んで", "r": "よろこんで", "ruby": [["喜", "よろこ"], ["んで", ""]], "b": "喜ぶ", "g": "sich freuen", "j": 4},
+        {"t": "くれる", "g": "geben; 〜てくれる = etwas (für mich) tun", "j": 4},
+        {"t": "はず", "g": "〜はずです = es müsste so sein, ich bin mir sicher", "j": 4, "gr": "g4"},
+        {"t": "です", "g": "ist", "gr": "g4"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch meine Familie wird sich sicher freuen."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と言われている",
+      "j": 3,
+      "de": "Satz in der Grundform + と言われている: „man sagt, dass …“. So gibt man weiter, was allgemein erzählt oder geglaubt wird, ohne es selbst zu behaupten.",
+      "ex": "{緑茶|りょくちゃ}は{体|からだ}にいいと{言|い}われています。",
+      "exDe": "Man sagt, dass grüner Tee gesund ist."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜代わりに",
+      "j": 3,
+      "de": "Nomen + の代わりに oder allein 代わりに: an der Stelle von jemandem oder etwas.",
+      "ex": "{父|ちち}の{代|か}わりに、{私|わたし}が{買|か}い{物|もの}に{行|い}きました。",
+      "exDe": "Statt meines Vaters bin ich einkaufen gegangen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜とおりに",
+      "j": 3,
+      "de": "Verb (Grundform oder た-Form) + とおりに: genau so, wie man es gehört, gesehen oder gelernt hat.",
+      "ex": "{先生|せんせい}が{言|い}ったとおりに{書|か}いてください。",
+      "exDe": "Schreiben Sie es bitte genau so, wie die Lehrerin es gesagt hat."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜はずだ",
+      "j": 4,
+      "de": "Verb in der Grundform + はずだ: Man hat einen Grund und ist sich deshalb ziemlich sicher: „es müsste …“.",
+      "ex": "{荷物|にもつ}は{明日|あした}{届|とど}くはずです。",
+      "exDe": "Das Paket müsste morgen ankommen."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "お茶に{昆布|こんぶ}を入れる{理由|りゆう}として、{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Was ist der passendste Grund dafür, dass man Kombu in den Tee gibt?",
+      "options": ["{昆布|こんぶ}を食べると、病気が早くよくなるから", "{梅干|うめぼ}しだけでは、お茶がすっぱくなるから", "うれしい気持ちを{表|あらわ}す{言葉|ことば}に、発音が近いから", "{京都|きょうと}の人は、いつも{昆布|こんぶ}のお茶を飲んでいるから"],
+      "answer": 2,
+      "explain": "Satz 5: Kombu klingt ähnlich wie よろこぶ (sich freuen). うれしい気持ちを表す言葉 umschreibt よろこぶ, 発音が近い umschreibt 音が似ている.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "Mit der Krankheit hat im Text der Tee mit Umeboshi zu tun, nicht das Kombu.",
+          "ja": "{病気|びょうき}の{話|はなし}に{出|で}てくるのは、{梅干|うめぼ}しのお{茶|ちゃ}です。",
+          "stellen": [[2, "梅干しのお茶をみんなにあげた"]],
+          "w": [
+            ["昆布", "{昆布|こんぶ}", "Kombu (essbarer Seetang)"],
+            ["食べる", "{食|た}べる"],
+            ["病気", "{病気|びょうき}", "Krankheit"],
+            ["早い", "{早|はや}い"],
+            ["話", "{話|はなし}"],
+            ["出る", "{出|で}る"],
+            ["梅干し", "{梅干|うめぼ}し", "Umeboshi, sauer eingelegte Pflaume"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"]
+          ]
+        },
+        {
+          "de": "Etwas sauer schmeckt der Tee tatsächlich, aber als Grund für das Kombu nennt der Text das nicht.",
+          "ja": "すっぱいと{書|か}いてありますが、{昆布|こんぶ}を{入|い}れる{理由|りゆう}ではありません。",
+          "stellen": [[7, "少しすっぱくて"]],
+          "w": [
+            ["梅干し", "{梅干|うめぼ}し", "Umeboshi, sauer eingelegte Pflaume"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["書く", "{書|か}く"],
+            ["昆布", "{昆布|こんぶ}", "Kombu (essbarer Seetang)"],
+            ["入れる", "{入|い}れる", "hineintun"],
+            ["理由", "{理由|りゆう}"]
+          ]
+        },
+        {
+          "de": "Richtig: うれしい気持ちを表す言葉 meint よろこぶ, und 発音が近い umschreibt 音が似ている.",
+          "ja": "「こんぶ」と「よろこぶ」は、{音|おと}が{似|に}ています。",
+          "stellen": [[4, "「よろこぶ」と音が似ているから"]],
+          "w": [
+            ["気持ち", "{気持|きも}ち", "Gefühl"],
+            ["表す", "{表|あらわ}す"],
+            ["言葉", "{言葉|ことば}", "Wort"],
+            ["発音", "{発音|はつおん}", "Aussprache"],
+            ["近い", "{近|ちか}い", "nah, ähnlich"],
+            ["音", "{音|おと}", "Klang, Laut"],
+            ["似る", "{似|に}る", "ähneln"]
+          ]
+        },
+        {
+          "de": "Man trinkt den Tee an Neujahr, nicht immer. Und ein Grund für das Kombu wäre das auch nicht.",
+          "ja": "このお{茶|ちゃ}は、お{正月|しょうがつ}に{飲|の}みます。いつもではありません。",
+          "stellen": [[0, "お正月に"]],
+          "w": [
+            ["京都", "{京都|きょうと}", "Kyōto (alte Kaiserstadt)"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["昆布", "{昆布|こんぶ}", "Kombu (essbarer Seetang)"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["飲む", "{飲|の}む", "trinken"],
+            ["お正月", "お{正月|しょうがつ}", "Neujahr"]
+          ]
+        }
+      ],
+      "optDe": ["weil Krankheiten schneller besser werden, wenn man Kombu isst", "weil der Tee mit Umeboshi allein sauer wird", "weil es ähnlich klingt wie ein Wort, das Freude ausdrückt", "weil die Leute in Kyōto immer Tee mit Kombu trinken"],
+      "unterschied": "音（おと）ist jeder Klang, auch von Regen oder einer Tür. 発音（はつおん）ist nur die Aussprache von Wörtern. 似（に）ている heißt „ähnlich sein“, 近（ちか）い eigentlich „nah“, hier also „fast gleich“."
+    },
+    {
+      "kind": "inhalt",
+      "q": "「それを飲んだ人」とあるが、「それ」は何を{指|さ}していますか。",
+      "qDe": "Im Text steht „die Menschen, die das tranken“. Worauf bezieht sich „das“?",
+      "options": ["お{寺|てら}の人が{配|くば}った、{梅|うめ}の味の飲み物", "お{坊|ぼう}さんが病気の人からもらった、古い{薬|くすり}", "{祖母|そぼ}が家族のために作った、お正月のお茶", "{京都|きょうと}の人が千年以上前に{配|くば}った、{昆布|こんぶ}だけのお茶"],
+      "answer": 0,
+      "explain": "Satz 3 und 4 zusammen: それ ist der Umeboshi-Tee, den der Mönch verteilte. お寺の人 umschreibt お坊さん, 配った umschreibt みんなにあげた.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Richtig: お寺の人 umschreibt お坊さん, 配った umschreibt みんなにあげた, und 梅の味の飲み物 ist der Tee mit Umeboshi.",
+          "ja": "「それ」は、お{坊|ぼう}さんがあげた{梅干|うめぼ}しのお{茶|ちゃ}です。",
+          "stellen": [[2, "お坊さんが梅干しのお茶をみんなにあげた"]],
+          "w": [
+            ["お寺", "お{寺|てら}", "Tempel"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["配る", "{配|くば}る", "verteilen"],
+            ["梅", "{梅|うめ}"],
+            ["味", "{味|あじ}"],
+            ["飲み物", "{飲|の}み{物|もの}"],
+            ["お坊さん", "お{坊|ぼう}さん", "buddhistischer Mönch"],
+            ["梅干し", "{梅干|うめぼ}し", "Umeboshi, sauer eingelegte Pflaume"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"]
+          ]
+        },
+        {
+          "de": "Die Richtung ist vertauscht: Der Mönch hat etwas verteilt, nicht bekommen. Von einer Medizin steht nichts im Text.",
+          "ja": "お{坊|ぼう}さんはもらいませんでした。みんなにあげました。",
+          "stellen": [[2, "みんなにあげた"]],
+          "w": [
+            ["お坊さん", "お{坊|ぼう}さん", "buddhistischer Mönch"],
+            ["病気", "{病気|びょうき}", "Krankheit"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["古い", "{古|ふる}い"],
+            ["薬", "{薬|くすり}"]
+          ]
+        },
+        {
+          "de": "Die Zeit passt nicht: Von der Großmutter ist erst später die Rede. Hier geht es um die Zeit vor über tausend Jahren.",
+          "ja": "{祖母|そぼ}の{話|はなし}は、もっと{後|あと}に{出|で}てきます。",
+          "stellen": [[5, "いつも祖母がこのお茶を作ります"]],
+          "w": [
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["家族", "{家族|かぞく}", "Familie"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["お正月", "お{正月|しょうがつ}", "Neujahr"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["話", "{話|はなし}"],
+            ["後", "{後|あと}"],
+            ["出る", "{出|で}る"]
+          ]
+        },
+        {
+          "de": "Die Zeit stimmt, aber der verteilte Tee war mit Umeboshi, nicht nur mit Kombu.",
+          "ja": "お{坊|ぼう}さんがあげたのは、{梅干|うめぼ}しのお{茶|ちゃ}です。",
+          "stellen": [[2, "梅干しのお茶"]],
+          "w": [
+            ["京都", "{京都|きょうと}", "Kyōto (alte Kaiserstadt)"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["以上", "{以上|いじょう}", "mehr als"],
+            ["前", "{前|まえ}", "vor, früher"],
+            ["配る", "{配|くば}る", "verteilen"],
+            ["昆布", "{昆布|こんぶ}", "Kombu (essbarer Seetang)"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["お坊さん", "お{坊|ぼう}さん", "buddhistischer Mönch"],
+            ["梅干し", "{梅干|うめぼ}し", "Umeboshi, sauer eingelegte Pflaume"]
+          ]
+        }
+      ],
+      "optDe": ["ein Getränk mit Pflaumengeschmack, das jemand vom Tempel an alle verteilte", "eine alte Medizin, die der Mönch von Kranken bekam", "der Neujahrstee, den die Großmutter für die Familie machte", "ein Tee nur mit Kombu, den die Leute in Kyōto vor über tausend Jahren verteilten"],
+      "unterschied": "あげる heißt einfach „geben, schenken“. 配（くば）る heißt genauer „austeilen“: Viele bekommen der Reihe nach etwas, etwa Zettel oder Essen."
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["{祖母|そぼ}は、旅行に行って、{京都|きょうと}でこのお茶を飲む", "このお茶は、{祖母|そぼ}が{初|はじ}めて考えて作ったものだ", "この人は、このお茶をまだ一度も作ったことがない", "この人は、{祖母|そぼ}が家にいないので、{自分|じぶん}でお茶を用意する"],
+      "answer": 3,
+      "explain": "Satz 7: Die Großmutter verreist, deshalb macht die Person den Tee selbst. 家にいない umschreibt 旅行に行く, 自分で用意する umschreibt 私が代わりに作ります.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Die Großmutter verreist zwar, aber wohin und was sie dort trinkt, steht nicht im Text.",
+          "ja": "{祖母|そぼ}がどこへ{行|い}くかは、{書|か}いてありません。",
+          "stellen": [[6, "祖母が旅行に行く"]],
+          "w": [
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["旅行", "{旅行|りょこう}", "Reise"],
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["京都", "{京都|きょうと}", "Kyōto (alte Kaiserstadt)"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["飲む", "{飲|の}む", "trinken"],
+            ["書く", "{書|か}く"]
+          ]
+        },
+        {
+          "de": "Den Tee gibt es schon viel länger: Seine Geschichte beginnt vor über tausend Jahren.",
+          "ja": "このお{茶|ちゃ}は、とても{昔|むかし}からあります。",
+          "stellen": [[2, "千年以上前"]],
+          "w": [
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["初めて", "{初|はじ}めて"],
+            ["考える", "{考|かんが}える"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["昔", "{昔|むかし}"]
+          ]
+        },
+        {
+          "de": "Doch, gestern hat die Person ihn schon einmal zur Probe gemacht.",
+          "ja": "この{人|ひと}は、{昨日|きのう}このお{茶|ちゃ}を{作|つく}りました。",
+          "stellen": [[7, "教えてもらったとおりに作る"]],
+          "w": [
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["一度", "{一度|いちど}"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["昨日", "{昨日|きのう}", "gestern"]
+          ]
+        },
+        {
+          "de": "Richtig: Wer verreist, ist nicht zu Hause (家にいない), und 自分で用意する umschreibt 私が代わりに作ります.",
+          "ja": "{祖母|そぼ}は{旅行|りょこう}に{行|い}くので、この{人|ひと}がお{茶|ちゃ}を{作|つく}ります。",
+          "stellen": [[6, "祖母が旅行に行くので、私が代わりに作ります"]],
+          "w": [
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["家", "{家|いえ}", "Haus, Familie"],
+            ["自分", "{自分|じぶん}", "selbst, eigen"],
+            ["お茶", "お{茶|ちゃ}", "(grüner) Tee"],
+            ["用意", "{用意|ようい}", "Vorbereitung"],
+            ["旅行", "{旅行|りょこう}", "Reise"],
+            ["行く", "{行|い}く", "gehen, fahren"],
+            ["作る", "{作|つく}る", "machen, zubereiten"]
+          ]
+        }
+      ],
+      "optDe": ["Die Großmutter verreist und trinkt diesen Tee in Kyōto.", "Diesen Tee hat sich die Großmutter als Erste ausgedacht.", "Die Person hat diesen Tee noch nie gemacht.", "Die Person bereitet den Tee selbst zu, weil die Großmutter nicht zu Hause ist."],
+      "unterschied": "作（つく）る heißt „machen, herstellen“. 用意（ようい）する heißt „bereitstellen“: Hauptsache, es ist rechtzeitig da, auch gekauft wäre möglich."
+    },
+    {
+      "kind": "sprache",
+      "q": "「{私|わたし}が{代|か}わりに{作|つく}ります」と{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "qDe": "Was kommt der Bedeutung von „私が代わりに作ります“ am nächsten?",
+      "options": ["{祖母|そぼ}が{作|つく}ったあとで、{私|わたし}も{作|つく}ります", "{祖母|そぼ}は{作|つく}らないで、{私|わたし}が{作|つく}ります", "{祖母|そぼ}と{私|わたし}が、いっしょに{作|つく}ります", "{私|わたし}は{作|つく}らないで、{祖母|そぼ}が{作|つく}ります"],
+      "answer": 1,
+      "explain": "代わりに heißt „an jemandes Stelle“: Die Großmutter macht den Tee diesmal nicht, die Person übernimmt es.",
+      "evidence": [6],
+      "why": [
+        {
+          "de": "Das wäre „nacheinander“. 代わりに heißt aber, dass nur eine von beiden es tut.",
+          "ja": "祖母（そぼ）は、今度（こんど）は作（つく）りません。",
+          "stellen": [[6, "祖母が旅行に行くので"]],
+          "w": [
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["私", "{私|わたし}", "ich"],
+            ["今度", "{今度|こんど}", "dieses Mal, nächstes Mal"]
+          ]
+        },
+        {
+          "de": "Richtig: 代わりに heißt, dass die Person die Aufgabe der Großmutter übernimmt.",
+          "ja": "祖母（そぼ）の仕事（しごと）を、私（わたし）がします。",
+          "stellen": [[6, "私が代わりに作ります"]],
+          "w": [
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["私", "{私|わたし}", "ich"],
+            ["仕事", "{仕事|しごと}"]
+          ]
+        },
+        {
+          "de": "Zusammen geht nicht: Die Großmutter ist an Neujahr verreist.",
+          "ja": "祖母（そぼ）は旅行（りょこう）に行（い）くので、いっしょに作（つく）りません。",
+          "stellen": [[6, "祖母が旅行に行くので"]],
+          "w": [
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["私", "{私|わたし}", "ich"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["旅行", "{旅行|りょこう}", "Reise"],
+            ["行く", "{行|い}く", "gehen, fahren"]
+          ]
+        },
+        {
+          "de": "Die Personen sind vertauscht. So ist es sonst immer, aber nicht dieses Mal.",
+          "ja": "いつもは祖母（そぼ）が作（つく）りますが、今度（こんど）は私（わたし）です。",
+          "stellen": [[5, "いつも祖母がこのお茶を作ります"]],
+          "w": [
+            ["私", "{私|わたし}", "ich"],
+            ["作る", "{作|つく}る", "machen, zubereiten"],
+            ["祖母", "{祖母|そぼ}", "(meine) Großmutter"],
+            ["今度", "{今度|こんど}", "dieses Mal, nächstes Mal"]
+          ]
+        }
+      ],
+      "optDe": ["Nachdem die Großmutter ihn gemacht hat, mache ich auch welchen.", "Die Großmutter macht ihn nicht, sondern ich.", "Die Großmutter und ich machen ihn zusammen.", "Ich mache ihn nicht, sondern die Großmutter."],
+      "unterschied": "代（か）わりに betont, dass man für jemanden einspringt. 〜ないで sagt nur nüchtern: Der eine tut es nicht, der andere schon."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Global Japanese Tea Association: Obukucha",
+      "url": "https://gjtea.org/obukucha/"
+    },
+    {
+      "name": "Tezumi: Ōbukucha",
+      "url": "https://www.tezumi.com/blogs/tezumi-insights/obukucha-recipe-lucky-tea-for-the-new-year-samurai-style"
+    }
+  ]
+}

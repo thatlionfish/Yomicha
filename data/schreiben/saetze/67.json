@@ -9,6 +9,12 @@
 "de": "Übernächstes Jahr will ich in mein Land zurück.",
 "r": "[さ{来年|らいねん}]、{国|くに}に{帰|かえ}るつもりだ。"
 },
+"最低|さいてい": {
+"s": "駅まで歩くと、[最低]二十分はかかる。",
+"de": "Zu Fuß braucht man bis zum Bahnhof mindestens zwanzig Minuten.",
+"r": "{駅|えき}まで{歩|ある}くと、[{最低|さいてい}]{二十分|にじゅうふん}はかかる。",
+"bedeutung": "niedrigste(r), mindestens; furchtbar"
+},
 "月|がつ": {
 "s": "試験は[三月]に行われる。",
 "de": "Die Prüfung findet im März statt.",

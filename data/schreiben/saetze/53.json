@@ -126,6 +126,11 @@
 "de": "Ich habe den Kuchen halbiert und geteilt.",
 "r": "ケーキを[{半分|はんぶん}]に{切|き}って{分|わ}けた。"
 },
+"半島|はんとう": {
+"s": "この[半島]は、美しい海で有名だ。",
+"de": "Diese Halbinsel ist für ihr schönes Meer bekannt.",
+"r": "この[{半島|はんとう}]は、{美|うつく}しい{海|うみ}で{有名|ゆうめい}だ。"
+},
 "南|みなみ": {
 "s": "この部屋は[南]向きで明るい。",
 "de": "Das Zimmer geht nach Süden und ist hell.",

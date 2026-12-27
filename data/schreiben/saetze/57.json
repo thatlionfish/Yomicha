@@ -66,6 +66,11 @@
 "r": "この{町|まち}は[{地下水|ちかすい}]を{飲|の}み{水|みず}にしている。",
 "bedeutung": "Grundwasser"
 },
+"地下鉄|ちかてつ": {
+"s": "会社へは[地下鉄]で通っている。",
+"de": "Zur Arbeit fahre ich mit der U-Bahn.",
+"r": "{会社|かいしゃ}へは[{地下鉄|ちかてつ}]で{通|かよ}っている。"
+},
 "地主|じぬし": {
 "s": "祖父の家は昔、[地主]だった。",
 "de": "Die Familie meines Großvaters waren früher Grundbesitzer.",

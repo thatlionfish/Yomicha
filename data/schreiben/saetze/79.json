@@ -97,6 +97,11 @@
 "r": "{弟|おとうと}は[{私立|しりつ}]の{高校|こうこう}に{入|はい}った。",
 "bedeutung": "privat (Einrichtung)"
 },
+"私鉄|してつ": {
+"s": "この駅で[私鉄]に乗り換えてください。",
+"de": "Steigen Sie an diesem Bahnhof bitte in die Privatbahn um.",
+"r": "この{駅|えき}で[{私鉄|してつ}]に{乗|の}り{換|か}えてください。"
+},
 "秋|あき": {
 "s": "[秋]は読書にいい季節だ。",
 "de": "Der Herbst ist eine gute Jahreszeit zum Lesen.",

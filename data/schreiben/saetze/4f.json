@@ -124,6 +124,21 @@
 "de": "Ich habe auf der Karte nachgesehen, wo der Bahnhof liegt, und bin dann losgegangen.",
 "r": "{地図|ちず}で{駅|えき}の[{位置|いち}]を{確認|かくにん}してから{出|で}かけた。"
 },
+"低|てい": {
+"s": "この牛乳は[低温]で作られている。",
+"de": "Diese Milch wird bei niedriger Temperatur hergestellt.",
+"r": "この{牛乳|ぎゅうにゅう}は[{低温|ていおん}]で{作|つく}られている。"
+},
+"低い|ひくい": {
+"s": "このいすは[低くて]、子どもでも座りやすい。",
+"de": "Dieser Stuhl ist niedrig, sodass auch Kinder gut darauf sitzen können.",
+"r": "このいすは[{低|ひく}くて]、{子|こ}どもでも{座|すわ}りやすい。"
+},
+"低下|ていか": {
+"s": "運動をしないと、体力が[低下]する。",
+"de": "Wenn man sich nicht bewegt, lässt die Kraft nach.",
+"r": "{運動|うんどう}をしないと、{体力|たいりょく}が[{低下|ていか}]する。"
+},
 "住|じゅう": {
 "s": "[住]まいをさがすのに苦労した。",
 "de": "Eine Wohnung zu finden war mühsam.",

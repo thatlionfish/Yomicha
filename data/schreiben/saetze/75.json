@@ -216,6 +216,11 @@
 "r": "[{田|た}んぼ]でかえるが{鳴|な}いている。",
 "bedeutung": "Reisfeld"
 },
+"田植え|たうえ": {
+"s": "この村では、五月に[田植え]が始まる。",
+"de": "In diesem Dorf beginnt im Mai das Reispflanzen.",
+"r": "この{村|むら}では、{五月|ごがつ}に[{田植|たう}え]が{始|はじ}まる。"
+},
 "申し上げる|もうしあげる": {
 "s": "皆様に心からお礼を[申し上げます]。",
 "de": "Ich danke Ihnen allen von Herzen.",

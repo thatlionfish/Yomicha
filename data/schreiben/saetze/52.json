@@ -149,6 +149,11 @@
 "r": "{店|みせ}の{前|まえ}に{長|なが}い[{列|れつ}]ができている。",
 "bedeutung": "Reihe, Schlange"
 },
+"列島|れっとう": {
+"s": "日本[列島]は南北に長い。",
+"de": "Die japanische Inselkette erstreckt sich weit von Norden nach Süden.",
+"r": "{日本|にほん}[{列島|れっとう}]は{南北|なんぼく}に{長|なが}い。"
+},
 "列車|れっしゃ": {
 "s": "大雪のため、[列車]が一時間遅れた。",
 "de": "Wegen des starken Schneefalls hatte der Zug eine Stunde Verspätung.",
@@ -235,6 +240,16 @@
 "de": "Auf dieser Straße ist die Geschwindigkeit begrenzt.",
 "r": "この{道|みち}は{速度|そくど}が[{制限|せいげん}]されている。",
 "bedeutung": "Beschränkung, Begrenzung"
+},
+"刺さる|ささる": {
+"s": "魚の骨がのどに[刺さって]、痛い。",
+"de": "Mir steckt eine Gräte im Hals, und es tut weh.",
+"r": "{魚|さかな}の{骨|ほね}がのどに[{刺|さ}さって]、{痛|いた}い。"
+},
+"刺す|さす": {
+"s": "庭で虫に[刺されて]、手がかゆい。",
+"de": "Im Garten hat mich ein Insekt gestochen, und meine Hand juckt.",
+"r": "{庭|にわ}で{虫|むし}に[{刺|さ}されて]、{手|て}がかゆい。"
 },
 "刻む|きざむ": {
 "s": "ねぎを細かく[刻んで]、スープに入れる。",

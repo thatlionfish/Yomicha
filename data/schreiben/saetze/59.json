@@ -444,6 +444,11 @@
 "r": "{自信|じしん}を[{失|うしな}わないで]、もう{一度|いちど}やってみよう。",
 "bedeutung": "verlieren"
 },
+"失恋|しつれん": {
+"s": "[失恋]した友達の話を、夜遅くまで聞いた。",
+"de": "Ich habe einer Freundin mit Liebeskummer bis spät in die Nacht zugehört.",
+"r": "[{失恋|しつれん}]した{友達|ともだち}の{話|はなし}を、{夜|よる}{遅|おそ}くまで{聞|き}いた。"
+},
 "失敗|しっぱい": {
 "s": "初めてのケーキ作りは[失敗]した。",
 "de": "Mein erster Versuch, einen Kuchen zu backen, ist misslungen.",

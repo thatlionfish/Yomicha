@@ -1557,6 +1557,11 @@
 "de": "Ich konnte mich endlich mit dem Freund versöhnen, mit dem ich gestritten hatte.",
 "r": "けんかした{友達|ともだち}と、やっと[{仲直|なかなお}り]できた。"
 },
+"仲良し|なかよし": {
+"s": "あの二人は子どものころから[仲良し]だ。",
+"de": "Die beiden sind seit ihrer Kindheit gute Freunde.",
+"r": "あの{二人|ふたり}は{子|こ}どものころから[{仲良|なかよ}し]だ。"
+},
 "仲間|なかま": {
 "s": "週末は、サッカーの[仲間]と練習している。",
 "de": "Am Wochenende trainiere ich mit meinen Fußballkameraden.",

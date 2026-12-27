@@ -188,6 +188,16 @@
 "de": "Im Restaurant habe ich mit Karte bezahlt.",
 "r": "レストランでカードで[{払|はら}った]。"
 },
+"技師|ぎし": {
+"s": "兄は橋を作る[技師]として働いている。",
+"de": "Mein älterer Bruder arbeitet als Ingenieur im Brückenbau.",
+"r": "{兄|あに}は{橋|はし}を{作|つく}る[{技師|ぎし}]として{働|はたら}いている。"
+},
+"技術|ぎじゅつ": {
+"s": "[技術]が進んで、生活が便利になった。",
+"de": "Durch den Fortschritt der Technik ist das Leben bequemer geworden.",
+"r": "[{技術|ぎじゅつ}]が{進|すす}んで、{生活|せいかつ}が{便利|べんり}になった。"
+},
 "投げる|なげる": {
 "s": "子どもが公園でボールを[投げて]いる。",
 "de": "Die Kinder werfen im Park einen Ball.",

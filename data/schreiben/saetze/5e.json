@@ -281,6 +281,26 @@
 "de": "Im Garten meiner Großmutter steht ein großer Baum.",
 "r": "{祖母|そぼ}の{家|いえ}の[{庭|にわ}]には、{大|おお}きな{木|き}がある。"
 },
+"延ばす|のばす": {
+"s": "旅行の出発を一日[延ばす]ことにした。",
+"de": "Ich habe beschlossen, die Abreise um einen Tag zu verschieben.",
+"r": "{旅行|りょこう}の{出発|しゅっぱつ}を{一日|いちにち}[{延|の}ばす]ことにした。"
+},
+"延びる|のびる": {
+"s": "会議が[延びて]、帰りが遅くなった。",
+"de": "Die Besprechung zog sich hin, und ich kam spät nach Hause.",
+"r": "{会議|かいぎ}が[{延|の}びて]、{帰|かえ}りが{遅|おそ}くなった。"
+},
+"延期|えんき": {
+"s": "雨のため、運動会は来週に[延期]された。",
+"de": "Wegen des Regens wurde das Sportfest auf nächste Woche verschoben.",
+"r": "{雨|あめ}のため、{運動会|うんどうかい}は{来週|らいしゅう}に[{延期|えんき}]された。"
+},
+"延長|えんちょう": {
+"s": "図書館で本を借りる期間を[延長]した。",
+"de": "Ich habe die Leihfrist für das Buch in der Bibliothek verlängert.",
+"r": "{図書館|としょかん}で{本|ほん}を{借|か}りる{期間|きかん}を[{延長|えんちょう}]した。"
+},
 "建つ|たつ": {
 "s": "駅前に高いビルが[建った]。",
 "de": "Vor dem Bahnhof ist ein Hochhaus entstanden.",
@@ -307,5 +327,10 @@
 "s": "駅前に高い[建物]がふえた。",
 "de": "Vor dem Bahnhof gibt es mehr hohe Gebäude.",
 "r": "{駅前|えきまえ}に{高|たか}い[{建物|たてもの}]がふえた。"
+},
+"建設|けんせつ": {
+"s": "駅の前に高いビルが[建設]されている。",
+"de": "Vor dem Bahnhof wird ein Hochhaus gebaut.",
+"r": "{駅|えき}の{前|まえ}に{高|たか}いビルが[{建設|けんせつ}]されている。"
 }
 }

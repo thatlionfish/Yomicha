@@ -74,6 +74,16 @@
 "de": "Der Firmenchef besucht nächsten Monat eine Fabrik im Ausland.",
 "r": "{社長|しゃちょう}は{来月|らいげつ}、{海外|かいがい}の{工場|こうじょう}を[{訪問|ほうもん}]する。"
 },
+"設備|せつび": {
+"s": "この病院は新しい[設備]が整っている。",
+"de": "Dieses Krankenhaus ist mit modernen Anlagen ausgestattet.",
+"r": "この{病院|びょういん}は{新|あたら}しい[{設備|せつび}]が{整|ととの}っている。"
+},
+"設計|せっけい": {
+"s": "この家は、有名な建築家が[設計]した。",
+"de": "Dieses Haus hat ein berühmter Architekt entworfen.",
+"r": "この{家|いえ}は、{有名|ゆうめい}な{建築家|けんちくか}が[{設計|せっけい}]した。"
+},
 "許す|ゆるす": {
 "s": "友達はすぐに私を[許して]くれた。",
 "de": "Mein Freund hat mir sofort verziehen.",
