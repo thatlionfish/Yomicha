@@ -278,7 +278,7 @@
       "kind": "inhalt",
       "q": "{筆者|ひっしゃ}の考えに合うのはどれか。",
       "qDe": "Was entspricht der Meinung der Verfasserin?",
-      "options": ["ペットボトルのお茶は、{環境|かんきょう}のために絶対に買うべきではない", "手間がかかっても、{身近|みじか}な工夫を重ねていけば、自然を守る力になる", "{水筒|すいとう}を洗うのは面倒なので、毎日続けるのは難しい", "リサイクルされるなら、ペットボトルを使っても問題はない"],
+      "options": ["ペットボトルのお茶は、{環境|かんきょう}のために絶対に買うべきではない", "手間がかかっても、{身近|みぢか}な工夫を重ねていけば、自然を守る力になる", "{水筒|すいとう}を洗うのは面倒なので、毎日続けるのは難しい", "リサイクルされるなら、ペットボトルを使っても問題はない"],
       "answer": 1,
       "explain": "Satz 6 und 8: Auch wenn es manchmal mühsam ist (= 手間がかかっても), nützt eine kleine Gewohnheit (= 身近な工夫) der Umwelt (= 自然を守る力になる), wenn man sie fortsetzt (= 重ねていく). Ein Verbot fordert sie nicht, die Mühe hält sie nicht vom Weitermachen ab, und Satz 4 sagt, dass viele Flaschen trotz Recycling verbrannt werden.",
       "evidence": [3, 5, 7],
