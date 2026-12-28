@@ -377,6 +377,11 @@
 "r": "{祖父|そふ}の{話|はな}す[{方言|ほうげん}]は{分|わ}かりにくい。",
 "bedeutung": "Dialekt"
 },
+"方針|ほうしん": {
+"s": "会社は新しい[方針]を社員に説明した。",
+"de": "Die Firma erklärte den Angestellten die neue Richtlinie.",
+"r": "{会社|かいしゃ}は{新|あたら}しい[{方針|ほうしん}]を{社員|しゃいん}に{説明|せつめい}した。"
+},
 "旅|たび": {
 "s": "一人で北海道へ[旅]に出た。",
 "de": "Ich bin allein nach Hokkaido aufgebrochen.",

@@ -1,4 +1,19 @@
 {
+"講堂|こうどう": {
+"s": "入学式は学校の[講堂]で行われます。",
+"de": "Die Eintrittsfeier findet in der Aula der Schule statt.",
+"r": "{入学式|にゅうがくしき}は{学校|がっこう}の[{講堂|こうどう}]で{行|おこな}われます。"
+},
+"講師|こうし": {
+"s": "兄は英語の[講師]として働いている。",
+"de": "Mein älterer Bruder arbeitet als Englischdozent.",
+"r": "{兄|あに}は{英語|えいご}の[{講師|こうし}]として{働|はたら}いている。"
+},
+"講演|こうえん": {
+"s": "有名な作家の[講演]を聞きに行った。",
+"de": "Ich bin zum Vortrag eines bekannten Schriftstellers gegangen.",
+"r": "{有名|ゆうめい}な{作家|さっか}の[{講演|こうえん}]を{聞|き}きに{行|い}った。"
+},
 "警備|けいび": {
 "s": "大きな会場には[警備]の人が多い。",
 "de": "In großen Veranstaltungshallen gibt es viel Sicherheitspersonal.",

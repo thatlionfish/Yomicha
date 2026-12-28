@@ -130,6 +130,11 @@
 "de": "Die nächste Besprechung ist am Donnerstag um drei.",
 "r": "{次|つぎ}の{会議|かいぎ}は[{木曜日|もくようび}]の{三時|さんじ}です。"
 },
+"木材|もくざい": {
+"s": "この机は国産の[木材]で作られている。",
+"de": "Dieser Schreibtisch ist aus einheimischem Holz gemacht.",
+"r": "この{机|つくえ}は{国産|こくさん}の[{木材|もくざい}]で{作|つく}られている。"
+},
 "未|み": {
 "s": "この問題はまだ[未解決]のままだ。",
 "de": "Dieses Problem ist immer noch ungelöst.",
@@ -252,6 +257,16 @@
 "一": "いっ",
 "一階": "いっかい"
 }
+},
+"材料|ざいりょう": {
+"s": "カレーの[材料]をスーパーで買ってきた。",
+"de": "Ich habe im Supermarkt die Zutaten für das Curry gekauft.",
+"r": "カレーの[{材料|ざいりょう}]をスーパーで{買|か}ってきた。"
+},
+"材木|ざいもく": {
+"s": "トラックが家を建てるための[材木]を運んでいる。",
+"de": "Der Lastwagen transportiert Bauholz für den Hausbau.",
+"r": "トラックが{家|いえ}を{建|た}てるための[{材木|ざいもく}]を{運|はこ}んでいる。"
 },
 "束|たば": {
 "s": "駅前の店で花の[束]を買った。",

@@ -241,5 +241,10 @@
 "s": "夏休みに[短期]のアルバイトをした。",
 "de": "In den Sommerferien habe ich einen kurzfristigen Nebenjob gemacht.",
 "r": "{夏休|なつやす}みに[{短期|たんき}]のアルバイトをした。"
+},
+"石油|せきゆ": {
+"s": "日本は[石油]の多くを外国から輸入している。",
+"de": "Japan importiert einen großen Teil seines Erdöls aus dem Ausland.",
+"r": "{日本|にほん}は[{石油|せきゆ}]の{多|おお}くを{外国|がいこく}から{輸入|ゆにゅう}している。"
 }
 }

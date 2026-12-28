@@ -32,6 +32,21 @@
 "r": "たき{火|び}から[{火花|ひばな}]が{飛|と}んだ。",
 "bedeutung": "Funke"
 },
+"灯|ひ": {
+"s": "夜になると、町に[灯]がともる。",
+"de": "Wenn es Nacht wird, gehen in der Stadt die Lichter an.",
+"r": "{夜|よる}になると、{町|まち}に[{灯|ひ}]がともる。"
+},
+"灯台|とうだい": {
+"s": "海の近くに白い[灯台]が立っている。",
+"de": "Nahe am Meer steht ein weißer Leuchtturm.",
+"r": "{海|うみ}の{近|ちか}くに{白|しろ}い[{灯台|とうだい}]が{立|た}っている。"
+},
+"灯油|とうゆ": {
+"s": "ストーブに使う[灯油]を買いに行った。",
+"de": "Ich bin Petroleum für den Ofen kaufen gegangen.",
+"r": "ストーブに{使|つか}う[{灯油|とうゆ}]を{買|か}いに{行|い}った。"
+},
 "炎|ほのお": {
 "s": "ろうそくの[炎]が風で静かに揺れた。",
 "de": "Die Flamme der Kerze flackerte leise im Wind.",

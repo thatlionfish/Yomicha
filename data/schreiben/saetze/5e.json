@@ -228,6 +228,21 @@
 "r": "{駅前|えきまえ}の[{広場|ひろば}]で{祭|まつ}りがある。",
 "bedeutung": "Platz"
 },
+"床|ゆか": {
+"s": "[床]に落ちたペンを拾った。",
+"de": "Ich habe den Stift aufgehoben, der auf den Boden gefallen war.",
+"r": "[{床|ゆか}]に{落|お}ちたペンを{拾|ひろ}った。"
+},
+"床の間|とこのま": {
+"s": "[床の間]に季節の花が飾ってある。",
+"de": "In der Schmucknische stehen Blumen der Jahreszeit.",
+"r": "[{床|とこ}の{間|ま}]に{季節|きせつ}の{花|はな}が{飾|かざ}ってある。"
+},
+"床屋|とこや": {
+"s": "父は月に一度、[床屋]で髪を切ってもらう。",
+"de": "Mein Vater lässt sich einmal im Monat beim Friseur die Haare schneiden.",
+"r": "{父|ちち}は{月|つき}に{一度|いちど}、[{床屋|とこや}]で{髪|かみ}を{切|き}ってもらう。"
+},
 "店|みせ": {
 "s": "この[店]は夜十時まで開いている。",
 "de": "Dieses Geschäft hat bis zehn Uhr abends offen.",

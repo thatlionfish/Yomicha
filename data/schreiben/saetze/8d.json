@@ -68,6 +68,11 @@
 "r": "{近所|きんじょ}で{小|ちい}さな{事件|じけん}が[{起|お}こった]。",
 "bedeutung": "sich ereignen"
 },
+"起床|きしょう": {
+"s": "合宿中は毎朝六時に[起床]する。",
+"de": "Während des Trainingslagers stehen wir jeden Morgen um sechs Uhr auf.",
+"r": "{合宿|がっしゅく}{中|ちゅう}は{毎朝|まいあさ}{六時|ろくじ}に[{起床|きしょう}]する。"
+},
 "越える|こえる": {
 "s": "鳥の群れが高い山を[越えて]いく。",
 "de": "Ein Vogelschwarm fliegt über die hohen Berge.",

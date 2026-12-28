@@ -314,6 +314,11 @@
 "de": "Jeden Sonntag spiele ich Tennis.",
 "r": "[{毎週|まいしゅう}]{日曜日|にちようび}にテニスをしている。"
 },
+"毒|どく": {
+"s": "このきのこには[毒]があるので食べられない。",
+"de": "Dieser Pilz ist giftig, deshalb kann man ihn nicht essen.",
+"r": "このきのこには[{毒|どく}]があるので{食|た}べられない。"
+},
 "比べる|くらべる": {
 "s": "去年と[比べて]、今年の冬は暖かい。",
 "de": "Verglichen mit letztem Jahr ist dieser Winter warm.",

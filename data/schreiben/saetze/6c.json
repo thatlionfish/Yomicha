@@ -1,4 +1,9 @@
 {
+"お気の毒に|おきのどくに": {
+"s": "「かぜで旅行に行けませんでした。」「それは[お気の毒に]。」",
+"de": "„Wegen einer Erkältung konnte ich nicht verreisen.“ – „Das tut mir aber leid.“",
+"r": "「かぜで{旅行|りょこう}に{行|い}けませんでした。」「それは[お{気|き}の{毒|どく}に]。」"
+},
 "氏|し": {
 "s": "新しい社長には[山田氏]が選ばれた。",
 "de": "Zum neuen Firmenchef wurde Herr Yamada gewählt.",
@@ -19,6 +24,11 @@
 "de": "Diese Tasche gefällt mir sehr.",
 "r": "このかばんがとても[{気|き}に{入|い}った]。",
 "bedeutung": "gefallen"
+},
+"気の毒|きのどく": {
+"s": "楽しみにしていた旅行が中止になって[気の毒]だ。",
+"de": "Es ist bedauernswert, dass die Reise, auf die sich alle gefreut hatten, abgesagt wurde.",
+"r": "{楽|たの}しみにしていた{旅行|りょこう}が{中止|ちゅうし}になって[{気|き}の{毒|どく}]だ。"
 },
 "気まぐれ|きまぐれ": {
 "s": "春の天気は[気まぐれ]だ。",
@@ -173,6 +183,16 @@
 "s": "市民は安全な町を[求めて]いる。",
 "de": "Die Bürger wünschen sich eine sichere Stadt.",
 "r": "{市民|しみん}は{安全|あんぜん}な{町|まち}を[{求|もと}めて]いる。"
+},
+"油|あぶら": {
+"s": "フライパンに[油]を入れて、野菜をいためる。",
+"de": "Man gibt Öl in die Pfanne und brät das Gemüse an.",
+"r": "フライパンに[{油|あぶら}]を{入|い}れて、{野菜|やさい}をいためる。"
+},
+"油断|ゆだん": {
+"s": "簡単な試験だと思って[油断]してしまった。",
+"de": "Ich hielt die Prüfung für leicht und war deshalb unachtsam.",
+"r": "{簡単|かんたん}な{試験|しけん}だと{思|おも}って[{油断|ゆだん}]してしまった。"
 },
 "泉|いずみ": {
 "s": "山の中に、きれいな[泉]を見つけた。",

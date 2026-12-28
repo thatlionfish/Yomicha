@@ -150,5 +150,20 @@
 "de": "Auf dem Fest habe ich Goldfische gefangen.",
 "r": "{祭|まつ}りで[{金魚|きんぎょ}]をすくった。",
 "bedeutung": "Goldfisch"
+},
+"針|はり": {
+"s": "時計の[針]がちょうど十二時を指した。",
+"de": "Die Zeiger der Uhr standen genau auf zwölf.",
+"r": "{時計|とけい}の[{針|はり}]がちょうど{十二時|じゅうにじ}を{指|さ}した。"
+},
+"針路|しんろ": {
+"s": "船は[針路]を北に変えた。",
+"de": "Das Schiff änderte seinen Kurs nach Norden.",
+"r": "{船|ふね}は[{針路|しんろ}]を{北|きた}に{変|か}えた。"
+},
+"針金|はりがね": {
+"s": "[針金]を曲げて小さな飾りを作った。",
+"de": "Ich habe Draht gebogen und daraus einen kleinen Schmuck gemacht.",
+"r": "[{針金|はりがね}]を{曲|ま}げて{小|ちい}さな{飾|かざ}りを{作|つく}った。"
 }
 }

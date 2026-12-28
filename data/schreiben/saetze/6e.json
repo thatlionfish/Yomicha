@@ -96,6 +96,26 @@
 "de": "Ein großes Schiff lief in den Hafen ein.",
 "r": "{大|おお}きな{船|ふね}が[{港|みなと}]に{入|はい}ってきた。"
 },
+"湯|ゆ": {
+"s": "カップに熱い[湯]を注いで三分待つ。",
+"de": "Man gießt heißes Wasser in den Becher und wartet drei Minuten.",
+"r": "カップに{熱|あつ}い[{湯|ゆ}]を{注|そそ}いで{三分|さんふん}{待|ま}つ。"
+},
+"湯気|ゆげ": {
+"s": "温かいスープから[湯気]が出ている。",
+"de": "Aus der warmen Suppe steigt Dampf auf.",
+"r": "{温|あたた}かいスープから[{湯気|ゆげ}]が{出|で}ている。"
+},
+"湯飲|ゆのみ": {
+"s": "旅行のお土産に[湯飲]を二つ買った。",
+"de": "Als Reiseandenken habe ich zwei Teebecher gekauft.",
+"r": "{旅行|りょこう}のお{土産|みやげ}に[{湯飲|ゆのみ}]を{二|ふた}つ{買|か}った。"
+},
+"湯飲み|ゆのみ": {
+"s": "祖父は毎日同じ[湯飲み]でお茶を飲む。",
+"de": "Mein Großvater trinkt seinen Tee jeden Tag aus demselben Teebecher.",
+"r": "{祖父|そふ}は{毎日|まいにち}{同|おな}じ[{湯飲|ゆの}み]でお{茶|ちゃ}を{飲|の}む。"
+},
 "満ちる|みちる": {
 "s": "公園は春の花の香りに[満ちて]いた。",
 "de": "Der Park war erfüllt vom Duft der Frühlingsblumen.",

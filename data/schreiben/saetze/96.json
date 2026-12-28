@@ -194,6 +194,11 @@
 "de": "Bevor ich ging, habe ich das Licht ausgemacht.",
 "r": "{出|で}かける{前|まえ}に[{電気|でんき}]を{消|け}した。"
 },
+"電灯|でんとう": {
+"s": "部屋が暗いので[電灯]をつけた。",
+"de": "Das Zimmer war dunkel, deshalb habe ich das Licht angemacht.",
+"r": "{部屋|へや}が{暗|くら}いので[{電灯|でんとう}]をつけた。"
+},
 "電球|でんきゅう": {
 "s": "台所の[電球]が切れてしまった。",
 "de": "Die Glühbirne in der Küche ist durchgebrannt.",

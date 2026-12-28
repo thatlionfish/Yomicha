@@ -205,5 +205,10 @@
 "s": "犬がいなくなって、家族みんなが[悲しんで]いる。",
 "de": "Der Hund ist weg, und die ganze Familie ist traurig.",
 "r": "{犬|いぬ}がいなくなって、{家族|かぞく}みんなが[{悲|かな}しんで]いる。"
+},
+"悲劇|ひげき": {
+"s": "この映画は家族の[悲劇]を描いている。",
+"de": "Dieser Film stellt die Tragödie einer Familie dar.",
+"r": "この{映画|えいが}は{家族|かぞく}の[{悲劇|ひげき}]を{描|えが}いている。"
 }
 }

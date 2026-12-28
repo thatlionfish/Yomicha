@@ -99,6 +99,11 @@
 "r": "この{映画|えいが}は[{名作|めいさく}]と{言|い}われている。",
 "bedeutung": "Meisterwerk"
 },
+"名刺|めいし": {
+"s": "初めて会った人と[名刺]を交換した。",
+"de": "Ich habe mit jemandem, den ich zum ersten Mal traf, Visitenkarten ausgetauscht.",
+"r": "{初|はじ}めて{会|あ}った{人|ひと}と[{名刺|めいし}]を{交換|こうかん}した。"
+},
 "名前|なまえ": {
 "s": "花の[名前]を調べてみた。",
 "de": "Ich habe den Namen der Blume nachgeschlagen.",

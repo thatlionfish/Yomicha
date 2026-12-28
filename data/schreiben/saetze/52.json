@@ -251,6 +251,11 @@
 "de": "Im Garten hat mich ein Insekt gestochen, und meine Hand juckt.",
 "r": "{庭|にわ}で{虫|むし}に[{刺|さ}されて]、{手|て}がかゆい。"
 },
+"刺身|さしみ": {
+"s": "この店の[刺身]は新鮮でおいしい。",
+"de": "Das Sashimi in diesem Lokal ist frisch und lecker.",
+"r": "この{店|みせ}の[{刺身|さしみ}]は{新鮮|しんせん}でおいしい。"
+},
 "刻む|きざむ": {
 "s": "ねぎを細かく[刻んで]、スープに入れる。",
 "de": "Man schneidet den Lauch fein und gibt ihn in die Suppe.",
@@ -328,6 +333,16 @@
 "s": "[割算]より掛け算のほうが得意だ。",
 "de": "Multiplikation liegt mir mehr als Division.",
 "r": "[{割算|わりざん}]より{掛|か}け{算|ざん}のほうが{得意|とくい}だ。"
+},
+"劇|げき": {
+"s": "子どもたちが学校で短い[劇]をした。",
+"de": "Die Kinder haben in der Schule ein kurzes Theaterstück aufgeführt.",
+"r": "{子|こ}どもたちが{学校|がっこう}で{短|みじか}い[{劇|げき}]をした。"
+},
+"劇場|げきじょう": {
+"s": "駅の前に新しい[劇場]ができた。",
+"de": "Vor dem Bahnhof ist ein neues Theater entstanden.",
+"r": "{駅|えき}の{前|まえ}に{新|あたら}しい[{劇場|げきじょう}]ができた。"
 },
 "力|ちから": {
 "s": "このびんは[力]を入れないと開かない。",

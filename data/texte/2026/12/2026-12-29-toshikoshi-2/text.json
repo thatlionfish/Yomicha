@@ -1,0 +1,485 @@
+{
+  "id": "2026-12-29-toshikoshi-2",
+  "date": "2026-12-29",
+  "topic": "jlpt",
+  "type": "infoblatt",
+  "stufe": 2,
+  "feinstufe": 2.6,
+  "titleDe": "Infoblatt: So macht man Silvester-Soba",
+  "title": [
+    {"t": "年越し", "r": "としこし", "ruby": [["年越", "としこ"], ["し", ""]], "g": "Jahreswechsel"},
+    {"t": "そば", "g": "Soba, Buchweizennudeln", "j": 5},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "作り方", "r": "つくりかた", "ruby": [["作", "つく"], ["り", ""], ["方", "かた"]], "g": "Zubereitung, wie man etwas macht"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "一年", "r": "いちねん", "g": "ein Jahr", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "最後", "r": "さいご", "g": "Ende, letzter", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "日", "r": "ひ", "g": "Tag", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "そば", "g": "Soba, Buchweizennudeln", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "「"},
+        {"t": "年越し", "r": "としこし", "ruby": [["年越", "としこ"], ["し", ""]], "g": "Jahreswechsel"},
+        {"t": "そば", "g": "Soba, Buchweizennudeln", "j": 5},
+        {"t": "」"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "言います", "r": "いいます", "ruby": [["言", "い"], ["います", ""]], "b": "言う", "g": "sagen, nennen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Die Soba, die man am Abend des letzten Tages im Jahr isst, nennt man „Toshikoshi-Soba“."
+    },
+    {
+      "tokens": [
+        {"t": "細くて", "r": "ほそくて", "ruby": [["細", "ほそ"], ["くて", ""]], "b": "細い", "g": "dünn, schmal", "j": 5},
+        {"t": "長い", "r": "ながい", "ruby": [["長", "なが"], ["い", ""]], "g": "lang", "j": 5},
+        {"t": "そば", "g": "Soba, Buchweizennudeln", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べて", "r": "たべて", "ruby": [["食", "た"], ["べて", ""]], "b": "食べる", "g": "essen", "j": 5},
+        {"t": "、"},
+        {"t": "長く", "r": "ながく", "ruby": [["長", "なが"], ["く", ""]], "b": "長い", "g": "lange", "bg": "lang", "j": 5},
+        {"t": "生きられるように", "r": "いきられるように", "ruby": [["生", "い"], ["きられるように", ""]], "b": "生きる", "g": "leben", "j": 4},
+        {"t": "願う", "r": "ねがう", "ruby": [["願", "ねが"], ["う", ""]], "g": "wünschen, bitten", "j": 3},
+        {"t": "のです", "g": "nämlich (erklärt oder betont)"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Man isst dünne, lange Soba und wünscht sich dabei, lange leben zu können."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "上", "r": "うえ", "g": "oben, auf", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "のせる", "g": "darauflegen", "j": 3},
+        {"t": "もの", "g": "Ding, Sache", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "地方", "r": "ちほう", "g": "Region, Gegend", "j": 3},
+        {"t": "や", "g": "(Partikel: und)"},
+        {"t": "家", "r": "いえ", "g": "Haus, Familie", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "よって", "b": "よる", "g": "〜によって = je nach", "j": 5, "gr": "g1"},
+        {"t": "違います", "r": "ちがいます", "ruby": [["違", "ちが"], ["います", ""]], "b": "違う", "g": "verschieden sein, sich unterscheiden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Was man auf die Soba legt, ist je nach Region und Familie verschieden."
+    },
+    {
+      "tokens": [
+        {"t": "決まり", "r": "きまり", "ruby": [["決", "き"], ["まり", ""]], "g": "Regel", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "ない", "g": "nicht vorhanden sein", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "好きな", "r": "すきな", "ruby": [["好", "す"], ["きな", ""]], "b": "好き", "g": "was man mag, Lieblings-", "bg": "gern mögen", "j": 5},
+        {"t": "もの", "g": "Ding, Sache", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "のせて", "b": "のせる", "g": "darauflegen", "j": 3},
+        {"t": "ください", "b": "くださる", "g": "bitte; 〜てください = bitte tun Sie", "bg": "(mir) geben (höflich)", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Es gibt keine Regel, legen Sie also darauf, was Sie mögen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "まず", "g": "zuerst", "j": 4},
+        {"t": "、"},
+        {"t": "大きい", "r": "おおきい", "ruby": [["大", "おお"], ["きい", ""]], "g": "groß", "j": 5},
+        {"t": "なべ", "g": "Kochtopf", "j": 3},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "お湯", "r": "おゆ", "ruby": [["お", ""], ["湯", "ゆ"]], "g": "heißes Wasser", "j": 4},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "わかし", "b": "わかす", "g": "zum Kochen bringen", "j": 4},
+        {"t": "、"},
+        {"t": "ぐらぐら", "g": "sprudelnd (kochendes Wasser)"},
+        {"t": "したら", "b": "する", "g": "machen; ぐらぐらする = sprudelnd kochen", "j": 5},
+        {"t": "そば", "g": "Soba, Buchweizennudeln", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "入れます", "r": "いれます", "ruby": [["入", "い"], ["れます", ""]], "b": "入れる", "g": "hineintun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bringen Sie zuerst in einem großen Topf Wasser zum Kochen, und geben Sie die Soba hinein, wenn es sprudelt."
+    },
+    {
+      "tokens": [
+        {"t": "ゆで", "b": "ゆでる", "g": "(in Wasser) kochen", "j": 3, "gr": "g2"},
+        {"t": "すぎる", "g": "〜すぎる = zu viel, zu lange tun", "j": 4, "gr": "g2"},
+        {"t": "と", "g": "wenn, sobald"},
+        {"t": "おいしくなく", "b": "おいしい", "g": "nicht lecker", "bg": "lecker", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "袋", "r": "ふくろ", "g": "Packung, Tüte", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書いて", "r": "かいて", "ruby": [["書", "か"], ["いて", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "ある", "g": "vorhanden sein; 書いてある = es steht geschrieben", "j": 5},
+        {"t": "時間", "r": "じかん", "g": "Zeit", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "守りましょう", "r": "まもりましょう", "ruby": [["守", "まも"], ["りましょう", ""]], "b": "守る", "g": "einhalten", "j": 3},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Kocht man sie zu lange, schmecken sie nicht mehr gut. Halten Sie sich deshalb an die Zeit, die auf der Packung steht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "そば", "g": "Soba, Buchweizennudeln", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "食べる", "r": "たべる", "ruby": [["食", "た"], ["べる", ""]], "g": "essen", "j": 5},
+        {"t": "と", "g": "wenn, sobald"},
+        {"t": "、"},
+        {"t": "体", "r": "からだ", "g": "Körper", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "具合", "r": "ぐあい", "g": "Zustand, Befinden", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "悪く", "r": "わるく", "ruby": [["悪", "わる"], ["く", ""]], "b": "悪い", "g": "schlecht; 悪くなる = schlechter werden", "bg": "schlecht", "j": 5},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "います", "b": "いる", "g": "da sein, geben (Lebewesen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Es gibt auch Menschen, denen es schlecht geht, wenn sie Soba essen."
+    },
+    {
+      "tokens": [
+        {"t": "お客さん", "r": "おきゃくさん", "ruby": [["お", ""], ["客", "きゃく"], ["さん", ""]], "g": "Gast"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "servieren, anbieten", "j": 5},
+        {"t": "場合", "r": "ばあい", "g": "Fall; 〜場合は = falls, wenn", "j": 4, "gr": "g3"},
+        {"t": "は", "g": "(Thema)", "gr": "g3"},
+        {"t": "、"},
+        {"t": "食べられる", "r": "たべられる", "ruby": [["食", "た"], ["べられる", ""]], "b": "食べる", "g": "essen können", "bg": "essen", "j": 5},
+        {"t": "か", "g": "(かどうか = ob)", "gr": "g4"},
+        {"t": "どう", "g": "wie; 〜かどうか = ob (oder nicht)", "j": 5, "gr": "g4"},
+        {"t": "か", "g": "(かどうか = ob)", "gr": "g4"},
+        {"t": "先", "r": "さき", "g": "vorher; 先に = vorher, zuerst", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "聞きましょう", "r": "ききましょう", "ruby": [["聞", "き"], ["きましょう", ""]], "b": "聞く", "g": "fragen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Wenn Sie sie Gästen anbieten, fragen Sie vorher, ob sie Soba essen können."
+    },
+    {
+      "tokens": [
+        {"t": "食べられない", "r": "たべられない", "ruby": [["食", "た"], ["べられない", ""]], "b": "食べる", "g": "nicht essen können", "bg": "essen", "j": 5},
+        {"t": "とき", "g": "Zeit; 〜ときは = wenn", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "別", "r": "べつ", "g": "anderer, getrennt", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "料理", "r": "りょうり", "g": "Gericht, Essen", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "出す", "r": "だす", "ruby": [["出", "だ"], ["す", ""]], "g": "servieren, anbieten", "j": 5},
+        {"t": "と", "g": "wenn, sobald"},
+        {"t": "いい", "g": "gut; 〜といい = es ist gut, wenn man …", "j": 5},
+        {"t": "でしょう", "b": "です", "g": "wohl (höflich vermutet oder gefragt)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Wenn nicht, servieren Sie am besten ein anderes Gericht."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜によって",
+      "j": 3,
+      "de": "Nomen + によって: „je nach …“. Danach folgt oft 違う (verschieden sein) oder 変わる (sich ändern).",
+      "ex": "{開|あ}いている{時間|じかん}は、{店|みせ}によって{違|ちが}います。",
+      "exDe": "Die Öffnungszeiten sind je nach Geschäft verschieden."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜すぎる",
+      "j": 4,
+      "de": "Verb (ます-Form ohne ます) + すぎる: etwas zu viel oder zu lange tun. ゆでる → ゆですぎる.",
+      "ex": "{昨日|きのう}は{食|た}べすぎて、おなかが{痛|いた}くなりました。",
+      "exDe": "Gestern habe ich zu viel gegessen und Bauchschmerzen bekommen."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜場合は",
+      "j": 4,
+      "de": "Verb in der einfachen Form + 場合は: „falls …, im Fall, dass …“. Klingt sachlich und steht oft in Anleitungen und Hinweisen.",
+      "ex": "{遅|おく}れる{場合|ばあい}は、{電話|でんわ}をしてください。",
+      "exDe": "Falls Sie sich verspäten, rufen Sie bitte an."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜かどうか",
+      "j": 4,
+      "de": "Einfache Form + かどうか: „ob … oder nicht“. Danach folgt ein Verb wie 聞く, 分かる oder 調べる.",
+      "ex": "{明日|あした}{来|こ}られるかどうか、{教|おし}えてください。",
+      "exDe": "Sagen Sie mir bitte, ob Sie morgen kommen können."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "{年越|としこ}しそばを食べる{理由|りゆう}として、{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Was ist der passendste Grund dafür, Silvester-Soba zu essen?",
+      "options": ["一年の{最後|さいご}の夜は、長い時間起きているから", "そばは、{忙|いそが}しい日でも、すぐに作れるから", "そばの{形|かたち}のように、{命|いのち}も{続|つづ}いてほしいから", "そばを食べると、体の{具合|ぐあい}がよくなるから"],
+      "answer": 2,
+      "explain": "Satz 2: Die Nudeln sind dünn und lang, und man wünscht sich ein ebenso langes Leben. 命も続いてほしい umschreibt 長く生きられるように願う.",
+      "evidence": [1],
+      "why": [
+        {
+          "de": "„Lang“ ist im Text nicht die Nacht, sondern die Nudel und das Leben. Vom Wachbleiben steht nichts da.",
+          "ja": "{長|なが}いのは、{夜|よる}の{時間|じかん}ではなくて、そばです。",
+          "stellen": [[1, "細くて長いそば"]],
+          "w": [
+            ["最後", "{最後|さいご}", "Ende, letzter"],
+            ["夜", "{夜|よる}", "Abend, Nacht"],
+            ["長い", "{長|なが}い", "lang"],
+            ["時間", "{時間|じかん}", "Zeit"],
+            ["起きる", "{起|お}きる", "wach sein, aufstehen"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Dass man an dem Tag viel zu tun hat oder Soba schnell geht, wird nirgends gesagt.",
+          "ja": "{忙|いそが}しい{日|ひ}の{話|はなし}は、{書|か}いてありません。",
+          "stellen": [[0, "一年の最後の日の夜に食べる"]],
+          "w": [
+            ["忙しい", "{忙|いそが}しい", "beschäftigt, voll (Tag)"],
+            ["日", "{日|ひ}", "Tag"],
+            ["作れる", "{作|つく}れる", "machen können"],
+            ["話", "{話|はなし}", "Thema, Rede"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Richtig: そばの形 meint 細くて長い, und 命も続いてほしい umschreibt 長く生きられるように願う.",
+          "ja": "そばは{長|なが}いです。だから、{長|なが}く{生|い}きたいと{願|ねが}って{食|た}べます。",
+          "stellen": [[1, "長く生きられるように願う"]],
+          "w": [
+            ["形", "{形|かたち}", "Form"],
+            ["命", "{命|いのち}", "Leben"],
+            ["続く", "{続|つづ}く", "andauern, weitergehen"],
+            ["長い", "{長|なが}い", "lang"],
+            ["生きる", "{生|い}きる", "leben"],
+            ["願う", "{願|ねが}う", "wünschen, bitten"],
+            ["食べる", "{食|た}べる", "essen"]
+          ]
+        },
+        {
+          "de": "Umgekehrt: Im Text steht nur, dass es manchen Menschen nach Soba schlecht geht.",
+          "ja": "{反対|はんたい}です。{具合|ぐあい}が{悪|わる}くなる{人|ひと}もいると{書|か}いてあります。",
+          "stellen": [[6, "体の具合が悪くなる人もいます"]],
+          "w": [
+            ["食べる", "{食|た}べる", "essen"],
+            ["体", "{体|からだ}", "Körper"],
+            ["具合", "{具合|ぐあい}", "Zustand, Befinden"],
+            ["反対", "{反対|はんたい}", "Gegenteil"],
+            ["悪い", "{悪|わる}い", "schlecht"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        }
+      ],
+      "optDe": ["weil man in der letzten Nacht des Jahres lange wach ist", "weil man Soba auch an vollen Tagen schnell zubereiten kann", "weil man sich wünscht, dass auch das Leben so weitergeht wie die Form der Nudeln", "weil es dem Körper besser geht, wenn man Soba isst"],
+      "unterschied": "生（い）きる heißt „leben“, also was ein Mensch tut. 命（いのち）ist das Leben selbst, das man hat und verlieren kann."
+    },
+    {
+      "kind": "inhalt",
+      "q": "「{決|き}まりはない」とあるが、どういうことですか。",
+      "qDe": "Es heißt „es gibt keine Regel“. Was ist damit gemeint?",
+      "options": ["そばと何をいっしょに食べるかは、{自分|じぶん}で{選|えら}べる", "そばの上には、何ものせないほうがおいしい", "そばにのせるものは、どの地方でも同じだ", "そばは、{好|す}きな日に食べてもいい"],
+      "answer": 0,
+      "explain": "Satz 3 und 4 zusammen: Was auf die Soba kommt, ist überall anders, und jeder darf nehmen, was er mag.",
+      "evidence": [2, 3],
+      "why": [
+        {
+          "de": "Richtig: 自分で選べる umschreibt 好きなものをのせてください. Es geht um das, was auf die Nudeln kommt.",
+          "ja": "{上|うえ}にのせるものは、{好|す}きなものでいいです。",
+          "stellen": [[3, "好きなものをのせてください"]],
+          "w": [
+            ["何", "{何|なに}", "was"],
+            ["食べる", "{食|た}べる", "essen"],
+            ["自分", "{自分|じぶん}", "man selbst"],
+            ["選べる", "{選|えら}べる", "auswählen können"],
+            ["上", "{上|うえ}", "oben, auf"],
+            ["好き", "{好|す}き", "gern mögen"]
+          ]
+        },
+        {
+          "de": "Falsch: Der Text sagt nicht, dass man nichts darauflegen soll, sondern dass man nehmen soll, was man mag.",
+          "ja": "{好|す}きなものをのせてくださいと{書|か}いてあります。",
+          "stellen": [[3, "のせてください"]],
+          "w": [
+            ["上", "{上|うえ}", "oben, auf"],
+            ["何", "{何|なに}", "was"],
+            ["好き", "{好|す}き", "gern mögen"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil steht im Text: Je nach Region und Familie ist es verschieden.",
+          "ja": "{反対|はんたい}です。{地方|ちほう}や{家|いえ}によって{違|ちが}います。",
+          "stellen": [[2, "地方や家によって違います"]],
+          "w": [
+            ["地方", "{地方|ちほう}", "Region, Gegend"],
+            ["同じ", "{同|おな}じ", "gleich"],
+            ["反対", "{反対|はんたい}", "Gegenteil"],
+            ["家", "{家|いえ}", "Haus, Familie"],
+            ["違う", "{違|ちが}う", "verschieden sein, sich unterscheiden"]
+          ]
+        },
+        {
+          "de": "Falscher Bezug: 好きな gehört zu dem, was man darauflegt, nicht zum Tag. Der Tag steht fest.",
+          "ja": "{食|た}べる{日|ひ}は、{一年|いちねん}の{最後|さいご}の{日|ひ}です。",
+          "stellen": [[0, "一年の最後の日の夜"]],
+          "w": [
+            ["好き", "{好|す}き", "gern mögen"],
+            ["日", "{日|ひ}", "Tag"],
+            ["食べる", "{食|た}べる", "essen"],
+            ["最後", "{最後|さいご}", "Ende, letzter"]
+          ]
+        }
+      ],
+      "optDe": ["Was man zu den Soba isst, kann man selbst auswählen.", "Soba schmecken besser, wenn man nichts darauflegt.", "Was man auf die Soba legt, ist in allen Regionen gleich.", "Man darf Soba an einem beliebigen Tag essen."],
+      "unterschied": "好（す）きなもの ist das, was man mag. 自分（じぶん）で選（えら）ぶ betont, dass man selbst entscheidet und niemand es vorgibt."
+    },
+    {
+      "kind": "inhalt",
+      "q": "そばを出さないほうがいいのは、どんなときですか。",
+      "qDe": "Wann sollte man besser keine Soba servieren?",
+      "options": ["そばをゆでる時間が、{分|わ}からないとき", "お{客|きゃく}さんが、先に食べてしまったとき", "家に、大きいなべが一つもないとき", "そばが、家に来た人の体に{合|あ}わないとき"],
+      "answer": 3,
+      "explain": "Satz 7, 8 und 9 zusammen: Manchen geht es nach Soba schlecht. Kann ein Gast deshalb keine Soba essen, serviert man etwas anderes.",
+      "evidence": [6, 7, 8],
+      "why": [
+        {
+          "de": "Falsch: Die Kochzeit steht auf der Packung. Man kann sie also dort ablesen.",
+          "ja": "ゆでる{時間|じかん}は、{袋|ふくろ}に{書|か}いてあります。",
+          "stellen": [[5, "袋に書いてある時間"]],
+          "w": [
+            ["時間", "{時間|じかん}", "Zeit"],
+            ["分かる", "{分|わ}かる"],
+            ["袋", "{袋|ふくろ}", "Packung, Tüte"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: 先に gehört zu „vorher fragen“. Dass ein Gast schon gegessen hat, sagt niemand.",
+          "ja": "「{先|さき}に」は、{先|さき}に{聞|き}くという{意味|いみ}です。",
+          "stellen": [[7, "先に聞きましょう"]],
+          "w": [
+            ["お客さん", "お{客|きゃく}さん", "Gast"],
+            ["先", "{先|さき}", "vorher; 先に = vorher, zuerst"],
+            ["食べる", "{食|た}べる", "essen"],
+            ["聞く", "{聞|き}く", "fragen"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Der große Topf kommt vor, aber nur beim Kochen. Was ohne ihn wäre, sagt der Text nicht.",
+          "ja": "なべがないときの{話|はなし}は、{書|か}いてありません。",
+          "stellen": [[4, "大きいなべで"]],
+          "w": [
+            ["家", "{家|いえ}", "Haus, Familie"],
+            ["大きい", "{大|おお}きい", "groß"],
+            ["話", "{話|はなし}", "Thema, Rede"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Richtig: 家に来た人 umschreibt お客さん, und 体に合わない fasst 具合が悪くなる und 食べられない zusammen.",
+          "ja": "そばを{食|た}べられないお{客|きゃく}さんには、{別|べつ}の{料理|りょうり}を{出|だ}します。",
+          "stellen": [[6, "体の具合が悪くなる"], [8, "食べられないときは"]],
+          "w": [
+            ["家", "{家|いえ}", "Haus, Familie"],
+            ["来る", "{来|く}る", "kommen"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["体", "{体|からだ}", "Körper"],
+            ["合う", "{合|あ}う", "passen"],
+            ["食べる", "{食|た}べる", "essen"],
+            ["お客さん", "お{客|きゃく}さん", "Gast"],
+            ["別", "{別|べつ}", "anderer, getrennt"],
+            ["料理", "{料理|りょうり}", "Gericht, Essen"],
+            ["出す", "{出|だ}す", "servieren, anbieten"]
+          ]
+        }
+      ],
+      "optDe": ["wenn man nicht weiß, wie lange man die Soba kocht", "wenn der Gast schon vorher gegessen hat", "wenn man zu Hause keinen einzigen großen Topf hat", "wenn jemand, der zu Besuch ist, Soba nicht verträgt"],
+      "unterschied": "具合（ぐあい）が悪（わる）くなる heißt „sich schlecht fühlen“, egal warum. 体（からだ）に合（あ）わない nennt die Ursache: Etwas verträgt man nicht."
+    },
+    {
+      "kind": "sprache",
+      "q": "「ゆですぎるとおいしくなくなる」と{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "qDe": "Was kommt der Bedeutung von „ゆですぎるとおいしくなくなる“ am nächsten?",
+      "options": ["ゆでる{時間|じかん}が{短|みじか}いと、{味|あじ}が{悪|わる}くなる", "ゆでる{時間|じかん}が{長|なが}いと、{味|あじ}が{悪|わる}くなる", "ゆでる{時間|じかん}が{長|なが}いと、{味|あじ}がよくなる", "ゆでる{時間|じかん}が{長|なが}くても、{味|あじ}は{同|おな}じだ"],
+      "answer": 1,
+      "explain": "〜すぎる heißt „zu lange, zu viel“. おいしくなくなる heißt „nicht mehr gut schmecken“.",
+      "evidence": [5],
+      "why": [
+        {
+          "de": "〜すぎる heißt hier „zu lange“, nicht „zu kurz“.",
+          "ja": "「ゆですぎる」は、{長|なが}くゆでるという{意味|いみ}です。",
+          "stellen": [[5, "ゆですぎる"]],
+          "w": [
+            ["時間", "{時間|じかん}", "Zeit"],
+            ["短い", "{短|みじか}い", "kurz"],
+            ["味", "{味|あじ}", "Geschmack"],
+            ["悪い", "{悪|わる}い", "schlecht"],
+            ["長い", "{長|なが}い", "lang"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Richtig: ゆですぎる = zu lange kochen, おいしくなくなる = der Geschmack wird schlechter.",
+          "ja": "{長|なが}くゆでると、おいしくなくなります。",
+          "stellen": [[5, "ゆですぎるとおいしくなくなる"]],
+          "w": [
+            ["時間", "{時間|じかん}", "Zeit"],
+            ["長い", "{長|なが}い", "lang"],
+            ["味", "{味|あじ}", "Geschmack"],
+            ["悪い", "{悪|わる}い", "schlecht"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil: おいしくなくなる heißt, dass es nicht mehr schmeckt.",
+          "ja": "{味|あじ}はよくなりません。{反対|はんたい}です。",
+          "stellen": [[5, "おいしくなくなる"]],
+          "w": [
+            ["時間", "{時間|じかん}", "Zeit"],
+            ["長い", "{長|なが}い", "lang"],
+            ["味", "{味|あじ}", "Geschmack"],
+            ["反対", "{反対|はんたい}", "Gegenteil"]
+          ]
+        },
+        {
+          "de": "Falsch: なくなる zeigt eine Veränderung. Der Geschmack bleibt also nicht gleich.",
+          "ja": "{味|あじ}は{変|か}わります。{同|おな}じではありません。",
+          "stellen": [[5, "おいしくなくなる"]],
+          "w": [
+            ["時間", "{時間|じかん}", "Zeit"],
+            ["長い", "{長|なが}い", "lang"],
+            ["味", "{味|あじ}", "Geschmack"],
+            ["同じ", "{同|おな}じ", "gleich"],
+            ["変わる", "{変|か}わる", "sich ändern"]
+          ]
+        }
+      ],
+      "optDe": ["Wenn die Kochzeit kurz ist, wird der Geschmack schlechter.", "Wenn die Kochzeit lang ist, wird der Geschmack schlechter.", "Wenn die Kochzeit lang ist, wird der Geschmack besser.", "Auch wenn die Kochzeit lang ist, bleibt der Geschmack gleich."],
+      "unterschied": "おいしくなくなる heißt „nicht mehr lecker sein“. 味（あじ）が悪（わる）くなる klingt strenger: Der Geschmack wird schlecht. 〜すぎる sagt außerdem, dass es zu viel war, 長（なが）い nur, dass es lang war."
+    }
+  ],
+  "sources": []
+}

@@ -265,6 +265,11 @@
 "r": "この{味|あじ}は[{万人|ばんにん}]に{好|この}まれる。",
 "bedeutung": "alle Menschen"
 },
+"万年筆|まんねんひつ": {
+"s": "誕生日に父から[万年筆]をもらった。",
+"de": "Zum Geburtstag habe ich von meinem Vater einen Füllfederhalter bekommen.",
+"r": "{誕生日|たんじょうび}に{父|ちち}から[{万年筆|まんねんひつ}]をもらった。"
+},
 "三|さん": {
 "s": "かごにりんごが[三]こ入っている。",
 "de": "Im Korb liegen drei Äpfel.",

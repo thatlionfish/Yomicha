@@ -44,6 +44,11 @@
 "r": "{年末年始|ねんまつねんし}は[{休業|きゅうぎょう}]いたします。",
 "bedeutung": "Geschäftsruhe"
 },
+"休講|きゅうこう": {
+"s": "先生が病気で、午後の授業は[休講]になった。",
+"de": "Der Dozent ist krank, deshalb fiel die Vorlesung am Nachmittag aus.",
+"r": "{先生|せんせい}が{病気|びょうき}で、{午後|ごご}の{授業|じゅぎょう}は[{休講|きゅうこう}]になった。"
+},
 "会|かい": {
 "s": "今夜は新しい社員を迎える[会]がある。",
 "de": "Heute Abend gibt es ein Treffen zur Begrüßung der Neuen.",

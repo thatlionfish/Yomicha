@@ -1,4 +1,19 @@
 {
+"筆|ふで": {
+"s": "年賀状のあて名を[筆]で書いた。",
+"de": "Ich habe die Adresse auf der Neujahrskarte mit dem Pinsel geschrieben.",
+"r": "{年賀状|ねんがじょう}のあて{名|な}を[{筆|ふで}]で{書|か}いた。"
+},
+"筆者|ひっしゃ": {
+"s": "この文章で[筆者]が言いたいことは何か。",
+"de": "Was möchte der Verfasser in diesem Text sagen?",
+"r": "この{文章|ぶんしょう}で[{筆者|ひっしゃ}]が{言|い}いたいことは{何|なに}か。"
+},
+"筆記|ひっき": {
+"s": "午前は[筆記]試験で、午後は面接だ。",
+"de": "Vormittags ist die schriftliche Prüfung, nachmittags das Vorstellungsgespräch.",
+"r": "{午前|ごぜん}は[{筆記|ひっき}]{試験|しけん}で、{午後|ごご}は{面接|めんせつ}だ。"
+},
 "等|とう": {
 "s": "くじ引きで[一等]の旅行券が当たった。",
 "de": "Bei der Verlosung habe ich als ersten Preis einen Reisegutschein gewonnen.",
