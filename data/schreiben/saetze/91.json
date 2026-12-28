@@ -126,10 +126,10 @@
 "bedeutung": "wild lebend"
 },
 "金|かね": {
-"s": "古いなべは[金]でできていて重い。",
-"de": "Der alte Topf ist aus Metall und schwer.",
-"r": "{古|ふる}いなべは[{金|かね}]でできていて{重|おも}い。",
-"bedeutung": "Metall"
+"s": "[金]がないので、旅行に行けない。",
+"de": "Ich habe kein Geld, deshalb kann ich nicht verreisen.",
+"r": "[{金|かね}]がないので、{旅行|りょこう}に{行|い}けない。",
+"bedeutung": "Geld"
 },
 "金|きん": {
 "s": "この指輪は[金]でできている。",

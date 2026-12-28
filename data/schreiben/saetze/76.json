@@ -178,10 +178,10 @@
 "bedeutung": "Höhergestellte, Ältere"
 },
 "目下|めした": {
-"s": "[目下]、原因を調べています。",
-"de": "Zurzeit untersuchen wir die Ursache.",
-"r": "[{目下|めした}]、{原因|げんいん}を{調|しら}べています。",
-"bedeutung": "gegenwärtig"
+"s": "彼は[目下]の人にもやさしい。",
+"de": "Er ist auch zu Rangniedrigeren freundlich.",
+"r": "{彼|かれ}は[{目下|めした}]の{人|ひと}にもやさしい。",
+"bedeutung": "Rangniedrigerer, Untergebener"
 },
 "目下|もっか": {
 "s": "[目下]の課題は人手の不足だ。",
