@@ -134970,16 +134970,13 @@ s.r=!0
 A.xO()},
 $S:0}
 A.aYw.prototype={
-$2(a,b){var s,r,q,p=null,o=this.a,n=o.gq2().gbp()===B.aF,m=this.b,l=A.bBs(m.p2.e.a,m.ab)!=null
-m=m.yQ(o.a.c)?"Deine Lernzeit f\xfcr heute ist geschafft":"Alles geschafft f\xfcr heute"
-s=A.mO(B.ad,1)
-r=o.a.c
-q=t.p
-s=A.a([new A.jm("\u4eca\u65e5\u306e\u306f\u3093\u3053",m,p),B.Rf,A.aX(A.ck(p,A.a_(A.a([A.f(""+A.ac(r)+"\u6708"+A.an(r)+"\u65e5",p,p,p,p,p,A.bl(18,B.i,1.25,p),p,p,p),B.W,A.Ow(new A.CN(o.gOp(),150,new A.xN(o.a.c,150,!1,p),p),150)],q),B.l,B.h,B.j),B.r,p,new A.c8(B.b6,p,s,B.aN,p,p,p,B.a7),p,p,p,B.a3g,p,p,220),p,p)],q)
-if(n)B.b.p(s,A.a([B.cv,new A.yB(o.a.c,new A.aYu(o),o.gayE(),p)],q))
-m=A.a([A.b3(A.cH(s,p,p,p,B.a3N,p,B.H,!1),1,p)],q)
-if(!o.w){s=n&&l
-m.push(new A.a8(B.r6,new A.bf("\u3064\u304e\u3078","Weiter",new A.aYv(o,n),s,p),p))}return A.a_(m,B.l,B.h,B.j)},
+$2(a,b){var s=null,r=this.a,q=r.gq2().gbp()===B.aF,p=this.b,o=A.bBs(p.p2.e.a,p.ab)!=null,n=A.mO(B.ad,1),m=r.a.c,l=t.p
+n=A.a([new A.jm("\u4eca\u65e5\u306e\u306f\u3093\u3053","Dein Hanko f\xfcr heute",s),B.Rf,A.aX(A.ck(s,A.a_(A.a([A.f(""+A.ac(m)+"\u6708"+A.an(m)+"\u65e5",s,s,s,s,s,A.bl(18,B.i,1.25,s),s,s,s),B.W,A.Ow(new A.CN(r.gOp(),150,new A.xN(r.a.c,150,!1,s),s),150)],l),B.l,B.h,B.j),B.r,s,new A.c8(B.b6,s,n,B.aN,s,s,s,B.a7),s,s,s,B.a3g,s,s,220),s,s)],l)
+if(p.yQ(r.a.c))B.b.p(n,A.a([B.a1,A.f("Deine Lernzeit f\xfcr heute ist geschafft",s,s,s,s,s,A.x(16,s,1.45,420),B.q,s,s)],l))
+if(q)B.b.p(n,A.a([B.cv,new A.yB(r.a.c,new A.aYu(r),r.gayE(),s)],l))
+p=A.a([A.b3(A.cH(n,s,s,s,B.a3N,s,B.H,!1),1,s)],l)
+if(!r.w){n=q&&o
+p.push(new A.a8(B.r6,new A.bf("\u3064\u304e\u3078","Weiter",new A.aYv(r,q),n,s),s))}return A.a_(p,B.l,B.h,B.j)},
 $S:64}
 A.aYu.prototype={
 $0(){var s=this.a
@@ -141229,7 +141226,7 @@ e=A.n(e,B.f,t.J)
 e.toString
 s=b.f
 r=b.d
-if(r)q=new A.u("\u304a\u75b2\u308c\u3055\u307e\uff01","Alles geschafft f\xfcr heute")
+if(r)q=new A.u("\u304a\u75b2\u308c\u3055\u307e\uff01","Danke f\xfcr deine M\xfche!")
 else{p=b.b
 q=p!=null?new A.u("\u3072\u3068\u304f\u3061","Geschafft: "+A.HC(p,e).b):new A.u("\u3069\u3046\u305e","Dein Tee ist bereit")}o=b.c
 if(!r)n=b.b!=null&&o==null
@@ -141281,7 +141278,7 @@ h=i===0
 g=h?0:q.length/i
 B.b.p(j,A.a([new A.Pe(r,g,76,!h&&q.length===i,c),B.v9],k))}if(o)b="Heute ist Ruhetag"
 else{r=q.length
-b=r===0?"Alles geschafft f\xfcr heute":A.d4(r,c,b.a,c,"Noch 1 Aufgabe","Noch "+r+" Aufgaben",c,c)}b=A.a([A.f(b,c,c,c,c,c,A.cb(22,1.2,460),c,c,c)],k)
+b=r===0?"Danke f\xfcr deine M\xfche!":A.d4(r,c,b.a,c,"Noch 1 Aufgabe","Noch "+r+" Aufgaben",c,c)}b=A.a([A.f(b,c,c,c,c,c,A.cb(22,1.2,460),c,c,c)],k)
 if(p>0)b.push(A.f("Heute schon "+p+" Min gelernt",c,c,c,c,c,A.x(13,B.i,1.45,420),c,c,c))
 j.push(A.b3(A.a_(b,B.w,B.h,B.j),1,c))
 b=A.a([A.aZ(j,B.l,c,B.h,B.j,0,c,c)],k)
@@ -147986,7 +147983,7 @@ else{e=this.c
 e.toString
 e="Bis "+A.eu(A.eJ(e).dR("-")).dg(b.a)+" wird es sehr knapp. Unter \u201eZiel \xe4ndern\u201c kannst du das Datum verschieben."}n=e}switch(A.bCm(a,s,p).a){case 0:e="Du hast dein Ziel erreicht. Darauf darfst du stolz sein."
 break
-case 1:e="Heute alles geschafft. Genau so kommt man an."
+case 1:e="Genau so kommt man an."
 break
 case 2:e="Heute bist du deinem Ziel schon n\xe4her gekommen."
 break
