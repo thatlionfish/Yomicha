@@ -271,6 +271,11 @@
 "de": "Diese Person scheint kein Zeitgefühl zu haben.",
 "r": "あの{人|ひと}は{時間|じかん}の[{観念|かんねん}]がないようだ。"
 },
+"観測|かんそく": {
+"s": "山の上で、毎晩星の[観測]を続けている。",
+"de": "Auf dem Berg beobachten sie jede Nacht die Sterne.",
+"r": "{山|やま}の{上|うえ}で、{毎晩|まいばん}{星|ほし}の[{観測|かんそく}]を{続|つづ}けている。"
+},
 "角|かく": {
 "s": "二つの線の間の[角]の大きさを測る。",
 "de": "Man misst die Größe des Winkels zwischen zwei Linien.",

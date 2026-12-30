@@ -14,6 +14,11 @@
 "de": "Ich hätte gern eine neue Tasche.",
 "r": "{新|あたら}しいかばんが[{欲|ほ}しい]。"
 },
+"欲張り|よくばり": {
+"s": "弟は[欲張り]で、お菓子を一人で全部食べた。",
+"de": "Mein kleiner Bruder ist gierig und hat die Süßigkeiten ganz allein aufgegessen.",
+"r": "{弟|おとうと}は[{欲張|よくば}り]で、お{菓子|かし}を{一人|ひとり}で{全部|ぜんぶ}{食|た}べた。"
+},
 "歌|うた": {
 "s": "子どものころに習った[歌]を思い出した。",
 "de": "Mir ist ein Lied aus der Kindheit eingefallen.",

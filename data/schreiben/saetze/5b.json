@@ -315,6 +315,11 @@
 "de": "Ich habe die Unterkunft für die Reise im Internet gebucht.",
 "r": "{旅行|りょこう}の[{宿|やど}]をネットで{予約|よやく}した。"
 },
+"宿泊|しゅくはく": {
+"s": "このホテルに[宿泊]する客は、プールを無料で使える。",
+"de": "Gäste, die in diesem Hotel übernachten, können den Pool kostenlos nutzen.",
+"r": "このホテルに[{宿泊|しゅくはく}]する{客|きゃく}は、プールを{無料|むりょう}で{使|つか}える。"
+},
 "宿題|しゅくだい": {
 "s": "夕ごはんの前に[宿題]を終わらせた。",
 "de": "Ich habe die Hausaufgaben vor dem Abendessen fertig gemacht.",

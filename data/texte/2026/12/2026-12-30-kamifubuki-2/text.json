@@ -1,0 +1,509 @@
+{
+  "id": "2026-12-30-kamifubuki-2",
+  "date": "2026-12-30",
+  "topic": "welt",
+  "type": "nachricht",
+  "stufe": 2,
+  "feinstufe": 2.6,
+  "titleDe": "Nachricht: Wünsche aus aller Welt fliegen durch die Luft",
+  "title": [
+    {"t": "空", "r": "そら", "g": "Himmel, Luft", "j": 5},
+    {"t": "を", "g": "(Objekt)"},
+    {"t": "飛ぶ", "r": "とぶ", "ruby": [["飛", "と"], ["ぶ", ""]], "g": "fliegen", "j": 5},
+    {"t": "世界", "r": "せかい", "g": "Welt", "j": 4},
+    {"t": "の", "g": "(Zugehörigkeit)"},
+    {"t": "願い", "r": "ねがい", "ruby": [["願", "ねが"], ["い", ""]], "g": "Wunsch", "j": 3}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "二十九日", "r": "にじゅうくにち", "g": "der 29. (Tag des Monats)"},
+        {"t": "、"},
+        {"t": "ニューヨーク", "g": "New York"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "にぎやかな", "b": "にぎやか", "g": "belebt, lebhaft", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort, Platz (hier: der Times Square)", "j": 4},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "紙", "r": "かみ", "g": "Papier; hier: Konfetti", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "空", "r": "そら", "g": "Himmel, Luft", "j": 5},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "まく", "g": "streuen, werfen", "j": 3},
+        {"t": "テスト", "g": "Test, Probe", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "ありました", "b": "ある", "g": "geben, stattfinden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Am 29. gab es an einem belebten Ort in New York einen Test, bei dem kleine Papierstücke aus der Luft gestreut wurden."
+    },
+    {
+      "tokens": [
+        {"t": "紙", "r": "かみ", "g": "Papier; hier: Konfetti", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "空", "r": "そら", "g": "Himmel, Luft", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "どう", "g": "wie", "j": 5},
+        {"t": "飛ぶ", "r": "とぶ", "ruby": [["飛", "と"], ["ぶ", ""]], "g": "fliegen", "j": 5},
+        {"t": "か", "g": "(Frage im Satz: ob, wer, wie …)"},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "、"},
+        {"t": "先", "r": "さき", "g": "vorher; 先に = im Voraus", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "調べる", "r": "しらべる", "ruby": [["調", "しら"], ["べる", ""]], "g": "untersuchen, prüfen", "j": 4},
+        {"t": "ため", "g": "um … zu, Zweck", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Man wollte vorher prüfen, wie das Papier durch die Luft fliegt."
+    },
+    {
+      "tokens": [
+        {"t": "いろいろな", "b": "いろいろ", "g": "verschiedene", "bg": "verschieden, allerlei", "j": 5},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "紙", "r": "かみ", "g": "Papier; hier: Konfetti", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "ひらひら", "g": "flatternd (wie Blätter oder Papier)"},
+        {"t": "と", "g": "(Partikel: auf diese Weise)"},
+        {"t": "落ちて", "r": "おちて", "ruby": [["落", "お"], ["ちて", ""]], "b": "落ちる", "g": "fallen"},
+        {"t": "きました", "b": "くる", "g": "kommen; 〜てくる = auf einen zu", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Papier in vielen Farben flatterte herunter."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "三十一日", "r": "さんじゅういちにち", "g": "der 31. (Tag des Monats)"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "夜", "r": "よる", "g": "Abend, Nacht", "j": 5},
+        {"t": "、"},
+        {"t": "新しい", "r": "あたらしい", "ruby": [["新", "あたら"], ["しい", ""]], "g": "neu", "j": 5},
+        {"t": "年", "r": "とし", "g": "Jahr", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden", "j": 5},
+        {"t": "と", "g": "(と同時に = zugleich)", "gr": "g1"},
+        {"t": "同時", "r": "どうじ", "g": "gleichzeitig; 〜と同時に = im selben Moment, in dem …", "j": 3, "gr": "g1"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g1"},
+        {"t": "、"},
+        {"t": "小さな", "r": "ちいさな", "ruby": [["小", "ちい"], ["さな", ""]], "g": "klein", "j": 5},
+        {"t": "車", "r": "くるま", "g": "Auto", "j": 5},
+        {"t": "一台", "r": "いちだい", "g": "ein (Auto, Gerät); 台 zählt Fahrzeuge und Maschinen", "j": 5},
+        {"t": "と", "g": "und; mit"},
+        {"t": "同じ", "r": "おなじ", "ruby": [["同", "おな"], ["じ", ""]], "g": "gleich, derselbe", "j": 5},
+        {"t": "ぐらい", "g": "ungefähr"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "重さ", "r": "おもさ", "ruby": [["重", "おも"], ["さ", ""]], "g": "Gewicht"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "紙", "r": "かみ", "g": "Papier; hier: Konfetti", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "まきます", "b": "まく", "g": "streuen, werfen", "j": 2},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "In der Nacht des 31. wird genau in dem Moment, in dem das neue Jahr beginnt, Papier gestreut, das ungefähr so viel wiegt wie ein kleines Auto."
+    },
+    {
+      "tokens": [
+        {"t": "その", "g": "dieser, jener; hier: davon", "j": 5},
+        {"t": "中", "r": "なか", "g": "in, unter; その中には = darunter", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "世界中", "r": "せかいじゅう", "g": "die ganze Welt"},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "願い", "r": "ねがい", "ruby": [["願", "ねが"], ["い", ""]], "g": "Wunsch", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "書かれた", "r": "かかれた", "ruby": [["書", "か"], ["かれた", ""]], "b": "書く", "g": "schreiben", "j": 5},
+        {"t": "紙", "r": "かみ", "g": "Papier; hier: Konfetti", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "あります", "b": "ある", "g": "geben, stattfinden", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Darunter ist auch Papier, auf dem Wünsche von Menschen aus aller Welt stehen."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "願い", "r": "ねがい", "ruby": [["願", "ねが"], ["い", ""]], "g": "Wunsch", "j": 3},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "その", "g": "dieser; その場所で = an diesem Ort", "j": 5},
+        {"t": "場所", "r": "ばしょ", "g": "Ort, Platz (hier: der Times Square)", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "紙", "r": "かみ", "g": "Papier; hier: Konfetti", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "書く", "r": "かく", "ruby": [["書", "か"], ["く", ""]], "g": "schreiben", "j": 5},
+        {"t": "だけ", "g": "nur", "gr": "g2"},
+        {"t": "で", "b": "だ", "g": "(Partikel: Ort, Mittel, Menge)", "gr": "g2"},
+        {"t": "なく", "b": "ない", "g": "nicht; だけでなく = nicht nur …, sondern auch", "j": 5, "gr": "g2"},
+        {"t": "、"},
+        {"t": "インターネット", "g": "Internet"},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "送る", "r": "おくる", "ruby": [["送", "おく"], ["る", ""]], "g": "schicken", "j": 4},
+        {"t": "こと", "g": "〜ことができる = können", "j": 4, "gr": "g3"},
+        {"t": "も", "g": "auch", "gr": "g3"},
+        {"t": "できました", "b": "できる", "g": "können, möglich sein", "j": 5, "gr": "g3"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Die Wünsche konnte man nicht nur an diesem Ort auf Papier schreiben, sondern auch über das Internet schicken."
+    },
+    {
+      "tokens": [
+        {"t": "です", "g": "ですから = deshalb"},
+        {"t": "から", "g": "ですから = deshalb"},
+        {"t": "、"},
+        {"t": "遠い", "r": "とおい", "ruby": [["遠", "とお"], ["い", ""]], "g": "weit entfernt", "j": 5},
+        {"t": "国", "r": "くに", "g": "Land", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "住んでいる", "r": "すんでいる", "ruby": [["住", "す"], ["んでいる", ""]], "b": "住む", "g": "wohnen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "参加", "r": "さんか", "g": "Teilnahme; 参加する = mitmachen", "j": 3},
+        {"t": "できます", "b": "できる", "g": "können, möglich sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Deshalb können auch Menschen mitmachen, die in fernen Ländern wohnen."
+    },
+    {
+      "tokens": [
+        {"t": "ニューヨーク", "g": "New York"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "行けなくて", "r": "いけなくて", "ruby": [["行", "い"], ["けなくて", ""]], "b": "行ける", "g": "hingehen können", "gr": "g4"},
+        {"t": "も", "g": "auch", "gr": "g4"},
+        {"t": "、"},
+        {"t": "自分", "r": "じぶん", "g": "man selbst, eigen", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "言葉", "r": "ことば", "g": "Worte, Sprache", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "町", "r": "まち", "g": "Stadt", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "空", "r": "そら", "g": "Himmel, Luft", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飛ぶ", "r": "とぶ", "ruby": [["飛", "と"], ["ぶ", ""]], "g": "fliegen", "j": 5},
+        {"t": "のです", "g": "erklärend: es ist so, dass …"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Auch wenn man nicht nach New York reisen kann, fliegen die eigenen Worte dort durch den Himmel der Stadt."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜と同時に",
+      "j": 3,
+      "de": "Verb (Grundform) oder Nomen + と同時に: Zwei Dinge geschehen genau im selben Moment.",
+      "ex": "{電車|でんしゃ}が{止|と}まると{同時|どうじ}に、ドアが{開|あ}きました。",
+      "exDe": "Im selben Moment, in dem der Zug hielt, gingen die Türen auf."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜だけでなく",
+      "j": 3,
+      "de": "Verb (Grundform) oder Nomen + だけでなく: nicht nur …, sondern auch. Danach steht oft も.",
+      "ex": "{日本|にほん}だけでなく、{外国|がいこく}でも{有名|ゆうめい}です。",
+      "exDe": "Es ist nicht nur in Japan, sondern auch im Ausland bekannt."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ことができる",
+      "j": 4,
+      "de": "Verb (Grundform) + ことができる: etwas können oder dürfen. Mit も statt が: „auch … können“.",
+      "ex": "ここで{本|ほん}を{借|か}りることができます。",
+      "exDe": "Hier kann man Bücher ausleihen."
+    },
+    {
+      "id": "g4",
+      "pattern": "〜ても",
+      "j": 4,
+      "de": "Verb (て-Form) + も: „auch wenn, selbst wenn“. Verneint: 〜なくても = auch wenn nicht.",
+      "ex": "{雨|あめ}が{降|ふ}っても、{行|い}きます。",
+      "exDe": "Auch wenn es regnet, gehe ich hin."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「テストがありました」とあるが、その{理由|りゆう}として、{最|もっと}も{適当|てきとう}なものはどれですか。",
+      "qDe": "Es heißt „es gab einen Test“. Was ist der passendste Grund dafür?",
+      "options": ["世界中の人に、紙に{願|ねが}いを書いてもらいたいから", "年が{変|か}わる前に、紙の{落|お}ち{方|かた}を知っておきたいから", "町に来た人に、小さな紙を売りたいから", "いろいろな色の中から、いい色を{選|えら}びたいから"],
+      "answer": 1,
+      "explain": "Satz 2: Man will vorher prüfen, wie das Papier fliegt. 知っておきたい umschreibt 先に調べる, 落ち方 umschreibt どう飛ぶか.",
+      "evidence": [0, 1],
+      "why": [
+        {
+          "de": "Die Wünsche gibt es wirklich, aber sie sind nicht der Grund für den Test.",
+          "ja": "{願|ねが}いの{話|はなし}は{本当|ほんとう}ですが、テストの{理由|りゆう}ではありません。",
+          "stellen": [[4, "世界中の人の願いが書かれた紙"]],
+          "w": [
+            ["世界中", "{世界中|せかいじゅう}", "die ganze Welt"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"],
+            ["願い", "{願|ねが}い", "Wunsch"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["話", "{話|はなし}", "Gespräch, Thema"],
+            ["本当", "{本当|ほんとう}", "wahr, Wahrheit"],
+            ["理由", "{理由|りゆう}", "Grund"]
+          ]
+        },
+        {
+          "de": "Richtig: 知っておきたい umschreibt 先に調べる, und 紙の落ち方 umschreibt „wie das Papier durch die Luft fliegt“.",
+          "ja": "{紙|かみ}がどう{飛|と}ぶかを、{先|さき}に{調|しら}べました。",
+          "stellen": [[1, "どう飛ぶかを、先に調べるため"]],
+          "w": [
+            ["年", "{年|とし}", "Jahr"],
+            ["変わる", "{変|か}わる", "sich ändern, wechseln"],
+            ["前", "{前|まえ}", "vor, vorher"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"],
+            ["落ち方", "{落|お}ち{方|かた}", "Art, wie etwas fällt"],
+            ["知る", "{知|し}る", "wissen, erfahren"],
+            ["飛ぶ", "{飛|と}ぶ", "fliegen"],
+            ["先", "{先|さき}", "vorher; 先に = im Voraus"],
+            ["調べる", "{調|しら}べる", "untersuchen, prüfen"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Das Papier wird gestreut, nicht verkauft.",
+          "ja": "{紙|かみ}は{売|う}りません。{空|そら}からまきます。",
+          "stellen": [[0, "小さな紙を空からまく"]],
+          "w": [
+            ["町", "{町|まち}", "Stadt"],
+            ["来る", "{来|く}る", "kommen"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["小さな", "{小|ちい}さな", "klein"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"],
+            ["売る", "{売|う}る", "verkaufen"],
+            ["空", "{空|そら}", "Himmel, Luft"]
+          ]
+        },
+        {
+          "de": "Bunt war das Papier zwar, aber dass man eine Farbe aussuchen wollte, steht nicht im Text.",
+          "ja": "{色|いろ}を{選|えら}ぶとは{書|か}いてありません。",
+          "stellen": [[2, "いろいろな色の紙"]],
+          "w": [
+            ["色", "{色|いろ}", "Farbe"],
+            ["中", "{中|なか}", "in, unter; その中には = darunter"],
+            ["選ぶ", "{選|えら}ぶ", "auswählen"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        }
+      ],
+      "optDe": ["weil Menschen aus aller Welt Wünsche auf das Papier schreiben sollen", "weil man vor dem Jahreswechsel wissen will, wie das Papier fällt", "weil man den Besuchern der Stadt kleine Papiere verkaufen will", "weil man aus vielen Farben eine gute aussuchen will"],
+      "unterschied": "調（しら）べる heißt „untersuchen“: Man tut etwas, um es herauszufinden. 知（し）っておく heißt „vorher Bescheid wissen“, das ist das Ergebnis davon."
+    },
+    {
+      "kind": "inhalt",
+      "q": "「その中には」とあるが、「その」は何を{指|さ}していますか。",
+      "qDe": "Es heißt „darunter“ (その中には). Worauf bezieht sich その?",
+      "options": ["年が{変|か}わるときにまく、たくさんの紙", "テストの日に{落|お}ちてきた、いろいろな色の紙", "インターネットで送る、{遠|とお}い国の人の手紙", "三十一日の夜に、町に集まる人たち"],
+      "answer": 0,
+      "explain": "Satz 4 und 5 zusammen: その meint die große Menge Papier, die am 31. um Mitternacht gestreut werden.",
+      "evidence": [3, 4],
+      "why": [
+        {
+          "de": "Richtig: 年が変わるとき umschreibt 新しい年になると同時に, und たくさんの紙 ist das Papier, das so viel wiegt wie ein kleines Auto.",
+          "ja": "「その」は、{三十一日|さんじゅういちにち}の{夜|よる}にまく{紙|かみ}です。",
+          "stellen": [[3, "小さな車一台と同じぐらいの重さの紙"]],
+          "w": [
+            ["年", "{年|とし}", "Jahr"],
+            ["変わる", "{変|か}わる", "sich ändern, wechseln"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"],
+            ["夜", "{夜|よる}", "Abend, Nacht"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: Vom Papier beim Test ist im Absatz davor die Rede. その bezieht sich auf den Satz direkt davor.",
+          "ja": "テストの{紙|かみ}ではありません。{三十一日|さんじゅういちにち}の{紙|かみ}です。",
+          "stellen": [[2, "いろいろな色の紙"]],
+          "w": [
+            ["日", "{日|ひ}", "Tag"],
+            ["落ちる", "{落|お}ちる", "fallen"],
+            ["色", "{色|いろ}", "Farbe"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"]
+          ]
+        },
+        {
+          "de": "Vom Internet ist erst später die Rede, und geschickt werden Wünsche, keine Briefe.",
+          "ja": "インターネットの{話|はなし}は、{後|あと}に{出|で}てきます。",
+          "stellen": [[5, "インターネットで送る"]],
+          "w": [
+            ["送る", "{送|おく}る", "schicken"],
+            ["遠い", "{遠|とお}い", "weit entfernt"],
+            ["国", "{国|くに}", "Land"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["手紙", "{手紙|てがみ}", "Brief"],
+            ["話", "{話|はなし}", "Gespräch, Thema"],
+            ["後", "{後|あと}", "später, danach"],
+            ["出る", "{出|で}る", "herauskommen; 出てくる = vorkommen"]
+          ]
+        },
+        {
+          "de": "Zeit und Ort passen, aber gemeint ist Papier, nicht Menschen: Im selben Satz heißt es „auch Papier mit Wünschen“.",
+          "ja": "「その」は{人|ひと}ではなく、{紙|かみ}のことです。",
+          "stellen": [[4, "願いが書かれた紙もあります"]],
+          "w": [
+            ["夜", "{夜|よる}", "Abend, Nacht"],
+            ["町", "{町|まち}", "Stadt"],
+            ["集まる", "{集|あつ}まる", "sich versammeln"],
+            ["人たち", "{人|ひと}たち", "Leute", "people"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"]
+          ]
+        }
+      ],
+      "optDe": ["das viele Papier, das zum Jahreswechsel gestreut wird", "das bunte Papier, das am Tag des Tests herunterfiel", "die Briefe, die Menschen aus fernen Ländern übers Internet schicken", "die Menschen, die sich am Abend des 31. in der Stadt versammeln"],
+      "unterschied": "新（あたら）しい年（とし）になる schaut auf das, was beginnt. 年（とし）が変（か）わる heißt „das Jahr wechselt“ und meint den Übergang selbst."
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["{願|ねが}いを送れるのは、ニューヨークに住んでいる人だけだ", "テストでは、車と同じぐらいの重さの紙をまいた", "外国からでも、旅行をしないで{願|ねが}いを{伝|つた}えられた", "三十一日の夜に、みんなが町で紙に{願|ねが}いを書く"],
+      "answer": 2,
+      "explain": "Satz 6 und 7 zusammen: Man konnte Wünsche auch übers Internet schicken, also auch aus dem Ausland. 外国から umschreibt 遠い国に住んでいる人.",
+      "evidence": [5, 6],
+      "why": [
+        {
+          "de": "Das Gegenteil steht im Text: Auch Menschen aus fernen Ländern können mitmachen.",
+          "ja": "{遠|とお}い{国|くに}の{人|ひと}も{参加|さんか}できます。",
+          "stellen": [[6, "遠い国に住んでいる人も参加できます"]],
+          "w": [
+            ["願い", "{願|ねが}い", "Wunsch"],
+            ["送れる", "{送|おく}れる", "schicken können", "can send"],
+            ["住む", "{住|す}む", "wohnen"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["遠い", "{遠|とお}い", "weit entfernt"],
+            ["国", "{国|くに}", "Land"],
+            ["参加", "{参加|さんか}", "Teilnahme; 参加する = mitmachen"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: So viel Papier fliegt erst in der Nacht des 31., nicht beim Test.",
+          "ja": "たくさんの{紙|かみ}をまくのは、{三十一日|さんじゅういちにち}の{夜|よる}です。",
+          "stellen": [[3, "三十一日の夜"]],
+          "w": [
+            ["車", "{車|くるま}", "Auto"],
+            ["同じ", "{同|おな}じ", "gleich, derselbe"],
+            ["重さ", "{重|おも}さ", "Gewicht"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"],
+            ["夜", "{夜|よる}", "Abend, Nacht"]
+          ]
+        },
+        {
+          "de": "Richtig: 外国から umschreibt 遠い国に住んでいる人, und 旅行をしないで伝えられた umschreibt, dass man den Wunsch übers Internet schicken konnte.",
+          "ja": "{願|ねが}いは、インターネットで{送|おく}ることができました。",
+          "stellen": [[5, "インターネットで送ることもできました"], [6, "遠い国に住んでいる人"]],
+          "w": [
+            ["外国", "{外国|がいこく}", "Ausland"],
+            ["旅行", "{旅行|りょこう}", "Reise"],
+            ["願い", "{願|ねが}い", "Wunsch"],
+            ["伝える", "{伝|つた}える", "mitteilen"],
+            ["送る", "{送|おく}る", "schicken"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: In der Nacht des 31. wird das Papier gestreut. Die Wünsche wurden schon vorher geschrieben.",
+          "ja": "{三十一日|さんじゅういちにち}の{夜|よる}は、{紙|かみ}をまきます。{願|ねが}いは{前|まえ}に{書|か}きました。",
+          "stellen": [[3, "紙をまきます"]],
+          "w": [
+            ["夜", "{夜|よる}", "Abend, Nacht"],
+            ["町", "{町|まち}", "Stadt"],
+            ["紙", "{紙|かみ}", "Papier; hier: Konfetti"],
+            ["願い", "{願|ねが}い", "Wunsch"],
+            ["書く", "{書|か}く", "schreiben"],
+            ["前", "{前|まえ}", "vor, vorher"]
+          ]
+        }
+      ],
+      "optDe": ["Wünsche schicken können nur Menschen, die in New York wohnen.", "Beim Test wurde so viel Papier gestreut, wie ein Auto wiegt.", "Auch aus dem Ausland konnte man seinen Wunsch mitteilen, ohne zu reisen.", "Am Abend des 31. schreiben alle in der Stadt ihre Wünsche auf Papier."],
+      "unterschied": "送（おく）る heißt „schicken“: Etwas geht von hier nach dort. 伝（つた）える heißt „mitteilen“: Wichtig ist, dass der Inhalt ankommt."
+    },
+    {
+      "kind": "sprache",
+      "q": "「{新|あたら}しい{年|とし}になると{同時|どうじ}に」と{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "qDe": "Was kommt der Bedeutung von „新しい年になると同時に“ am nächsten?",
+      "options": ["{新|あたら}しい{年|とし}になる、{少|すこ}し{前|まえ}に", "{新|あたら}しい{年|とし}になる{日|ひ}の、{朝|あさ}{早|はや}くに", "{新|あたら}しい{年|とし}になって、{何日|なんにち}かたってから", "{新|あたら}しい{年|とし}になった、ちょうどそのときに"],
+      "answer": 3,
+      "explain": "〜と同時に heißt „genau im selben Moment“: Das neue Jahr beginnt, und das Papier fliegt.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "„Kurz davor“ wäre zu früh. 同時に heißt genau im selben Moment.",
+          "ja": "「{前|まえ}」ではありません。{同|おな}じときです。",
+          "stellen": [[3, "と同時に"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["年", "{年|とし}", "Jahr"],
+            ["少し", "{少|すこ}し", "ein wenig"],
+            ["前", "{前|まえ}", "vor, vorher"],
+            ["同じ", "{同|おな}じ", "gleich, derselbe"]
+          ]
+        },
+        {
+          "de": "Der Morgen ist zu spät: Gestreut wird nachts, wenn das Jahr wechselt.",
+          "ja": "{朝|あさ}ではなく、{夜|よる}です。",
+          "stellen": [[3, "三十一日の夜"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["年", "{年|とし}", "Jahr"],
+            ["日", "{日|ひ}", "Tag"],
+            ["朝", "{朝|あさ}", "Morgen"],
+            ["早く", "{早|はや}く", "früh; schnell", "early; quickly"],
+            ["夜", "{夜|よる}", "Abend, Nacht"]
+          ]
+        },
+        {
+          "de": "Das wäre „einige Tage danach“. 同時に lässt keine Zeit dazwischen.",
+          "ja": "{後|あと}ではありません。すぐそのときです。",
+          "stellen": [[3, "と同時に"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["年", "{年|とし}", "Jahr"],
+            ["何日", "{何日|なんにち}", "welcher Tag; wie viele Tage", "which day; how many days"],
+            ["後", "{後|あと}", "später, danach"]
+          ]
+        },
+        {
+          "de": "Richtig: 同時 heißt „gleiche Zeit“, also genau in dem Moment, in dem das Jahr beginnt.",
+          "ja": "「{同時|どうじ}」は、{同|おな}じときという{意味|いみ}です。",
+          "stellen": [[3, "新しい年になると同時に"]],
+          "w": [
+            ["新しい", "{新|あたら}しい", "neu"],
+            ["年", "{年|とし}", "Jahr"],
+            ["同時", "{同時|どうじ}", "gleichzeitig; 〜と同時に = im selben Moment, in dem …"],
+            ["同じ", "{同|おな}じ", "gleich, derselbe"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        }
+      ],
+      "optDe": ["kurz bevor das neue Jahr beginnt", "früh am Morgen des Tages, an dem das neue Jahr beginnt", "einige Tage nachdem das neue Jahr begonnen hat", "genau in dem Moment, in dem das neue Jahr begonnen hat"],
+      "unterschied": "〜と同時（どうじ）に klingt sachlich, wie in den Nachrichten. ちょうどそのときに sagt man eher beim Erzählen."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ABC7 New York (29.12.2026)",
+      "url": "https://abc7ny.com/story/new-years-eve-nyc-times-square-tests-confetti-prepare-2027/20205027/"
+    },
+    {
+      "name": "KYMA/CNN (29.12.2026)",
+      "url": "https://kyma.com/video/2026/12/29/new-years-eve-confetti-test-in-times-square/"
+    },
+    {
+      "name": "City Life Org: Wishing Wall 2027",
+      "url": "https://thecitylife.org/2026/12/03/times-square-new-years-eve-unveils-wishing-wall/"
+    }
+  ]
+}

@@ -131,6 +131,21 @@
 "de": "Diese Halbinsel ist für ihr schönes Meer bekannt.",
 "r": "この[{半島|はんとう}]は、{美|うつく}しい{海|うみ}で{有名|ゆうめい}だ。"
 },
+"協力|きょうりょく": {
+"s": "家族みんなで[協力]して、部屋を片付けた。",
+"de": "Die ganze Familie hat zusammengeholfen und die Zimmer aufgeräumt.",
+"r": "{家族|かぞく}みんなで[{協力|きょうりょく}]して、{部屋|へや}を{片付|かたづ}けた。"
+},
+"協調|きょうちょう": {
+"s": "チームで働くときは、周りとの[協調]が大切だ。",
+"de": "Wenn man im Team arbeitet, ist die Abstimmung mit den anderen wichtig.",
+"r": "チームで{働|はたら}くときは、{周|まわ}りとの[{協調|きょうちょう}]が{大切|たいせつ}だ。"
+},
+"協議|きょうぎ": {
+"s": "新しい計画について、二つの会社が[協議]を始めた。",
+"de": "Zwei Firmen haben Beratungen über den neuen Plan aufgenommen.",
+"r": "{新|あたら}しい{計画|けいかく}について、{二|ふた}つの{会社|かいしゃ}が[{協議|きょうぎ}]を{始|はじ}めた。"
+},
 "南|みなみ": {
 "s": "この部屋は[南]向きで明るい。",
 "de": "Das Zimmer geht nach Süden und ist hell.",
@@ -175,6 +190,11 @@
 "十": "じゅっ",
 "十個": "じゅっこ"
 }
+},
+"印|しるし": {
+"s": "大事な所に、赤いペンで[印]をつけた。",
+"de": "Ich habe die wichtigen Stellen mit einem roten Stift markiert.",
+"r": "{大事|だいじ}な{所|ところ}に、{赤|あか}いペンで[{印|しるし}]をつけた。"
 },
 "危うい|あやうい": {
 "s": "このままでは会社の将来が[危うい]。",

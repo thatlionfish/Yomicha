@@ -199,6 +199,21 @@
 "de": "Ich habe in den Bergen eine klare Quelle gefunden.",
 "r": "{山|やま}の{中|なか}に、きれいな[{泉|いずみ}]を{見|み}つけた。"
 },
+"泊|はく": {
+"s": "夏休みに、[二泊三日]で北海道を旅行した。",
+"de": "In den Sommerferien bin ich für drei Tage mit zwei Übernachtungen durch Hokkaidō gereist.",
+"r": "{夏休|なつやす}みに、[{二泊|にはく}{三日|みっか}]で{北海道|ほっかいどう}を{旅行|りょこう}した。"
+},
+"泊まる|とまる": {
+"s": "京都では、駅の近くのホテルに[泊まった]。",
+"de": "In Kyōto habe ich in einem Hotel in der Nähe des Bahnhofs übernachtet.",
+"r": "{京都|きょうと}では、{駅|えき}の{近|ちか}くのホテルに[{泊|と}まった]。"
+},
+"泊める|とめる": {
+"s": "終電に乗れなかった友だちを、家に[泊めた]。",
+"de": "Ich habe eine Freundin, die die letzte Bahn verpasst hatte, bei mir übernachten lassen.",
+"r": "{終電|しゅうでん}に{乗|の}れなかった{友|とも}だちを、{家|いえ}に[{泊|と}めた]。"
+},
 "法則|ほうそく": {
 "s": "自然には様々な[法則]がある。",
 "de": "In der Natur gibt es verschiedene Gesetzmäßigkeiten.",

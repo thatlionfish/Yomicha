@@ -85,6 +85,16 @@
 "de": "Am Wochenende wollen wir mit der Familie in die heißen Quellen fahren.",
 "r": "{週末|しゅうまつ}は、{家族|かぞく}で[{温泉|おんせん}]に{行|い}く{予定|よてい}だ。"
 },
+"測る|はかる": {
+"s": "カーテンを買う前に、窓の大きさを[測った]。",
+"de": "Bevor ich Vorhänge gekauft habe, habe ich die Größe des Fensters gemessen.",
+"r": "カーテンを{買|か}う{前|まえ}に、{窓|まど}の{大|おお}きさを[{測|はか}った]。"
+},
+"測定|そくてい": {
+"s": "健康診断で身長と体重を[測定]した。",
+"de": "Bei der Gesundheitsuntersuchung wurden Größe und Gewicht gemessen.",
+"r": "{健康診断|けんこうしんだん}で{身長|しんちょう}と{体重|たいじゅう}を[{測定|そくてい}]した。"
+},
 "港|こう": {
 "s": "この町には、有名な漁[港]がある。",
 "de": "In dieser Stadt gibt es einen bekannten Fischereihafen.",

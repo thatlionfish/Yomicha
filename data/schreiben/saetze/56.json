@@ -115,6 +115,11 @@
 "de": "Bitte seien Sie in der Bibliothek leise.",
 "r": "[{図書館|としょかん}]では{静|しず}かにしてください。"
 },
+"固まる|かたまる": {
+"s": "ゼリーは冷蔵庫で二時間ぐらい冷やすと[固まる]。",
+"de": "Das Gelee wird fest, wenn man es etwa zwei Stunden im Kühlschrank kühlt.",
+"r": "ゼリーは{冷蔵庫|れいぞうこ}で{二時間|にじかん}ぐらい{冷|ひ}やすと[{固|かた}まる]。"
+},
 "国|くに": {
 "s": "夏休みに[国]へ帰るつもりだ。",
 "de": "In den Sommerferien will ich in meine Heimat zurückfahren.",

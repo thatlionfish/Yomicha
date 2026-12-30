@@ -1,4 +1,24 @@
 {
+"個|こ": {
+"s": "スーパーでりんごを[三個]買ってきた。",
+"de": "Ich habe im Supermarkt drei Äpfel gekauft.",
+"r": "スーパーでりんごを[{三個|さんこ}]{買|か}ってきた。"
+},
+"個々|ここ": {
+"s": "先生は[個々]の生徒に合った教え方をしている。",
+"de": "Der Lehrer unterrichtet so, wie es zu jedem einzelnen Schüler passt.",
+"r": "{先生|せんせい}は[{個々|ここ}]の{生徒|せいと}に{合|あ}った{教|おし}え{方|かた}をしている。"
+},
+"個人|こじん": {
+"s": "これは会社ではなく、私[個人]の意見です。",
+"de": "Das ist nicht die Meinung der Firma, sondern meine persönliche.",
+"r": "これは{会社|かいしゃ}ではなく、{私|わたし}[{個人|こじん}]の{意見|いけん}です。"
+},
+"個体|こたい": {
+"s": "同じ種類の動物でも、[個体]によって大きさが違う。",
+"de": "Auch bei derselben Tierart ist die Größe von Individuum zu Individuum verschieden.",
+"r": "{同|おな}じ{種類|しゅるい}の{動物|どうぶつ}でも、[{個体|こたい}]によって{大|おお}きさが{違|ちが}う。"
+},
 "倒す|たおす": {
 "s": "子どもがコップを[倒して]しまった。",
 "de": "Das Kind hat das Glas umgestoßen.",

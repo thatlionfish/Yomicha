@@ -617,6 +617,11 @@
 "de": "Ich habe vor, nächste Woche an der Sitzung teilzunehmen.",
 "r": "{来週|らいしゅう}の{会議|かいぎ}に[{出席|しゅっせき}]する{予定|よてい}だ。"
 },
+"出張|しゅっちょう": {
+"s": "父は来週、[出張]で大阪へ行く。",
+"de": "Mein Vater fährt nächste Woche auf Dienstreise nach Ōsaka.",
+"r": "{父|ちち}は{来週|らいしゅう}、[{出張|しゅっちょう}]で{大阪|おおさか}へ{行|い}く。"
+},
 "出来上がり|できあがり": {
 "s": "料理の[出来上がり]が楽しみだ。",
 "de": "Ich bin gespannt, wie das Essen wird.",

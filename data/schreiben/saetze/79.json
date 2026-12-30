@@ -1,4 +1,9 @@
 {
+"お祝い|おいわい": {
+"s": "入学の[お祝い]に、時計をもらった。",
+"de": "Zum Schuleintritt habe ich eine Uhr geschenkt bekommen.",
+"r": "{入学|にゅうがく}の[お{祝|いわ}い]に、{時計|とけい}をもらった。"
+},
 "お祭り|おまつり": {
 "s": "夏の[お祭り]で花火を見た。",
 "de": "Beim Sommerfest habe ich das Feuerwerk gesehen.",
@@ -42,6 +47,21 @@
 "s": "[祖父]は毎朝散歩をしている。",
 "de": "Mein Großvater geht jeden Morgen spazieren.",
 "r": "[{祖父|そふ}]は{毎朝|まいあさ}{散歩|さんぽ}をしている。"
+},
+"祝い|いわい": {
+"s": "結婚[祝い]に、きれいな皿を贈った。",
+"de": "Zur Hochzeit habe ich schöne Teller geschenkt.",
+"r": "{結婚|けっこん}[{祝|いわ}い]に、きれいな{皿|さら}を{贈|おく}った。"
+},
+"祝う|いわう": {
+"s": "家族みんなで祖父の誕生日を[祝った]。",
+"de": "Wir haben alle zusammen den Geburtstag meines Großvaters gefeiert.",
+"r": "{家族|かぞく}みんなで{祖父|そふ}の{誕生日|たんじょうび}を[{祝|いわ}った]。"
+},
+"祝日|しゅくじつ": {
+"s": "明日は[祝日]なので、銀行は休みだ。",
+"de": "Morgen ist Feiertag, deshalb hat die Bank geschlossen.",
+"r": "{明日|あした}は[{祝日|しゅくじつ}]なので、{銀行|ぎんこう}は{休|やす}みだ。"
 },
 "祭|まつり": {
 "s": "来週、大学で[祭]が行われる。",

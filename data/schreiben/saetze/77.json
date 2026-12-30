@@ -242,6 +242,11 @@
 "de": "In den Sommerferien habe ich einen kurzfristigen Nebenjob gemacht.",
 "r": "{夏休|なつやす}みに[{短期|たんき}]のアルバイトをした。"
 },
+"短編|たんぺん": {
+"s": "寝る前に、[短編]の小説を一つ読む。",
+"de": "Vor dem Schlafengehen lese ich eine Kurzgeschichte.",
+"r": "{寝|ね}る{前|まえ}に、[{短編|たんぺん}]の{小説|しょうせつ}を{一|ひと}つ{読|よ}む。"
+},
 "石油|せきゆ": {
 "s": "日本は[石油]の多くを外国から輸入している。",
 "de": "Japan importiert einen großen Teil seines Erdöls aus dem Ausland.",

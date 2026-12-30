@@ -34,6 +34,11 @@
 "r": "{試験|しけん}は[{意外|いがい}]にやさしかった。",
 "bedeutung": "unerwartet"
 },
+"意志|いし": {
+"s": "彼女は[意志]が強いので、一度決めたら最後までやる。",
+"de": "Sie hat einen starken Willen und zieht durch, was sie einmal beschlossen hat.",
+"r": "{彼女|かのじょ}は[{意志|いし}]が{強|つよ}いので、{一度|いちど}{決|き}めたら{最後|さいご}までやる。"
+},
 "意思|いし": {
 "s": "本人の[意思]を大切にしたい。",
 "de": "Ich möchte den Willen der Person achten.",

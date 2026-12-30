@@ -828,6 +828,16 @@
 "r": "{来週|らいしゅう}は[{中間|ちゅうかん}]{試験|しけん}がある。",
 "bedeutung": "Mitte, Zwischen-"
 },
+"丸|まる": {
+"s": "正しい答えの番号に[丸]をつけてください。",
+"de": "Bitte kreisen Sie die Nummer der richtigen Antwort ein.",
+"r": "{正|ただ}しい{答|こた}えの{番号|ばんごう}に[{丸|まる}]をつけてください。"
+},
+"丸い|まるい": {
+"s": "居間に[丸い]テーブルを置いた。",
+"de": "Ich habe einen runden Tisch ins Wohnzimmer gestellt.",
+"r": "{居間|いま}に[{丸|まる}い]テーブルを{置|お}いた。"
+},
 "主|しゅ": {
 "s": "一家の[主]として責任を感じる。",
 "de": "Als Familienoberhaupt fühle ich Verantwortung.",
@@ -880,6 +890,11 @@
 "s": "この料理教室には[主婦]が多く通っている。",
 "de": "Diese Kochschule besuchen viele Hausfrauen.",
 "r": "この{料理|りょうり}{教室|きょうしつ}には[{主婦|しゅふ}]が{多|おお}く{通|かよ}っている。"
+},
+"主張|しゅちょう": {
+"s": "彼は自分は悪くないと[主張]している。",
+"de": "Er behauptet, dass er nicht schuld ist.",
+"r": "{彼|かれ}は{自分|じぶん}は{悪|わる}くないと[{主張|しゅちょう}]している。"
 },
 "主役|しゅやく": {
 "s": "彼女は初めて映画の[主役]に選ばれた。",
@@ -1031,6 +1046,11 @@
 "s": "[予期]しない問題が起きた。",
 "de": "Es ist ein unerwartetes Problem aufgetreten.",
 "r": "[{予期|よき}]しない{問題|もんだい}が{起|お}きた。"
+},
+"予測|よそく": {
+"s": "来年の売り上げを[予測]するのは難しい。",
+"de": "Es ist schwierig, den Umsatz des nächsten Jahres vorherzusagen.",
+"r": "{来年|らいねん}の{売|う}り{上|あ}げを[{予測|よそく}]するのは{難|むずか}しい。"
 },
 "予算|よさん": {
 "s": "旅行の[予算]は一人五万円までだ。",

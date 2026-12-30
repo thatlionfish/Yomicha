@@ -52,6 +52,11 @@
 "de": "Die Studierenden haben untereinander Meinungen ausgetauscht.",
 "r": "{学生|がくせい}[{同士|どうし}]で{意見|いけん}を{交換|こうかん}した。"
 },
+"同志|どうし": {
+"s": "同じ目標を持つ[同志]が集まって、会を作った。",
+"de": "Gleichgesinnte mit demselben Ziel kamen zusammen und gründeten einen Verein.",
+"r": "{同|おな}じ{目標|もくひょう}を{持|も}つ[{同志|どうし}]が{集|あつ}まって、{会|かい}を{作|つく}った。"
+},
 "同意|どうい": {
 "s": "ほとんどの人が私の案に[同意]した。",
 "de": "Fast alle stimmten meinem Vorschlag zu.",

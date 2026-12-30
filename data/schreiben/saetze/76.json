@@ -192,6 +192,11 @@
 "目下": "もっか"
 }
 },
+"目印|めじるし": {
+"s": "駅前の高いビルを[目印]に歩いてください。",
+"de": "Orientieren Sie sich beim Gehen bitte an dem hohen Gebäude vor dem Bahnhof.",
+"r": "{駅前|えきまえ}の{高|たか}いビルを[{目印|めじるし}]に{歩|ある}いてください。"
+},
 "目安|めやす": {
 "s": "一日三十分を勉強の[目安]にしている。",
 "de": "Ich nehme dreißig Minuten am Tag als Richtwert.",

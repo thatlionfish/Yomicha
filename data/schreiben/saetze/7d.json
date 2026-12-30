@@ -135,5 +135,20 @@
 "s": "子どもが[線路]に入らないように、注意している。",
 "de": "Wir achten darauf, dass Kinder nicht auf die Gleise gehen.",
 "r": "{子|こ}どもが[{線路|せんろ}]に{入|はい}らないように、{注意|ちゅうい}している。"
+},
+"編み物|あみもの": {
+"s": "祖母の趣味は[編み物]だ。",
+"de": "Das Hobby meiner Großmutter ist Stricken.",
+"r": "{祖母|そぼ}の{趣味|しゅみ}は[{編|あ}み{物|もの}]だ。"
+},
+"編む|あむ": {
+"s": "冬に使うマフラーを自分で[編んだ]。",
+"de": "Ich habe mir den Schal für den Winter selbst gestrickt.",
+"r": "{冬|ふゆ}に{使|つか}うマフラーを{自分|じぶん}で[{編|あ}んだ]。"
+},
+"編集|へんしゅう": {
+"s": "旅行で撮った動画を[編集]して、友だちに見せた。",
+"de": "Ich habe die Videos von der Reise bearbeitet und meinen Freunden gezeigt.",
+"r": "{旅行|りょこう}で{撮|と}った{動画|どうが}を[{編集|へんしゅう}]して、{友|とも}だちに{見|み}せた。"
 }
 }
