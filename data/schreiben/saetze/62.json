@@ -220,6 +220,11 @@
 "de": "Ich habe der Zeitung einen Leserbrief über das Müllproblem der Stadt geschrieben.",
 "r": "{新聞|しんぶん}に{町|まち}のごみ{問題|もんだい}について[{投書|とうしょ}]した。"
 },
+"投票|とうひょう": {
+"s": "旅行の行き先は、[投票]で決めましょう。",
+"de": "Lasst uns das Reiseziel per Abstimmung festlegen.",
+"r": "{旅行|りょこう}の{行|い}き{先|さき}は、[{投票|とうひょう}]で{決|き}めましょう。"
+},
 "投資|とうし": {
 "s": "父は若いころから株に[投資]している。",
 "de": "Mein Vater investiert seit seiner Jugend in Aktien.",

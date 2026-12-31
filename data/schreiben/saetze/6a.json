@@ -1,4 +1,19 @@
 {
+"標本|ひょうほん": {
+"s": "博物館で、めずらしいチョウの[標本]を見た。",
+"de": "Im Museum habe ich Präparate seltener Schmetterlinge gesehen.",
+"r": "{博物館|はくぶつかん}で、めずらしいチョウの[{標本|ひょうほん}]を{見|み}た。"
+},
+"標準|ひょうじゅん": {
+"s": "このサイズが日本では[標準]だ。",
+"de": "Diese Größe ist in Japan Standard.",
+"r": "このサイズが{日本|にほん}では[{標準|ひょうじゅん}]だ。"
+},
+"標識|ひょうしき": {
+"s": "道路の[標識]をよく見て運転してください。",
+"de": "Achten Sie beim Fahren bitte gut auf die Verkehrsschilder.",
+"r": "{道路|どうろ}の[{標識|ひょうしき}]をよく{見|み}て{運転|うんてん}してください。"
+},
 "横|よこ": {
 "s": "駅の[横]に、新しいパン屋ができた。",
 "de": "Neben dem Bahnhof hat eine neue Bäckerei aufgemacht.",

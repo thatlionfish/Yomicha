@@ -66,6 +66,11 @@
 "de": "Wir haben ein altes Lagerhaus umgebaut und ein Café eröffnet.",
 "r": "{古|ふる}い{倉庫|そうこ}を[{改造|かいぞう}]して、{喫茶店|きっさてん}を{開|ひら}いた。"
 },
+"政党|せいとう": {
+"s": "選挙の前に、各[政党]の考えを比べた。",
+"de": "Vor der Wahl habe ich die Positionen der einzelnen Parteien verglichen.",
+"r": "{選挙|せんきょ}の{前|まえ}に、{各|かく}[{政党|せいとう}]の{考|かんが}えを{比|くら}べた。"
+},
 "敗|はい": {
 "s": "今年のチームは五勝[二敗]だった。",
 "de": "Die Mannschaft hatte dieses Jahr fünf Siege und zwei Niederlagen.",

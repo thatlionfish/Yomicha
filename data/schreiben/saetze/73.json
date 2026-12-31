@@ -3,5 +3,25 @@
 "s": "うちの[猫]は、窓のそばで寝ている。",
 "de": "Unsere Katze schläft am Fenster.",
 "r": "うちの[{猫|ねこ}]は、{窓|まど}のそばで{寝|ね}ている。"
+},
+"玄関|げんかん": {
+"s": "日本では、[玄関]でくつを脱ぎます。",
+"de": "In Japan zieht man die Schuhe am Hauseingang aus.",
+"r": "{日本|にほん}では、[{玄関|げんかん}]でくつを{脱|ぬ}ぎます。"
+},
+"率|りつ": {
+"s": "この学校は、試験に合格する[率]が高い。",
+"de": "An dieser Schule ist die Quote der bestandenen Prüfungen hoch.",
+"r": "この{学校|がっこう}は、{試験|しけん}に{合格|ごうかく}する[{率|りつ}]が{高|たか}い。"
+},
+"率直|そっちょく": {
+"s": "みなさんの[率直]な意見を聞かせてください。",
+"de": "Sagen Sie mir bitte offen Ihre Meinung.",
+"r": "みなさんの[{率直|そっちょく}]な{意見|いけん}を{聞|き}かせてください。"
+},
+"現象|げんしょう": {
+"s": "これは冬の寒い朝にだけ見られる[現象]だ。",
+"de": "Das ist eine Erscheinung, die man nur an kalten Wintermorgen sieht.",
+"r": "これは{冬|ふゆ}の{寒|さむ}い{朝|あさ}にだけ{見|み}られる[{現象|げんしょう}]だ。"
 }
 }

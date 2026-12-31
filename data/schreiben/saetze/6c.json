@@ -184,6 +184,21 @@
 "de": "Die Bürger wünschen sich eine sichere Stadt.",
 "r": "{市民|しみん}は{安全|あんぜん}な{町|まち}を[{求|もと}めて]いる。"
 },
+"汚い|きたない": {
+"s": "[汚い]手で食べ物をさわらないでください。",
+"de": "Fassen Sie Essen bitte nicht mit schmutzigen Händen an.",
+"r": "[{汚|きたな}い]{手|て}で{食|た}べ{物|もの}をさわらないでください。"
+},
+"汚す|よごす": {
+"s": "弟は新しいシャツをソースで[汚した]。",
+"de": "Mein jüngerer Bruder hat sein neues Hemd mit Soße beschmutzt.",
+"r": "{弟|おとうと}は{新|あたら}しいシャツをソースで[{汚|よご}した]。"
+},
+"汚れる|よごれる": {
+"s": "雨の中を歩いたので、くつが[汚れて]しまった。",
+"de": "Weil ich durch den Regen gelaufen bin, sind meine Schuhe schmutzig geworden.",
+"r": "{雨|あめ}の{中|なか}を{歩|ある}いたので、くつが[{汚|よご}れて]しまった。"
+},
 "油|あぶら": {
 "s": "フライパンに[油]を入れて、野菜をいためる。",
 "de": "Man gibt Öl in die Pfanne und brät das Gemüse an.",

@@ -107,6 +107,11 @@
 "r": "{春|はる}の[{野|の}]には{花|はな}がたくさんさく。",
 "bedeutung": "Feld, Wiese"
 },
+"野党|やとう": {
+"s": "[野党]は、その計画に反対している。",
+"de": "Die Opposition ist gegen diesen Plan.",
+"r": "[{野党|やとう}]は、その{計画|けいかく}に{反対|はんたい}している。"
+},
 "野外|やがい": {
 "s": "夏は[野外]で音楽会がある。",
 "de": "Im Sommer gibt es Konzerte im Freien.",

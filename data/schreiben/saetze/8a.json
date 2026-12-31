@@ -94,6 +94,21 @@
 "de": "Um hier zu fotografieren, braucht man eine Genehmigung.",
 "r": "ここで{写真|しゃしん}をとるには[{許可|きょか}]が{必要|ひつよう}です。"
 },
+"評価|ひょうか": {
+"s": "彼の仕事は、会社で高く[評価]されている。",
+"de": "Seine Arbeit wird in der Firma hoch geschätzt.",
+"r": "{彼|かれ}の{仕事|しごと}は、{会社|かいしゃ}で{高|たか}く[{評価|ひょうか}]されている。"
+},
+"評判|ひょうばん": {
+"s": "あの店のパンは、おいしいと[評判]だ。",
+"de": "Das Brot dieses Ladens ist für seinen guten Geschmack bekannt.",
+"r": "あの{店|みせ}のパンは、おいしいと[{評判|ひょうばん}]だ。"
+},
+"評論|ひょうろん": {
+"s": "新聞で、新しい映画の[評論]を読んだ。",
+"de": "In der Zeitung habe ich eine Kritik des neuen Films gelesen.",
+"r": "{新聞|しんぶん}で、{新|あたら}しい{映画|えいが}の[{評論|ひょうろん}]を{読|よ}んだ。"
+},
 "試し|ためし": {
 "s": "[試し]に新しい方法を使ってみた。",
 "de": "Probeweise habe ich eine neue Methode benutzt.",

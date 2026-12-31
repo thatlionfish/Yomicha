@@ -197,6 +197,11 @@
 "de": "Meine ältere Schwester hat letztes Jahr den Führerschein gemacht.",
 "r": "{姉|あね}は{去年|きょねん}、{車|くるま}の[{免許|めんきょ}]を{取|と}った。"
 },
+"党|とう": {
+"s": "二つの[党]が協力することになった。",
+"de": "Die beiden Parteien haben beschlossen zusammenzuarbeiten.",
+"r": "{二|ふた}つの[{党|とう}]が{協力|きょうりょく}することになった。"
+},
 "入る|はいる": {
 "s": "寒いので早く部屋に[入ろう]。",
 "de": "Es ist kalt, lass uns schnell ins Zimmer gehen.",

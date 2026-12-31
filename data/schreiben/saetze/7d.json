@@ -4,6 +4,27 @@
 "de": "Ich habe mich mit einem Freund für drei Uhr verabredet.",
 "r": "{友|とも}だちと{三時|さんじ}に{会|あ}う[{約束|やくそく}]をしました。"
 },
+"紅茶|こうちゃ": {
+"s": "寒い日は、温かい[紅茶]が飲みたくなる。",
+"de": "An kalten Tagen bekommt man Lust auf heißen schwarzen Tee.",
+"r": "{寒|さむ}い{日|ひ}は、{温|あたた}かい[{紅茶|こうちゃ}]が{飲|の}みたくなる。"
+},
+"紅葉|こうよう": {
+"s": "秋になると、山の木が美しく[紅葉]する。",
+"de": "Im Herbst färben sich die Bäume in den Bergen wunderschön.",
+"r": "{秋|あき}になると、{山|やま}の{木|き}が{美|うつく}しく[{紅葉|こうよう}]する。",
+"lesungen": {
+"紅葉": "こうよう"
+}
+},
+"紅葉|もみじ": {
+"s": "庭の[紅葉]の葉が赤くなった。",
+"de": "Die Blätter des Ahorns im Garten sind rot geworden.",
+"r": "{庭|にわ}の[{紅葉|もみじ}]の{葉|は}が{赤|あか}くなった。",
+"lesungen": {
+"紅葉": "もみじ"
+}
+},
 "紙|かみ": {
 "s": "この[紙]に名前を書いてください。",
 "de": "Schreiben Sie bitte Ihren Namen auf dieses Papier.",

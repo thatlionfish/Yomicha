@@ -196,6 +196,11 @@
 "de": "Ich habe die wichtigen Stellen mit einem roten Stift markiert.",
 "r": "{大事|だいじ}な{所|ところ}に、{赤|あか}いペンで[{印|しるし}]をつけた。"
 },
+"印象|いんしょう": {
+"s": "新しい先生は、やさしそうな[印象]だった。",
+"de": "Die neue Lehrkraft machte einen freundlichen Eindruck.",
+"r": "{新|あたら}しい{先生|せんせい}は、やさしそうな[{印象|いんしょう}]だった。"
+},
 "危うい|あやうい": {
 "s": "このままでは会社の将来が[危うい]。",
 "de": "Wenn es so weitergeht, ist die Zukunft der Firma in Gefahr.",
@@ -316,6 +321,11 @@
 "s": "歯医者で大きく[口]を開けた。",
 "de": "Beim Zahnarzt habe ich den Mund weit aufgemacht.",
 "r": "{歯医者|はいしゃ}で{大|おお}きく[{口|くち}]を{開|あ}けた。"
+},
+"口紅|くちべに": {
+"s": "姉は出かける前に[口紅]をつけた。",
+"de": "Meine ältere Schwester trug vor dem Ausgehen Lippenstift auf.",
+"r": "{姉|あね}は{出|で}かける{前|まえ}に[{口紅|くちべに}]をつけた。"
 },
 "古|ふる": {
 "s": "大学の近くの[古]本屋によく行く。",

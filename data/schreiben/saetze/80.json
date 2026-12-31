@@ -122,5 +122,10 @@
 "s": "子どもが大きなかばんを[背負って]歩いている。",
 "de": "Ein Kind läuft mit einer großen Tasche auf dem Rücken.",
 "r": "{子|こ}どもが{大|おお}きなかばんを[{背負|せお}って]{歩|ある}いている。"
+},
+"能率|のうりつ": {
+"s": "少し休んだほうが、仕事の[能率]が上がる。",
+"de": "Wenn man eine kleine Pause macht, arbeitet man effizienter.",
+"r": "{少|すこ}し{休|やす}んだほうが、{仕事|しごと}の[{能率|のうりつ}]が{上|あ}がる。"
 }
 }

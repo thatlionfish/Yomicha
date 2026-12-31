@@ -1,0 +1,513 @@
+{
+  "id": "2027-01-01-ganjitsu-2",
+  "date": "2027-01-01",
+  "topic": "jlpt",
+  "type": "meinung",
+  "stufe": 2,
+  "feinstufe": 2.6,
+  "titleDe": "Meinung: Geschäfte, die an Neujahr schließen",
+  "title": [
+    {"t": "正月", "r": "しょうがつ", "g": "Neujahr, Neujahrstage", "j": 4},
+    {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+    {"t": "休む", "r": "やすむ", "ruby": [["休", "やす"], ["む", ""]], "g": "schließen, freihaben, sich ausruhen", "j": 5},
+    {"t": "店", "r": "みせ", "g": "Geschäft, Laden", "j": 5}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "最近", "r": "さいきん", "g": "in letzter Zeit", "j": 4},
+        {"t": "、"},
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr, Neujahrstage", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "休む", "r": "やすむ", "ruby": [["休", "やす"], ["む", ""]], "g": "schließen, freihaben, sich ausruhen", "j": 5},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "増えています", "r": "ふえています", "ruby": [["増", "ふ"], ["えています", ""]], "b": "増える", "g": "mehr werden, zunehmen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "In letzter Zeit gibt es immer mehr Supermärkte, die an Neujahr schließen."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "いつ", "g": "wann; いつでも = jederzeit, immer", "j": 5},
+        {"t": "でも", "g": "auch, egal (wann); いつでも = jederzeit", "j": 5},
+        {"t": "開いている", "r": "あいている", "ruby": [["開", "あ"], ["いている", ""]], "b": "開く", "g": "öffnen, aufgehen; 開いている = geöffnet sein", "j": 4},
+        {"t": "と", "g": "wenn, sobald"},
+        {"t": "便利", "r": "べんり", "g": "praktisch", "j": 5},
+        {"t": "だ", "g": "ist"},
+        {"t": "」"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "言う", "r": "いう", "ruby": [["言", "い"], ["う", ""]], "g": "sagen", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "も", "g": "auch"},
+        {"t": "います", "b": "いる", "g": "da sein (Lebewesen)", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Manche Leute sagen: „Es ist praktisch, wenn immer geöffnet ist.“"
+    },
+    {
+      "tokens": [
+        {"t": "しかし", "g": "aber, jedoch", "j": 5},
+        {"t": "、"},
+        {"t": "便利", "r": "べんり", "g": "praktisch", "j": 5},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
+        {"t": "店", "r": "みせ", "g": "Geschäft, Laden", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "店", "r": "みせ", "g": "Geschäft, Laden", "j": 5},
+        {"t": "だ", "g": "ist"},
+        {"t": "とは", "g": "dass (betont, oft mit Verneinung)", "gr": "g1"},
+        {"t": "限りません", "r": "かぎりません", "ruby": [["限", "かぎ"], ["りません", ""]], "b": "限る", "g": "〜とは限りません = nicht unbedingt", "bg": "begrenzen; 〜とは限らない = nicht unbedingt", "j": 3, "gr": "g1"},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Aber ein praktisches Geschäft ist nicht unbedingt ein gutes Geschäft."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "スーパー", "g": "Supermarkt", "j": 4},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "十年", "r": "じゅうねん", "g": "zehn Jahre", "j": 5},
+        {"t": "働いています", "r": "はたらいています", "ruby": [["働", "はたら"], ["いています", ""]], "b": "働く", "g": "arbeiten", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Meine Mutter arbeitet seit zehn Jahren in einem Supermarkt."
+    },
+    {
+      "tokens": [
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr, Neujahrstage", "j": 4},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "来る", "r": "くる", "ruby": [["来", "く"], ["る", ""]], "g": "kommen", "j": 5},
+        {"t": "たび", "g": "Mal; 〜たびに = jedes Mal, wenn", "j": 3, "gr": "g2"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "、"},
+        {"t": "朝", "r": "あさ", "g": "Morgen", "j": 5},
+        {"t": "早く", "r": "はやく", "ruby": [["早", "はや"], ["く", ""]], "g": "früh"},
+        {"t": "から", "g": "von, aus; ab"},
+        {"t": "仕事", "r": "しごと", "g": "Arbeit", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Bis letztes Jahr musste sie jedes Mal, wenn Neujahr kam, schon frühmorgens zur Arbeit."
+    },
+    {
+      "tokens": [
+        {"t": "「"},
+        {"t": "おめでとう", "g": "Glückwunsch; hier: Frohes neues Jahr", "j": 3},
+        {"t": "」"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "言おう", "r": "いおう", "ruby": [["言", "い"], ["おう", ""]], "b": "言う", "g": "sagen", "j": 5, "gr": "g3"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)", "gr": "g3"},
+        {"t": "して", "b": "する", "g": "machen; 〜（よ）うとする = gerade etwas tun wollen", "j": 5, "gr": "g3"},
+        {"t": "も", "g": "auch wenn, selbst wenn", "gr": "g3"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "もう", "g": "schon, bereits", "j": 5},
+        {"t": "家", "r": "いえ", "g": "Haus, Zuhause", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "いません", "b": "いる", "g": "da sein (Lebewesen)", "j": 5},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "Wenn ich ihr „Frohes neues Jahr“ sagen wollte, war sie schon nicht mehr zu Hause."
+    },
+    {
+      "tokens": [
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "休み", "r": "やすみ", "ruby": [["休", "やす"], ["み", ""]], "g": "geschlossen, freier Tag", "j": 5},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
+        {"t": "ので", "g": "weil, da"},
+        {"t": "、"},
+        {"t": "母", "r": "はは", "g": "(meine) Mutter", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "今", "r": "いま", "g": "jetzt", "j": 5},
+        {"t": "、"},
+        {"t": "となり", "g": "nebenan, neben (mir)", "j": 5},
+        {"t": "で", "g": "(Partikel: Ort, Mittel, Menge)"},
+        {"t": "にこにこ", "g": "lächelnd, fröhlich", "j": 2},
+        {"t": "し", "b": "する", "g": "machen; にこにこする = lächeln", "bg": "machen; 〜（よ）うとする = gerade etwas tun wollen", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "お茶", "r": "おちゃ", "ruby": [["お", ""], ["茶", "ちゃ"]], "g": "Tee", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "飲んでいます", "r": "のんでいます", "ruby": [["飲", "の"], ["んでいます", ""]], "b": "飲む", "g": "trinken", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Dieses Jahr hat sie frei, und so sitzt meine Mutter jetzt neben mir und trinkt lächelnd Tee."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "必要", "r": "ひつよう", "g": "nötig, Notwendigkeit", "j": 4},
+        {"t": "な", "b": "だ", "g": "ist (Form von だ)"},
+        {"t": "もの", "g": "Ding, Sache", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "前の日", "r": "まえのひ", "ruby": [["前", "まえ"], ["の", ""], ["日", "ひ"]], "g": "der Tag davor, Vortag"},
+        {"t": "まで", "g": "bis"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "買えます", "r": "かえます", "ruby": [["買", "か"], ["えます", ""]], "b": "買える", "g": "kaufen können"},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Was man braucht, kann man bis zum Tag davor kaufen."
+    },
+    {
+      "tokens": [
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr, Neujahrstage", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "店", "r": "みせ", "g": "Geschäft, Laden", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "開けなくて", "r": "あけなくて", "ruby": [["開", "あ"], ["けなくて", ""]], "b": "開ける", "g": "öffnen, aufmachen", "j": 5},
+        {"t": "も", "g": "auch wenn, selbst wenn"},
+        {"t": "、"},
+        {"t": "困る", "r": "こまる", "ruby": [["困", "こま"], ["る", ""]], "g": "Schwierigkeiten haben, in Not sein", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "少ない", "r": "すくない", "ruby": [["少", "すく"], ["ない", ""]], "g": "wenig", "j": 5},
+        {"t": "はず", "g": "〜はずだ = müsste eigentlich", "j": 4},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Auch wenn die Geschäfte an Neujahr nicht öffnen, dürften nur wenige Leute Schwierigkeiten haben."
+    },
+    {
+      "tokens": [
+        {"t": "少し", "r": "すこし", "ruby": [["少", "すこ"], ["し", ""]], "g": "ein wenig", "j": 5},
+        {"t": "不便", "r": "ふべん", "g": "unpraktisch, umständlich", "j": 4},
+        {"t": "でも", "g": "auch wenn; 少し不便でも = auch wenn es etwas umständlich ist", "j": 5},
+        {"t": "、"},
+        {"t": "働く", "r": "はたらく", "ruby": [["働", "はたら"], ["く", ""]], "g": "arbeiten", "j": 5},
+        {"t": "人", "r": "ひと", "g": "Mensch, Person", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "家族", "r": "かぞく", "g": "Familie", "j": 5},
+        {"t": "と", "g": "und; mit"},
+        {"t": "過ごせる", "r": "すごせる", "ruby": [["過", "す"], ["ごせる", ""]], "g": "(Zeit) verbringen können"},
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr, Neujahrstage", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ほう", "g": "Seite; 〜のほうがいい = ist besser", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いい", "g": "gut", "j": 5},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)"},
+        {"t": "思います", "r": "おもいます", "ruby": [["思", "おも"], ["います", ""]], "b": "思う", "g": "denken, meinen", "j": 4},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Auch wenn es etwas umständlich ist, finde ich ein Neujahr besser, das die Angestellten mit ihrer Familie verbringen können."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜とは限らない",
+      "j": 3,
+      "de": "Einfache Form + とは限らない: „nicht unbedingt, nicht immer“. Es stimmt oft, aber es gibt Ausnahmen. Höflich: 〜とは限りません.",
+      "ex": "{高|たか}い{物|もの}がいい{物|もの}だとは{限|かぎ}りません。",
+      "exDe": "Teure Sachen sind nicht unbedingt gute Sachen."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たびに",
+      "j": 3,
+      "de": "Verb (Wörterbuchform) + たびに: „jedes Mal, wenn …“. Mit Nomen: 旅行のたびに (bei jeder Reise).",
+      "ex": "この{写真|しゃしん}を{見|み}るたびに、{国|くに}の{家族|かぞく}を{思|おも}い{出|だ}します。",
+      "exDe": "Jedes Mal, wenn ich dieses Foto sehe, denke ich an meine Familie in der Heimat."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜（よ）うとする",
+      "j": 3,
+      "de": "Verb (Willensform) + とする: gerade etwas tun wollen oder versuchen. Oft klappt es dann nicht. 言う → 言おうとする.",
+      "ex": "{出|で}かけようとしたとき、{電話|でんわ}が{鳴|な}りました。",
+      "exDe": "Als ich gerade losgehen wollte, klingelte das Telefon."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「母はもう家にいませんでした」とあるが、その{理由|りゆう}として{最|もっと}も{適当|てきとう}なものはどれか。",
+      "qDe": "Es heißt „meine Mutter war schon nicht mehr zu Hause“. Was ist der passendste Grund dafür?",
+      "options": ["正月は、スーパーが休みだったから", "となりの家で、お茶を飲んでいたから", "正月にも、店に出ていたから", "{必要|ひつよう}なものを、買いに行ったから"],
+      "answer": 2,
+      "explain": "Satz 4 und 5 zusammen: Die Mutter arbeitet in einem Supermarkt, und bis letztes Jahr musste sie an Neujahr schon frühmorgens dorthin.",
+      "evidence": [3, 4, 5],
+      "why": [
+        {
+          "de": "Falsche Zeit: Geschlossen ist der Supermarkt erst dieses Jahr. Der Satz erzählt von den Jahren davor.",
+          "ja": "{店|みせ}が{休|やす}みなのは{今年|ことし}です。{去年|きょねん}までは、{休|やす}みではありませんでした。",
+          "stellen": [[6, "今年は休み"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["休み", "{休|やす}み", "geschlossen, freier Tag"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["今年", "{今年|ことし}", "dieses Jahr"],
+            ["去年", "{去年|きょねん}", "letztes Jahr"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit und falscher Ort: Tee trinkt die Mutter jetzt, und となり heißt hier „neben mir“, nicht „im Nachbarhaus“.",
+          "ja": "お{茶|ちゃ}を{飲|の}んでいるのは{今|いま}です。{去年|きょねん}までの{話|はなし}ではありません。",
+          "stellen": [[6, "母は今、となりで"]],
+          "w": [
+            ["家", "{家|いえ}", "Haus, Zuhause"],
+            ["お茶", "お{茶|ちゃ}", "Tee"],
+            ["飲む", "{飲|の}む", "trinken"],
+            ["今", "{今|いま}", "jetzt"],
+            ["去年", "{去年|きょねん}", "letztes Jahr"],
+            ["話", "{話|はなし}", "Thema, Rede"]
+          ]
+        },
+        {
+          "de": "Richtig: „schon frühmorgens Arbeit“ (朝早くから仕事) wird mit „im Geschäft stehen“ (店に出る) umschrieben. Dass es ein Geschäft ist, steht einen Satz davor.",
+          "ja": "{母|はは}の{仕事|しごと}はスーパーです。{正月|しょうがつ}も{朝|あさ}から{仕事|しごと}がありました。",
+          "stellen": [[3, "スーパーで十年働いています"], [4, "朝早くから仕事でした"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["出る", "{出|で}る", "hinausgehen; 店に出る = im Geschäft arbeiten"],
+            ["母", "{母|はは}", "(meine) Mutter"],
+            ["仕事", "{仕事|しごと}", "Arbeit"],
+            ["朝", "{朝|あさ}", "Morgen"]
+          ]
+        },
+        {
+          "de": "Steht nicht im Text: Das Nötige zu kaufen gehört zur Meinung am Ende. Dass die Mutter einkaufen ging, sagt niemand.",
+          "ja": "{母|はは}が{買|か}い{物|もの}に{行|い}ったとは{書|か}いてありません。",
+          "stellen": [[7, "必要なものは、前の日までに買えます"]],
+          "w": [
+            ["必要", "{必要|ひつよう}", "nötig, Notwendigkeit"],
+            ["買い", "{買|か}い", "Einkauf; 買いに行く = kaufen gehen"],
+            ["行く", "{行|い}く", "gehen"],
+            ["母", "{母|はは}", "(meine) Mutter"],
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        }
+      ],
+      "optDe": ["weil der Supermarkt an Neujahr geschlossen war", "weil sie im Nachbarhaus Tee trank", "weil sie auch an Neujahr im Geschäft stand", "weil sie losgegangen war, um Nötiges zu kaufen"],
+      "unterschied": "仕事（しごと）ist Arbeit jeder Art, egal wo. 店（みせ）に出（で）る sagt man nur, wenn jemand im Geschäft steht und dort die Kundschaft bedient."
+    },
+    {
+      "kind": "inhalt",
+      "q": "「{便利|べんり}な店がいい店だとは{限|かぎ}りません」とあるが、どういうことか。",
+      "qDe": "Es heißt „ein praktisches Geschäft ist nicht unbedingt ein gutes Geschäft“. Was ist damit gemeint?",
+      "options": ["お{客|きゃく}さんには楽でも、店の人は{大変|たいへん}かもしれない", "いつでも買い物ができる店は、あまり{便利|べんり}ではない", "正月に休む店は、{便利|べんり}でいい店だと言える", "{便利|べんり}な店が{増|ふ}えると、{困|こま}る人も{増|ふ}えてしまう"],
+      "answer": 0,
+      "explain": "Satz 2, 3 und 5 zusammen: Immer geöffnet ist für die Kundschaft praktisch. Aber jemand muss dann arbeiten, so wie die Mutter an Neujahr.",
+      "evidence": [1, 2, 4],
+      "why": [
+        {
+          "de": "Richtig: „praktisch“ (便利) wird zu „bequem für die Kundschaft“. Was daran nicht gut ist, zeigt das Beispiel der Mutter, die an Neujahr früh zur Arbeit musste.",
+          "ja": "いつでも{買|か}い{物|もの}ができると、お{客|きゃく}さんは{便利|べんり}です。しかし、{働|はたら}く{人|ひと}は{正月|しょうがつ}も{休|やす}めません。",
+          "stellen": [[1, "いつでも開いていると便利だ"], [4, "正月が来るたびに、朝早くから仕事"]],
+          "w": [
+            ["お客さん", "お{客|きゃく}さん", "Kunde, Kundin"],
+            ["楽", "{楽|らく}", "bequem, leicht"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["大変", "{大変|たいへん}", "schwer, anstrengend"],
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["便利", "{便利|べんり}", "praktisch"],
+            ["働く", "{働|はたら}く", "arbeiten"],
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["休める", "{休|やす}める", "freihaben können"]
+          ]
+        },
+        {
+          "de": "Falsch: Dass solche Geschäfte praktisch sind, bestreitet der Text nicht. Er fragt nur, ob sie deshalb gut sind.",
+          "ja": "{便利|べんり}ではないとは{書|か}いてありません。",
+          "stellen": [[1, "いつでも開いていると便利だ"]],
+          "w": [
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["便利", "{便利|べんり}", "praktisch"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Nur halb richtig: Geschlossene Geschäfte findet die Person gut, aber nicht praktisch. Sie nennt sie selbst „etwas umständlich“.",
+          "ja": "{正月|しょうがつ}に{休|やす}む{店|みせ}は、{少|すこ}し{不便|ふべん}だと{書|か}いてあります。",
+          "stellen": [[9, "少し不便でも"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["休む", "{休|やす}む", "schließen, freihaben, sich ausruhen"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["便利", "{便利|べんり}", "praktisch"],
+            ["言える", "{言|い}える", "sagen können"],
+            ["少し", "{少|すこ}し", "ein wenig"],
+            ["不便", "{不便|ふべん}", "unpraktisch, umständlich"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Wörter aus dem Text, aber falsch verbunden: Mehr werden die Geschäfte, die schließen. Und Schwierigkeiten haben nur wenige.",
+          "ja": "{増|ふ}えているのは、{正月|しょうがつ}に{休|やす}むスーパーです。",
+          "stellen": [[0, "正月に休むスーパーが増えています"], [8, "困る人は少ない"]],
+          "w": [
+            ["便利", "{便利|べんり}", "praktisch"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["増える", "{増|ふ}える", "mehr werden, zunehmen"],
+            ["困る", "{困|こま}る", "Schwierigkeiten haben, in Not sein"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["休む", "{休|やす}む", "schließen, freihaben, sich ausruhen"]
+          ]
+        }
+      ],
+      "optDe": ["Für die Kundschaft ist es bequem, aber für die Leute im Geschäft vielleicht anstrengend.", "Geschäfte, in denen man jederzeit einkaufen kann, sind nicht besonders praktisch.", "Geschäfte, die an Neujahr schließen, kann man praktisch und gut nennen.", "Wenn es mehr praktische Geschäfte gibt, haben auch mehr Leute Schwierigkeiten."],
+      "unterschied": "便利（べんり）sagt man von Dingen und Orten, die nützlich sind. 楽（らく）beschreibt, wie es sich für einen Menschen anfühlt: ohne Mühe."
+    },
+    {
+      "kind": "inhalt",
+      "q": "{筆者|ひっしゃ}の考えに{合|あ}うものはどれか。",
+      "qDe": "Was entspricht der Meinung der schreibenden Person?",
+      "options": ["{困|こま}る人がいるので、正月も店を開けたほうがいい", "{必要|ひつよう}なものは、正月に家族と買いに行くのがいい", "正月に{働|はたら}く人は、前の日に休むほうがいい", "買い物ができない日があっても、店の人が休めるのがいい"],
+      "answer": 3,
+      "explain": "Satz 9 und 10 zusammen: Es ist etwas umständlich, wenn an Neujahr geschlossen ist. Wichtiger ist, dass die Angestellten Zeit mit der Familie haben.",
+      "evidence": [7, 8, 9],
+      "why": [
+        {
+          "de": "Das Gegenteil steht im Text: Nur wenige hätten Schwierigkeiten, also muss man nicht öffnen.",
+          "ja": "{困|こま}る{人|ひと}は{少|すく}ないと{書|か}いてあります。",
+          "stellen": [[8, "困る人は少ないはずです"]],
+          "w": [
+            ["困る", "{困|こま}る", "Schwierigkeiten haben, in Not sein"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["開ける", "{開|あ}ける", "öffnen, aufmachen"],
+            ["少ない", "{少|すく}ない", "wenig"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Falsche Zeit: Das Nötige kauft man schon am Tag davor, nicht am Neujahrstag.",
+          "ja": "{必要|ひつよう}なものは、{正月|しょうがつ}ではなくて、{前|まえ}の{日|ひ}までに{買|か}います。",
+          "stellen": [[7, "前の日までに買えます"]],
+          "w": [
+            ["必要", "{必要|ひつよう}", "nötig, Notwendigkeit"],
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["家族", "{家族|かぞく}", "Familie"],
+            ["買う", "{買|か}う", "kaufen"],
+            ["行く", "{行|い}く", "gehen"],
+            ["前の日", "{前|まえ}の{日|ひ}", "der Tag davor, Vortag"]
+          ]
+        },
+        {
+          "de": "Falsch zugeordnet: „Am Tag davor“ gehört zum Einkaufen. Freihaben sollen die Leute an Neujahr selbst.",
+          "ja": "「{前|まえ}の{日|ひ}」は、{買|か}い{物|もの}の{話|はなし}です。",
+          "stellen": [[7, "前の日までに"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["働く", "{働|はたら}く", "arbeiten"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["前の日", "{前|まえ}の{日|ひ}", "der Tag davor, Vortag"],
+            ["休む", "{休|やす}む", "schließen, freihaben, sich ausruhen"],
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["話", "{話|はなし}", "Thema, Rede"]
+          ]
+        },
+        {
+          "de": "Richtig: „auch wenn es etwas umständlich ist“ (少し不便でも) wird zu „auch wenn man an manchen Tagen nicht einkaufen kann“, „mit der Familie verbringen“ zu „freihaben können“.",
+          "ja": "{少|すこ}し{不便|ふべん}でも、{働|はたら}く{人|ひと}が{家族|かぞく}といられる{正月|しょうがつ}がいいという{考|かんが}えです。",
+          "stellen": [[9, "少し不便でも、働く人が家族と過ごせる"]],
+          "w": [
+            ["買い物", "{買|か}い{物|もの}", "Einkauf"],
+            ["日", "{日|ひ}", "Tag"],
+            ["店", "{店|みせ}", "Geschäft, Laden"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["休める", "{休|やす}める", "freihaben können"],
+            ["少し", "{少|すこ}し", "ein wenig"],
+            ["不便", "{不便|ふべん}", "unpraktisch, umständlich"],
+            ["働く", "{働|はたら}く", "arbeiten"],
+            ["家族", "{家族|かぞく}", "Familie"],
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["考え", "{考|かんが}え", "Gedanke, Meinung"]
+          ]
+        }
+      ],
+      "optDe": ["Weil manche Leute Schwierigkeiten haben, sollten Geschäfte auch an Neujahr öffnen.", "Nötiges kauft man am besten an Neujahr mit der Familie ein.", "Wer an Neujahr arbeitet, sollte am Tag davor freihaben.", "Auch wenn man an manchen Tagen nicht einkaufen kann, ist es gut, wenn die Leute im Geschäft freihaben."],
+      "unterschied": "休（やす）む heißt nur „freihaben“. 家族（かぞく）と過（す）ごす sagt, was man mit der freien Zeit macht: Man verbringt sie mit der Familie."
+    },
+    {
+      "kind": "sprache",
+      "q": "「{正月|しょうがつ}が{来|く}るたびに」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれか。",
+      "qDe": "Was kommt der Bedeutung von „正月が来るたびに“ am nächsten?",
+      "options": ["{正月|しょうがつ}が{来|く}る{前|まえ}に", "{毎年|まいとし}、{正月|しょうがつ}になると", "{今年|ことし}の{正月|しょうがつ}だけ", "{正月|しょうがつ}が{終|お}わってから"],
+      "answer": 1,
+      "explain": "〜たびに heißt „jedes Mal, wenn …“. Neujahr kommt einmal im Jahr, also: jedes Jahr an Neujahr.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "〜前に heißt „bevor“. たびに sagt nichts über die Zeit davor.",
+          "ja": "「たびに」は、「{前|まえ}に」という{意味|いみ}ではありません。",
+          "stellen": [[4, "たびに"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["来る", "{来|く}る", "kommen"],
+            ["前", "{前|まえ}", "davor, vorher"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Richtig: たびに = jedes Mal. Bei Neujahr heißt das „jedes Jahr“.",
+          "ja": "{正月|しょうがつ}は、{毎年|まいとし}{来|き}ます。だから、「{毎年|まいとし}」と{同|おな}じです。",
+          "stellen": [[4, "正月が来るたびに"]],
+          "w": [
+            ["毎年", "{毎年|まいとし}", "jedes Jahr"],
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["来る", "{来|く}る", "kommen"],
+            ["同じ", "{同|おな}じ", "gleich"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil: だけ heißt „nur“, also ein einziges Mal. たびに heißt immer wieder.",
+          "ja": "{一度|いちど}だけではありません。{何度|なんど}もあります。",
+          "stellen": [[4, "たびに"]],
+          "w": [
+            ["今年", "{今年|ことし}", "dieses Jahr"],
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["一度", "{一度|いちど}", "einmal"],
+            ["何度", "{何度|なんど}", "wie oft; 何度も = viele Male"]
+          ]
+        },
+        {
+          "de": "〜てから heißt „nachdem“. Die Mutter arbeitete aber an Neujahr, nicht danach.",
+          "ja": "{仕事|しごと}は{正月|しょうがつ}の{朝|あさ}です。{後|あと}ではありません。",
+          "stellen": [[4, "朝早くから仕事でした"]],
+          "w": [
+            ["正月", "{正月|しょうがつ}", "Neujahr, Neujahrstage"],
+            ["終わる", "{終|お}わる", "enden"],
+            ["仕事", "{仕事|しごと}", "Arbeit"],
+            ["朝", "{朝|あさ}", "Morgen"],
+            ["後", "{後|あと}", "danach, später"]
+          ]
+        }
+      ],
+      "optDe": ["bevor Neujahr kommt", "jedes Jahr, wenn Neujahr ist", "nur an Neujahr dieses Jahres", "nachdem Neujahr vorbei ist"],
+      "unterschied": "〜たびに betont, dass sich etwas jedes Mal wiederholt. 毎年（まいとし）nennt nur den Abstand: einmal im Jahr."
+    }
+  ],
+  "sources": []
+}

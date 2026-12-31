@@ -63,6 +63,11 @@
 "de": "Morgen ist Feiertag, deshalb hat die Bank geschlossen.",
 "r": "{明日|あした}は[{祝日|しゅくじつ}]なので、{銀行|ぎんこう}は{休|やす}みだ。"
 },
+"票|ひょう": {
+"s": "この案には、いちばん多くの[票]が集まった。",
+"de": "Dieser Vorschlag bekam die meisten Stimmen.",
+"r": "この{案|あん}には、いちばん{多|おお}くの[{票|ひょう}]が{集|あつ}まった。"
+},
 "祭|まつり": {
 "s": "来週、大学で[祭]が行われる。",
 "de": "Nächste Woche findet an der Universität ein Fest statt.",
@@ -141,5 +146,20 @@
 "s": "一番好きな[科目]は数学だ。",
 "de": "Mein Lieblingsfach ist Mathematik.",
 "r": "{一番|いちばん}{好|す}きな[{科目|かもく}]は{数学|すうがく}だ。"
+},
+"移る|うつる": {
+"s": "来月、駅に近い事務所に[移る]ことになった。",
+"de": "Nächsten Monat ziehen wir in ein Büro näher am Bahnhof um.",
+"r": "{来月|らいげつ}、{駅|えき}に{近|ちか}い{事務所|じむしょ}に[{移|うつ}る]ことになった。"
+},
+"移動|いどう": {
+"s": "次の町までは、バスで[移動]します。",
+"de": "Bis zur nächsten Stadt fahren wir mit dem Bus.",
+"r": "{次|つぎ}の{町|まち}までは、バスで[{移動|いどう}]します。"
+},
+"移転|いてん": {
+"s": "病院は、駅の北側に[移転]しました。",
+"de": "Das Krankenhaus ist auf die Nordseite des Bahnhofs umgezogen.",
+"r": "{病院|びょういん}は、{駅|えき}の{北側|きたがわ}に[{移転|いてん}]しました。"
 }
 }

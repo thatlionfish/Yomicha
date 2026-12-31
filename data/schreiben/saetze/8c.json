@@ -16,6 +16,11 @@
 "一": "ひと"
 }
 },
+"象|ぞう": {
+"s": "動物園で大きな[象]が水を飲んでいた。",
+"de": "Im Zoo trank ein großer Elefant Wasser.",
+"r": "{動物園|どうぶつえん}で{大|おお}きな[{象|ぞう}]が{水|みず}を{飲|の}んでいた。"
+},
 "貝|かい": {
 "s": "海岸できれいな[貝]を拾った。",
 "de": "Am Strand habe ich eine schöne Muschel aufgesammelt.",

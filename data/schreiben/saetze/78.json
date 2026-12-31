@@ -45,6 +45,11 @@
 "de": "Wegen der Wirtschaftsflaute ging die Firma bankrott.",
 "r": "{不景気|ふけいき}で、その{会社|かいしゃ}は[{破産|はさん}]した。"
 },
+"確率|かくりつ": {
+"s": "明日、雨が降る[確率]は八十パーセントだ。",
+"de": "Die Regenwahrscheinlichkeit für morgen beträgt achtzig Prozent.",
+"r": "{明日|あした}、{雨|あめ}が{降|ふ}る[{確率|かくりつ}]は{八十|はちじゅう}パーセントだ。"
+},
 "確認|かくにん": {
 "s": "出かける前に、窓が閉まっているか[確認]した。",
 "de": "Bevor ich aus dem Haus ging, habe ich geprüft, ob die Fenster zu sind.",

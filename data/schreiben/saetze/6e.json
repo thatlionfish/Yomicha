@@ -126,6 +126,32 @@
 "de": "Mein Großvater trinkt seinen Tee jeden Tag aus demselben Teebecher.",
 "r": "{祖父|そふ}は{毎日|まいにち}{同|おな}じ[{湯飲|ゆの}み]でお{茶|ちゃ}を{飲|の}む。"
 },
+"湿る|しめる": {
+"s": "朝の雨で、まだ地面が[湿って]いる。",
+"de": "Vom Regen am Morgen ist der Boden noch feucht.",
+"r": "{朝|あさ}の{雨|あめ}で、まだ{地面|じめん}が[{湿|しめ}って]いる。"
+},
+"湿度|しつど": {
+"s": "冬は部屋の[湿度]が低くなりやすい。",
+"de": "Im Winter sinkt die Luftfeuchtigkeit im Zimmer leicht.",
+"r": "{冬|ふゆ}は{部屋|へや}の[{湿度|しつど}]が{低|ひく}くなりやすい。"
+},
+"湿気|しっき": {
+"s": "この薬は[湿気]の少ない所に置いてください。",
+"de": "Bewahren Sie dieses Medikament bitte an einem trockenen Ort auf.",
+"r": "この{薬|くすり}は[{湿気|しっき}]の{少|すく}ない{所|ところ}に{置|お}いてください。",
+"lesungen": {
+"湿気": "しっき"
+}
+},
+"湿気|しっけ": {
+"s": "日本の夏は[湿気]が多くて、とても暑い。",
+"de": "Der Sommer in Japan ist sehr feucht und heiß.",
+"r": "{日本|にほん}の{夏|なつ}は[{湿気|しっけ}]が{多|おお}くて、とても{暑|あつ}い。",
+"lesungen": {
+"湿気": "しっけ"
+}
+},
 "満ちる|みちる": {
 "s": "公園は春の花の香りに[満ちて]いた。",
 "de": "Der Park war erfüllt vom Duft der Frühlingsblumen.",
@@ -154,5 +180,25 @@
 "s": "旅行の[準備]は、もう全部終わった。",
 "de": "Die Reisevorbereitungen sind schon alle abgeschlossen.",
 "r": "{旅行|りょこう}の[{準備|じゅんび}]は、もう{全部|ぜんぶ}{終|お}わった。"
+},
+"溶かす|とかす": {
+"s": "なべでバターをゆっくり[溶かします]。",
+"de": "Man lässt die Butter langsam im Topf schmelzen.",
+"r": "なべでバターをゆっくり[{溶|と}かします]。"
+},
+"溶く|とく": {
+"s": "小麦粉を水で[溶いて]、野菜を入れます。",
+"de": "Man rührt Mehl mit Wasser an und gibt Gemüse hinein.",
+"r": "{小麦粉|こむぎこ}を{水|みず}で[{溶|と}いて]、{野菜|やさい}を{入|い}れます。"
+},
+"溶ける|とける": {
+"s": "暑くて、アイスがすぐに[溶けて]しまった。",
+"de": "Es war so heiß, dass das Eis sofort geschmolzen ist.",
+"r": "{暑|あつ}くて、アイスがすぐに[{溶|と}けて]しまった。"
+},
+"溶け込む|とけこむ": {
+"s": "彼女はすぐに新しいクラスに[溶け込んだ]。",
+"de": "Sie hat sich schnell in die neue Klasse eingefügt.",
+"r": "{彼女|かのじょ}はすぐに{新|あたら}しいクラスに[{溶|と}け{込|こ}んだ]。"
 }
 }
