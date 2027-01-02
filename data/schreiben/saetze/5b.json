@@ -184,6 +184,11 @@
 "de": "Ich habe dieses Buch zum halben Festpreis gekauft.",
 "r": "この{本|ほん}を[{定価|ていか}]の{半分|はんぶん}で{買|か}った。"
 },
+"定期券|ていきけん": {
+"s": "駅で[定期券]を落としてしまった。",
+"de": "Ich habe am Bahnhof meine Zeitkarte verloren.",
+"r": "{駅|えき}で[{定期券|ていきけん}]を{落|お}としてしまった。"
+},
 "定規|じょうぎ": {
 "s": "[定規]を使ってまっすぐな線を引いた。",
 "de": "Ich habe mit einem Lineal eine gerade Linie gezogen.",

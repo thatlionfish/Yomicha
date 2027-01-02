@@ -28,6 +28,20 @@
     #splash { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background: #F1EEE6; }
     #splash img { width: min(260px, 60vmin); height: auto; }
   </style>
+  <script>
+    // Gewählte Farbwelt schon vor Flutter, sonst blitzt Beige auf.
+    // Seitenfarben wie in lib/ui/colors.dart.
+    try {
+      var welt = JSON.parse(localStorage.getItem('flutter.yomicha.farbwelt'));
+      var farbe = { sakura: '#F6ECEC', ai: '#E9EEF3', matcha: '#ECF0E6' }[welt];
+      if (farbe) {
+        document.querySelector('meta[name="theme-color"]').content = farbe;
+        var stil = document.createElement('style');
+        stil.textContent = 'html, body, #splash { background: ' + farbe + '; }';
+        document.head.appendChild(stil);
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <div id="splash"><img src="icons/Icon-512.png" alt="Yomicha"></div>

@@ -212,6 +212,11 @@
 "de": "Mittags esse ich in der Mensa.",
 "r": "{昼|ひる}は{大学|だいがく}の[{食堂|しょくどう}]で{食|た}べる。"
 },
+"食塩|しょくえん": {
+"s": "水に[食塩]を入れて、よく溶かしてください。",
+"de": "Geben Sie Speisesalz ins Wasser und lösen Sie es gut auf.",
+"r": "{水|みず}に[{食塩|しょくえん}]を{入|い}れて、よく{溶|と}かしてください。"
+},
 "食料|しょくりょう": {
 "s": "雪で山小屋の[食料]が足りなくなった。",
 "de": "Wegen des Schnees wurden in der Hütte die Vorräte knapp.",

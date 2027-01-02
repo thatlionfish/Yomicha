@@ -292,6 +292,11 @@
 "de": "Am Sonntag war ich mit einer Freundin im Kino.",
 "r": "{日曜日|にちようび}に[{友達|ともだち}]と{映画|えいが}を{見|み}に{行|い}った。"
 },
+"反省|はんせい": {
+"s": "遅刻したことを深く[反省]している。",
+"de": "Ich bereue sehr, dass ich zu spät gekommen bin.",
+"r": "{遅刻|ちこく}したことを{深|ふか}く[{反省|はんせい}]している。"
+},
 "収める|おさめる": {
 "s": "その映画は大きな成功を[収めた]。",
 "de": "Der Film war ein großer Erfolg.",
@@ -346,6 +351,11 @@
 "de": "Man fand die Reste einer antiken Stadt.",
 "r": "[{古代|こだい}]の{町|まち}の{跡|あと}が{見|み}つかった。",
 "bedeutung": "Altertum"
+},
+"古里|ふるさと": {
+"s": "正月は[古里]に帰って、家族と過ごす。",
+"de": "An Neujahr fahre ich in meine Heimat und verbringe die Zeit mit der Familie.",
+"r": "{正月|しょうがつ}は[{古里|ふるさと}]に{帰|かえ}って、{家族|かぞく}と{過|す}ごす。"
 },
 "句|く": {
 "s": "この[句]は有名な詩の一部だ。",

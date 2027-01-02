@@ -1,0 +1,17 @@
+{
+"損|そん": {
+"s": "安い物を買って、かえって[損]をした。",
+"de": "Ich habe etwas Billiges gekauft und dadurch erst recht draufgezahlt.",
+"r": "{安|やす}い{物|もの}を{買|か}って、かえって[{損|そん}]をした。"
+},
+"損害|そんがい": {
+"s": "台風で、畑が大きな[損害]を受けた。",
+"de": "Durch den Taifun haben die Felder großen Schaden genommen.",
+"r": "{台風|たいふう}で、{畑|はたけ}が{大|おお}きな[{損害|そんがい}]を{受|う}けた。"
+},
+"損得|そんとく": {
+"s": "彼は[損得]を考えずに、友人を助けた。",
+"de": "Er hat seinem Freund geholfen, ohne an Gewinn oder Verlust zu denken.",
+"r": "{彼|かれ}は[{損得|そんとく}]を{考|かんが}えずに、{友人|ゆうじん}を{助|たす}けた。"
+}
+}

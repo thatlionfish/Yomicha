@@ -469,6 +469,11 @@
 "r": "{古|ふる}い{家|いえ}の[{便所|べんじょ}]は{外|そと}にあった。",
 "bedeutung": "Toilette, Klo"
 },
+"保存|ほぞん": {
+"s": "残った料理は、冷蔵庫で[保存]してください。",
+"de": "Bewahren Sie übrig gebliebenes Essen bitte im Kühlschrank auf.",
+"r": "{残|のこ}った{料理|りょうり}は、{冷蔵庫|れいぞうこ}で[{保存|ほぞん}]してください。"
+},
 "信任|しんにん": {
 "s": "社長は社員の[信任]を得ている。",
 "de": "Der Firmenchef genießt das Vertrauen der Angestellten.",

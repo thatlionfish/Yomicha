@@ -188,6 +188,21 @@
 "de": "Im Restaurant habe ich mit Karte bezahlt.",
 "r": "レストランでカードで[{払|はら}った]。"
 },
+"承る|うけたまわる": {
+"s": "ご予約は、お電話で[承ります]。",
+"de": "Reservierungen nehmen wir telefonisch entgegen.",
+"r": "ご{予約|よやく}は、お{電話|でんわ}で[{承|うけたまわ}ります]。"
+},
+"承知|しょうち": {
+"s": "ご注文の変更について、[承知]しました。",
+"de": "Die Änderung Ihrer Bestellung habe ich zur Kenntnis genommen.",
+"r": "ご{注文|ちゅうもん}の{変更|へんこう}について、[{承知|しょうち}]しました。"
+},
+"承認|しょうにん": {
+"s": "新しい計画が会議で[承認]された。",
+"de": "Der neue Plan wurde in der Sitzung genehmigt.",
+"r": "{新|あたら}しい{計画|けいかく}が{会議|かいぎ}で[{承認|しょうにん}]された。"
+},
 "技師|ぎし": {
 "s": "兄は橋を作る[技師]として働いている。",
 "de": "Mein älterer Bruder arbeitet als Ingenieur im Brückenbau.",

@@ -1,4 +1,14 @@
 {
+"省|しょう": {
+"s": "新しい法律について、二つの[省]が話し合った。",
+"de": "Zwei Ministerien haben über das neue Gesetz beraten.",
+"r": "{新|あたら}しい{法律|ほうりつ}について、{二|ふた}つの[{省|しょう}]が{話|はな}し{合|あ}った。"
+},
+"省く|はぶく": {
+"s": "時間がないので、細かい説明は[省きます]。",
+"de": "Weil die Zeit knapp ist, lasse ich die genauen Erklärungen weg.",
+"r": "{時間|じかん}がないので、{細|こま}かい{説明|せつめい}は[{省|はぶ}きます]。"
+},
 "真っ二つ|まっぷたつ": {
 "s": "すいかを[真っ二つ]に切った。",
 "de": "Ich habe die Melone genau halbiert.",

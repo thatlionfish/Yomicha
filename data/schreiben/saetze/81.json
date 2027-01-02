@@ -4,6 +4,26 @@
 "de": "Ich habe nicht gefrühstückt und bin deshalb hungrig.",
 "r": "{朝|あさ}ごはんを{食|た}べなかったので、[お{腹|なか}]がすいた。"
 },
+"腰|こし": {
+"s": "重い荷物を持って、[腰]を痛めた。",
+"de": "Ich habe schweres Gepäck getragen und mir das Kreuz verletzt.",
+"r": "{重|おも}い{荷物|にもつ}を{持|も}って、[{腰|こし}]を{痛|いた}めた。"
+},
+"腰掛|こしかけ": {
+"s": "彼は今の仕事を[腰掛]だとは考えていない。",
+"de": "Er sieht seine jetzige Arbeit nicht als Übergangsstelle.",
+"r": "{彼|かれ}は{今|いま}の{仕事|しごと}を[{腰掛|こしかけ}]だとは{考|かんが}えていない。"
+},
+"腰掛け|こしかけ": {
+"s": "庭に木の[腰掛け]が置いてある。",
+"de": "Im Garten steht eine Sitzbank aus Holz.",
+"r": "{庭|にわ}に{木|き}の[{腰掛|こしか}け]が{置|お}いてある。"
+},
+"腰掛ける|こしかける": {
+"s": "祖母はいすに[腰掛けて]、本を読んでいる。",
+"de": "Meine Großmutter sitzt auf einem Stuhl und liest ein Buch.",
+"r": "{祖母|そぼ}はいすに[{腰掛|こしか}けて]、{本|ほん}を{読|よ}んでいる。"
+},
 "腹|はら": {
 "s": "あまりに悔しくて、[腹]が立った。",
 "de": "Es war so ärgerlich, dass ich wütend wurde.",

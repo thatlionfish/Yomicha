@@ -25,6 +25,21 @@
 "r": "その[{場|ば}]で{返事|へんじ}をするのは{難|むずか}しい。",
 "bedeutung": "Ort, Stelle"
 },
+"塩|しお": {
+"s": "スープに[塩]を少し入れてください。",
+"de": "Geben Sie bitte ein wenig Salz in die Suppe.",
+"r": "スープに[{塩|しお}]を{少|すこ}し{入|い}れてください。"
+},
+"塩辛|しおから": {
+"s": "父は[塩辛]を食べながら、お酒を飲む。",
+"de": "Mein Vater isst Shiokara und trinkt dazu Sake.",
+"r": "{父|ちち}は[{塩辛|しおから}]を{食|た}べながら、お{酒|さけ}を{飲|の}む。"
+},
+"塩辛い|しおからい": {
+"s": "このみそ汁は少し[塩辛い]。",
+"de": "Diese Misosuppe ist ein wenig salzig.",
+"r": "このみそ{汁|しる}は{少|すこ}し[{塩辛|しおから}い]。"
+},
 "増える|ふえる": {
 "s": "最近、外国人の観光客が[増えて]いる。",
 "de": "In letzter Zeit kommen immer mehr ausländische Touristen.",

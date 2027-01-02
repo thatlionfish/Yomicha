@@ -273,6 +273,21 @@
 "r": "{今年|ことし}の{夏|なつ}は{本当|ほんとう}に[{暑|あつ}い]ね。",
 "bedeutung": "heiß (Wetter)"
 },
+"暖かい|あたたかい": {
+"s": "今日は[暖かい]ので、コートはいらない。",
+"de": "Heute ist es warm, deshalb braucht man keinen Mantel.",
+"r": "{今日|きょう}は[{暖|あたた}かい]ので、コートはいらない。"
+},
+"暖まる|あたたまる": {
+"s": "ストーブをつけると、すぐに部屋が[暖まった]。",
+"de": "Als ich den Ofen anmachte, wurde das Zimmer sofort warm.",
+"r": "ストーブをつけると、すぐに{部屋|へや}が[{暖|あたた}まった]。"
+},
+"暖める|あたためる": {
+"s": "寝る前に、部屋を[暖めて]おいた。",
+"de": "Vor dem Schlafengehen habe ich das Zimmer schon einmal geheizt.",
+"r": "{寝|ね}る{前|まえ}に、{部屋|へや}を[{暖|あたた}めて]おいた。"
+},
 "暗い|くらい": {
 "s": "冬は五時になると、もう[暗い]。",
 "de": "Im Winter ist es um fünf Uhr schon dunkel.",

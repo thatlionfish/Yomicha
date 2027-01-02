@@ -134,5 +134,30 @@
 "s": "[深夜]まで仕事をして、とても疲れた。",
 "de": "Ich habe bis tief in die Nacht gearbeitet und bin sehr müde.",
 "r": "[{深夜|しんや}]まで{仕事|しごと}をして、とても{疲|つか}れた。"
+},
+"混ざる|まざる": {
+"s": "油と水は、うまく[混ざらない]。",
+"de": "Öl und Wasser vermischen sich nicht gut.",
+"r": "{油|あぶら}と{水|みず}は、うまく[{混|ま}ざらない]。"
+},
+"混じる|まじる": {
+"s": "雨に雪が[混じって]降っている。",
+"de": "Es regnet, und Schnee ist daruntergemischt.",
+"r": "{雨|あめ}に{雪|ゆき}が[{混|ま}じって]{降|ふ}っている。"
+},
+"混ぜる|まぜる": {
+"s": "卵と牛乳をよく[混ぜて]ください。",
+"de": "Verrühren Sie bitte Ei und Milch gut.",
+"r": "{卵|たまご}と{牛乳|ぎゅうにゅう}をよく[{混|ま}ぜて]ください。"
+},
+"混合|こんごう": {
+"s": "男女[混合]のチームで試合に出る。",
+"de": "Ich trete in einer gemischten Mannschaft aus Frauen und Männern an.",
+"r": "{男女|だんじょ}[{混合|こんごう}]のチームで{試合|しあい}に{出|で}る。"
+},
+"混雑|こんざつ": {
+"s": "朝の電車はいつも[混雑]している。",
+"de": "Morgens sind die Züge immer überfüllt.",
+"r": "{朝|あさ}の{電車|でんしゃ}はいつも[{混雑|こんざつ}]している。"
 }
 }

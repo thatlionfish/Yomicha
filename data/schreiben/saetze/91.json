@@ -101,6 +101,11 @@
 "de": "An der Sitzung nahmen alle Vorstandsmitglieder der Firma teil.",
 "r": "{会議|かいぎ}には{会社|かいしゃ}の[{重役|じゅうやく}]が{全員|ぜんいん}{出席|しゅっせき}した。"
 },
+"重量|じゅうりょう": {
+"s": "このエレベーターには[重量]の制限がある。",
+"de": "Für diesen Aufzug gibt es eine Gewichtsgrenze.",
+"r": "このエレベーターには[{重量|じゅうりょう}]の{制限|せいげん}がある。"
+},
 "野|の": {
 "s": "春の[野]には花がたくさんさく。",
 "de": "Auf den Frühlingswiesen blühen viele Blumen.",
@@ -129,6 +134,16 @@
 "de": "Auf diesem Berg leben wilde Affen.",
 "r": "この{山|やま}には[{野生|やせい}]のさるがいる。",
 "bedeutung": "wild lebend"
+},
+"量|りょう": {
+"s": "このレストランは、料理の[量]が多い。",
+"de": "In diesem Restaurant sind die Portionen groß.",
+"r": "このレストランは、{料理|りょうり}の[{量|りょう}]が{多|おお}い。"
+},
+"量る|はかる": {
+"s": "荷物の重さを[量って]から送る。",
+"de": "Ich wiege das Paket, bevor ich es verschicke.",
+"r": "{荷物|にもつ}の{重|おも}さを[{量|はか}って]から{送|おく}る。"
 },
 "金|かね": {
 "s": "[金]がないので、旅行に行けない。",

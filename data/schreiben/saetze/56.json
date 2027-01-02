@@ -55,6 +55,11 @@
 "de": "Er ist ein großer Mann mit einem eckigen Gesicht.",
 "r": "{彼|かれ}は[{四角|しかく}い]{顔|かお}の、{背|せ}の{高|たか}い{人|ひと}だ。"
 },
+"回数券|かいすうけん": {
+"s": "よくバスに乗るので、[回数券]を買った。",
+"de": "Weil ich oft Bus fahre, habe ich eine Mehrfahrtenkarte gekauft.",
+"r": "よくバスに{乗|の}るので、[{回数券|かいすうけん}]を{買|か}った。"
+},
 "因る|よる": {
 "s": "この遅れは、大雪に[因る]ものだ。",
 "de": "Diese Verspätung kommt vom starken Schneefall.",

@@ -80,6 +80,14 @@
 "de": "Wenn die Raumtemperatur zu hoch ist, kann ich nicht schlafen.",
 "r": "{部屋|へや}の[{温度|おんど}]が{高|たか}すぎると{眠|ねむ}れない。"
 },
+"温暖|おんだん": {
+"s": "この地方は一年中[温暖]で、雪が降らない。",
+"de": "In dieser Gegend ist es das ganze Jahr mild, und es schneit nicht.",
+"r": "この{地方|ちほう}は{一年|いちねん}{中|じゅう}[{温暖|おんだん}]で、{雪|ゆき}が{降|ふ}らない。",
+"lesungen": {
+"中": "じゅう"
+}
+},
 "温泉|おんせん": {
 "s": "週末は、家族で[温泉]に行く予定だ。",
 "de": "Am Wochenende wollen wir mit der Familie in die heißen Quellen fahren.",
@@ -94,6 +102,11 @@
 "s": "健康診断で身長と体重を[測定]した。",
 "de": "Bei der Gesundheitsuntersuchung wurden Größe und Gewicht gemessen.",
 "r": "{健康診断|けんこうしんだん}で{身長|しんちょう}と{体重|たいじゅう}を[{測定|そくてい}]した。"
+},
+"測量|そくりょう": {
+"s": "道路を作る前に、土地を[測量]する。",
+"de": "Bevor man eine Straße baut, vermisst man das Gelände.",
+"r": "{道路|どうろ}を{作|つく}る{前|まえ}に、{土地|とち}を[{測量|そくりょう}]する。"
 },
 "港|こう": {
 "s": "この町には、有名な漁[港]がある。",

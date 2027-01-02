@@ -136,6 +136,11 @@
 "de": "Ab dem 1. April beginnt meine neue Arbeit.",
 "r": "{四月|しがつ}[{一日|ついたち}]から{新|あたら}しい{仕事|しごと}が{始|はじ}まる。"
 },
+"一旦|いったん": {
+"s": "[一旦]家に帰ってから、また出かけます。",
+"de": "Ich gehe erst einmal nach Hause und dann wieder weg.",
+"r": "[{一旦|いったん}]{家|いえ}に{帰|かえ}ってから、また{出|で}かけます。"
+},
 "一昨年|いっさくねん": {
 "s": "[一昨年]、初めて日本へ行った。",
 "de": "Vorletztes Jahr war ich zum ersten Mal in Japan.",

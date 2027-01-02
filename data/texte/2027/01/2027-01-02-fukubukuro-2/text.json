@@ -1,0 +1,491 @@
+{
+  "id": "2027-01-02-fukubukuro-2",
+  "date": "2027-01-02",
+  "topic": "mode",
+  "type": "essay",
+  "stufe": 2,
+  "feinstufe": 2.6,
+  "titleDe": "Die Glückstüte, die ich mit einer Freundin öffnete",
+  "title": [
+    {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freundin, Freund", "j": 5},
+    {"t": "と", "g": "und; mit"},
+    {"t": "開けた", "r": "あけた", "ruby": [["開", "あ"], ["けた", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+    {"t": "福袋", "r": "ふくぶくろ", "g": "Glückstüte (Überraschungstüte, die Läden zu Neujahr verkaufen)"}
+  ],
+  "sentences": [
+    {
+      "tokens": [
+        {"t": "正月", "r": "しょうがつ", "g": "Neujahr", "j": 4},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なる", "g": "werden; 正月になると = wenn Neujahr kommt", "j": 5},
+        {"t": "と", "g": "wenn, sobald"},
+        {"t": "、"},
+        {"t": "店", "r": "みせ", "g": "Laden, Geschäft", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "「"},
+        {"t": "福袋", "r": "ふくぶくろ", "g": "Glückstüte (Überraschungstüte, die Läden zu Neujahr verkaufen)"},
+        {"t": "」"},
+        {"t": "と", "g": "(davor steht, was gesagt oder gedacht wird)", "gr": "g3"},
+        {"t": "いう", "g": "heißen, nennen; 〜という = namens", "j": 5, "gr": "g3"},
+        {"t": "袋", "r": "ふくろ", "g": "Tüte, Beutel", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "並びます", "r": "ならびます", "ruby": [["並", "なら"], ["びます", ""]], "b": "並ぶ", "g": "aufgereiht sein, ausliegen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s01.mp3",
+      "de": "Wenn Neujahr kommt, liegen in den Läden Tüten aus, die „Fukubukuro“ (Glückstüten) heißen."
+    },
+    {
+      "tokens": [
+        {"t": "中", "r": "なか", "g": "Inneres, Inhalt", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "いくつ", "g": "wie viele; いくつか = einige", "j": 5},
+        {"t": "か", "g": "irgend- (どこか = irgendwo)"},
+        {"t": "入っていて", "r": "はいっていて", "ruby": [["入", "はい"], ["っていて", ""]], "b": "入る", "g": "hineingehen; 入っている = enthalten sein", "j": 5},
+        {"t": "、"},
+        {"t": "ふつう", "g": "gewöhnlich, normal", "j": 4},
+        {"t": "に", "b": "だ", "g": "(verbindet das な-Adjektiv mit dem Verb)"},
+        {"t": "買う", "r": "かう", "ruby": [["買", "か"], ["う", ""]], "g": "kaufen", "j": 5},
+        {"t": "より", "g": "als (Vergleich)"},
+        {"t": "安い", "r": "やすい", "ruby": [["安", "やす"], ["い", ""]], "g": "billig, günstig", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s02.mp3",
+      "de": "Darin sind einige Kleidungsstücke, und es ist billiger, als wenn man normal einkauft."
+    },
+    {
+      "tokens": [
+        {"t": "ただ", "g": "allerdings, nur", "j": 3},
+        {"t": "、"},
+        {"t": "開ける", "r": "あける", "ruby": [["開", "あ"], ["ける", ""]], "g": "öffnen", "j": 5},
+        {"t": "まで", "g": "bis"},
+        {"t": "中", "r": "なか", "g": "Inneres, Inhalt", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "分かりません", "r": "わかりません", "ruby": [["分", "わ"], ["かりません", ""]], "b": "分かる", "g": "verstehen, wissen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s03.mp3",
+      "de": "Allerdings weiß man bis zum Öffnen nicht, was drin ist."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "去年", "r": "きょねん", "g": "letztes Jahr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "着ない", "r": "きない", "ruby": [["着", "き"], ["ない", ""]], "b": "着る", "g": "(Kleidung) anziehen, tragen", "j": 5},
+        {"t": "色", "r": "いろ", "g": "Farbe", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "ばかり", "g": "lauter, nichts als", "gr": "g1"},
+        {"t": "で", "b": "だ", "g": "war … und"},
+        {"t": "、"},
+        {"t": "とても", "g": "sehr", "j": 5},
+        {"t": "残念", "r": "ざんねん", "say": "ざんねん", "g": "schade, enttäuschend", "j": 4},
+        {"t": "でし", "b": "です", "g": "ist"},
+        {"t": "た", "g": "(Vergangenheit)"},
+        {"t": "。"}
+      ],
+      "audio": "s04.mp3",
+      "de": "Letztes Jahr war es lauter Kleidung in Farben, die ich nicht trage, das war sehr schade."
+    },
+    {
+      "tokens": [
+        {"t": "それで", "g": "deshalb", "j": 4},
+        {"t": "、"},
+        {"t": "今年", "r": "ことし", "g": "dieses Jahr", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freundin, Freund", "j": 5},
+        {"t": "と", "g": "und; mit"},
+        {"t": "一つ", "r": "ひとつ", "ruby": [["一", "ひと"], ["つ", ""]], "g": "eins, ein Stück", "j": 5},
+        {"t": "ずつ", "g": "jeweils"},
+        {"t": "買って", "r": "かって", "ruby": [["買", "か"], ["って", ""]], "b": "買う", "g": "kaufen", "j": 5},
+        {"t": "、"},
+        {"t": "わくわく", "g": "voller Vorfreude, aufgeregt"},
+        {"t": "し", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "ながら", "g": "während (gleichzeitig)"},
+        {"t": "開けました", "r": "あけました", "ruby": [["開", "あ"], ["けました", ""]], "b": "開ける", "g": "öffnen", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s05.mp3",
+      "de": "Deshalb haben eine Freundin und ich dieses Jahr je eine gekauft und sie voller Vorfreude geöffnet."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "袋", "r": "ふくろ", "g": "Tüte, Beutel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "赤い", "r": "あかい", "ruby": [["赤", "あか"], ["い", ""]], "g": "rot", "j": 5},
+        {"t": "セーター", "g": "Pullover", "j": 5},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freundin, Freund", "j": 5},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "袋", "r": "ふくろ", "g": "Tüte, Beutel", "j": 3},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "白い", "r": "しろい", "ruby": [["白", "しろ"], ["い", ""]], "g": "weiß", "j": 5},
+        {"t": "ぼうし", "g": "Mütze, Hut", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "入っていました", "r": "はいっていました", "ruby": [["入", "はい"], ["っていました", ""]], "b": "入る", "g": "hineingehen; 入っている = enthalten sein", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s06.mp3",
+      "de": "In meiner Tüte war ein roter Pullover, in der Tüte meiner Freundin eine weiße Mütze."
+    },
+    {
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "赤", "r": "あか", "g": "Rot", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "似合いません", "r": "にあいません", "ruby": [["似合", "にあ"], ["いません", ""]], "b": "似合う", "g": "(jemandem) stehen, passen", "j": 3},
+        {"t": "が", "g": "aber; (leitet etwas ein)"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freundin, Freund", "j": 5},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "赤", "r": "あか", "g": "Rot", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "大好き", "r": "だいすき", "ruby": [["大好", "だいす"], ["き", ""]], "g": "sehr gern mögen", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s07.mp3",
+      "de": "Mir steht Rot nicht, aber meine Freundin liebt Rot."
+    },
+    {
+      "tokens": [
+        {"t": "そこ", "g": "dort; そこで = deshalb, da", "j": 5},
+        {"t": "で", "g": "(Teil von そこで = deshalb, da)"},
+        {"t": "、"},
+        {"t": "二つ", "r": "ふたつ", "ruby": [["二", "ふた"], ["つ", ""]], "g": "zwei Stück, beide", "j": 5},
+        {"t": "を", "g": "(Objekt)"},
+        {"t": "交換", "r": "こうかん", "g": "Tausch", "j": 3},
+        {"t": "しました", "b": "する", "g": "machen, tun", "j": 5},
+        {"t": "。"}
+      ],
+      "audio": "s08.mp3",
+      "de": "Da haben wir die beiden Sachen getauscht."
+    },
+    {
+      "p": true,
+      "tokens": [
+        {"t": "私", "r": "わたし", "g": "ich", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "必要", "r": "ひつよう", "g": "Bedarf; 必要のない = nicht gebraucht", "j": 4},
+        {"t": "の", "g": "(Zugehörigkeit)"},
+        {"t": "ない", "g": "nicht vorhanden; 必要のない = nicht gebraucht", "j": 5},
+        {"t": "服", "r": "ふく", "g": "Kleidung", "j": 5},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "、"},
+        {"t": "友だち", "r": "ともだち", "ruby": [["友", "とも"], ["だち", ""]], "g": "Freundin, Freund", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)", "gr": "g2"},
+        {"t": "とって", "b": "とる", "g": "にとって = für … (aus der Sicht von …)", "bg": "nehmen; 〜にとって = für … (aus der Sicht von …)", "j": 5, "gr": "g2"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "宝物", "r": "たからもの", "g": "Schatz"},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "なった", "b": "なる", "g": "werden; 正月になると = wenn Neujahr kommt", "j": 5},
+        {"t": "のです", "g": "nämlich (erklärt oder betont)"},
+        {"t": "。"}
+      ],
+      "audio": "s09.mp3",
+      "de": "Ein Kleidungsstück, das ich nicht brauche, ist für meine Freundin zum Schatz geworden."
+    },
+    {
+      "tokens": [
+        {"t": "福袋", "r": "ふくぶくろ", "g": "Glückstüte (Überraschungstüte, die Läden zu Neujahr verkaufen)"},
+        {"t": "は", "g": "(Thema)"},
+        {"t": "、"},
+        {"t": "だれか", "g": "jemand", "j": 5},
+        {"t": "と", "g": "mit"},
+        {"t": "一緒", "r": "いっしょ", "g": "zusammen", "j": 5},
+        {"t": "に", "g": "(Partikel: Ziel, Ort, Zeit)"},
+        {"t": "開ける", "r": "あける", "ruby": [["開", "あ"], ["ける", ""]], "g": "öffnen", "j": 5},
+        {"t": "ほう", "g": "Seite; 〜ほうが = eher, lieber (im Vergleich)", "j": 3},
+        {"t": "が", "g": "(Subjekt)"},
+        {"t": "楽しい", "r": "たのしい", "ruby": [["楽", "たの"], ["しい", ""]], "g": "schön, Freude machend", "j": 5},
+        {"t": "です", "g": "ist"},
+        {"t": "。"}
+      ],
+      "audio": "s10.mp3",
+      "de": "Glückstüten machen mehr Freude, wenn man sie mit jemandem zusammen öffnet."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ばかり",
+      "j": 4,
+      "de": "Nomen + ばかり: „lauter, nichts als …“. Oft klingt mit, dass es zu viel davon ist. 着ない色の服ばかり = lauter Kleidung in Farben, die ich nicht trage.",
+      "ex": "{弟|おとうと}はゲームばかりしている。",
+      "exDe": "Mein kleiner Bruder spielt nichts als Videospiele."
+    },
+    {
+      "id": "g2",
+      "pattern": "〜にとって",
+      "j": 3,
+      "de": "Person + にとって: „für … (aus der Sicht von …)“. Danach steht, was die Sache für diese Person bedeutet.",
+      "ex": "{学生|がくせい}にとって、{休|やす}みは{大切|たいせつ}だ。",
+      "exDe": "Für Studierende sind Ferien wichtig."
+    },
+    {
+      "id": "g3",
+      "pattern": "〜という",
+      "j": 4,
+      "de": "Name + という + Nomen: „ein … namens …“. So führt man etwas ein, das die anderen vielleicht nicht kennen.",
+      "ex": "「さくら」というみせに{行|い}きました。",
+      "exDe": "Ich war in einem Laden namens „Sakura“."
+    }
+  ],
+  "questions": [
+    {
+      "kind": "inhalt",
+      "q": "「とても{残念|ざんねん}でした」とあるが、それはなぜですか。",
+      "qDe": "Es heißt „das war sehr schade“ – warum?",
+      "options": ["ふつうの服を買うより、高かったから", "友だちの{袋|ふくろ}の中のほうが、よかったから", "着たいと思うものが、一つもなかったから", "{袋|ふくろ}の中に、服が入っていなかったから"],
+      "answer": 2,
+      "explain": "Satz 4: In der Tüte war lauter Kleidung in Farben, die die Person nicht trägt. 着たいと思うものが一つもなかった umschreibt 着ない色の服ばかり.",
+      "evidence": [3],
+      "why": [
+        {
+          "de": "Das Gegenteil: Glückstüten sind billiger als ein normaler Einkauf.",
+          "ja": "{福袋|ふくぶくろ}は{安|やす}いと{書|か}いてあります。",
+          "stellen": [[1, "ふつうに買うより安い"]],
+          "w": [
+            ["服", "{服|ふく}", "Kleidung"],
+            ["買う", "{買|か}う", "kaufen"],
+            ["高い", "{高|たか}い", "teuer; hoch"],
+            ["福袋", "{福袋|ふくぶくろ}", "Glückstüte (Überraschungstüte, die Läden zu Neujahr verkaufen)"],
+            ["安い", "{安|やす}い", "billig, günstig"],
+            ["書く", "{書|か}く", "schreiben"]
+          ]
+        },
+        {
+          "de": "Die Zeit ist falsch: Die Freundin kommt erst in diesem Jahr vor, enttäuscht war die Person letztes Jahr.",
+          "ja": "{友|とも}だちと{買|か}ったのは、{去年|きょねん}ではなく{今年|ことし}です。",
+          "stellen": [[4, "今年は友だちと"]],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freundin, Freund"],
+            ["袋", "{袋|ふくろ}", "Tüte, Beutel"],
+            ["中", "{中|なか}", "Inneres, Inhalt"],
+            ["買う", "{買|か}う", "kaufen"],
+            ["去年", "{去年|きょねん}", "letztes Jahr"],
+            ["今年", "{今年|ことし}", "dieses Jahr"]
+          ]
+        },
+        {
+          "de": "Richtig: 着たいと思うものが、一つもなかった umschreibt 着ない色の服ばかり.",
+          "ja": "{好|す}きではない{色|いろ}の{服|ふく}だけでした。",
+          "stellen": [[3, "着ない色の服ばかり"]],
+          "w": [
+            ["着る", "{着|き}る", "(Kleidung) anziehen, tragen"],
+            ["思う", "{思|おも}う", "denken, finden"],
+            ["好き", "{好|す}き", "gern mögen"],
+            ["色", "{色|いろ}", "Farbe"],
+            ["服", "{服|ふく}", "Kleidung"]
+          ]
+        },
+        {
+          "de": "Kleidung war drin, nur in den falschen Farben.",
+          "ja": "{服|ふく}は{入|はい}っていました。でも、{色|いろ}がよくなかったです。",
+          "stellen": [[3, "着ない色の服ばかり"]],
+          "w": [
+            ["袋", "{袋|ふくろ}", "Tüte, Beutel"],
+            ["中", "{中|なか}", "Inneres, Inhalt"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["入る", "{入|はい}る", "hineingehen; 入っている = enthalten sein"],
+            ["色", "{色|いろ}", "Farbe"]
+          ]
+        }
+      ],
+      "optDe": ["weil sie teurer war als normale Kleidung", "weil der Inhalt der Tüte der Freundin besser war", "weil nichts dabei war, was die Person anziehen wollte", "weil in der Tüte keine Kleidung war"],
+      "unterschied": "〜ばかり sagt, wovon es zu viel gab: lauter falsche Farben. 一（ひと）つもない sagt, was fehlte: kein einziges passendes Stück."
+    },
+    {
+      "kind": "inhalt",
+      "q": "「二つ」は、何を{指|さ}していますか。",
+      "qDe": "Worauf bezieht sich „die zwei“?",
+      "options": ["去年の{福袋|ふくぶくろ}と、今年の{福袋|ふくぶくろ}", "赤いセーターと、赤いぼうし", "友だちが店で買った、二つの{袋|ふくろ}", "それぞれの{袋|ふくろ}から出てきたもの"],
+      "answer": 3,
+      "explain": "Satz 6 und 8 zusammen: Getauscht werden der rote Pullover aus der einen und die weiße Mütze aus der anderen Tüte. それぞれの袋から出てきたもの fasst beides zusammen.",
+      "evidence": [5, 7],
+      "why": [
+        {
+          "de": "Die Tüte vom letzten Jahr kommt beim Tauschen nicht vor.",
+          "ja": "{去年|きょねん}の{福袋|ふくぶくろ}は、{交換|こうかん}していません。",
+          "stellen": [[3, "去年は"]],
+          "w": [
+            ["去年", "{去年|きょねん}", "letztes Jahr"],
+            ["福袋", "{福袋|ふくぶくろ}", "Glückstüte (Überraschungstüte, die Läden zu Neujahr verkaufen)"],
+            ["今年", "{今年|ことし}", "dieses Jahr"],
+            ["交換", "{交換|こうかん}", "Tausch"]
+          ]
+        },
+        {
+          "de": "Nur halb richtig: Der Pullover stimmt, aber die Mütze ist weiß.",
+          "ja": "ぼうしは{赤|あか}ではなく、{白|しろ}です。",
+          "stellen": [[5, "白いぼうし"]],
+          "w": [
+            ["赤い", "{赤|あか}い", "rot"],
+            ["赤", "{赤|あか}", "Rot"],
+            ["白", "{白|しろ}", "Weiß"]
+          ]
+        },
+        {
+          "de": "Jede Person hat eine Tüte gekauft, und getauscht wurde der Inhalt, nicht die Tüten.",
+          "ja": "{友|とも}だちが{買|か}った{袋|ふくろ}は、{一|ひと}つだけです。",
+          "stellen": [[4, "一つずつ買って"]],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freundin, Freund"],
+            ["店", "{店|みせ}", "Laden, Geschäft"],
+            ["買う", "{買|か}う", "kaufen"],
+            ["袋", "{袋|ふくろ}", "Tüte, Beutel"]
+          ]
+        },
+        {
+          "de": "Richtig: Gemeint sind der Pullover aus der eigenen und die Mütze aus der Tüte der Freundin.",
+          "ja": "{私|わたし}のセーターと、{友|とも}だちのぼうしのことです。",
+          "stellen": [[5, "私の袋には赤いセーター、友だちの袋には白いぼうし"], [7, "二つを交換しました"]],
+          "w": [
+            ["袋", "{袋|ふくろ}", "Tüte, Beutel"],
+            ["出る", "{出|で}る", "herauskommen"],
+            ["私", "{私|わたし}", "ich"],
+            ["友だち", "{友|とも}だち", "Freundin, Freund"]
+          ]
+        }
+      ],
+      "optDe": ["die Glückstüte vom letzten und die von diesem Jahr", "ein roter Pullover und eine rote Mütze", "zwei Tüten, die die Freundin im Laden gekauft hat", "das, was aus den beiden Tüten jeweils herauskam"],
+      "unterschied": "二（ふた）つ zählt nur: zwei Dinge, welche, sagt der Satz davor. それぞれ heißt „jeweils“ und betont, dass aus jeder Tüte etwas anderes kam."
+    },
+    {
+      "kind": "inhalt",
+      "q": "本文の{内容|ないよう}と{合|あ}っているものはどれですか。",
+      "qDe": "Was stimmt mit dem Inhalt des Textes überein?",
+      "options": ["友だちは、この人の{袋|ふくろ}に入っていた服をもらって{喜|よろこ}んだ", "この人は、赤いセーターが気に入って、大切に着ている", "{福袋|ふくぶくろ}は、店で中を見てから買うことができる", "友だちは、いらなくなった古い服をこの人にあげた"],
+      "answer": 0,
+      "explain": "Satz 8 und 9 zusammen: Nach dem Tausch hat die Freundin den roten Pullover, und für sie ist er ein Schatz. もらって喜んだ umschreibt 宝物になった.",
+      "evidence": [7, 8],
+      "why": [
+        {
+          "de": "Richtig: Der rote Pullover aus der Tüte der Person wurde für die Freundin zum Schatz; 喜んだ umschreibt 宝物になった.",
+          "ja": "{友|とも}だちは{赤|あか}が{大好|だいす}きなので、セーターをとても{喜|よろこ}びました。",
+          "stellen": [[8, "友だちにとっては宝物になった"]],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freundin, Freund"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["袋", "{袋|ふくろ}", "Tüte, Beutel"],
+            ["入る", "{入|はい}る", "hineingehen; 入っている = enthalten sein"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["喜ぶ", "{喜|よろこ}ぶ", "sich freuen"],
+            ["赤", "{赤|あか}", "Rot"],
+            ["大好き", "{大好|だいす}き", "sehr gern mögen"]
+          ]
+        },
+        {
+          "de": "Die Personen sind vertauscht: Der Person selbst steht Rot nicht, den Pullover hat jetzt die Freundin.",
+          "ja": "セーターは、{友|とも}だちのものになりました。",
+          "stellen": [[6, "私は赤が似合いません"]],
+          "w": [
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["赤い", "{赤|あか}い", "rot"],
+            ["気に入る", "{気|き}に{入|い}る", "gefallen"],
+            ["大切", "{大切|たいせつ}", "wichtig; 大切に = sorgsam"],
+            ["着る", "{着|き}る", "(Kleidung) anziehen, tragen"],
+            ["友だち", "{友|とも}だち", "Freundin, Freund"]
+          ]
+        },
+        {
+          "de": "Das Gegenteil: Was drin ist, weiß man erst nach dem Öffnen.",
+          "ja": "{買|か}う{前|まえ}に、{中|なか}を{見|み}ることはできません。",
+          "stellen": [[2, "開けるまで中は分かりません"]],
+          "w": [
+            ["福袋", "{福袋|ふくぶくろ}", "Glückstüte (Überraschungstüte, die Läden zu Neujahr verkaufen)"],
+            ["店", "{店|みせ}", "Laden, Geschäft"],
+            ["中", "{中|なか}", "Inneres, Inhalt"],
+            ["見る", "{見|み}る", "sehen"],
+            ["買う", "{買|か}う", "kaufen"],
+            ["前", "{前|まえ}", "vor, vorher"]
+          ]
+        },
+        {
+          "de": "Alte Kleidung kommt nicht vor. Die Freundin gab eine neue Mütze aus ihrer Glückstüte.",
+          "ja": "{友|とも}だちがくれたのは、{福袋|ふくぶくろ}に{入|はい}っていたぼうしです。",
+          "stellen": [[5, "友だちの袋には白いぼうし"]],
+          "w": [
+            ["友だち", "{友|とも}だち", "Freundin, Freund"],
+            ["古い", "{古|ふる}い", "alt (Dinge)"],
+            ["服", "{服|ふく}", "Kleidung"],
+            ["人", "{人|ひと}", "Mensch, Person"],
+            ["福袋", "{福袋|ふくぶくろ}", "Glückstüte (Überraschungstüte, die Läden zu Neujahr verkaufen)"],
+            ["入る", "{入|はい}る", "hineingehen; 入っている = enthalten sein"]
+          ]
+        }
+      ],
+      "optDe": ["Die Freundin freute sich über das Kleidungsstück aus der Tüte der Person.", "Der Person gefällt der rote Pullover, und sie trägt ihn mit Sorgfalt.", "Man kann im Laden in die Glückstüte hineinsehen und sie dann kaufen.", "Die Freundin gab der Person alte Kleidung, die sie nicht mehr brauchte."],
+      "unterschied": "宝物（たからもの）ist die Sache selbst: etwas, das man nicht mehr hergeben will. 喜（よろこ）ぶ ist das Gefühl der Person in dem Moment, in dem sie es bekommt."
+    },
+    {
+      "kind": "sprache",
+      "q": "「わくわくしながら{開|あ}けました」の「わくわくしながら」に{意味|いみ}が{最|もっと}も{近|ちか}いものはどれですか。",
+      "qDe": "Was kommt der Bedeutung von わくわくしながら in „わくわくしながら開けました“ am nächsten?",
+      "options": ["とても{急|いそ}ぎながら", "{楽|たの}しみにしながら", "{少|すこ}し{怒|おこ}りながら", "{静|しず}かに{話|はな}しながら"],
+      "answer": 1,
+      "explain": "わくわくする heißt, vor Vorfreude aufgeregt zu sein. Am nächsten kommt 楽しみにする, sich auf etwas freuen.",
+      "evidence": [4],
+      "why": [
+        {
+          "de": "わくわく sagt nichts über das Tempo, sondern etwas über das Gefühl.",
+          "ja": "「わくわく」は、急（いそ）ぐという意味（いみ）ではありません。",
+          "stellen": [[4, "わくわくしながら開けました"]],
+          "w": [
+            ["急ぐ", "{急|いそ}ぐ", "sich beeilen"],
+            ["意味", "{意味|いみ}", "Bedeutung"]
+          ]
+        },
+        {
+          "de": "Richtig: 楽しみにする (sich auf etwas freuen) meint hier dasselbe Gefühl wie わくわくする.",
+          "ja": "「何（なに）が入（はい）っているかな」と、楽（たの）しみに思（おも）う気持（きも）ちです。",
+          "stellen": [[4, "わくわくしながら開けました"]],
+          "w": [
+            ["楽しみ", "{楽|たの}しみ", "Vorfreude, Vergnügen"],
+            ["何", "{何|なに}", "was"],
+            ["入る", "{入|はい}る", "hineingehen; 入っている = enthalten sein"],
+            ["思う", "{思|おも}う", "denken, finden"],
+            ["気持ち", "{気持|きも}ち", "Gefühl"]
+          ]
+        },
+        {
+          "de": "わくわく ist ein schönes Gefühl. Enttäuscht war die Person im Jahr davor.",
+          "ja": "「わくわく」は、いい気持（きも）ちの言葉（ことば）です。",
+          "stellen": [[3, "とても残念でした"]],
+          "w": [
+            ["少し", "{少|すこ}し", "ein wenig"],
+            ["怒る", "{怒|おこ}る", "sich ärgern, wütend sein"],
+            ["気持ち", "{気持|きも}ち", "Gefühl"],
+            ["言葉", "{言葉|ことば}", "Wort"]
+          ]
+        },
+        {
+          "de": "Ob die beiden dabei redeten, steht nicht im Text, und わくわく beschreibt kein Sprechen.",
+          "ja": "「わくわく」は、話（はな）し方（かた）の言葉（ことば）ではありません。",
+          "stellen": [[4, "わくわくしながら開けました"]],
+          "w": [
+            ["静か", "{静|しず}か", "ruhig, leise"],
+            ["話す", "{話|はな}す", "sprechen"],
+            ["話し方", "{話|はな}し{方|かた}", "Sprechweise", "way of speaking"],
+            ["言葉", "{言葉|ことば}", "Wort"]
+          ]
+        }
+      ],
+      "optDe": ["in großer Eile", "voller Vorfreude", "ein wenig verärgert", "während sie sich leise unterhielten"],
+      "unterschied": "わくわく malt das Herzklopfen vor Freude, lebhaft und gefühlvoll. 楽（たの）しみにする ist die ruhige Aussage „sich darauf freuen“; das geht auch viele Wochen vorher."
+    }
+  ],
+  "sources": []
+}

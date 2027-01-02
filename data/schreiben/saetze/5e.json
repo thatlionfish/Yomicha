@@ -62,6 +62,11 @@
 "de": "Im Zug nicht laut zu sprechen, ist selbstverständlich.",
 "r": "{電車|でんしゃ}の{中|なか}で{大|おお}きな{声|こえ}で{話|はな}さないのは[{常識|じょうしき}]だ。"
 },
+"干す|ほす": {
+"s": "天気がいいので、布団を[干した]。",
+"de": "Weil das Wetter schön ist, habe ich das Bettzeug zum Lüften aufgehängt.",
+"r": "{天気|てんき}がいいので、{布団|ふとん}を[{干|ほ}した]。"
+},
 "平仮名|ひらがな": {
 "s": "漢字が分からないときは、[平仮名]で書いてもいい。",
 "de": "Wenn man das Kanji nicht kennt, darf man es in Hiragana schreiben.",

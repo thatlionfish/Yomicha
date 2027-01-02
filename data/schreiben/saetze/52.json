@@ -143,6 +143,16 @@
 "r": "{医者|いしゃ}は{傷口|きずぐち}を{少|すこ}し[{切開|せっかい}]した。",
 "bedeutung": "Aufschneiden (medizinisch)"
 },
+"刊|かん": {
+"s": "[月刊]の雑誌を毎月買っている。",
+"de": "Ich kaufe jeden Monat eine Monatszeitschrift.",
+"r": "[{月刊|げっかん}]の{雑誌|ざっし}を{毎月|まいつき}{買|か}っている。"
+},
+"刊行|かんこう": {
+"s": "この辞書は十年前に[刊行]された。",
+"de": "Dieses Wörterbuch ist vor zehn Jahren erschienen.",
+"r": "この{辞書|じしょ}は{十年|じゅうねん}{前|まえ}に[{刊行|かんこう}]された。"
+},
 "列|れつ": {
 "s": "店の前に長い[列]ができている。",
 "de": "Vor dem Laden hat sich eine lange Schlange gebildet.",
@@ -240,6 +250,11 @@
 "de": "Auf dieser Straße ist die Geschwindigkeit begrenzt.",
 "r": "この{道|みち}は{速度|そくど}が[{制限|せいげん}]されている。",
 "bedeutung": "Beschränkung, Begrenzung"
+},
+"券|けん": {
+"s": "入り口で[券]を見せてください。",
+"de": "Zeigen Sie bitte am Eingang Ihr Ticket.",
+"r": "{入|い}り{口|ぐち}で[{券|けん}]を{見|み}せてください。"
 },
 "刺さる|ささる": {
 "s": "魚の骨がのどに[刺さって]、痛い。",
